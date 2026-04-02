@@ -1,0 +1,136 @@
+{
+    "routes": [
+      {
+        "GET /news/news$": "news.json",
+        "enabled": false
+      },
+      {
+        "GET /news/inTusur$": "inTusur.json",
+        "enabled": false
+      },
+      {
+        "GET /media\\?category=photo(.*)": "media_photo.json",
+        "enabled": false
+      },
+      {
+        "GET /media\\?category=video(.*)": "media_video.json",
+        "enabled": false
+      },
+      {
+        "GET /media": "media.json",
+        "enabled": false
+      },
+      {
+        "GET /media/(.*)": "media_details_video.json",
+        "enabled": false
+      },
+      {
+        "GET /common$": "common.json",
+        "enabled": false
+      },
+      {
+        "GET /user/self/deliveryAddress$": "deliveryAddressList.json",
+        "enabled": false
+      },
+      {
+        "PUT /user/self/deliveryAddress/(.*)": "success.json",
+        "enabled": false
+      },
+      {
+        "POST /user/self/deliveryAddress": "deliveryAddressSuccess.json",
+        "enabled": false
+      },
+      {
+        "DELETE /deliveryAddress/(.*)": "success.json",
+        "enabled": false
+      },
+      {
+        "GET /product$": "products.json",
+        "enabled": false
+      },
+      {
+        "GET /product/(.*)": "product1.json",
+        "enabled": false
+      },
+      {
+        "GET /category$": "categoryList.json",
+        "enabled": false
+      },
+      {
+        "GET /cart$": "cart.json",
+        "enabled": false
+      },
+      {
+        "PUT /cart$": "cartPut.json",
+        "enabled": false
+      },
+      {
+        "DELETE /cart$": "success.json",
+        "enabled": false
+      },
+      {
+        "GET /user/self$": "self.json",
+        "enabled": false
+      },
+      {
+        "PUT /user/self$": "self.json",
+        "enabled": false
+      },
+      {
+        "POST /user$": "signup.json",
+        "enabled": false
+      },
+      {
+        "POST /user/self/logout": "logout.json",
+        "enabled": false
+      },
+      {
+        "POST /user/self/fcmToken$": "success.json"
+      },
+      {
+        "GET /order$": "orders.json",
+        "enabled": false
+      },
+      {
+        "GET /order/0$": "order0.json",
+        "enabled": false
+      },
+      {
+        "GET /order/(.*)": "order1.json",
+        "enabled": false
+      },
+      {
+        "DELETE /order/(.*)": "success.json",
+        "enabled": false
+      },
+      {
+        "POST /user/self/phone$": "success.json",
+        "enabled": false
+      },
+      {
+        "POST /user/self/phone/code$": "success.json",
+        "enabled": false
+      },
+      {
+        "POST /user/login$": "success.json",
+        "enabled": false
+      },
+      {
+        "POST /user/login/code$": "success.json",
+        "enabled": false
+      },
+      {
+        "POST /feedback$": "success.json",
+        "enabled": false
+      },
+      {
+        "GET /pickupPoint/city$": "pickupCities.json",
+        "enabled": false
+      },
+      {
+        "GET /pickupPoint$": "pickupPoints.json",
+        "enabled": false
+      }
+    ]
+  }
+  

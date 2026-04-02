@@ -1,0 +1,18 @@
+name: boost_logging
+description: A Flutter package contains log printers.
+version: 0.0.1
+
+environment:
+  sdk: ">=2.17.6 <3.0.0"
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Provides APIs for debugging and error logging, similar to loggers in other languages
+  # See this link for more information: https://pub.dev/packages/logging
+  logging: ^1.0.2
+
+dev_dependencies:
+  flutter_lints: ^2.0.0

@@ -1,0 +1,1 @@
+enum InvitationCategory { active, archived }

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "562431333855",
+    "project_id": "tusur-b7308",
+    "storage_bucket": "tusur-b7308.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562431333855:android:6afd936f4576729395206a",
+        "android_client_info": {
+          "package_name": "ru.tusur.marketplace"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "562431333855-4me2a3enhuda9a5vdap39m806k3dl3dv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAjkwh9UqoITAz9527cm-q7bjH8BuFtwAM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "562431333855-4me2a3enhuda9a5vdap39m806k3dl3dv.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

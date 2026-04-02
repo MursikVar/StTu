@@ -1,0 +1,186 @@
+// coverage:ignore-file
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// ignore_for_file: type=lint
+// ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
+
+part of 'loadings_dto.dart';
+
+// **************************************************************************
+// FreezedGenerator
+// **************************************************************************
+
+T _$identity<T>(T value) => value;
+
+final _privateConstructorUsedError = UnsupportedError(
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+
+LoadingsDto _$LoadingsDtoFromJson(Map<String, dynamic> json) {
+  return _LoadingsDto.fromJson(json);
+}
+
+/// @nodoc
+mixin _$LoadingsDto {
+  List<LoadingsSemesterDto> get semesters => throw _privateConstructorUsedError;
+  LoadingsSemesterDto get total => throw _privateConstructorUsedError;
+
+  @JsonKey(ignore: true)
+  $LoadingsDtoCopyWith<LoadingsDto> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class $LoadingsDtoCopyWith<$Res> {
+  factory $LoadingsDtoCopyWith(
+          LoadingsDto value, $Res Function(LoadingsDto) then) =
+      _$LoadingsDtoCopyWithImpl<$Res, LoadingsDto>;
+  @useResult
+  $Res call({List<LoadingsSemesterDto> semesters, LoadingsSemesterDto total});
+
+  $LoadingsSemesterDtoCopyWith<$Res> get total;
+}
+
+/// @nodoc
+class _$LoadingsDtoCopyWithImpl<$Res, $Val extends LoadingsDto>
+    implements $LoadingsDtoCopyWith<$Res> {
+  _$LoadingsDtoCopyWithImpl(this._value, this._then);
+
+  // ignore: unused_field
+  final $Val _value;
+  // ignore: unused_field
+  final $Res Function($Val) _then;
+
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? semesters = null,
+    Object? total = null,
+  }) {
+    return _then(_value.copyWith(
+      semesters: null == semesters
+          ? _value.semesters
+          : semesters // ignore: cast_nullable_to_non_nullable
+              as List<LoadingsSemesterDto>,
+      total: null == total
+          ? _value.total
+          : total // ignore: cast_nullable_to_non_nullable
+              as LoadingsSemesterDto,
+    ) as $Val);
+  }
+
+  @override
+  @pragma('vm:prefer-inline')
+  $LoadingsSemesterDtoCopyWith<$Res> get total {
+    return $LoadingsSemesterDtoCopyWith<$Res>(_value.total, (value) {
+      return _then(_value.copyWith(total: value) as $Val);
+    });
+  }
+}
+
+/// @nodoc
+abstract class _$$_LoadingsDtoCopyWith<$Res>
+    implements $LoadingsDtoCopyWith<$Res> {
+  factory _$$_LoadingsDtoCopyWith(
+          _$_LoadingsDto value, $Res Function(_$_LoadingsDto) then) =
+      __$$_LoadingsDtoCopyWithImpl<$Res>;
+  @override
+  @useResult
+  $Res call({List<LoadingsSemesterDto> semesters, LoadingsSemesterDto total});
+
+  @override
+  $LoadingsSemesterDtoCopyWith<$Res> get total;
+}
+
+/// @nodoc
+class __$$_LoadingsDtoCopyWithImpl<$Res>
+    extends _$LoadingsDtoCopyWithImpl<$Res, _$_LoadingsDto>
+    implements _$$_LoadingsDtoCopyWith<$Res> {
+  __$$_LoadingsDtoCopyWithImpl(
+      _$_LoadingsDto _value, $Res Function(_$_LoadingsDto) _then)
+      : super(_value, _then);
+
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? semesters = null,
+    Object? total = null,
+  }) {
+    return _then(_$_LoadingsDto(
+      semesters: null == semesters
+          ? _value._semesters
+          : semesters // ignore: cast_nullable_to_non_nullable
+              as List<LoadingsSemesterDto>,
+      total: null == total
+          ? _value.total
+          : total // ignore: cast_nullable_to_non_nullable
+              as LoadingsSemesterDto,
+    ));
+  }
+}
+
+/// @nodoc
+@JsonSerializable(createToJson: false)
+class _$_LoadingsDto implements _LoadingsDto {
+  const _$_LoadingsDto(
+      {final List<LoadingsSemesterDto> semesters = const [],
+      required this.total})
+      : _semesters = semesters;
+
+  factory _$_LoadingsDto.fromJson(Map<String, dynamic> json) =>
+      _$$_LoadingsDtoFromJson(json);
+
+  final List<LoadingsSemesterDto> _semesters;
+  @override
+  @JsonKey()
+  List<LoadingsSemesterDto> get semesters {
+    if (_semesters is EqualUnmodifiableListView) return _semesters;
+    // ignore: implicit_dynamic_type
+    return EqualUnmodifiableListView(_semesters);
+  }
+
+  @override
+  final LoadingsSemesterDto total;
+
+  @override
+  String toString() {
+    return 'LoadingsDto(semesters: $semesters, total: $total)';
+  }
+
+  @override
+  bool operator ==(dynamic other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$_LoadingsDto &&
+            const DeepCollectionEquality()
+                .equals(other._semesters, _semesters) &&
+            (identical(other.total, total) || other.total == total));
+  }
+
+  @JsonKey(ignore: true)
+  @override
+  int get hashCode => Object.hash(
+      runtimeType, const DeepCollectionEquality().hash(_semesters), total);
+
+  @JsonKey(ignore: true)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$_LoadingsDtoCopyWith<_$_LoadingsDto> get copyWith =>
+      __$$_LoadingsDtoCopyWithImpl<_$_LoadingsDto>(this, _$identity);
+}
+
+abstract class _LoadingsDto implements LoadingsDto {
+  const factory _LoadingsDto(
+      {final List<LoadingsSemesterDto> semesters,
+      required final LoadingsSemesterDto total}) = _$_LoadingsDto;
+
+  factory _LoadingsDto.fromJson(Map<String, dynamic> json) =
+      _$_LoadingsDto.fromJson;
+
+  @override
+  List<LoadingsSemesterDto> get semesters;
+  @override
+  LoadingsSemesterDto get total;
+  @override
+  @JsonKey(ignore: true)
+  _$$_LoadingsDtoCopyWith<_$_LoadingsDto> get copyWith =>
+      throw _privateConstructorUsedError;
+}
