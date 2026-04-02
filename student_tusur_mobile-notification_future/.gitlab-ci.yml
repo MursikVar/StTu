@@ -1,0 +1,233 @@
+stages:
+- pipelines
+- common
+- static-code-analysis
+- secret-detection
+- tag
+- require-build
+- build
+- deploy
+pipelines:
+  stage: pipelines
+  script: /pub/ci/pipelines/pipelines.py
+  tags:
+  - old-other
+  only:
+  - branches
+  - merge_requests
+  except:
+  - schedules
+ci-config-check:
+  stage: common
+  tags:
+  - dockerized
+  script: run.sh
+  image: cr.userstory.ru/docker-ci/ci-config-check:latest
+  allow_failure: false
+  only:
+  - branches
+  - merge_requests
+  except:
+  - schedules
+changelog-check:
+  stage: common
+  image: cr.userstory.ru/docker-ci/ci-changelog/changelog:latest
+  before_script:
+  - rm -f ${CI_PROJECT_DIR}/.git/hooks/*
+  script: changelog
+  retry: 1
+  rules:
+  - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+  - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
+    when: never
+  - if: $CI_COMMIT_BRANCH
+  - if: $CI_PIPELINE_SOURCE == "schedule"
+    when: never
+  tags:
+  - dockerized
+validator-pre-json:
+  stage: static-code-analysis
+  tags:
+  - dockerized
+  script: run.sh
+  image: cr.userstory.ru/docker-ci/ci-validator-json:latest
+  allow_failure: false
+  only:
+  - branches
+  - merge_requests
+  except:
+  - schedules
+flutter_format:
+  stage: static-code-analysis
+  tags:
+  - dockerized
+  image: cr.userstory.ru/docker-ci/ci-flutter/flutter:latest
+  script:
+  - cp /flutter-format-rules/format_check.sh ${CI_PROJECT_DIR}/format_check.sh
+  - ./format_check.sh
+  allow_failure: true
+  only:
+  - branches
+  - merge_requests
+  except:
+  - schedules
+sonar-scanner-cli:
+  stage: static-code-analysis
+  tags:
+  - backend-dockerized
+  image: cr.userstory.ru/docker-ci/ci-sonarqube/sonar-scanner-cli:latest
+  before_script:
+  - echo "sonar.projectKey=${CI_PROJECT_NAME}" >> /opt/sonar-scanner/conf/sonar-scanner.properties
+  - echo "sonar.projectBaseDir=${CI_PROJECT_DIR}" >> /opt/sonar-scanner/conf/sonar-scanner.properties
+  - echo "sonar.exclusions=tests/**" >> /opt/sonar-scanner/conf/sonar-scanner.properties
+  script:
+  - entrypoint.sh
+  only:
+  - branches
+  except:
+  - schedules
+tag:
+  stage: tag
+  tags:
+  - dockerized
+  before_script:
+  - rm -f ${CI_PROJECT_DIR}/.git/hooks/*
+  image: cr.userstory.ru/docker-ci/ci-changelog/changelog:latest
+  script: tag
+  allow_failure: false
+  only:
+  - master
+  except:
+  - schedules
+.base_apk_build:
+  stage: build
+  environment:
+    name: developer
+  image: cr.userstory.ru/tusur/student-app-flutter/flutter_for_build:latest
+  variables:
+    TUSUR_BACKEND_URL: ${CI_TUSUR_BACKEND_URL}
+  before_script:
+  - echo "${CI_GLOBAL_APK_KEY_PROPERTIES}" | base64 -d > ${CI_PROJECT_DIR}/android/key.properties
+  - export APK_BUILD_VER=$(cat CHANGELOG.md | wc -l)
+  - echo Y | fvm flutter packages get
+  artifacts:
+    name: ${CI_PROJECT_NAME}
+    expire_in: 2 days
+    paths:
+    - build/app/outputs/flutter-apk/*.apk
+  tags:
+  - dockerized
+  only:
+  - dev
+  except:
+  - schedules
+  allow_failure: true
+APK-build:
+  stage: build
+  extends:
+  - .base_apk_build
+  script:
+  - echo "Backend -> $TUSUR_BACKEND_URL"
+  - export DART_DEFINE="--dart-define=SERVER_URL="$TUSUR_BACKEND_URL" --build-name="1.0.$APK_BUILD_VER"
+    --build-number="$APK_BUILD_VER" --target-platform android-arm,android-arm64"
+  - fvm flutter build apk --release $DART_DEFINE
+secret-detection:
+  stage: secret-detection
+  tags:
+  - backend-dockerized
+  image:
+    name: cr.userstory.ru/docker/gitleaks/gitleaks:latest
+    entrypoint:
+    - ""
+  variables:
+    GIT_DEPTH: "1"
+  before_script:
+  - sed -i "s#EXCLUDE_DIR#${EXCLUDE_DIR}#" /home/gitleaks/gitleaks.toml
+  - git config --global --add safe.directory ${CI_PROJECT_DIR}
+  - git log
+  script:
+  - gitleaks detect -v -c /home/gitleaks/gitleaks.toml -s ${CI_PROJECT_DIR} --log-opts="-n
+    5"
+  allow_failure: true
+  only:
+  - branches
+  except:
+  - schedules
+fvm_flutter_require_ver_build:
+  stage: require-build
+  tags:
+  - old-other
+  rules:
+  - if: $CI_COMMIT_BRANCH == 'dev'
+    changes:
+    - .fvm/fvm_config.json
+  - if: $CI_PIPELINE_SOURCE == "schedule" && $FLUTTER_BUILD_TRUE
+  variables:
+    CI_REGISTRY_PROJECT: ${CI_REGISTRY}/${CI_PROJECT_NAMESPACE}/${CI_PROJECT_NAME}
+  before_script:
+  - export FLUTTER_VER=$(jq -r .flutterSdkVersion .fvm/fvm_config.json)
+  script:
+  - echo "Start build -> fvm install $FLUTTER_VER"
+  - docker build -f dockerfiles/Dockerfile --build-arg FLUTTER_REQUERE_VER=$FLUTTER_VER
+    -t "${CI_REGISTRY_PROJECT}/flutter_for_build:latest" .
+  - docker push "${CI_REGISTRY_PROJECT}/flutter_for_build:latest"
+Google Play -> build/deploy:
+  stage: deploy
+  environment:
+    name: production
+  image: cr.userstory.ru/tusur/student-app-flutter/flutter_for_build:latest
+  variables:
+    SECURE_FILES_DOWNLOAD_PATH: ./android
+    TUSUR_BACKEND_URL: ${CI_TUSUR_BACKEND_URL}
+  before_script:
+  - echo "Backend -> $TUSUR_BACKEND_URL"
+  - curl -s https://gitlab.com/gitlab-org/incubation-engineering/mobile-devops/download-secure-files/-/raw/main/installer
+    | bash
+  - export APP_BUILD_VER=$(cat CHANGELOG.md | wc -l)
+  - export DART_DEFINE="--dart-define=SERVER_URL="$TUSUR_BACKEND_URL" --build-name="$CI_COMMIT_TAG"
+    --build-number="$APP_BUILD_VER" --target-platform android-arm,android-arm64"
+  - sed -i "s#CI_COMMIT_TAG_SET#${CI_COMMIT_TAG}#" ./android/app/build.gradle
+  - echo Y | fvm flutter packages get
+  tags:
+  - dockerized
+  only:
+  - tags
+  except:
+  - schedules
+  script:
+  - echo "dart-define --> $DART_DEFINE"
+  - fvm flutter build appbundle --release $DART_DEFINE
+  - cd ./android && ./gradlew publishBundle
+TestFlight -> build/deploy:
+  stage: deploy
+  environment:
+    name: production
+  variables:
+    SECURE_FILES_DOWNLOAD_PATH: ./
+    TUSUR_BACKEND_URL: ${CI_TUSUR_BACKEND_URL}
+  before_script:
+  - echo "Backend -> $TUSUR_BACKEND_URL"
+  - curl -s https://gitlab.com/gitlab-org/incubation-engineering/mobile-devops/download-secure-files/-/raw/main/installer
+    | bash
+  - export APP_BUILD_VER=$(cat CHANGELOG.md | wc -l)
+  - export DART_DEFINE="--dart-define=SERVER_URL="$TUSUR_BACKEND_URL" --build-name
+    "$CI_COMMIT_TAG" --build-number "$APP_BUILD_VER""
+  - mkdir -p ~/.private_keys && cp AuthKey*.p8 ~/.private_keys
+  - export CI_GLOBAL_APPLE_USER_PASS_MAC_MINI=$(echo $CI_GLOBAL_APPLE_USER_PASS_MAC_MINI
+    | base64 -d)
+  - export CI_GLOBAL_APPLE_API_KEY_CONNECT=$(echo $CI_GLOBAL_APPLE_API_KEY_CONNECT
+    | base64 -d)
+  - export CI_GLOBAL_APPLE_API_ISSUER_CONNECT=$(echo $CI_GLOBAL_APPLE_API_ISSUER_CONNECT
+    | base64 -d)
+  tags:
+  - apple-ssh
+  only:
+  - tags
+  except:
+  - schedules
+  script:
+  - security unlock-keychain -p $CI_GLOBAL_APPLE_USER_PASS_MAC_MINI login.keychain
+  - echo "dart-define --> $DART_DEFINE"
+  - echo Y | fvm flutter build ipa $DART_DEFINE
+  - xcrun altool --upload-app --type ios -f build/ios/ipa/*.ipa --apiKey $CI_GLOBAL_APPLE_API_KEY_CONNECT
+    --apiIssuer $CI_GLOBAL_APPLE_API_ISSUER_CONNECT

@@ -1,0 +1,265 @@
+name: marketplace
+description: TUSUR mobile app
+
+publish_to: 'none'
+
+version: 0.0.1+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  appmetrica_plugin: ^1.3.0
+  # Feature-rich, support for displaying notifications, text, loading, attachments, etc. Toast
+  bot_toast: ^4.0.3
+
+  cached_network_image: ^3.2.3
+
+  # Set of useful extensions for Iterable, String, num
+  dartx: ^1.1.0
+  device_info_plus: ^9.0.3
+  device_preview: ^1.1.0
+  device_preview_screenshot: ^1.0.0
+
+  flutter_multi_formatter: ^2.10.2
+
+  # A simple zoomable image/content widget for Flutter.
+  photo_view: ^0.14.0
+
+  # A powerful official extension library of images, which supports placeholder(loading)/ failed state, cache network,
+  # zoom pan image, photo view, slide-out page, editor (crop, rotate, flip), paint custom etc.
+  extended_image: ^8.0.1
+
+  # FL Chart is a highly customizable Flutter chart library that supports Line Chart, Bar Chart,
+  # Pie Chart, Scatter Chart, and Radar Chart
+  fl_chart: ^0.55.2
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # A Dart package that helps to implement value based equality without needing to explicitly
+  # override == and hashCode.
+  # See this link for more information: https://pub.dev/packages/equatable
+  equatable: ^2.0.5
+
+  # Provides APIs for debugging and error logging, similar to loggers in other languages
+  # See this link for more information: https://pub.dev/packages/logging
+  logging: 1.0.2
+
+  # Contains code to deal with internationalized/localized messages, date and number formatting and
+  # parsing, bi-directional text, and other internationalization issues.
+  # See this link for more information: https://pub.dev/packages/intl
+  intl: ^0.18.0
+
+  # Injectable is a convenient code generator for get_it.
+  # See this link for more information: https://pub.dev/packages/injectable
+  injectable: ^2.1.1
+
+  # Simple direct Service Locator that allows to decouple the interface from a concrete
+  # implementation and to access the concrete implementation from everywhere in your App
+  # See this link for more information: https://pub.dev/packages/get_it
+  get_it:
+
+  # Lightweight and blazing fast key-value database written in pure Dart.
+  # Strongly encrypted using AES-256.
+  # See this link for more information: https://pub.dev/packages/hive
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # A flutter plugin for adapting screen and font size. Guaranteed to look good on different models.
+  # See this link for more information: https://pub.dev/packages/flutter_screenutil
+  flutter_screenutil: ^5.5.3+2
+
+  flutter_sticky_header: ^0.6.5
+
+  # An SVG rendering and widget library for Flutter, which allows painting and displaying Scalable
+  # Vector Graphics 1.1 files.
+  # See this link for more information: https://pub.dev/packages/flutter_svg
+  flutter_svg: ^1.1.6
+
+  # A scroll controller that allows two or more scroll views to be in sync.
+  # See this link for more information: https://pub.dev/packages/linked_scroll_controller
+  linked_scroll_controller: ^0.2.0
+
+  # A storybook for widgets. Live preview of isolated widgets for faster development and showcase.
+  # See this link for more information: https://pub.dev/packages/storybook_flutter
+  storybook_flutter: ^0.11.3
+
+  table_calendar: ^3.0.9
+
+  # See this link for more information: https://pub.dev/packages/dart_date
+  dart_date: ^1.1.1
+
+  # Yet another Dart package to handle dynamic String interpolation with better
+  # performance and error check.
+  # See this link for more information: https://pub.dev/packages/interpolator
+  interpolator: ^0.1.0
+
+  # Jiffy is a Flutter (Android, IOS and Web) date time package
+  # inspired by momentjs for parsing, manipulating, querying and formatting dates
+  jiffy: ^5.0.1
+
+  auto_route: ^5.0.4
+  flutter_bloc: ^8.1.1
+  freezed: ^2.3.4
+  freezed_annotation: ^2.2.0
+  json_annotation: ^4.7.0
+  retrofit: ^4.0.1
+  dio: ^5.1.1
+  path_provider: ^2.0.10
+  path: ^1.8.2
+
+  boost_dio:
+    path: modules/boost_dio
+
+  boost_logging:
+    path: modules/boost_logging
+
+  boost_widgets:
+    path: modules/boost_widgets
+
+  modal_bottom_sheet: ^3.0.0-pre
+
+  # A Flutter package for generating random sentences and paragraphs. The output looks similar to the
+  # famous "lorum ipsum" placeholder text. Useful when designing user interfaces that require example text
+  flutter_lorem: ^2.0.0
+
+  # Фиксит некоторые проблемы обычного NestedScrollView:
+  # inner scrollables in tabview sync issue
+  extended_nested_scroll_view: ^6.1.0
+
+  # A package provides an easy way to add shimmer effect in Flutter project
+  shimmer: ^2.0.0
+
+  permission_handler: ^10.2.0
+
+  # Boxy is a Flutter package created to overcome the limitations of built-in layout widgets, it provides utilities
+  # for flex, custom multi-child layouts, dynamic widget inflation, slivers, and more!
+  boxy: ^2.0.9
+
+  # A set of useful sliver tools that are missing from the flutter framework
+  sliver_tools: ^0.2.8
+
+  # A Flutter plugin to share content from your Flutter app via the platform's share dialog
+  share_plus: ^7.1.0
+
+  # A Flutter plugin that provides a WebView widget
+  flutter_inappwebview: ^5.7.2+3
+
+  # A Flutter plugin for launching a URL.
+  url_launcher: ^6.1.7
+
+  # This library provides the ability to query the device for installed email apps and open those apps
+  # See this link for more information: https://pub.dev/packages/open_mail_app
+  open_mail_app: ^0.4.5
+
+  # A simple (but correct) dart class for validating email addresses
+  # See this link for more information: https://pub.dev/packages/email_validator
+  email_validator: ^2.1.17
+
+  # A really simple Flutter plugin to add events to each platform's default calendar.
+  # See this link for more information: https://pub.dev/packages/add_2_calendar
+  add_2_calendar: 2.2.3
+
+  #Flutter package to render html as widgets that focuses on correctness and extensibility.
+  # Supports 70+ most popular tags
+  flutter_widget_from_html_core: ^0.10.1
+
+  #A package that allows you to use the native file explorer to pick single or multiple files, with extensions filtering support.
+  #See this link for more information: https://pub.dev/packages/file_picker
+  file_picker: ^5.2.5
+
+  # A plugin for creating and managing download tasks. Supports iOS and Android.
+  flutter_downloader: 1.10.2
+
+  # A VisibilityDetector widget wraps an existing Flutter widget and fires a callback when the widget's visibility changes.
+  visibility_detector: ^0.3.3
+
+  # A list with helper methods to programmatically scroll to an item.
+  scrollable_positioned_list: ^0.3.8
+
+  # Lock mechanism to prevent concurrent access to asynchronous code.
+  synchronized: ^3.0.1
+
+  # Sentry SDK for Flutter. This package aims to support different Flutter targets by relying on the many
+  # platforms supported by Sentry with native SDKs. https://pub.dev/packages/sentry_flutter
+  scroll_to_index: ^3.0.1
+  sentry_flutter: ^7.4.2
+  sentry_logging: ^7.4.2
+
+  # A material design slider and range slider, horizontal and vertical, with rtl support
+  # and lots of options and customizations for flutter
+  flutter_xlider:
+    git:
+      url: https://github.com/Ali-Azmoud/flutter_xlider
+  firebase_core: ^2.14.0
+  firebase_messaging: ^14.6.4
+
+dev_dependencies:
+  bloc_test: ^9.1.0
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.1
+  auto_route_generator: ^5.0.3
+  build_runner:
+  json_serializable: ^6.7.0
+  hive_generator: ^2.0.0
+  lints: ^2.0.1
+  mocktail: ^0.3.0
+  http_mock_adapter: ^0.4.4
+  retrofit_generator: ^7.0.7
+
+  # Injectable is a convenient code generator for get_it.
+  # See this link for more information: https://pub.dev/packages/injectable
+  injectable_generator: ^2.1.5
+  patrol: ^2.0.2
+  faker: ^2.1.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/mock/
+    - assets/templates/
+    - assets/ca/
+
+  fonts:
+    - family: Nekst
+      fonts:
+        - asset: assets/fonts/Nekst-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Nekst-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Nekst-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Nekst-Bold.ttf
+          weight: 700
+
+    - family: Onest
+      fonts:
+        - asset: assets/fonts/OnestRegular1602-hint.ttf
+          weight: 400
+        - asset: assets/fonts/OnestBold1602-hint.ttf
+          weight: 700
+
+    - family: tusur
+      fonts:
+        - asset: assets/fonts/Tusur.ttf
+
+flutter_intl:
+  enabled: true
+  main_locale: ru
+  class_name: AppLocalizations
+  arb_dir: locales
+  output_dir: lib/l10n
+
+
+patrol:
+  app_name: tusur
+  android:
+    package_name: ru.tusur.marketplace
+  ios:
+    bundle_id: ru.tusur.marketplace

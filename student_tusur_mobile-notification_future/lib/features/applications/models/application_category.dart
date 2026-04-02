@@ -1,0 +1,1 @@
+enum ApplicationCategory { active, archived }

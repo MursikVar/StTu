@@ -1,0 +1,26 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "title": "ТУСУР на Дне томича",
+      "preview": "https://storage.tusur.ru/files/155323/1024-686/02.png",
+      "date": "2022-12-10",
+      "category": "photo",
+      "photoCount": 15
+    },
+    {
+      "id": 2,
+      "title": "Фото 2",
+      "preview": null,
+      "date": "2022-12-10",
+      "category": "photo",
+      "photoCount": 2
+    }
+  ],
+  "meta": {
+    "total": 20,
+    "perPage": 10,
+    "currentPage": 1,
+    "lastPage": 2
+  }
+}

@@ -1,0 +1,276 @@
+@font-face {
+    font-display: swap;
+    font-family: Onest;
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/OnestBold1602-hint.ttf');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: Onest;
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/OnestRegular1602-hint.ttf');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: Nekst;
+    font-style: normal;
+    font-weight: 700;
+    src: url('../fonts/Nekst-Bold.ttf');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: Nekst;
+    font-style: normal;
+    font-weight: 600;
+    src: url('../fonts/Nekst-SemiBold.ttf');
+}
+
+html {
+    box-sizing: border-box;
+    font-size: 1px;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    word-break: break-word;
+    word-wrap: break-word;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+ol,
+ul {
+    color: #0a0a0b;
+    font-family: Onest, sans-serif;
+    font-size: 16rem;
+    font-weight: 400;
+    line-height: 150%;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+p {
+    margin-bottom: 16px;
+}
+
+.content ol,
+.content ul {
+    counter-reset: li;
+    list-style: none;
+    margin-bottom: 16px;
+    padding-inline-start: 32px;
+    -webkit-padding-start: 32px;
+}
+
+.content ol li,
+.content ul li {
+    margin-bottom: 16px;
+}
+
+.content ol li::before,
+.content ul li::before {
+    padding-right: 16px;
+    vertical-align: middle;
+}
+
+.content ol > li::before {
+    color: #3c388d;
+    content: counters(li, '.') '.';
+    counter-increment: li;
+    font-weight: bold;
+}
+
+.content ul > li::before {
+    color: #3c388d;
+    content: '•';
+    display: inline-block;
+    font-size: 18rem;
+    font-weight: bold;
+}
+
+.content ul > li > ol {
+    counter-reset: unset;
+}
+
+.content > ol,
+.content > ul,
+.content p > ol,
+.content p > ul {
+    padding-inline-start: 0;
+    -webkit-padding-start: 0;
+}
+
+img {
+    border-radius: 16px;
+    height: auto !important;
+    margin-bottom: 24px;
+    margin-top: 24px;
+    max-width: 100% !important;
+    vertical-align: top;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: Nekst, sans-serif;
+    font-weight: 700;
+    margin-bottom: 24px;
+}
+
+h5,
+h6,
+.annotation,
+.annotation p {
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 34rem;
+    line-height: 106%;
+}
+
+h2 {
+    font-size: 26rem;
+    line-height: 123%;
+}
+
+h3 {
+    font-size: 22rem;
+    line-height: 118%;
+}
+
+h4 {
+    font-size: 18rem;
+    line-height: 111%;
+}
+
+h5,
+.annotation {
+    font-size: 16rem;
+    line-height: 137.5%;
+}
+
+h6 {
+    font-size: 13rem;
+    line-height: 200%;
+}
+
+a {
+    color: #3c388d;
+    outline: none;
+    text-decoration-line: none;
+}
+
+b,
+strong {
+    font-family: Onest, sans-serif;
+    font-weight: 700;
+}
+
+.main {
+    background-color: #3c388d;
+    position: relative;
+}
+
+.caption {
+    color: #fff;
+    font-size: 13rem;
+    line-height: 123%;
+    margin-bottom: 16px;
+}
+
+.subheadline {
+    color: #fff;
+    font-size: 14rem;
+    line-height: 143%;
+    margin-bottom: 24px;
+    opacity: 0.5;
+}
+
+.header {
+    padding: 24px 16px;
+}
+
+.title {
+    color: #fff;
+}
+
+.annotation {
+    margin-bottom: 24px;
+}
+
+.content {
+    background-color: #fff;
+    border-radius: 24px 24px 0 0;
+    padding: 24px 16px;
+}
+
+.quote-block {
+    border-bottom: 2px solid;
+    border-top: 2px solid;
+    margin-bottom: 24px;
+    padding: 16px 0;
+}
+
+.quote-block.quote-block-with-image img {
+    align-self: center;
+    margin-right: 15px;
+}
+
+@media (max-width: 767px) {
+    .quote-block.quote-block-with-image {
+        flex-flow: column wrap;
+    }
+}
+
+.quote-block.quote-block-blue {
+    border-color: #3c388d;
+}
+
+.quote-block.quote-block-with-symbol::before {
+    content: '“';
+    display: inline-block;
+    float: left;
+    height: 13px;
+    margin: -10px 20px 15px 15px;
+    transform: scale(6);
+}
+
+.quote-block.quote-block-with-symbol.quote-block-symbol-blue::before {
+    color: #3c388d;
+}
+
+.text-dark-blue {
+    color: #3c388d;
+}
+
+*:first-child {
+    margin-top: 0;
+}
+
+*:last-child {
+    margin-bottom: 0;
+}

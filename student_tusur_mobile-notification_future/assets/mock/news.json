@@ -1,0 +1,38 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "title": "ТУСУР на Дне томича",
+      "preview": "https://storage.tusur.ru/files/155323/1024-686/02.png",
+      "date": "2022-12-10",
+      "category": "news"
+    },
+    {
+      "id": 2,
+      "title": "Какая-то новость с длинным названием. Очень очень длинным названием. Какая-то новость с длинным названием",
+      "preview": "https://picsum.photos/600/180?grayscale",
+      "date": "2023-01-09",
+      "category": "news"
+    },
+    {
+      "id": 3,
+      "title": "Короткое название",
+      "preview": "https://picsum.photos/600/180?grayscale",
+      "date": "2023-01-10",
+      "category": "news"
+    },
+    {
+      "id": 4,
+      "title": "Какая-то новость с длинным названием. Очень очень длинным названием. Какая-то новость с длинным названием",
+      "preview": null,
+      "date": "2023-01-11",
+      "category": "news"
+    }
+  ],
+  "meta": {
+    "total": 10,
+    "perPage": 4,
+    "currentPage": 1,
+    "lastPage": 3
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "title": "Жизнь в ТУСУРе",
+      "preview": "",
+      "date": "2022-12-10",
+      "category": "inTusur"
+    },
+    {
+      "id": 2,
+      "title": "Жизнь в ТУСУРе",
+      "preview": "",
+      "date": "2023-01-09",
+      "category": "inTusur"
+    },
+    {
+      "id": 3,
+      "title": "Жизнь в ТУСУРе",
+      "preview": "",
+      "date": "2023-01-10",
+      "category": "inTusur"
+    },
+    {
+      "id": 4,
+      "title": "Жизнь в ТУСУРе",
+      "preview": null,
+      "date": "2023-01-11",
+      "category": "inTusur"
+    },
+    {
+      "id": 5,
+      "title": "Жизнь в ТУСУРе",
+      "preview": "",
+      "date": "2022-12-10",
+      "category": "inTusur"
+    },
+    {
+      "id": 6,
+      "title": "Жизнь в ТУСУРе",
+      "preview": "",
+      "date": "2023-01-09",
+      "category": "inTusur"
+    },
+    {
+      "id": 7,
+      "title": "Жизнь в ТУСУРе",
+      "preview": "",
+      "date": "2023-01-10",
+      "category": "inTusur"
+    },
+    {
+      "id": 8,
+      "title": "Жизнь в ТУСУРе",
+      "preview": null,
+      "date": "2023-01-11",
+      "category": "inTusur"
+    },
+    {
+      "id": 9,
+      "title": "Жизнь в ТУСУРе",
+      "preview": "",
+      "date": "2022-12-10",
+      "category": "inTusur"
+    },
+    {
+      "id": 10,
+      "title": "Жизнь в ТУСУРе",
+      "preview": "",
+      "date": "2023-01-09",
+      "category": "inTusur"
+    }
+  ],
+  "meta": {
+    "total": 10,
+    "perPage": 10,
+    "currentPage": 1,
+    "lastPage": 1
+  }
+}
