@@ -1,0 +1,159 @@
+openapi: 3.0.0
+info:
+  title: User Profile API
+  description: ''
+  version: "0.1"
+servers:
+  - url: 'http://localhost'
+paths:
+  /auth/by-login:
+    post:
+      tags:
+        - Auth
+      summary: ️Аутентификация с помощью пары email + пароль
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Credentials'
+      responses:
+        204:
+          $ref: '#/components/responses/NoContentAuth'
+        500:
+          $ref: '#/components/responses/InternalServerError'
+        400:
+          $ref: '#/components/responses/BadRequest'
+      security:
+        - bearerAuth: [ ]
+        - cookieAuth: [ ]
+  /auth/token:
+    patch:
+      tags:
+        - Token
+      summary: Обновление токена (пролонгация)
+      responses:
+        204:
+          $ref: '#/components/responses/NoContentToken'
+        500:
+          $ref: '#/components/responses/InternalServerError'
+      security:
+        - bearerAuth: [ ]
+        - cookieAuth: [ ]
+  /auth/logout:
+    post:
+      tags:
+        - Auth
+      summary: Выход из системы
+      responses:
+        204:
+          $ref: '#/components/responses/NoContentAuth'
+        500:
+          $ref: '#/components/responses/InternalServerError'
+      security:
+        - bearerAuth: [ ]
+        - cookieAuth: [ ]
+components:
+  headers:
+    JWT:
+      description: Токен авторизации
+      schema:
+        type: string
+        example: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSWQiOiI5NTQ5MjdiM2RkMWM5YmNlOTczY2M5ODg4NGM2MTcyNSIsImV4cGlyZSI6MTY1NzEwMzU3NX0.Rq2RLgV7tPCYjt3HYM2_pL4lLEmuNVHe9nq4HuvNl9Q
+    SessionId:
+      description: ID сессии
+      schema:
+        type: string
+        example: _session_id=8bb1646d0f066c23442af0008f7cf075; Expires=2022-12-29T07:06:20.685Z; Path=/; Domain=.tusur.ru; HttpOnly; Secure
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+    cookieAuth:
+      type: apiKey
+      in: cookie
+      name: _session_id
+      description: Идентификатор сессии
+  schemas:
+    Credentials:
+      type: object
+      required:
+        - login
+        - password
+      properties:
+        login:
+          type: string
+          description: Email пользователя
+          example: person@mail.ru
+        password:
+          type: string
+          description: Пароль пользователя
+          example: VerySecureP@ssw0rd
+    CommonError:
+      title: 'Сущность общей ошибки'
+      type: object
+      required:
+        - detail
+        - code
+      properties:
+        detail:
+          type: string
+          description: 'Описание возникшей ошибки'
+          example: 'Неверная комбинация логина и пароля'
+        code:
+          description: 'Код ошибки'
+          type: string
+          example: errorAuth
+    ValidationError:
+      title: 'Сущность ошибки валидации входных данных'
+      allOf:
+        - $ref: '#/components/schemas/CommonError'
+        - required:
+            - detail
+            - code
+          properties:
+            field:
+              description: 'Название поля с ошибкой'
+              type: string
+              example: password
+          type: object
+    ErrorList:
+      title: 'Сущность списка ошибки'
+      required:
+        - errors
+      properties:
+        errors:
+          description: 'Список возникших ошибок'
+          type: array
+          items:
+            anyOf:
+              - $ref: '#/components/schemas/CommonError'
+              - $ref: '#/components/schemas/ValidationError'
+      type: object
+  responses:
+    NoContentAuth:
+      description: 'No Content'
+      headers:
+        Token:
+          $ref: '#/components/headers/JWT'
+        Set-Cookie:
+          $ref: '#/components/headers/SessionId'
+    NoContentToken:
+      description: 'No Content'
+      headers:
+        Token:
+          $ref: '#/components/headers/JWT'
+    InternalServerError:
+      description: 'Internal Server Error'
+    BadRequest:
+      description: 'Bad Request'
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorList'
+tags:
+  - name: Token
+    description: Управление токеном
+  - name: Auth
+    description: Аутентификация/регистрация

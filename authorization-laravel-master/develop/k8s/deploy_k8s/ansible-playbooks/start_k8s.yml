@@ -1,0 +1,71 @@
+---
+
+- hosts: default
+  gather_facts: False
+  vars_files:
+    - env.k8s.yml
+
+  tasks:
+
+    - name: Specify k8s_helm_name && init k8s_tusur_env for branch -> {{ CI_COMMIT_REF_NAME }}
+      set_fact:
+        k8s_helm_project_name: '{{ k8s_helm_project_name | truncate(53, True, "")}}'
+        for_helm_tusur_variables: ''
+
+    - name: Get list CI_TUSUR_VARIABLES
+      ansible.builtin.shell: cat extra_vars.yml | grep "^CI_TUSUR_"
+      args:
+          executable: sh
+          chdir: "{{ ci_deploy_extra_vars_path }}"
+      delegate_to: localhost
+      register: tusur_extra_var
+
+    - name: Set CI_TUSUR_VARIABLES --> for helm
+      set_fact:
+        for_helm_tusur_variables: "'{{ tusur_extra_var.stdout_lines | join('\n') }}'"
+
+    - name: Check k8s stand "now work" for branch -> {{ CI_COMMIT_REF_NAME }}
+      ansible.builtin.shell: helm list -n {{ namespace_name }} -o json | jq .[].name | tr -d '"' | grep -q ^{{ k8s_helm_project_name }}$; echo $?
+      args:
+          executable: bash
+      register: stand_now_work_result
+      become: yes
+
+    - name: Stop work k8s stand for branch -> {{ CI_COMMIT_REF_NAME }}
+      ansible.builtin.shell: "helm -n {{ namespace_name }} un {{ k8s_helm_project_name }}; sleep 25s"
+      args:
+          executable: bash
+      when: "'0' in stand_now_work_result.stdout"
+      become: yes
+
+    - name: Check exist k8s stand path for branch -> {{ CI_COMMIT_REF_NAME }}
+      ansible.builtin.stat:
+        path: "{{ k8s_stand_dest_path }}"
+      register: k8s_path_exist
+
+    - name: Delete files in
+      ansible.builtin.file:
+        path: "{{ k8s_stand_dest_path }}"
+        state: absent
+      when: k8s_path_exist.stat.islnk is defined
+
+    - name: Copy template k8s for branch -> {{ CI_COMMIT_REF_NAME }}
+      ansible.builtin.copy:
+          src: "{{ k8s_template_src_path }}"
+          dest: "{{ k8s_stand_dest_path }}"
+      become: yes
+
+    - name: Run helm install --upgrade for branch -> {{ CI_COMMIT_REF_NAME }}
+      ansible.builtin.shell: "helm upgrade -n {{ namespace_name }} --install {{ k8s_helm_project_name }} . --set branch_prefix={{ CI_COMMIT_REF_NAME }}
+      --set profile_tusur_private_env={{ for_helm_tusur_variables }}"
+      args:
+          executable: bash
+          chdir: "{{ k8s_stand_dest_path }}"
+      register: helm_notes_result
+      become: yes
+
+    - name: "Helm result: "
+      debug:
+        msg:
+          - "{{ helm_notes_result.stdout.split('\n') }}"
+      delegate_to: localhost
