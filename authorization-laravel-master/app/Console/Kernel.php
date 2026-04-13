@@ -8,7 +8,7 @@ use Illuminate\Console\Scheduling\Schedule;
 use Illuminate\Foundation\Console\Kernel as ConsoleKernel;
 
 /**
- * Класс настройки ядра приложения.
+ * Класс настройки ядра приложения
  */
 final class Kernel extends ConsoleKernel
 {
