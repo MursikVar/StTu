@@ -6,9 +6,10 @@ part of 'company_details_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_CompanyDetailsDto _$$_CompanyDetailsDtoFromJson(Map<String, dynamic> json) =>
-    _$_CompanyDetailsDto(
-      id: json['id'] as int,
+_$CompanyDetailsDtoImpl _$$CompanyDetailsDtoImplFromJson(
+        Map<String, dynamic> json) =>
+    _$CompanyDetailsDtoImpl(
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       hasAccreditation: json['hasAccreditation'] as bool? ?? false,
       site: json['site'] as String? ?? '',
@@ -19,12 +20,12 @@ _$_CompanyDetailsDto _$$_CompanyDetailsDtoFromJson(Map<String, dynamic> json) =>
       description: json['description'] as String? ?? '',
       logo: _$JsonConverterFromJson<String, String?>(
           json['logo'], const ImagePathConverter().fromJson),
-      openProjectCount: json['openProjectCount'] as int? ?? 0,
-      projectCount: json['projectCount'] as int? ?? 0,
+      openProjectCount: (json['openProjectCount'] as num?)?.toInt() ?? 0,
+      projectCount: (json['projectCount'] as num?)?.toInt() ?? 0,
     );
 
-Map<String, dynamic> _$$_CompanyDetailsDtoToJson(
-        _$_CompanyDetailsDto instance) =>
+Map<String, dynamic> _$$CompanyDetailsDtoImplToJson(
+        _$CompanyDetailsDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,
@@ -43,14 +44,14 @@ Value? _$JsonConverterFromJson<Json, Value>(
 ) =>
     json == null ? null : fromJson(json as Json);
 
-_$_CompanyProjectsCountDto _$$_CompanyProjectsCountDtoFromJson(
+_$CompanyProjectsCountDtoImpl _$$CompanyProjectsCountDtoImplFromJson(
         Map<String, dynamic> json) =>
-    _$_CompanyProjectsCountDto(
-      count: json['count'] as int,
+    _$CompanyProjectsCountDtoImpl(
+      count: (json['count'] as num).toInt(),
     );
 
-Map<String, dynamic> _$$_CompanyProjectsCountDtoToJson(
-        _$_CompanyProjectsCountDto instance) =>
+Map<String, dynamic> _$$CompanyProjectsCountDtoImplToJson(
+        _$CompanyProjectsCountDtoImpl instance) =>
     <String, dynamic>{
       'count': instance.count,
     };

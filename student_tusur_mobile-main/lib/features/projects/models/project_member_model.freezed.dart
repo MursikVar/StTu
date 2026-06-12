@@ -12,7 +12,7 @@ part of 'project_member_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ProjectMemberModel {
@@ -149,11 +149,11 @@ class _$ProjectMemberModelCopyWithImpl<$Res, $Val extends ProjectMemberModel>
 }
 
 /// @nodoc
-abstract class _$$ProjectStudentModelCopyWith<$Res>
+abstract class _$$ProjectStudentModelImplCopyWith<$Res>
     implements $ProjectMemberModelCopyWith<$Res> {
-  factory _$$ProjectStudentModelCopyWith(_$ProjectStudentModel value,
-          $Res Function(_$ProjectStudentModel) then) =
-      __$$ProjectStudentModelCopyWithImpl<$Res>;
+  factory _$$ProjectStudentModelImplCopyWith(_$ProjectStudentModelImpl value,
+          $Res Function(_$ProjectStudentModelImpl) then) =
+      __$$ProjectStudentModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -166,11 +166,11 @@ abstract class _$$ProjectStudentModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$ProjectStudentModelCopyWithImpl<$Res>
-    extends _$ProjectMemberModelCopyWithImpl<$Res, _$ProjectStudentModel>
-    implements _$$ProjectStudentModelCopyWith<$Res> {
-  __$$ProjectStudentModelCopyWithImpl(
-      _$ProjectStudentModel _value, $Res Function(_$ProjectStudentModel) _then)
+class __$$ProjectStudentModelImplCopyWithImpl<$Res>
+    extends _$ProjectMemberModelCopyWithImpl<$Res, _$ProjectStudentModelImpl>
+    implements _$$ProjectStudentModelImplCopyWith<$Res> {
+  __$$ProjectStudentModelImplCopyWithImpl(_$ProjectStudentModelImpl _value,
+      $Res Function(_$ProjectStudentModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -183,7 +183,7 @@ class __$$ProjectStudentModelCopyWithImpl<$Res>
     Object? course = null,
     Object? isMale = null,
   }) {
-    return _then(_$ProjectStudentModel(
+    return _then(_$ProjectStudentModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -214,8 +214,8 @@ class __$$ProjectStudentModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$ProjectStudentModel implements ProjectStudentModel {
-  const _$ProjectStudentModel(
+class _$ProjectStudentModelImpl implements ProjectStudentModel {
+  const _$ProjectStudentModelImpl(
       {required this.id,
       required this.name,
       required this.avatarUrl,
@@ -243,10 +243,10 @@ class _$ProjectStudentModel implements ProjectStudentModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$ProjectStudentModel &&
+            other is _$ProjectStudentModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.avatarUrl, avatarUrl) ||
@@ -263,8 +263,8 @@ class _$ProjectStudentModel implements ProjectStudentModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$ProjectStudentModelCopyWith<_$ProjectStudentModel> get copyWith =>
-      __$$ProjectStudentModelCopyWithImpl<_$ProjectStudentModel>(
+  _$$ProjectStudentModelImplCopyWith<_$ProjectStudentModelImpl> get copyWith =>
+      __$$ProjectStudentModelImplCopyWithImpl<_$ProjectStudentModelImpl>(
           this, _$identity);
 
   @override
@@ -373,7 +373,7 @@ abstract class ProjectStudentModel implements ProjectMemberModel {
       required final String avatarUrl,
       required final String group,
       required final String course,
-      final bool isMale}) = _$ProjectStudentModel;
+      final bool isMale}) = _$ProjectStudentModelImpl;
 
   @override
   int get id;
@@ -387,16 +387,16 @@ abstract class ProjectStudentModel implements ProjectMemberModel {
   bool get isMale;
   @override
   @JsonKey(ignore: true)
-  _$$ProjectStudentModelCopyWith<_$ProjectStudentModel> get copyWith =>
+  _$$ProjectStudentModelImplCopyWith<_$ProjectStudentModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$ProjectPersonModelCopyWith<$Res>
+abstract class _$$ProjectPersonModelImplCopyWith<$Res>
     implements $ProjectMemberModelCopyWith<$Res> {
-  factory _$$ProjectPersonModelCopyWith(_$ProjectPersonModel value,
-          $Res Function(_$ProjectPersonModel) then) =
-      __$$ProjectPersonModelCopyWithImpl<$Res>;
+  factory _$$ProjectPersonModelImplCopyWith(_$ProjectPersonModelImpl value,
+          $Res Function(_$ProjectPersonModelImpl) then) =
+      __$$ProjectPersonModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -412,11 +412,11 @@ abstract class _$$ProjectPersonModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$ProjectPersonModelCopyWithImpl<$Res>
-    extends _$ProjectMemberModelCopyWithImpl<$Res, _$ProjectPersonModel>
-    implements _$$ProjectPersonModelCopyWith<$Res> {
-  __$$ProjectPersonModelCopyWithImpl(
-      _$ProjectPersonModel _value, $Res Function(_$ProjectPersonModel) _then)
+class __$$ProjectPersonModelImplCopyWithImpl<$Res>
+    extends _$ProjectMemberModelCopyWithImpl<$Res, _$ProjectPersonModelImpl>
+    implements _$$ProjectPersonModelImplCopyWith<$Res> {
+  __$$ProjectPersonModelImplCopyWithImpl(_$ProjectPersonModelImpl _value,
+      $Res Function(_$ProjectPersonModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -432,7 +432,7 @@ class __$$ProjectPersonModelCopyWithImpl<$Res>
     Object? email = null,
     Object? isCompany = null,
   }) {
-    return _then(_$ProjectPersonModel(
+    return _then(_$ProjectPersonModelImpl(
       id: freezed == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -475,8 +475,8 @@ class __$$ProjectPersonModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$ProjectPersonModel implements ProjectPersonModel {
-  const _$ProjectPersonModel(
+class _$ProjectPersonModelImpl implements ProjectPersonModel {
+  const _$ProjectPersonModelImpl(
       {this.id,
       required this.name,
       required this.avatarUrl,
@@ -517,10 +517,10 @@ class _$ProjectPersonModel implements ProjectPersonModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$ProjectPersonModel &&
+            other is _$ProjectPersonModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.avatarUrl, avatarUrl) ||
@@ -543,8 +543,8 @@ class _$ProjectPersonModel implements ProjectPersonModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$ProjectPersonModelCopyWith<_$ProjectPersonModel> get copyWith =>
-      __$$ProjectPersonModelCopyWithImpl<_$ProjectPersonModel>(
+  _$$ProjectPersonModelImplCopyWith<_$ProjectPersonModelImpl> get copyWith =>
+      __$$ProjectPersonModelImplCopyWithImpl<_$ProjectPersonModelImpl>(
           this, _$identity);
 
   @override
@@ -659,7 +659,7 @@ abstract class ProjectPersonModel implements ProjectMemberModel {
       final String telegram,
       final String phone,
       final String email,
-      final bool isCompany}) = _$ProjectPersonModel;
+      final bool isCompany}) = _$ProjectPersonModelImpl;
 
   @override
   int? get id;
@@ -676,6 +676,6 @@ abstract class ProjectPersonModel implements ProjectMemberModel {
   bool get isCompany;
   @override
   @JsonKey(ignore: true)
-  _$$ProjectPersonModelCopyWith<_$ProjectPersonModel> get copyWith =>
+  _$$ProjectPersonModelImplCopyWith<_$ProjectPersonModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

@@ -6,23 +6,24 @@ part of 'user_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_UserDto _$$_UserDtoFromJson(Map<String, dynamic> json) => _$_UserDto(
-      expire: json['expire'] as int,
+_$UserDtoImpl _$$UserDtoImplFromJson(Map<String, dynamic> json) =>
+    _$UserDtoImpl(
+      expire: (json['expire'] as num).toInt(),
       jti: json['jti'] as String,
-      contingentId: json['contingentId'] as int,
-      contingentPersonId: json['contingentPersonId'] as int,
+      contingentId: (json['contingentId'] as num).toInt(),
+      contingentPersonId: (json['contingentPersonId'] as num).toInt(),
       fName: json['fName'] as String,
       lName: json['lName'] as String,
       mName: json['mName'] as String,
       email: json['email'] as String,
       roles: (json['roles'] as List<dynamic>).map((e) => e as String).toList(),
       group: json['group'] as String,
-      course: json['course'] as int,
+      course: (json['course'] as num).toInt(),
       eduStartDate: DateTime.parse(json['eduStartDate'] as String),
       sessionId: json['sessionId'] as String,
     );
 
-Map<String, dynamic> _$$_UserDtoToJson(_$_UserDto instance) =>
+Map<String, dynamic> _$$UserDtoImplToJson(_$UserDtoImpl instance) =>
     <String, dynamic>{
       'expire': instance.expire,
       'jti': instance.jti,

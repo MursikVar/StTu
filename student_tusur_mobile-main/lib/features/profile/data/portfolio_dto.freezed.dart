@@ -12,7 +12,7 @@ part of 'portfolio_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 PortfolioDto _$PortfolioDtoFromJson(Map<String, dynamic> json) {
   return _PortfolioDto.fromJson(json);
@@ -136,11 +136,11 @@ class _$PortfolioDtoCopyWithImpl<$Res, $Val extends PortfolioDto>
 }
 
 /// @nodoc
-abstract class _$$_PortfolioDtoCopyWith<$Res>
+abstract class _$$PortfolioDtoImplCopyWith<$Res>
     implements $PortfolioDtoCopyWith<$Res> {
-  factory _$$_PortfolioDtoCopyWith(
-          _$_PortfolioDto value, $Res Function(_$_PortfolioDto) then) =
-      __$$_PortfolioDtoCopyWithImpl<$Res>;
+  factory _$$PortfolioDtoImplCopyWith(
+          _$PortfolioDtoImpl value, $Res Function(_$PortfolioDtoImpl) then) =
+      __$$PortfolioDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -157,11 +157,11 @@ abstract class _$$_PortfolioDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_PortfolioDtoCopyWithImpl<$Res>
-    extends _$PortfolioDtoCopyWithImpl<$Res, _$_PortfolioDto>
-    implements _$$_PortfolioDtoCopyWith<$Res> {
-  __$$_PortfolioDtoCopyWithImpl(
-      _$_PortfolioDto _value, $Res Function(_$_PortfolioDto) _then)
+class __$$PortfolioDtoImplCopyWithImpl<$Res>
+    extends _$PortfolioDtoCopyWithImpl<$Res, _$PortfolioDtoImpl>
+    implements _$$PortfolioDtoImplCopyWith<$Res> {
+  __$$PortfolioDtoImplCopyWithImpl(
+      _$PortfolioDtoImpl _value, $Res Function(_$PortfolioDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -178,7 +178,7 @@ class __$$_PortfolioDtoCopyWithImpl<$Res>
     Object? reviewLink = null,
     Object? type = null,
   }) {
-    return _then(_$_PortfolioDto(
+    return _then(_$PortfolioDtoImpl(
       title: null == title
           ? _value.title
           : title // ignore: cast_nullable_to_non_nullable
@@ -225,8 +225,8 @@ class __$$_PortfolioDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_PortfolioDto extends _PortfolioDto {
-  const _$_PortfolioDto(
+class _$PortfolioDtoImpl extends _PortfolioDto {
+  const _$PortfolioDtoImpl(
       {required this.title,
       required this.link,
       this.grade = '',
@@ -239,8 +239,8 @@ class _$_PortfolioDto extends _PortfolioDto {
       this.type = ''})
       : super._();
 
-  factory _$_PortfolioDto.fromJson(Map<String, dynamic> json) =>
-      _$$_PortfolioDtoFromJson(json);
+  factory _$PortfolioDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$PortfolioDtoImplFromJson(json);
 
   @override
   final String title;
@@ -287,10 +287,10 @@ class _$_PortfolioDto extends _PortfolioDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PortfolioDto &&
+            other is _$PortfolioDtoImpl &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.link, link) || other.link == link) &&
             (identical(other.grade, grade) || other.grade == grade) &&
@@ -316,12 +316,12 @@ class _$_PortfolioDto extends _PortfolioDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PortfolioDtoCopyWith<_$_PortfolioDto> get copyWith =>
-      __$$_PortfolioDtoCopyWithImpl<_$_PortfolioDto>(this, _$identity);
+  _$$PortfolioDtoImplCopyWith<_$PortfolioDtoImpl> get copyWith =>
+      __$$PortfolioDtoImplCopyWithImpl<_$PortfolioDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_PortfolioDtoToJson(
+    return _$$PortfolioDtoImplToJson(
       this,
     );
   }
@@ -338,11 +338,11 @@ abstract class _PortfolioDto extends PortfolioDto {
       final String plagiarism,
       final String stage,
       final String reviewLink,
-      final String type}) = _$_PortfolioDto;
+      final String type}) = _$PortfolioDtoImpl;
   const _PortfolioDto._() : super._();
 
   factory _PortfolioDto.fromJson(Map<String, dynamic> json) =
-      _$_PortfolioDto.fromJson;
+      _$PortfolioDtoImpl.fromJson;
 
   @override
   String get title;
@@ -376,6 +376,6 @@ abstract class _PortfolioDto extends PortfolioDto {
   String get type;
   @override
   @JsonKey(ignore: true)
-  _$$_PortfolioDtoCopyWith<_$_PortfolioDto> get copyWith =>
+  _$$PortfolioDtoImplCopyWith<_$PortfolioDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

@@ -12,7 +12,7 @@ part of 'department_details.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$DepartmentDetailsModel {
@@ -139,11 +139,12 @@ class _$DepartmentDetailsModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_DepartmentDetailsModelCopyWith<$Res>
+abstract class _$$DepartmentDetailsModelImplCopyWith<$Res>
     implements $DepartmentDetailsModelCopyWith<$Res> {
-  factory _$$_DepartmentDetailsModelCopyWith(_$_DepartmentDetailsModel value,
-          $Res Function(_$_DepartmentDetailsModel) then) =
-      __$$_DepartmentDetailsModelCopyWithImpl<$Res>;
+  factory _$$DepartmentDetailsModelImplCopyWith(
+          _$DepartmentDetailsModelImpl value,
+          $Res Function(_$DepartmentDetailsModelImpl) then) =
+      __$$DepartmentDetailsModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -163,12 +164,13 @@ abstract class _$$_DepartmentDetailsModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_DepartmentDetailsModelCopyWithImpl<$Res>
+class __$$DepartmentDetailsModelImplCopyWithImpl<$Res>
     extends _$DepartmentDetailsModelCopyWithImpl<$Res,
-        _$_DepartmentDetailsModel>
-    implements _$$_DepartmentDetailsModelCopyWith<$Res> {
-  __$$_DepartmentDetailsModelCopyWithImpl(_$_DepartmentDetailsModel _value,
-      $Res Function(_$_DepartmentDetailsModel) _then)
+        _$DepartmentDetailsModelImpl>
+    implements _$$DepartmentDetailsModelImplCopyWith<$Res> {
+  __$$DepartmentDetailsModelImplCopyWithImpl(
+      _$DepartmentDetailsModelImpl _value,
+      $Res Function(_$DepartmentDetailsModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -185,7 +187,7 @@ class __$$_DepartmentDetailsModelCopyWithImpl<$Res>
     Object? subdepartments = null,
     Object? employees = null,
   }) {
-    return _then(_$_DepartmentDetailsModel(
+    return _then(_$DepartmentDetailsModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -232,8 +234,8 @@ class __$$_DepartmentDetailsModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_DepartmentDetailsModel implements _DepartmentDetailsModel {
-  const _$_DepartmentDetailsModel(
+class _$DepartmentDetailsModelImpl implements _DepartmentDetailsModel {
+  const _$DepartmentDetailsModelImpl(
       {required this.id,
       required this.title,
       this.address = '',
@@ -306,10 +308,10 @@ class _$_DepartmentDetailsModel implements _DepartmentDetailsModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_DepartmentDetailsModel &&
+            other is _$DepartmentDetailsModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.address, address) || other.address == address) &&
@@ -342,9 +344,9 @@ class _$_DepartmentDetailsModel implements _DepartmentDetailsModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_DepartmentDetailsModelCopyWith<_$_DepartmentDetailsModel> get copyWith =>
-      __$$_DepartmentDetailsModelCopyWithImpl<_$_DepartmentDetailsModel>(
-          this, _$identity);
+  _$$DepartmentDetailsModelImplCopyWith<_$DepartmentDetailsModelImpl>
+      get copyWith => __$$DepartmentDetailsModelImplCopyWithImpl<
+          _$DepartmentDetailsModelImpl>(this, _$identity);
 }
 
 abstract class _DepartmentDetailsModel implements DepartmentDetailsModel {
@@ -358,7 +360,7 @@ abstract class _DepartmentDetailsModel implements DepartmentDetailsModel {
       final FilterItemModel? departmentResponsible,
       final String site,
       final List<DepartmentModel> subdepartments,
-      final List<EmployeeModel> employees}) = _$_DepartmentDetailsModel;
+      final List<EmployeeModel> employees}) = _$DepartmentDetailsModelImpl;
 
   @override
   String get id;
@@ -382,6 +384,6 @@ abstract class _DepartmentDetailsModel implements DepartmentDetailsModel {
   List<EmployeeModel> get employees;
   @override
   @JsonKey(ignore: true)
-  _$$_DepartmentDetailsModelCopyWith<_$_DepartmentDetailsModel> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$DepartmentDetailsModelImplCopyWith<_$DepartmentDetailsModelImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }

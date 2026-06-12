@@ -12,7 +12,7 @@ part of 'report_period_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 ReportPeriodDto _$ReportPeriodDtoFromJson(Map<String, dynamic> json) {
   return _ReportPeriodDto.fromJson(json);
@@ -105,11 +105,11 @@ class _$ReportPeriodDtoCopyWithImpl<$Res, $Val extends ReportPeriodDto>
 }
 
 /// @nodoc
-abstract class _$$_ReportPeriodDtoCopyWith<$Res>
+abstract class _$$ReportPeriodDtoImplCopyWith<$Res>
     implements $ReportPeriodDtoCopyWith<$Res> {
-  factory _$$_ReportPeriodDtoCopyWith(
-          _$_ReportPeriodDto value, $Res Function(_$_ReportPeriodDto) then) =
-      __$$_ReportPeriodDtoCopyWithImpl<$Res>;
+  factory _$$ReportPeriodDtoImplCopyWith(_$ReportPeriodDtoImpl value,
+          $Res Function(_$ReportPeriodDtoImpl) then) =
+      __$$ReportPeriodDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -124,11 +124,11 @@ abstract class _$$_ReportPeriodDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ReportPeriodDtoCopyWithImpl<$Res>
-    extends _$ReportPeriodDtoCopyWithImpl<$Res, _$_ReportPeriodDto>
-    implements _$$_ReportPeriodDtoCopyWith<$Res> {
-  __$$_ReportPeriodDtoCopyWithImpl(
-      _$_ReportPeriodDto _value, $Res Function(_$_ReportPeriodDto) _then)
+class __$$ReportPeriodDtoImplCopyWithImpl<$Res>
+    extends _$ReportPeriodDtoCopyWithImpl<$Res, _$ReportPeriodDtoImpl>
+    implements _$$ReportPeriodDtoImplCopyWith<$Res> {
+  __$$ReportPeriodDtoImplCopyWithImpl(
+      _$ReportPeriodDtoImpl _value, $Res Function(_$ReportPeriodDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -140,7 +140,7 @@ class __$$_ReportPeriodDtoCopyWithImpl<$Res>
     Object? finishDate = null,
     Object? project = freezed,
   }) {
-    return _then(_$_ReportPeriodDto(
+    return _then(_$ReportPeriodDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -167,8 +167,8 @@ class __$$_ReportPeriodDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_ReportPeriodDto extends _ReportPeriodDto {
-  const _$_ReportPeriodDto(
+class _$ReportPeriodDtoImpl extends _ReportPeriodDto {
+  const _$ReportPeriodDtoImpl(
       {required this.id,
       required this.name,
       required this.startDate,
@@ -176,8 +176,8 @@ class _$_ReportPeriodDto extends _ReportPeriodDto {
       this.project})
       : super._();
 
-  factory _$_ReportPeriodDto.fromJson(Map<String, dynamic> json) =>
-      _$$_ReportPeriodDtoFromJson(json);
+  factory _$ReportPeriodDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$ReportPeriodDtoImplFromJson(json);
 
   @override
   final int id;
@@ -196,10 +196,10 @@ class _$_ReportPeriodDto extends _ReportPeriodDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ReportPeriodDto &&
+            other is _$ReportPeriodDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.startDate, startDate) ||
@@ -217,12 +217,13 @@ class _$_ReportPeriodDto extends _ReportPeriodDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ReportPeriodDtoCopyWith<_$_ReportPeriodDto> get copyWith =>
-      __$$_ReportPeriodDtoCopyWithImpl<_$_ReportPeriodDto>(this, _$identity);
+  _$$ReportPeriodDtoImplCopyWith<_$ReportPeriodDtoImpl> get copyWith =>
+      __$$ReportPeriodDtoImplCopyWithImpl<_$ReportPeriodDtoImpl>(
+          this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_ReportPeriodDtoToJson(
+    return _$$ReportPeriodDtoImplToJson(
       this,
     );
   }
@@ -234,11 +235,11 @@ abstract class _ReportPeriodDto extends ReportPeriodDto {
       required final String name,
       required final DateTime startDate,
       required final DateTime finishDate,
-      final ReportProjectDto? project}) = _$_ReportPeriodDto;
+      final ReportProjectDto? project}) = _$ReportPeriodDtoImpl;
   const _ReportPeriodDto._() : super._();
 
   factory _ReportPeriodDto.fromJson(Map<String, dynamic> json) =
-      _$_ReportPeriodDto.fromJson;
+      _$ReportPeriodDtoImpl.fromJson;
 
   @override
   int get id;
@@ -252,6 +253,6 @@ abstract class _ReportPeriodDto extends ReportPeriodDto {
   ReportProjectDto? get project;
   @override
   @JsonKey(ignore: true)
-  _$$_ReportPeriodDtoCopyWith<_$_ReportPeriodDto> get copyWith =>
+  _$$ReportPeriodDtoImplCopyWith<_$ReportPeriodDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

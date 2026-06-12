@@ -7,12 +7,12 @@ part of 'person_dto.dart';
 // **************************************************************************
 
 PersonDto _$PersonDtoFromJson(Map<String, dynamic> json) => PersonDto(
-      id: json['id'] as int,
+      id: (json['id'] as num).toInt(),
       fullName: json['fullName'] as String,
       photoUrl: json['photoUrl'] as String? ?? '',
       position: json['position'] as String? ?? '',
       subdivision: json['subdivision'] as String? ?? '',
-      subdivisionId: json['subdivisionId'] as int?,
+      subdivisionId: (json['subdivisionId'] as num?)?.toInt(),
       academic: json['academic'] as String? ?? '',
       biography: json['biography'] as String? ?? '',
       scienceLinks: (json['scienceLinks'] as List<dynamic>?)

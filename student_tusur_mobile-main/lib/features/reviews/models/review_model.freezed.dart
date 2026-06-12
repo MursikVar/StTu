@@ -12,7 +12,7 @@ part of 'review_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ReviewModel {
@@ -142,11 +142,11 @@ class _$ReviewModelCopyWithImpl<$Res, $Val extends ReviewModel>
 }
 
 /// @nodoc
-abstract class _$$_ReviewModelCopyWith<$Res>
+abstract class _$$ReviewModelImplCopyWith<$Res>
     implements $ReviewModelCopyWith<$Res> {
-  factory _$$_ReviewModelCopyWith(
-          _$_ReviewModel value, $Res Function(_$_ReviewModel) then) =
-      __$$_ReviewModelCopyWithImpl<$Res>;
+  factory _$$ReviewModelImplCopyWith(
+          _$ReviewModelImpl value, $Res Function(_$ReviewModelImpl) then) =
+      __$$ReviewModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -167,11 +167,11 @@ abstract class _$$_ReviewModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ReviewModelCopyWithImpl<$Res>
-    extends _$ReviewModelCopyWithImpl<$Res, _$_ReviewModel>
-    implements _$$_ReviewModelCopyWith<$Res> {
-  __$$_ReviewModelCopyWithImpl(
-      _$_ReviewModel _value, $Res Function(_$_ReviewModel) _then)
+class __$$ReviewModelImplCopyWithImpl<$Res>
+    extends _$ReviewModelCopyWithImpl<$Res, _$ReviewModelImpl>
+    implements _$$ReviewModelImplCopyWith<$Res> {
+  __$$ReviewModelImplCopyWithImpl(
+      _$ReviewModelImpl _value, $Res Function(_$ReviewModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -189,7 +189,7 @@ class __$$_ReviewModelCopyWithImpl<$Res>
     Object? finishDate = null,
     Object? spentHours = null,
   }) {
-    return _then(_$_ReviewModel(
+    return _then(_$ReviewModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -240,8 +240,8 @@ class __$$_ReviewModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ReviewModel implements _ReviewModel {
-  const _$_ReviewModel(
+class _$ReviewModelImpl implements _ReviewModel {
+  const _$ReviewModelImpl(
       {required this.id,
       required this.rate,
       required this.role,
@@ -288,10 +288,10 @@ class _$_ReviewModel implements _ReviewModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ReviewModel &&
+            other is _$ReviewModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.rate, rate) || other.rate == rate) &&
             (identical(other.role, role) || other.role == role) &&
@@ -317,8 +317,8 @@ class _$_ReviewModel implements _ReviewModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ReviewModelCopyWith<_$_ReviewModel> get copyWith =>
-      __$$_ReviewModelCopyWithImpl<_$_ReviewModel>(this, _$identity);
+  _$$ReviewModelImplCopyWith<_$ReviewModelImpl> get copyWith =>
+      __$$ReviewModelImplCopyWithImpl<_$ReviewModelImpl>(this, _$identity);
 }
 
 abstract class _ReviewModel implements ReviewModel {
@@ -333,7 +333,7 @@ abstract class _ReviewModel implements ReviewModel {
       required final FilterItemModel project,
       required final DateTime startDate,
       required final DateTime finishDate,
-      required final int spentHours}) = _$_ReviewModel;
+      required final int spentHours}) = _$ReviewModelImpl;
 
   @override
   String get id;
@@ -363,6 +363,6 @@ abstract class _ReviewModel implements ReviewModel {
   int get spentHours;
   @override
   @JsonKey(ignore: true)
-  _$$_ReviewModelCopyWith<_$_ReviewModel> get copyWith =>
+  _$$ReviewModelImplCopyWith<_$ReviewModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

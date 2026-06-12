@@ -12,7 +12,7 @@ part of 'filter_item_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 FilterItemModel _$FilterItemModelFromJson(Map<String, dynamic> json) {
   return _FilterItemModel.fromJson(json);
@@ -68,22 +68,22 @@ class _$FilterItemModelCopyWithImpl<$Res, $Val extends FilterItemModel>
 }
 
 /// @nodoc
-abstract class _$$_FilterItemModelCopyWith<$Res>
+abstract class _$$FilterItemModelImplCopyWith<$Res>
     implements $FilterItemModelCopyWith<$Res> {
-  factory _$$_FilterItemModelCopyWith(
-          _$_FilterItemModel value, $Res Function(_$_FilterItemModel) then) =
-      __$$_FilterItemModelCopyWithImpl<$Res>;
+  factory _$$FilterItemModelImplCopyWith(_$FilterItemModelImpl value,
+          $Res Function(_$FilterItemModelImpl) then) =
+      __$$FilterItemModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id, String title});
 }
 
 /// @nodoc
-class __$$_FilterItemModelCopyWithImpl<$Res>
-    extends _$FilterItemModelCopyWithImpl<$Res, _$_FilterItemModel>
-    implements _$$_FilterItemModelCopyWith<$Res> {
-  __$$_FilterItemModelCopyWithImpl(
-      _$_FilterItemModel _value, $Res Function(_$_FilterItemModel) _then)
+class __$$FilterItemModelImplCopyWithImpl<$Res>
+    extends _$FilterItemModelCopyWithImpl<$Res, _$FilterItemModelImpl>
+    implements _$$FilterItemModelImplCopyWith<$Res> {
+  __$$FilterItemModelImplCopyWithImpl(
+      _$FilterItemModelImpl _value, $Res Function(_$FilterItemModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -92,7 +92,7 @@ class __$$_FilterItemModelCopyWithImpl<$Res>
     Object? id = null,
     Object? title = null,
   }) {
-    return _then(_$_FilterItemModel(
+    return _then(_$FilterItemModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -107,11 +107,11 @@ class __$$_FilterItemModelCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_FilterItemModel implements _FilterItemModel {
-  const _$_FilterItemModel({required this.id, required this.title});
+class _$FilterItemModelImpl implements _FilterItemModel {
+  const _$FilterItemModelImpl({required this.id, required this.title});
 
-  factory _$_FilterItemModel.fromJson(Map<String, dynamic> json) =>
-      _$$_FilterItemModelFromJson(json);
+  factory _$FilterItemModelImpl.fromJson(Map<String, dynamic> json) =>
+      _$$FilterItemModelImplFromJson(json);
 
   @override
   final String id;
@@ -124,10 +124,10 @@ class _$_FilterItemModel implements _FilterItemModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_FilterItemModel &&
+            other is _$FilterItemModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title));
   }
@@ -139,12 +139,13 @@ class _$_FilterItemModel implements _FilterItemModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_FilterItemModelCopyWith<_$_FilterItemModel> get copyWith =>
-      __$$_FilterItemModelCopyWithImpl<_$_FilterItemModel>(this, _$identity);
+  _$$FilterItemModelImplCopyWith<_$FilterItemModelImpl> get copyWith =>
+      __$$FilterItemModelImplCopyWithImpl<_$FilterItemModelImpl>(
+          this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_FilterItemModelToJson(
+    return _$$FilterItemModelImplToJson(
       this,
     );
   }
@@ -153,10 +154,10 @@ class _$_FilterItemModel implements _FilterItemModel {
 abstract class _FilterItemModel implements FilterItemModel {
   const factory _FilterItemModel(
       {required final String id,
-      required final String title}) = _$_FilterItemModel;
+      required final String title}) = _$FilterItemModelImpl;
 
   factory _FilterItemModel.fromJson(Map<String, dynamic> json) =
-      _$_FilterItemModel.fromJson;
+      _$FilterItemModelImpl.fromJson;
 
   @override
   String get id;
@@ -164,6 +165,6 @@ abstract class _FilterItemModel implements FilterItemModel {
   String get title;
   @override
   @JsonKey(ignore: true)
-  _$$_FilterItemModelCopyWith<_$_FilterItemModel> get copyWith =>
+  _$$FilterItemModelImplCopyWith<_$FilterItemModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

@@ -12,7 +12,7 @@ part of 'project_filter_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ProjectFiltersModel {
@@ -137,11 +137,11 @@ class _$ProjectFiltersModelCopyWithImpl<$Res, $Val extends ProjectFiltersModel>
 }
 
 /// @nodoc
-abstract class _$$_ProjectFiltersModelCopyWith<$Res>
+abstract class _$$ProjectFiltersModelImplCopyWith<$Res>
     implements $ProjectFiltersModelCopyWith<$Res> {
-  factory _$$_ProjectFiltersModelCopyWith(_$_ProjectFiltersModel value,
-          $Res Function(_$_ProjectFiltersModel) then) =
-      __$$_ProjectFiltersModelCopyWithImpl<$Res>;
+  factory _$$ProjectFiltersModelImplCopyWith(_$ProjectFiltersModelImpl value,
+          $Res Function(_$ProjectFiltersModelImpl) then) =
+      __$$ProjectFiltersModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -160,11 +160,11 @@ abstract class _$$_ProjectFiltersModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ProjectFiltersModelCopyWithImpl<$Res>
-    extends _$ProjectFiltersModelCopyWithImpl<$Res, _$_ProjectFiltersModel>
-    implements _$$_ProjectFiltersModelCopyWith<$Res> {
-  __$$_ProjectFiltersModelCopyWithImpl(_$_ProjectFiltersModel _value,
-      $Res Function(_$_ProjectFiltersModel) _then)
+class __$$ProjectFiltersModelImplCopyWithImpl<$Res>
+    extends _$ProjectFiltersModelCopyWithImpl<$Res, _$ProjectFiltersModelImpl>
+    implements _$$ProjectFiltersModelImplCopyWith<$Res> {
+  __$$ProjectFiltersModelImplCopyWithImpl(_$ProjectFiltersModelImpl _value,
+      $Res Function(_$ProjectFiltersModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -180,7 +180,7 @@ class __$$_ProjectFiltersModelCopyWithImpl<$Res>
     Object? skills = null,
     Object? companyId = freezed,
   }) {
-    return _then(_$_ProjectFiltersModel(
+    return _then(_$ProjectFiltersModelImpl(
       status: null == status
           ? _value.status
           : status // ignore: cast_nullable_to_non_nullable
@@ -223,8 +223,8 @@ class __$$_ProjectFiltersModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ProjectFiltersModel extends _ProjectFiltersModel {
-  const _$_ProjectFiltersModel(
+class _$ProjectFiltersModelImpl extends _ProjectFiltersModel {
+  const _$ProjectFiltersModelImpl(
       {this.status = const [],
       this.type = const [],
       this.format = const [],
@@ -282,10 +282,10 @@ class _$_ProjectFiltersModel extends _ProjectFiltersModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProjectFiltersModel &&
+            other is _$ProjectFiltersModelImpl &&
             const DeepCollectionEquality().equals(other.status, status) &&
             const DeepCollectionEquality().equals(other.type, type) &&
             const DeepCollectionEquality().equals(other.format, format) &&
@@ -315,8 +315,8 @@ class _$_ProjectFiltersModel extends _ProjectFiltersModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProjectFiltersModelCopyWith<_$_ProjectFiltersModel> get copyWith =>
-      __$$_ProjectFiltersModelCopyWithImpl<_$_ProjectFiltersModel>(
+  _$$ProjectFiltersModelImplCopyWith<_$ProjectFiltersModelImpl> get copyWith =>
+      __$$ProjectFiltersModelImplCopyWithImpl<_$ProjectFiltersModelImpl>(
           this, _$identity);
 }
 
@@ -330,7 +330,7 @@ abstract class _ProjectFiltersModel extends ProjectFiltersModel {
       final List<FilterItemModel> roles,
       final List<FilterItemModel> subjectAreas,
       final List<FilterItemModel> skills,
-      final String? companyId}) = _$_ProjectFiltersModel;
+      final String? companyId}) = _$ProjectFiltersModelImpl;
   const _ProjectFiltersModel._() : super._();
 
   @override
@@ -367,6 +367,6 @@ abstract class _ProjectFiltersModel extends ProjectFiltersModel {
   String? get companyId;
   @override
   @JsonKey(ignore: true)
-  _$$_ProjectFiltersModelCopyWith<_$_ProjectFiltersModel> get copyWith =>
+  _$$ProjectFiltersModelImplCopyWith<_$ProjectFiltersModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

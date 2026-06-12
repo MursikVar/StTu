@@ -6,14 +6,16 @@ part of 'report_project_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_ReportProjectDto _$$_ReportProjectDtoFromJson(Map<String, dynamic> json) =>
-    _$_ReportProjectDto(
-      id: json['id'] as int,
+_$ReportProjectDtoImpl _$$ReportProjectDtoImplFromJson(
+        Map<String, dynamic> json) =>
+    _$ReportProjectDtoImpl(
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       isVisible: json['isVisible'] as bool,
     );
 
-Map<String, dynamic> _$$_ReportProjectDtoToJson(_$_ReportProjectDto instance) =>
+Map<String, dynamic> _$$ReportProjectDtoImplToJson(
+        _$ReportProjectDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,

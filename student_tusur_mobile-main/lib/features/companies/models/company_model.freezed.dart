@@ -12,7 +12,7 @@ part of 'company_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$CompanyModel {
@@ -100,11 +100,11 @@ class _$CompanyModelCopyWithImpl<$Res, $Val extends CompanyModel>
 }
 
 /// @nodoc
-abstract class _$$_CompanyModelCopyWith<$Res>
+abstract class _$$CompanyModelImplCopyWith<$Res>
     implements $CompanyModelCopyWith<$Res> {
-  factory _$$_CompanyModelCopyWith(
-          _$_CompanyModel value, $Res Function(_$_CompanyModel) then) =
-      __$$_CompanyModelCopyWithImpl<$Res>;
+  factory _$$CompanyModelImplCopyWith(
+          _$CompanyModelImpl value, $Res Function(_$CompanyModelImpl) then) =
+      __$$CompanyModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -118,11 +118,11 @@ abstract class _$$_CompanyModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CompanyModelCopyWithImpl<$Res>
-    extends _$CompanyModelCopyWithImpl<$Res, _$_CompanyModel>
-    implements _$$_CompanyModelCopyWith<$Res> {
-  __$$_CompanyModelCopyWithImpl(
-      _$_CompanyModel _value, $Res Function(_$_CompanyModel) _then)
+class __$$CompanyModelImplCopyWithImpl<$Res>
+    extends _$CompanyModelCopyWithImpl<$Res, _$CompanyModelImpl>
+    implements _$$CompanyModelImplCopyWith<$Res> {
+  __$$CompanyModelImplCopyWithImpl(
+      _$CompanyModelImpl _value, $Res Function(_$CompanyModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -136,7 +136,7 @@ class __$$_CompanyModelCopyWithImpl<$Res>
     Object? tags = null,
     Object? logoUrl = null,
   }) {
-    return _then(_$_CompanyModel(
+    return _then(_$CompanyModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -171,8 +171,8 @@ class __$$_CompanyModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CompanyModel implements _CompanyModel {
-  const _$_CompanyModel(
+class _$CompanyModelImpl implements _CompanyModel {
+  const _$CompanyModelImpl(
       {required this.id,
       required this.title,
       required this.recruitingProjectsCount,
@@ -212,10 +212,10 @@ class _$_CompanyModel implements _CompanyModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompanyModel &&
+            other is _$CompanyModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(
@@ -243,8 +243,8 @@ class _$_CompanyModel implements _CompanyModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompanyModelCopyWith<_$_CompanyModel> get copyWith =>
-      __$$_CompanyModelCopyWithImpl<_$_CompanyModel>(this, _$identity);
+  _$$CompanyModelImplCopyWith<_$CompanyModelImpl> get copyWith =>
+      __$$CompanyModelImplCopyWithImpl<_$CompanyModelImpl>(this, _$identity);
 }
 
 abstract class _CompanyModel implements CompanyModel {
@@ -255,7 +255,7 @@ abstract class _CompanyModel implements CompanyModel {
       required final int totalProjectsCount,
       final bool hasAccreditation,
       final List<String> tags,
-      final String logoUrl}) = _$_CompanyModel;
+      final String logoUrl}) = _$CompanyModelImpl;
 
   @override
   String get id;
@@ -273,6 +273,6 @@ abstract class _CompanyModel implements CompanyModel {
   String get logoUrl;
   @override
   @JsonKey(ignore: true)
-  _$$_CompanyModelCopyWith<_$_CompanyModel> get copyWith =>
+  _$$CompanyModelImplCopyWith<_$CompanyModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

@@ -12,7 +12,7 @@ part of 'attendance_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$AttendanceEvent {
@@ -113,11 +113,11 @@ class _$AttendanceEventCopyWithImpl<$Res, $Val extends AttendanceEvent>
 }
 
 /// @nodoc
-abstract class _$$_AttendanceFetchedCopyWith<$Res>
+abstract class _$$AttendanceFetchedImplCopyWith<$Res>
     implements $AttendanceEventCopyWith<$Res> {
-  factory _$$_AttendanceFetchedCopyWith(_$_AttendanceFetched value,
-          $Res Function(_$_AttendanceFetched) then) =
-      __$$_AttendanceFetchedCopyWithImpl<$Res>;
+  factory _$$AttendanceFetchedImplCopyWith(_$AttendanceFetchedImpl value,
+          $Res Function(_$AttendanceFetchedImpl) then) =
+      __$$AttendanceFetchedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({DateTime educationStartDate, SemesterYearModel? semester});
@@ -127,11 +127,11 @@ abstract class _$$_AttendanceFetchedCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_AttendanceFetchedCopyWithImpl<$Res>
-    extends _$AttendanceEventCopyWithImpl<$Res, _$_AttendanceFetched>
-    implements _$$_AttendanceFetchedCopyWith<$Res> {
-  __$$_AttendanceFetchedCopyWithImpl(
-      _$_AttendanceFetched _value, $Res Function(_$_AttendanceFetched) _then)
+class __$$AttendanceFetchedImplCopyWithImpl<$Res>
+    extends _$AttendanceEventCopyWithImpl<$Res, _$AttendanceFetchedImpl>
+    implements _$$AttendanceFetchedImplCopyWith<$Res> {
+  __$$AttendanceFetchedImplCopyWithImpl(_$AttendanceFetchedImpl _value,
+      $Res Function(_$AttendanceFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -140,7 +140,7 @@ class __$$_AttendanceFetchedCopyWithImpl<$Res>
     Object? educationStartDate = null,
     Object? semester = freezed,
   }) {
-    return _then(_$_AttendanceFetched(
+    return _then(_$AttendanceFetchedImpl(
       educationStartDate: null == educationStartDate
           ? _value.educationStartDate
           : educationStartDate // ignore: cast_nullable_to_non_nullable
@@ -155,8 +155,9 @@ class __$$_AttendanceFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AttendanceFetched implements _AttendanceFetched {
-  const _$_AttendanceFetched({required this.educationStartDate, this.semester});
+class _$AttendanceFetchedImpl implements _AttendanceFetched {
+  const _$AttendanceFetchedImpl(
+      {required this.educationStartDate, this.semester});
 
   @override
   final DateTime educationStartDate;
@@ -169,10 +170,10 @@ class _$_AttendanceFetched implements _AttendanceFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AttendanceFetched &&
+            other is _$AttendanceFetchedImpl &&
             (identical(other.educationStartDate, educationStartDate) ||
                 other.educationStartDate == educationStartDate) &&
             (identical(other.semester, semester) ||
@@ -185,8 +186,8 @@ class _$_AttendanceFetched implements _AttendanceFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AttendanceFetchedCopyWith<_$_AttendanceFetched> get copyWith =>
-      __$$_AttendanceFetchedCopyWithImpl<_$_AttendanceFetched>(
+  _$$AttendanceFetchedImplCopyWith<_$AttendanceFetchedImpl> get copyWith =>
+      __$$AttendanceFetchedImplCopyWithImpl<_$AttendanceFetchedImpl>(
           this, _$identity);
 
   @override
@@ -253,7 +254,7 @@ class _$_AttendanceFetched implements _AttendanceFetched {
 abstract class _AttendanceFetched implements AttendanceEvent {
   const factory _AttendanceFetched(
       {required final DateTime educationStartDate,
-      final SemesterYearModel? semester}) = _$_AttendanceFetched;
+      final SemesterYearModel? semester}) = _$AttendanceFetchedImpl;
 
   @override
   DateTime get educationStartDate;
@@ -261,7 +262,7 @@ abstract class _AttendanceFetched implements AttendanceEvent {
   SemesterYearModel? get semester;
   @override
   @JsonKey(ignore: true)
-  _$$_AttendanceFetchedCopyWith<_$_AttendanceFetched> get copyWith =>
+  _$$AttendanceFetchedImplCopyWith<_$AttendanceFetchedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -372,11 +373,11 @@ class _$AttendanceStateCopyWithImpl<$Res, $Val extends AttendanceState>
 }
 
 /// @nodoc
-abstract class _$$_AttendanceLoadingCopyWith<$Res>
+abstract class _$$AttendanceLoadingImplCopyWith<$Res>
     implements $AttendanceStateCopyWith<$Res> {
-  factory _$$_AttendanceLoadingCopyWith(_$_AttendanceLoading value,
-          $Res Function(_$_AttendanceLoading) then) =
-      __$$_AttendanceLoadingCopyWithImpl<$Res>;
+  factory _$$AttendanceLoadingImplCopyWith(_$AttendanceLoadingImpl value,
+          $Res Function(_$AttendanceLoadingImpl) then) =
+      __$$AttendanceLoadingImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({SemesterYearModel? selectedSemester});
@@ -386,11 +387,11 @@ abstract class _$$_AttendanceLoadingCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_AttendanceLoadingCopyWithImpl<$Res>
-    extends _$AttendanceStateCopyWithImpl<$Res, _$_AttendanceLoading>
-    implements _$$_AttendanceLoadingCopyWith<$Res> {
-  __$$_AttendanceLoadingCopyWithImpl(
-      _$_AttendanceLoading _value, $Res Function(_$_AttendanceLoading) _then)
+class __$$AttendanceLoadingImplCopyWithImpl<$Res>
+    extends _$AttendanceStateCopyWithImpl<$Res, _$AttendanceLoadingImpl>
+    implements _$$AttendanceLoadingImplCopyWith<$Res> {
+  __$$AttendanceLoadingImplCopyWithImpl(_$AttendanceLoadingImpl _value,
+      $Res Function(_$AttendanceLoadingImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -398,7 +399,7 @@ class __$$_AttendanceLoadingCopyWithImpl<$Res>
   $Res call({
     Object? selectedSemester = freezed,
   }) {
-    return _then(_$_AttendanceLoading(
+    return _then(_$AttendanceLoadingImpl(
       selectedSemester: freezed == selectedSemester
           ? _value.selectedSemester
           : selectedSemester // ignore: cast_nullable_to_non_nullable
@@ -409,8 +410,8 @@ class __$$_AttendanceLoadingCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AttendanceLoading implements _AttendanceLoading {
-  const _$_AttendanceLoading({this.selectedSemester});
+class _$AttendanceLoadingImpl implements _AttendanceLoading {
+  const _$AttendanceLoadingImpl({this.selectedSemester});
 
   @override
   final SemesterYearModel? selectedSemester;
@@ -421,10 +422,10 @@ class _$_AttendanceLoading implements _AttendanceLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AttendanceLoading &&
+            other is _$AttendanceLoadingImpl &&
             (identical(other.selectedSemester, selectedSemester) ||
                 other.selectedSemester == selectedSemester));
   }
@@ -435,8 +436,8 @@ class _$_AttendanceLoading implements _AttendanceLoading {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AttendanceLoadingCopyWith<_$_AttendanceLoading> get copyWith =>
-      __$$_AttendanceLoadingCopyWithImpl<_$_AttendanceLoading>(
+  _$$AttendanceLoadingImplCopyWith<_$AttendanceLoadingImpl> get copyWith =>
+      __$$AttendanceLoadingImplCopyWithImpl<_$AttendanceLoadingImpl>(
           this, _$identity);
 
   @override
@@ -516,22 +517,22 @@ class _$_AttendanceLoading implements _AttendanceLoading {
 
 abstract class _AttendanceLoading implements AttendanceState {
   const factory _AttendanceLoading(
-      {final SemesterYearModel? selectedSemester}) = _$_AttendanceLoading;
+      {final SemesterYearModel? selectedSemester}) = _$AttendanceLoadingImpl;
 
   @override
   SemesterYearModel? get selectedSemester;
   @override
   @JsonKey(ignore: true)
-  _$$_AttendanceLoadingCopyWith<_$_AttendanceLoading> get copyWith =>
+  _$$AttendanceLoadingImplCopyWith<_$AttendanceLoadingImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_AttendanceFailureCopyWith<$Res>
+abstract class _$$AttendanceFailureImplCopyWith<$Res>
     implements $AttendanceStateCopyWith<$Res> {
-  factory _$$_AttendanceFailureCopyWith(_$_AttendanceFailure value,
-          $Res Function(_$_AttendanceFailure) then) =
-      __$$_AttendanceFailureCopyWithImpl<$Res>;
+  factory _$$AttendanceFailureImplCopyWith(_$AttendanceFailureImpl value,
+          $Res Function(_$AttendanceFailureImpl) then) =
+      __$$AttendanceFailureImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({SemesterYearModel? selectedSemester});
@@ -541,11 +542,11 @@ abstract class _$$_AttendanceFailureCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_AttendanceFailureCopyWithImpl<$Res>
-    extends _$AttendanceStateCopyWithImpl<$Res, _$_AttendanceFailure>
-    implements _$$_AttendanceFailureCopyWith<$Res> {
-  __$$_AttendanceFailureCopyWithImpl(
-      _$_AttendanceFailure _value, $Res Function(_$_AttendanceFailure) _then)
+class __$$AttendanceFailureImplCopyWithImpl<$Res>
+    extends _$AttendanceStateCopyWithImpl<$Res, _$AttendanceFailureImpl>
+    implements _$$AttendanceFailureImplCopyWith<$Res> {
+  __$$AttendanceFailureImplCopyWithImpl(_$AttendanceFailureImpl _value,
+      $Res Function(_$AttendanceFailureImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -553,7 +554,7 @@ class __$$_AttendanceFailureCopyWithImpl<$Res>
   $Res call({
     Object? selectedSemester = freezed,
   }) {
-    return _then(_$_AttendanceFailure(
+    return _then(_$AttendanceFailureImpl(
       selectedSemester: freezed == selectedSemester
           ? _value.selectedSemester
           : selectedSemester // ignore: cast_nullable_to_non_nullable
@@ -564,8 +565,8 @@ class __$$_AttendanceFailureCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AttendanceFailure implements _AttendanceFailure {
-  const _$_AttendanceFailure({this.selectedSemester});
+class _$AttendanceFailureImpl implements _AttendanceFailure {
+  const _$AttendanceFailureImpl({this.selectedSemester});
 
   @override
   final SemesterYearModel? selectedSemester;
@@ -576,10 +577,10 @@ class _$_AttendanceFailure implements _AttendanceFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AttendanceFailure &&
+            other is _$AttendanceFailureImpl &&
             (identical(other.selectedSemester, selectedSemester) ||
                 other.selectedSemester == selectedSemester));
   }
@@ -590,8 +591,8 @@ class _$_AttendanceFailure implements _AttendanceFailure {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AttendanceFailureCopyWith<_$_AttendanceFailure> get copyWith =>
-      __$$_AttendanceFailureCopyWithImpl<_$_AttendanceFailure>(
+  _$$AttendanceFailureImplCopyWith<_$AttendanceFailureImpl> get copyWith =>
+      __$$AttendanceFailureImplCopyWithImpl<_$AttendanceFailureImpl>(
           this, _$identity);
 
   @override
@@ -671,22 +672,22 @@ class _$_AttendanceFailure implements _AttendanceFailure {
 
 abstract class _AttendanceFailure implements AttendanceState {
   const factory _AttendanceFailure(
-      {final SemesterYearModel? selectedSemester}) = _$_AttendanceFailure;
+      {final SemesterYearModel? selectedSemester}) = _$AttendanceFailureImpl;
 
   @override
   SemesterYearModel? get selectedSemester;
   @override
   @JsonKey(ignore: true)
-  _$$_AttendanceFailureCopyWith<_$_AttendanceFailure> get copyWith =>
+  _$$AttendanceFailureImplCopyWith<_$AttendanceFailureImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_AttendanceSuccessCopyWith<$Res>
+abstract class _$$AttendanceSuccessImplCopyWith<$Res>
     implements $AttendanceStateCopyWith<$Res> {
-  factory _$$_AttendanceSuccessCopyWith(_$_AttendanceSuccess value,
-          $Res Function(_$_AttendanceSuccess) then) =
-      __$$_AttendanceSuccessCopyWithImpl<$Res>;
+  factory _$$AttendanceSuccessImplCopyWith(_$AttendanceSuccessImpl value,
+          $Res Function(_$AttendanceSuccessImpl) then) =
+      __$$AttendanceSuccessImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({AttendanceModel attendance, SemesterYearModel? selectedSemester});
@@ -697,11 +698,11 @@ abstract class _$$_AttendanceSuccessCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_AttendanceSuccessCopyWithImpl<$Res>
-    extends _$AttendanceStateCopyWithImpl<$Res, _$_AttendanceSuccess>
-    implements _$$_AttendanceSuccessCopyWith<$Res> {
-  __$$_AttendanceSuccessCopyWithImpl(
-      _$_AttendanceSuccess _value, $Res Function(_$_AttendanceSuccess) _then)
+class __$$AttendanceSuccessImplCopyWithImpl<$Res>
+    extends _$AttendanceStateCopyWithImpl<$Res, _$AttendanceSuccessImpl>
+    implements _$$AttendanceSuccessImplCopyWith<$Res> {
+  __$$AttendanceSuccessImplCopyWithImpl(_$AttendanceSuccessImpl _value,
+      $Res Function(_$AttendanceSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -710,7 +711,7 @@ class __$$_AttendanceSuccessCopyWithImpl<$Res>
     Object? attendance = null,
     Object? selectedSemester = freezed,
   }) {
-    return _then(_$_AttendanceSuccess(
+    return _then(_$AttendanceSuccessImpl(
       null == attendance
           ? _value.attendance
           : attendance // ignore: cast_nullable_to_non_nullable
@@ -733,8 +734,8 @@ class __$$_AttendanceSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AttendanceSuccess implements _AttendanceSuccess {
-  const _$_AttendanceSuccess(this.attendance, {this.selectedSemester});
+class _$AttendanceSuccessImpl implements _AttendanceSuccess {
+  const _$AttendanceSuccessImpl(this.attendance, {this.selectedSemester});
 
   @override
   final AttendanceModel attendance;
@@ -747,10 +748,10 @@ class _$_AttendanceSuccess implements _AttendanceSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AttendanceSuccess &&
+            other is _$AttendanceSuccessImpl &&
             (identical(other.attendance, attendance) ||
                 other.attendance == attendance) &&
             (identical(other.selectedSemester, selectedSemester) ||
@@ -763,8 +764,8 @@ class _$_AttendanceSuccess implements _AttendanceSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AttendanceSuccessCopyWith<_$_AttendanceSuccess> get copyWith =>
-      __$$_AttendanceSuccessCopyWithImpl<_$_AttendanceSuccess>(
+  _$$AttendanceSuccessImplCopyWith<_$AttendanceSuccessImpl> get copyWith =>
+      __$$AttendanceSuccessImplCopyWithImpl<_$AttendanceSuccessImpl>(
           this, _$identity);
 
   @override
@@ -844,13 +845,13 @@ class _$_AttendanceSuccess implements _AttendanceSuccess {
 
 abstract class _AttendanceSuccess implements AttendanceState {
   const factory _AttendanceSuccess(final AttendanceModel attendance,
-      {final SemesterYearModel? selectedSemester}) = _$_AttendanceSuccess;
+      {final SemesterYearModel? selectedSemester}) = _$AttendanceSuccessImpl;
 
   AttendanceModel get attendance;
   @override
   SemesterYearModel? get selectedSemester;
   @override
   @JsonKey(ignore: true)
-  _$$_AttendanceSuccessCopyWith<_$_AttendanceSuccess> get copyWith =>
+  _$$AttendanceSuccessImplCopyWith<_$AttendanceSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

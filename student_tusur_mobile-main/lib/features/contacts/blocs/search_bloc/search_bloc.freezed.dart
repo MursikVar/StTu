@@ -12,7 +12,7 @@ part of 'search_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$SearchState {
@@ -108,22 +108,22 @@ class _$SearchStateCopyWithImpl<$Res, $Val extends SearchState>
 }
 
 /// @nodoc
-abstract class _$$SearchIdleCopyWith<$Res>
+abstract class _$$SearchIdleImplCopyWith<$Res>
     implements $SearchStateCopyWith<$Res> {
-  factory _$$SearchIdleCopyWith(
-          _$SearchIdle value, $Res Function(_$SearchIdle) then) =
-      __$$SearchIdleCopyWithImpl<$Res>;
+  factory _$$SearchIdleImplCopyWith(
+          _$SearchIdleImpl value, $Res Function(_$SearchIdleImpl) then) =
+      __$$SearchIdleImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String query});
 }
 
 /// @nodoc
-class __$$SearchIdleCopyWithImpl<$Res>
-    extends _$SearchStateCopyWithImpl<$Res, _$SearchIdle>
-    implements _$$SearchIdleCopyWith<$Res> {
-  __$$SearchIdleCopyWithImpl(
-      _$SearchIdle _value, $Res Function(_$SearchIdle) _then)
+class __$$SearchIdleImplCopyWithImpl<$Res>
+    extends _$SearchStateCopyWithImpl<$Res, _$SearchIdleImpl>
+    implements _$$SearchIdleImplCopyWith<$Res> {
+  __$$SearchIdleImplCopyWithImpl(
+      _$SearchIdleImpl _value, $Res Function(_$SearchIdleImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -131,7 +131,7 @@ class __$$SearchIdleCopyWithImpl<$Res>
   $Res call({
     Object? query = null,
   }) {
-    return _then(_$SearchIdle(
+    return _then(_$SearchIdleImpl(
       query: null == query
           ? _value.query
           : query // ignore: cast_nullable_to_non_nullable
@@ -142,8 +142,8 @@ class __$$SearchIdleCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$SearchIdle implements SearchIdle {
-  const _$SearchIdle({this.query = ''});
+class _$SearchIdleImpl implements SearchIdle {
+  const _$SearchIdleImpl({this.query = ''});
 
   @override
   @JsonKey()
@@ -155,10 +155,10 @@ class _$SearchIdle implements SearchIdle {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$SearchIdle &&
+            other is _$SearchIdleImpl &&
             (identical(other.query, query) || other.query == query));
   }
 
@@ -168,8 +168,8 @@ class _$SearchIdle implements SearchIdle {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$SearchIdleCopyWith<_$SearchIdle> get copyWith =>
-      __$$SearchIdleCopyWithImpl<_$SearchIdle>(this, _$identity);
+  _$$SearchIdleImplCopyWith<_$SearchIdleImpl> get copyWith =>
+      __$$SearchIdleImplCopyWithImpl<_$SearchIdleImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -248,33 +248,33 @@ class _$SearchIdle implements SearchIdle {
 }
 
 abstract class SearchIdle implements SearchState {
-  const factory SearchIdle({final String query}) = _$SearchIdle;
+  const factory SearchIdle({final String query}) = _$SearchIdleImpl;
 
   @override
   String get query;
   @override
   @JsonKey(ignore: true)
-  _$$SearchIdleCopyWith<_$SearchIdle> get copyWith =>
+  _$$SearchIdleImplCopyWith<_$SearchIdleImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_SearchLoadingCopyWith<$Res>
+abstract class _$$SearchLoadingImplCopyWith<$Res>
     implements $SearchStateCopyWith<$Res> {
-  factory _$$_SearchLoadingCopyWith(
-          _$_SearchLoading value, $Res Function(_$_SearchLoading) then) =
-      __$$_SearchLoadingCopyWithImpl<$Res>;
+  factory _$$SearchLoadingImplCopyWith(
+          _$SearchLoadingImpl value, $Res Function(_$SearchLoadingImpl) then) =
+      __$$SearchLoadingImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String query});
 }
 
 /// @nodoc
-class __$$_SearchLoadingCopyWithImpl<$Res>
-    extends _$SearchStateCopyWithImpl<$Res, _$_SearchLoading>
-    implements _$$_SearchLoadingCopyWith<$Res> {
-  __$$_SearchLoadingCopyWithImpl(
-      _$_SearchLoading _value, $Res Function(_$_SearchLoading) _then)
+class __$$SearchLoadingImplCopyWithImpl<$Res>
+    extends _$SearchStateCopyWithImpl<$Res, _$SearchLoadingImpl>
+    implements _$$SearchLoadingImplCopyWith<$Res> {
+  __$$SearchLoadingImplCopyWithImpl(
+      _$SearchLoadingImpl _value, $Res Function(_$SearchLoadingImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -282,7 +282,7 @@ class __$$_SearchLoadingCopyWithImpl<$Res>
   $Res call({
     Object? query = null,
   }) {
-    return _then(_$_SearchLoading(
+    return _then(_$SearchLoadingImpl(
       query: null == query
           ? _value.query
           : query // ignore: cast_nullable_to_non_nullable
@@ -293,8 +293,8 @@ class __$$_SearchLoadingCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SearchLoading implements _SearchLoading {
-  const _$_SearchLoading({this.query = ''});
+class _$SearchLoadingImpl implements _SearchLoading {
+  const _$SearchLoadingImpl({this.query = ''});
 
   @override
   @JsonKey()
@@ -306,10 +306,10 @@ class _$_SearchLoading implements _SearchLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SearchLoading &&
+            other is _$SearchLoadingImpl &&
             (identical(other.query, query) || other.query == query));
   }
 
@@ -319,8 +319,8 @@ class _$_SearchLoading implements _SearchLoading {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SearchLoadingCopyWith<_$_SearchLoading> get copyWith =>
-      __$$_SearchLoadingCopyWithImpl<_$_SearchLoading>(this, _$identity);
+  _$$SearchLoadingImplCopyWith<_$SearchLoadingImpl> get copyWith =>
+      __$$SearchLoadingImplCopyWithImpl<_$SearchLoadingImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -399,33 +399,33 @@ class _$_SearchLoading implements _SearchLoading {
 }
 
 abstract class _SearchLoading implements SearchState {
-  const factory _SearchLoading({final String query}) = _$_SearchLoading;
+  const factory _SearchLoading({final String query}) = _$SearchLoadingImpl;
 
   @override
   String get query;
   @override
   @JsonKey(ignore: true)
-  _$$_SearchLoadingCopyWith<_$_SearchLoading> get copyWith =>
+  _$$SearchLoadingImplCopyWith<_$SearchLoadingImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_SearchSuccessCopyWith<$Res>
+abstract class _$$SearchSuccessImplCopyWith<$Res>
     implements $SearchStateCopyWith<$Res> {
-  factory _$$_SearchSuccessCopyWith(
-          _$_SearchSuccess value, $Res Function(_$_SearchSuccess) then) =
-      __$$_SearchSuccessCopyWithImpl<$Res>;
+  factory _$$SearchSuccessImplCopyWith(
+          _$SearchSuccessImpl value, $Res Function(_$SearchSuccessImpl) then) =
+      __$$SearchSuccessImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<EmployeeModel> contacts, String query});
 }
 
 /// @nodoc
-class __$$_SearchSuccessCopyWithImpl<$Res>
-    extends _$SearchStateCopyWithImpl<$Res, _$_SearchSuccess>
-    implements _$$_SearchSuccessCopyWith<$Res> {
-  __$$_SearchSuccessCopyWithImpl(
-      _$_SearchSuccess _value, $Res Function(_$_SearchSuccess) _then)
+class __$$SearchSuccessImplCopyWithImpl<$Res>
+    extends _$SearchStateCopyWithImpl<$Res, _$SearchSuccessImpl>
+    implements _$$SearchSuccessImplCopyWith<$Res> {
+  __$$SearchSuccessImplCopyWithImpl(
+      _$SearchSuccessImpl _value, $Res Function(_$SearchSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -434,7 +434,7 @@ class __$$_SearchSuccessCopyWithImpl<$Res>
     Object? contacts = null,
     Object? query = null,
   }) {
-    return _then(_$_SearchSuccess(
+    return _then(_$SearchSuccessImpl(
       null == contacts
           ? _value._contacts
           : contacts // ignore: cast_nullable_to_non_nullable
@@ -449,8 +449,8 @@ class __$$_SearchSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SearchSuccess implements _SearchSuccess {
-  const _$_SearchSuccess(final List<EmployeeModel> contacts, this.query)
+class _$SearchSuccessImpl implements _SearchSuccess {
+  const _$SearchSuccessImpl(final List<EmployeeModel> contacts, this.query)
       : _contacts = contacts;
 
   final List<EmployeeModel> _contacts;
@@ -470,10 +470,10 @@ class _$_SearchSuccess implements _SearchSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SearchSuccess &&
+            other is _$SearchSuccessImpl &&
             const DeepCollectionEquality().equals(other._contacts, _contacts) &&
             (identical(other.query, query) || other.query == query));
   }
@@ -485,8 +485,8 @@ class _$_SearchSuccess implements _SearchSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SearchSuccessCopyWith<_$_SearchSuccess> get copyWith =>
-      __$$_SearchSuccessCopyWithImpl<_$_SearchSuccess>(this, _$identity);
+  _$$SearchSuccessImplCopyWith<_$SearchSuccessImpl> get copyWith =>
+      __$$SearchSuccessImplCopyWithImpl<_$SearchSuccessImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -567,34 +567,34 @@ class _$_SearchSuccess implements _SearchSuccess {
 abstract class _SearchSuccess implements SearchState {
   const factory _SearchSuccess(
           final List<EmployeeModel> contacts, final String query) =
-      _$_SearchSuccess;
+      _$SearchSuccessImpl;
 
   List<EmployeeModel> get contacts;
   @override
   String get query;
   @override
   @JsonKey(ignore: true)
-  _$$_SearchSuccessCopyWith<_$_SearchSuccess> get copyWith =>
+  _$$SearchSuccessImplCopyWith<_$SearchSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_SearchFailureCopyWith<$Res>
+abstract class _$$SearchFailureImplCopyWith<$Res>
     implements $SearchStateCopyWith<$Res> {
-  factory _$$_SearchFailureCopyWith(
-          _$_SearchFailure value, $Res Function(_$_SearchFailure) then) =
-      __$$_SearchFailureCopyWithImpl<$Res>;
+  factory _$$SearchFailureImplCopyWith(
+          _$SearchFailureImpl value, $Res Function(_$SearchFailureImpl) then) =
+      __$$SearchFailureImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String query});
 }
 
 /// @nodoc
-class __$$_SearchFailureCopyWithImpl<$Res>
-    extends _$SearchStateCopyWithImpl<$Res, _$_SearchFailure>
-    implements _$$_SearchFailureCopyWith<$Res> {
-  __$$_SearchFailureCopyWithImpl(
-      _$_SearchFailure _value, $Res Function(_$_SearchFailure) _then)
+class __$$SearchFailureImplCopyWithImpl<$Res>
+    extends _$SearchStateCopyWithImpl<$Res, _$SearchFailureImpl>
+    implements _$$SearchFailureImplCopyWith<$Res> {
+  __$$SearchFailureImplCopyWithImpl(
+      _$SearchFailureImpl _value, $Res Function(_$SearchFailureImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -602,7 +602,7 @@ class __$$_SearchFailureCopyWithImpl<$Res>
   $Res call({
     Object? query = null,
   }) {
-    return _then(_$_SearchFailure(
+    return _then(_$SearchFailureImpl(
       query: null == query
           ? _value.query
           : query // ignore: cast_nullable_to_non_nullable
@@ -613,8 +613,8 @@ class __$$_SearchFailureCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SearchFailure implements _SearchFailure {
-  const _$_SearchFailure({this.query = ''});
+class _$SearchFailureImpl implements _SearchFailure {
+  const _$SearchFailureImpl({this.query = ''});
 
   @override
   @JsonKey()
@@ -626,10 +626,10 @@ class _$_SearchFailure implements _SearchFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SearchFailure &&
+            other is _$SearchFailureImpl &&
             (identical(other.query, query) || other.query == query));
   }
 
@@ -639,8 +639,8 @@ class _$_SearchFailure implements _SearchFailure {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SearchFailureCopyWith<_$_SearchFailure> get copyWith =>
-      __$$_SearchFailureCopyWithImpl<_$_SearchFailure>(this, _$identity);
+  _$$SearchFailureImplCopyWith<_$SearchFailureImpl> get copyWith =>
+      __$$SearchFailureImplCopyWithImpl<_$SearchFailureImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -719,13 +719,13 @@ class _$_SearchFailure implements _SearchFailure {
 }
 
 abstract class _SearchFailure implements SearchState {
-  const factory _SearchFailure({final String query}) = _$_SearchFailure;
+  const factory _SearchFailure({final String query}) = _$SearchFailureImpl;
 
   @override
   String get query;
   @override
   @JsonKey(ignore: true)
-  _$$_SearchFailureCopyWith<_$_SearchFailure> get copyWith =>
+  _$$SearchFailureImplCopyWith<_$SearchFailureImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -790,20 +790,20 @@ class _$SearchEventCopyWithImpl<$Res, $Val extends SearchEvent>
 }
 
 /// @nodoc
-abstract class _$$_SearchFoundCopyWith<$Res> {
-  factory _$$_SearchFoundCopyWith(
-          _$_SearchFound value, $Res Function(_$_SearchFound) then) =
-      __$$_SearchFoundCopyWithImpl<$Res>;
+abstract class _$$SearchFoundImplCopyWith<$Res> {
+  factory _$$SearchFoundImplCopyWith(
+          _$SearchFoundImpl value, $Res Function(_$SearchFoundImpl) then) =
+      __$$SearchFoundImplCopyWithImpl<$Res>;
   @useResult
   $Res call({List<EmployeeModel> result});
 }
 
 /// @nodoc
-class __$$_SearchFoundCopyWithImpl<$Res>
-    extends _$SearchEventCopyWithImpl<$Res, _$_SearchFound>
-    implements _$$_SearchFoundCopyWith<$Res> {
-  __$$_SearchFoundCopyWithImpl(
-      _$_SearchFound _value, $Res Function(_$_SearchFound) _then)
+class __$$SearchFoundImplCopyWithImpl<$Res>
+    extends _$SearchEventCopyWithImpl<$Res, _$SearchFoundImpl>
+    implements _$$SearchFoundImplCopyWith<$Res> {
+  __$$SearchFoundImplCopyWithImpl(
+      _$SearchFoundImpl _value, $Res Function(_$SearchFoundImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -811,7 +811,7 @@ class __$$_SearchFoundCopyWithImpl<$Res>
   $Res call({
     Object? result = null,
   }) {
-    return _then(_$_SearchFound(
+    return _then(_$SearchFoundImpl(
       null == result
           ? _value._result
           : result // ignore: cast_nullable_to_non_nullable
@@ -822,8 +822,8 @@ class __$$_SearchFoundCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SearchFound implements _SearchFound {
-  const _$_SearchFound(final List<EmployeeModel> result) : _result = result;
+class _$SearchFoundImpl implements _SearchFound {
+  const _$SearchFoundImpl(final List<EmployeeModel> result) : _result = result;
 
   final List<EmployeeModel> _result;
   @override
@@ -839,10 +839,10 @@ class _$_SearchFound implements _SearchFound {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SearchFound &&
+            other is _$SearchFoundImpl &&
             const DeepCollectionEquality().equals(other._result, _result));
   }
 
@@ -853,8 +853,8 @@ class _$_SearchFound implements _SearchFound {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SearchFoundCopyWith<_$_SearchFound> get copyWith =>
-      __$$_SearchFoundCopyWithImpl<_$_SearchFound>(this, _$identity);
+  _$$SearchFoundImplCopyWith<_$SearchFoundImpl> get copyWith =>
+      __$$SearchFoundImplCopyWithImpl<_$SearchFoundImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -920,29 +920,30 @@ class _$_SearchFound implements _SearchFound {
 }
 
 abstract class _SearchFound implements SearchEvent {
-  const factory _SearchFound(final List<EmployeeModel> result) = _$_SearchFound;
+  const factory _SearchFound(final List<EmployeeModel> result) =
+      _$SearchFoundImpl;
 
   List<EmployeeModel> get result;
   @JsonKey(ignore: true)
-  _$$_SearchFoundCopyWith<_$_SearchFound> get copyWith =>
+  _$$SearchFoundImplCopyWith<_$SearchFoundImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_SearchedQueriedCopyWith<$Res> {
-  factory _$$_SearchedQueriedCopyWith(
-          _$_SearchedQueried value, $Res Function(_$_SearchedQueried) then) =
-      __$$_SearchedQueriedCopyWithImpl<$Res>;
+abstract class _$$SearchedQueriedImplCopyWith<$Res> {
+  factory _$$SearchedQueriedImplCopyWith(_$SearchedQueriedImpl value,
+          $Res Function(_$SearchedQueriedImpl) then) =
+      __$$SearchedQueriedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String query});
 }
 
 /// @nodoc
-class __$$_SearchedQueriedCopyWithImpl<$Res>
-    extends _$SearchEventCopyWithImpl<$Res, _$_SearchedQueried>
-    implements _$$_SearchedQueriedCopyWith<$Res> {
-  __$$_SearchedQueriedCopyWithImpl(
-      _$_SearchedQueried _value, $Res Function(_$_SearchedQueried) _then)
+class __$$SearchedQueriedImplCopyWithImpl<$Res>
+    extends _$SearchEventCopyWithImpl<$Res, _$SearchedQueriedImpl>
+    implements _$$SearchedQueriedImplCopyWith<$Res> {
+  __$$SearchedQueriedImplCopyWithImpl(
+      _$SearchedQueriedImpl _value, $Res Function(_$SearchedQueriedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -950,7 +951,7 @@ class __$$_SearchedQueriedCopyWithImpl<$Res>
   $Res call({
     Object? query = null,
   }) {
-    return _then(_$_SearchedQueried(
+    return _then(_$SearchedQueriedImpl(
       null == query
           ? _value.query
           : query // ignore: cast_nullable_to_non_nullable
@@ -961,8 +962,8 @@ class __$$_SearchedQueriedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SearchedQueried implements _SearchedQueried {
-  const _$_SearchedQueried(this.query);
+class _$SearchedQueriedImpl implements _SearchedQueried {
+  const _$SearchedQueriedImpl(this.query);
 
   @override
   final String query;
@@ -973,10 +974,10 @@ class _$_SearchedQueried implements _SearchedQueried {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SearchedQueried &&
+            other is _$SearchedQueriedImpl &&
             (identical(other.query, query) || other.query == query));
   }
 
@@ -986,8 +987,9 @@ class _$_SearchedQueried implements _SearchedQueried {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SearchedQueriedCopyWith<_$_SearchedQueried> get copyWith =>
-      __$$_SearchedQueriedCopyWithImpl<_$_SearchedQueried>(this, _$identity);
+  _$$SearchedQueriedImplCopyWith<_$SearchedQueriedImpl> get copyWith =>
+      __$$SearchedQueriedImplCopyWithImpl<_$SearchedQueriedImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -1053,10 +1055,10 @@ class _$_SearchedQueried implements _SearchedQueried {
 }
 
 abstract class _SearchedQueried implements SearchEvent {
-  const factory _SearchedQueried(final String query) = _$_SearchedQueried;
+  const factory _SearchedQueried(final String query) = _$SearchedQueriedImpl;
 
   String get query;
   @JsonKey(ignore: true)
-  _$$_SearchedQueriedCopyWith<_$_SearchedQueried> get copyWith =>
+  _$$SearchedQueriedImplCopyWith<_$SearchedQueriedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

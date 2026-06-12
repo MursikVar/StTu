@@ -12,7 +12,7 @@ part of 'curriculum_discipline_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CurriculumDisciplineDto _$CurriculumDisciplineDtoFromJson(
     Map<String, dynamic> json) {
@@ -93,11 +93,12 @@ class _$CurriculumDisciplineDtoCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_CurriculumDisciplineDtoCopyWith<$Res>
+abstract class _$$CurriculumDisciplineDtoImplCopyWith<$Res>
     implements $CurriculumDisciplineDtoCopyWith<$Res> {
-  factory _$$_CurriculumDisciplineDtoCopyWith(_$_CurriculumDisciplineDto value,
-          $Res Function(_$_CurriculumDisciplineDto) then) =
-      __$$_CurriculumDisciplineDtoCopyWithImpl<$Res>;
+  factory _$$CurriculumDisciplineDtoImplCopyWith(
+          _$CurriculumDisciplineDtoImpl value,
+          $Res Function(_$CurriculumDisciplineDtoImpl) then) =
+      __$$CurriculumDisciplineDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -109,12 +110,13 @@ abstract class _$$_CurriculumDisciplineDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CurriculumDisciplineDtoCopyWithImpl<$Res>
+class __$$CurriculumDisciplineDtoImplCopyWithImpl<$Res>
     extends _$CurriculumDisciplineDtoCopyWithImpl<$Res,
-        _$_CurriculumDisciplineDto>
-    implements _$$_CurriculumDisciplineDtoCopyWith<$Res> {
-  __$$_CurriculumDisciplineDtoCopyWithImpl(_$_CurriculumDisciplineDto _value,
-      $Res Function(_$_CurriculumDisciplineDto) _then)
+        _$CurriculumDisciplineDtoImpl>
+    implements _$$CurriculumDisciplineDtoImplCopyWith<$Res> {
+  __$$CurriculumDisciplineDtoImplCopyWithImpl(
+      _$CurriculumDisciplineDtoImpl _value,
+      $Res Function(_$CurriculumDisciplineDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -126,7 +128,7 @@ class __$$_CurriculumDisciplineDtoCopyWithImpl<$Res>
     Object? semesterNumber = null,
     Object? kind = null,
   }) {
-    return _then(_$_CurriculumDisciplineDto(
+    return _then(_$CurriculumDisciplineDtoImpl(
       disciplineId: null == disciplineId
           ? _value.disciplineId
           : disciplineId // ignore: cast_nullable_to_non_nullable
@@ -153,8 +155,8 @@ class __$$_CurriculumDisciplineDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CurriculumDisciplineDto extends _CurriculumDisciplineDto {
-  const _$_CurriculumDisciplineDto(
+class _$CurriculumDisciplineDtoImpl extends _CurriculumDisciplineDto {
+  const _$CurriculumDisciplineDtoImpl(
       {required this.disciplineId,
       required this.title,
       this.isAdaptive = false,
@@ -162,8 +164,8 @@ class _$_CurriculumDisciplineDto extends _CurriculumDisciplineDto {
       this.kind = ''})
       : super._();
 
-  factory _$_CurriculumDisciplineDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CurriculumDisciplineDtoFromJson(json);
+  factory _$CurriculumDisciplineDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CurriculumDisciplineDtoImplFromJson(json);
 
   @override
   final String disciplineId;
@@ -184,10 +186,10 @@ class _$_CurriculumDisciplineDto extends _CurriculumDisciplineDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CurriculumDisciplineDto &&
+            other is _$CurriculumDisciplineDtoImpl &&
             (identical(other.disciplineId, disciplineId) ||
                 other.disciplineId == disciplineId) &&
             (identical(other.title, title) || other.title == title) &&
@@ -206,14 +208,13 @@ class _$_CurriculumDisciplineDto extends _CurriculumDisciplineDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CurriculumDisciplineDtoCopyWith<_$_CurriculumDisciplineDto>
-      get copyWith =>
-          __$$_CurriculumDisciplineDtoCopyWithImpl<_$_CurriculumDisciplineDto>(
-              this, _$identity);
+  _$$CurriculumDisciplineDtoImplCopyWith<_$CurriculumDisciplineDtoImpl>
+      get copyWith => __$$CurriculumDisciplineDtoImplCopyWithImpl<
+          _$CurriculumDisciplineDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CurriculumDisciplineDtoToJson(
+    return _$$CurriculumDisciplineDtoImplToJson(
       this,
     );
   }
@@ -225,11 +226,11 @@ abstract class _CurriculumDisciplineDto extends CurriculumDisciplineDto {
       required final String title,
       final bool isAdaptive,
       required final int semesterNumber,
-      final String kind}) = _$_CurriculumDisciplineDto;
+      final String kind}) = _$CurriculumDisciplineDtoImpl;
   const _CurriculumDisciplineDto._() : super._();
 
   factory _CurriculumDisciplineDto.fromJson(Map<String, dynamic> json) =
-      _$_CurriculumDisciplineDto.fromJson;
+      _$CurriculumDisciplineDtoImpl.fromJson;
 
   @override
   String get disciplineId;
@@ -243,6 +244,6 @@ abstract class _CurriculumDisciplineDto extends CurriculumDisciplineDto {
   String get kind;
   @override
   @JsonKey(ignore: true)
-  _$$_CurriculumDisciplineDtoCopyWith<_$_CurriculumDisciplineDto>
+  _$$CurriculumDisciplineDtoImplCopyWith<_$CurriculumDisciplineDtoImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

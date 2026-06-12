@@ -12,7 +12,7 @@ part of 'login_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$LoginEvent {
@@ -95,22 +95,22 @@ class _$LoginEventCopyWithImpl<$Res, $Val extends LoginEvent>
 }
 
 /// @nodoc
-abstract class _$$_LoginSubmittedCopyWith<$Res>
+abstract class _$$LoginSubmittedImplCopyWith<$Res>
     implements $LoginEventCopyWith<$Res> {
-  factory _$$_LoginSubmittedCopyWith(
-          _$_LoginSubmitted value, $Res Function(_$_LoginSubmitted) then) =
-      __$$_LoginSubmittedCopyWithImpl<$Res>;
+  factory _$$LoginSubmittedImplCopyWith(_$LoginSubmittedImpl value,
+          $Res Function(_$LoginSubmittedImpl) then) =
+      __$$LoginSubmittedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String email, String password});
 }
 
 /// @nodoc
-class __$$_LoginSubmittedCopyWithImpl<$Res>
-    extends _$LoginEventCopyWithImpl<$Res, _$_LoginSubmitted>
-    implements _$$_LoginSubmittedCopyWith<$Res> {
-  __$$_LoginSubmittedCopyWithImpl(
-      _$_LoginSubmitted _value, $Res Function(_$_LoginSubmitted) _then)
+class __$$LoginSubmittedImplCopyWithImpl<$Res>
+    extends _$LoginEventCopyWithImpl<$Res, _$LoginSubmittedImpl>
+    implements _$$LoginSubmittedImplCopyWith<$Res> {
+  __$$LoginSubmittedImplCopyWithImpl(
+      _$LoginSubmittedImpl _value, $Res Function(_$LoginSubmittedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -119,7 +119,7 @@ class __$$_LoginSubmittedCopyWithImpl<$Res>
     Object? email = null,
     Object? password = null,
   }) {
-    return _then(_$_LoginSubmitted(
+    return _then(_$LoginSubmittedImpl(
       email: null == email
           ? _value.email
           : email // ignore: cast_nullable_to_non_nullable
@@ -134,8 +134,8 @@ class __$$_LoginSubmittedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_LoginSubmitted implements _LoginSubmitted {
-  const _$_LoginSubmitted({required this.email, required this.password});
+class _$LoginSubmittedImpl implements _LoginSubmitted {
+  const _$LoginSubmittedImpl({required this.email, required this.password});
 
   @override
   final String email;
@@ -148,10 +148,10 @@ class _$_LoginSubmitted implements _LoginSubmitted {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_LoginSubmitted &&
+            other is _$LoginSubmittedImpl &&
             (identical(other.email, email) || other.email == email) &&
             (identical(other.password, password) ||
                 other.password == password));
@@ -163,8 +163,9 @@ class _$_LoginSubmitted implements _LoginSubmitted {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_LoginSubmittedCopyWith<_$_LoginSubmitted> get copyWith =>
-      __$$_LoginSubmittedCopyWithImpl<_$_LoginSubmitted>(this, _$identity);
+  _$$LoginSubmittedImplCopyWith<_$LoginSubmittedImpl> get copyWith =>
+      __$$LoginSubmittedImplCopyWithImpl<_$LoginSubmittedImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -226,7 +227,7 @@ class _$_LoginSubmitted implements _LoginSubmitted {
 abstract class _LoginSubmitted implements LoginEvent {
   const factory _LoginSubmitted(
       {required final String email,
-      required final String password}) = _$_LoginSubmitted;
+      required final String password}) = _$LoginSubmittedImpl;
 
   @override
   String get email;
@@ -234,7 +235,7 @@ abstract class _LoginSubmitted implements LoginEvent {
   String get password;
   @override
   @JsonKey(ignore: true)
-  _$$_LoginSubmittedCopyWith<_$_LoginSubmitted> get copyWith =>
+  _$$LoginSubmittedImplCopyWith<_$LoginSubmittedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -245,6 +246,7 @@ mixin _$LoginState {
     required TResult Function() initial,
     required TResult Function() authenticating,
     required TResult Function() success,
+    required TResult Function(String email, String password) codeSent,
     required TResult Function(String message) fail,
   }) =>
       throw _privateConstructorUsedError;
@@ -253,6 +255,7 @@ mixin _$LoginState {
     TResult? Function()? initial,
     TResult? Function()? authenticating,
     TResult? Function()? success,
+    TResult? Function(String email, String password)? codeSent,
     TResult? Function(String message)? fail,
   }) =>
       throw _privateConstructorUsedError;
@@ -261,6 +264,7 @@ mixin _$LoginState {
     TResult Function()? initial,
     TResult Function()? authenticating,
     TResult Function()? success,
+    TResult Function(String email, String password)? codeSent,
     TResult Function(String message)? fail,
     required TResult orElse(),
   }) =>
@@ -270,6 +274,7 @@ mixin _$LoginState {
     required TResult Function(_LoginInitial value) initial,
     required TResult Function(_LoginAuthenticating value) authenticating,
     required TResult Function(_LoginSuccess value) success,
+    required TResult Function(_LoginCodeSent value) codeSent,
     required TResult Function(_LoginFail value) fail,
   }) =>
       throw _privateConstructorUsedError;
@@ -278,6 +283,7 @@ mixin _$LoginState {
     TResult? Function(_LoginInitial value)? initial,
     TResult? Function(_LoginAuthenticating value)? authenticating,
     TResult? Function(_LoginSuccess value)? success,
+    TResult? Function(_LoginCodeSent value)? codeSent,
     TResult? Function(_LoginFail value)? fail,
   }) =>
       throw _privateConstructorUsedError;
@@ -286,6 +292,7 @@ mixin _$LoginState {
     TResult Function(_LoginInitial value)? initial,
     TResult Function(_LoginAuthenticating value)? authenticating,
     TResult Function(_LoginSuccess value)? success,
+    TResult Function(_LoginCodeSent value)? codeSent,
     TResult Function(_LoginFail value)? fail,
     required TResult orElse(),
   }) =>
@@ -311,25 +318,25 @@ class _$LoginStateCopyWithImpl<$Res, $Val extends LoginState>
 }
 
 /// @nodoc
-abstract class _$$_LoginInitialCopyWith<$Res> {
-  factory _$$_LoginInitialCopyWith(
-          _$_LoginInitial value, $Res Function(_$_LoginInitial) then) =
-      __$$_LoginInitialCopyWithImpl<$Res>;
+abstract class _$$LoginInitialImplCopyWith<$Res> {
+  factory _$$LoginInitialImplCopyWith(
+          _$LoginInitialImpl value, $Res Function(_$LoginInitialImpl) then) =
+      __$$LoginInitialImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_LoginInitialCopyWithImpl<$Res>
-    extends _$LoginStateCopyWithImpl<$Res, _$_LoginInitial>
-    implements _$$_LoginInitialCopyWith<$Res> {
-  __$$_LoginInitialCopyWithImpl(
-      _$_LoginInitial _value, $Res Function(_$_LoginInitial) _then)
+class __$$LoginInitialImplCopyWithImpl<$Res>
+    extends _$LoginStateCopyWithImpl<$Res, _$LoginInitialImpl>
+    implements _$$LoginInitialImplCopyWith<$Res> {
+  __$$LoginInitialImplCopyWithImpl(
+      _$LoginInitialImpl _value, $Res Function(_$LoginInitialImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_LoginInitial extends _LoginInitial {
-  const _$_LoginInitial() : super._();
+class _$LoginInitialImpl extends _LoginInitial {
+  const _$LoginInitialImpl() : super._();
 
   @override
   String toString() {
@@ -337,9 +344,9 @@ class _$_LoginInitial extends _LoginInitial {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_LoginInitial);
+        (other.runtimeType == runtimeType && other is _$LoginInitialImpl);
   }
 
   @override
@@ -351,6 +358,7 @@ class _$_LoginInitial extends _LoginInitial {
     required TResult Function() initial,
     required TResult Function() authenticating,
     required TResult Function() success,
+    required TResult Function(String email, String password) codeSent,
     required TResult Function(String message) fail,
   }) {
     return initial();
@@ -362,6 +370,7 @@ class _$_LoginInitial extends _LoginInitial {
     TResult? Function()? initial,
     TResult? Function()? authenticating,
     TResult? Function()? success,
+    TResult? Function(String email, String password)? codeSent,
     TResult? Function(String message)? fail,
   }) {
     return initial?.call();
@@ -373,6 +382,7 @@ class _$_LoginInitial extends _LoginInitial {
     TResult Function()? initial,
     TResult Function()? authenticating,
     TResult Function()? success,
+    TResult Function(String email, String password)? codeSent,
     TResult Function(String message)? fail,
     required TResult orElse(),
   }) {
@@ -388,6 +398,7 @@ class _$_LoginInitial extends _LoginInitial {
     required TResult Function(_LoginInitial value) initial,
     required TResult Function(_LoginAuthenticating value) authenticating,
     required TResult Function(_LoginSuccess value) success,
+    required TResult Function(_LoginCodeSent value) codeSent,
     required TResult Function(_LoginFail value) fail,
   }) {
     return initial(this);
@@ -399,6 +410,7 @@ class _$_LoginInitial extends _LoginInitial {
     TResult? Function(_LoginInitial value)? initial,
     TResult? Function(_LoginAuthenticating value)? authenticating,
     TResult? Function(_LoginSuccess value)? success,
+    TResult? Function(_LoginCodeSent value)? codeSent,
     TResult? Function(_LoginFail value)? fail,
   }) {
     return initial?.call(this);
@@ -410,6 +422,7 @@ class _$_LoginInitial extends _LoginInitial {
     TResult Function(_LoginInitial value)? initial,
     TResult Function(_LoginAuthenticating value)? authenticating,
     TResult Function(_LoginSuccess value)? success,
+    TResult Function(_LoginCodeSent value)? codeSent,
     TResult Function(_LoginFail value)? fail,
     required TResult orElse(),
   }) {
@@ -421,30 +434,30 @@ class _$_LoginInitial extends _LoginInitial {
 }
 
 abstract class _LoginInitial extends LoginState {
-  const factory _LoginInitial() = _$_LoginInitial;
+  const factory _LoginInitial() = _$LoginInitialImpl;
   const _LoginInitial._() : super._();
 }
 
 /// @nodoc
-abstract class _$$_LoginAuthenticatingCopyWith<$Res> {
-  factory _$$_LoginAuthenticatingCopyWith(_$_LoginAuthenticating value,
-          $Res Function(_$_LoginAuthenticating) then) =
-      __$$_LoginAuthenticatingCopyWithImpl<$Res>;
+abstract class _$$LoginAuthenticatingImplCopyWith<$Res> {
+  factory _$$LoginAuthenticatingImplCopyWith(_$LoginAuthenticatingImpl value,
+          $Res Function(_$LoginAuthenticatingImpl) then) =
+      __$$LoginAuthenticatingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_LoginAuthenticatingCopyWithImpl<$Res>
-    extends _$LoginStateCopyWithImpl<$Res, _$_LoginAuthenticating>
-    implements _$$_LoginAuthenticatingCopyWith<$Res> {
-  __$$_LoginAuthenticatingCopyWithImpl(_$_LoginAuthenticating _value,
-      $Res Function(_$_LoginAuthenticating) _then)
+class __$$LoginAuthenticatingImplCopyWithImpl<$Res>
+    extends _$LoginStateCopyWithImpl<$Res, _$LoginAuthenticatingImpl>
+    implements _$$LoginAuthenticatingImplCopyWith<$Res> {
+  __$$LoginAuthenticatingImplCopyWithImpl(_$LoginAuthenticatingImpl _value,
+      $Res Function(_$LoginAuthenticatingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_LoginAuthenticating extends _LoginAuthenticating {
-  const _$_LoginAuthenticating() : super._();
+class _$LoginAuthenticatingImpl extends _LoginAuthenticating {
+  const _$LoginAuthenticatingImpl() : super._();
 
   @override
   String toString() {
@@ -452,9 +465,10 @@ class _$_LoginAuthenticating extends _LoginAuthenticating {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_LoginAuthenticating);
+        (other.runtimeType == runtimeType &&
+            other is _$LoginAuthenticatingImpl);
   }
 
   @override
@@ -466,6 +480,7 @@ class _$_LoginAuthenticating extends _LoginAuthenticating {
     required TResult Function() initial,
     required TResult Function() authenticating,
     required TResult Function() success,
+    required TResult Function(String email, String password) codeSent,
     required TResult Function(String message) fail,
   }) {
     return authenticating();
@@ -477,6 +492,7 @@ class _$_LoginAuthenticating extends _LoginAuthenticating {
     TResult? Function()? initial,
     TResult? Function()? authenticating,
     TResult? Function()? success,
+    TResult? Function(String email, String password)? codeSent,
     TResult? Function(String message)? fail,
   }) {
     return authenticating?.call();
@@ -488,6 +504,7 @@ class _$_LoginAuthenticating extends _LoginAuthenticating {
     TResult Function()? initial,
     TResult Function()? authenticating,
     TResult Function()? success,
+    TResult Function(String email, String password)? codeSent,
     TResult Function(String message)? fail,
     required TResult orElse(),
   }) {
@@ -503,6 +520,7 @@ class _$_LoginAuthenticating extends _LoginAuthenticating {
     required TResult Function(_LoginInitial value) initial,
     required TResult Function(_LoginAuthenticating value) authenticating,
     required TResult Function(_LoginSuccess value) success,
+    required TResult Function(_LoginCodeSent value) codeSent,
     required TResult Function(_LoginFail value) fail,
   }) {
     return authenticating(this);
@@ -514,6 +532,7 @@ class _$_LoginAuthenticating extends _LoginAuthenticating {
     TResult? Function(_LoginInitial value)? initial,
     TResult? Function(_LoginAuthenticating value)? authenticating,
     TResult? Function(_LoginSuccess value)? success,
+    TResult? Function(_LoginCodeSent value)? codeSent,
     TResult? Function(_LoginFail value)? fail,
   }) {
     return authenticating?.call(this);
@@ -525,6 +544,7 @@ class _$_LoginAuthenticating extends _LoginAuthenticating {
     TResult Function(_LoginInitial value)? initial,
     TResult Function(_LoginAuthenticating value)? authenticating,
     TResult Function(_LoginSuccess value)? success,
+    TResult Function(_LoginCodeSent value)? codeSent,
     TResult Function(_LoginFail value)? fail,
     required TResult orElse(),
   }) {
@@ -536,30 +556,30 @@ class _$_LoginAuthenticating extends _LoginAuthenticating {
 }
 
 abstract class _LoginAuthenticating extends LoginState {
-  const factory _LoginAuthenticating() = _$_LoginAuthenticating;
+  const factory _LoginAuthenticating() = _$LoginAuthenticatingImpl;
   const _LoginAuthenticating._() : super._();
 }
 
 /// @nodoc
-abstract class _$$_LoginSuccessCopyWith<$Res> {
-  factory _$$_LoginSuccessCopyWith(
-          _$_LoginSuccess value, $Res Function(_$_LoginSuccess) then) =
-      __$$_LoginSuccessCopyWithImpl<$Res>;
+abstract class _$$LoginSuccessImplCopyWith<$Res> {
+  factory _$$LoginSuccessImplCopyWith(
+          _$LoginSuccessImpl value, $Res Function(_$LoginSuccessImpl) then) =
+      __$$LoginSuccessImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_LoginSuccessCopyWithImpl<$Res>
-    extends _$LoginStateCopyWithImpl<$Res, _$_LoginSuccess>
-    implements _$$_LoginSuccessCopyWith<$Res> {
-  __$$_LoginSuccessCopyWithImpl(
-      _$_LoginSuccess _value, $Res Function(_$_LoginSuccess) _then)
+class __$$LoginSuccessImplCopyWithImpl<$Res>
+    extends _$LoginStateCopyWithImpl<$Res, _$LoginSuccessImpl>
+    implements _$$LoginSuccessImplCopyWith<$Res> {
+  __$$LoginSuccessImplCopyWithImpl(
+      _$LoginSuccessImpl _value, $Res Function(_$LoginSuccessImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_LoginSuccess extends _LoginSuccess {
-  const _$_LoginSuccess() : super._();
+class _$LoginSuccessImpl extends _LoginSuccess {
+  const _$LoginSuccessImpl() : super._();
 
   @override
   String toString() {
@@ -567,9 +587,9 @@ class _$_LoginSuccess extends _LoginSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_LoginSuccess);
+        (other.runtimeType == runtimeType && other is _$LoginSuccessImpl);
   }
 
   @override
@@ -581,6 +601,7 @@ class _$_LoginSuccess extends _LoginSuccess {
     required TResult Function() initial,
     required TResult Function() authenticating,
     required TResult Function() success,
+    required TResult Function(String email, String password) codeSent,
     required TResult Function(String message) fail,
   }) {
     return success();
@@ -592,6 +613,7 @@ class _$_LoginSuccess extends _LoginSuccess {
     TResult? Function()? initial,
     TResult? Function()? authenticating,
     TResult? Function()? success,
+    TResult? Function(String email, String password)? codeSent,
     TResult? Function(String message)? fail,
   }) {
     return success?.call();
@@ -603,6 +625,7 @@ class _$_LoginSuccess extends _LoginSuccess {
     TResult Function()? initial,
     TResult Function()? authenticating,
     TResult Function()? success,
+    TResult Function(String email, String password)? codeSent,
     TResult Function(String message)? fail,
     required TResult orElse(),
   }) {
@@ -618,6 +641,7 @@ class _$_LoginSuccess extends _LoginSuccess {
     required TResult Function(_LoginInitial value) initial,
     required TResult Function(_LoginAuthenticating value) authenticating,
     required TResult Function(_LoginSuccess value) success,
+    required TResult Function(_LoginCodeSent value) codeSent,
     required TResult Function(_LoginFail value) fail,
   }) {
     return success(this);
@@ -629,6 +653,7 @@ class _$_LoginSuccess extends _LoginSuccess {
     TResult? Function(_LoginInitial value)? initial,
     TResult? Function(_LoginAuthenticating value)? authenticating,
     TResult? Function(_LoginSuccess value)? success,
+    TResult? Function(_LoginCodeSent value)? codeSent,
     TResult? Function(_LoginFail value)? fail,
   }) {
     return success?.call(this);
@@ -640,6 +665,7 @@ class _$_LoginSuccess extends _LoginSuccess {
     TResult Function(_LoginInitial value)? initial,
     TResult Function(_LoginAuthenticating value)? authenticating,
     TResult Function(_LoginSuccess value)? success,
+    TResult Function(_LoginCodeSent value)? codeSent,
     TResult Function(_LoginFail value)? fail,
     required TResult orElse(),
   }) {
@@ -651,25 +677,188 @@ class _$_LoginSuccess extends _LoginSuccess {
 }
 
 abstract class _LoginSuccess extends LoginState {
-  const factory _LoginSuccess() = _$_LoginSuccess;
+  const factory _LoginSuccess() = _$LoginSuccessImpl;
   const _LoginSuccess._() : super._();
 }
 
 /// @nodoc
-abstract class _$$_LoginFailCopyWith<$Res> {
-  factory _$$_LoginFailCopyWith(
-          _$_LoginFail value, $Res Function(_$_LoginFail) then) =
-      __$$_LoginFailCopyWithImpl<$Res>;
+abstract class _$$LoginCodeSentImplCopyWith<$Res> {
+  factory _$$LoginCodeSentImplCopyWith(
+          _$LoginCodeSentImpl value, $Res Function(_$LoginCodeSentImpl) then) =
+      __$$LoginCodeSentImplCopyWithImpl<$Res>;
+  @useResult
+  $Res call({String email, String password});
+}
+
+/// @nodoc
+class __$$LoginCodeSentImplCopyWithImpl<$Res>
+    extends _$LoginStateCopyWithImpl<$Res, _$LoginCodeSentImpl>
+    implements _$$LoginCodeSentImplCopyWith<$Res> {
+  __$$LoginCodeSentImplCopyWithImpl(
+      _$LoginCodeSentImpl _value, $Res Function(_$LoginCodeSentImpl) _then)
+      : super(_value, _then);
+
+  @pragma('vm:prefer-inline')
+  @override
+  $Res call({
+    Object? email = null,
+    Object? password = null,
+  }) {
+    return _then(_$LoginCodeSentImpl(
+      null == email
+          ? _value.email
+          : email // ignore: cast_nullable_to_non_nullable
+              as String,
+      null == password
+          ? _value.password
+          : password // ignore: cast_nullable_to_non_nullable
+              as String,
+    ));
+  }
+}
+
+/// @nodoc
+
+class _$LoginCodeSentImpl extends _LoginCodeSent {
+  const _$LoginCodeSentImpl(this.email, this.password) : super._();
+
+  @override
+  final String email;
+  @override
+  final String password;
+
+  @override
+  String toString() {
+    return 'LoginState.codeSent(email: $email, password: $password)';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    return identical(this, other) ||
+        (other.runtimeType == runtimeType &&
+            other is _$LoginCodeSentImpl &&
+            (identical(other.email, email) || other.email == email) &&
+            (identical(other.password, password) ||
+                other.password == password));
+  }
+
+  @override
+  int get hashCode => Object.hash(runtimeType, email, password);
+
+  @JsonKey(ignore: true)
+  @override
+  @pragma('vm:prefer-inline')
+  _$$LoginCodeSentImplCopyWith<_$LoginCodeSentImpl> get copyWith =>
+      __$$LoginCodeSentImplCopyWithImpl<_$LoginCodeSentImpl>(this, _$identity);
+
+  @override
+  @optionalTypeArgs
+  TResult when<TResult extends Object?>({
+    required TResult Function() initial,
+    required TResult Function() authenticating,
+    required TResult Function() success,
+    required TResult Function(String email, String password) codeSent,
+    required TResult Function(String message) fail,
+  }) {
+    return codeSent(email, password);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? whenOrNull<TResult extends Object?>({
+    TResult? Function()? initial,
+    TResult? Function()? authenticating,
+    TResult? Function()? success,
+    TResult? Function(String email, String password)? codeSent,
+    TResult? Function(String message)? fail,
+  }) {
+    return codeSent?.call(email, password);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeWhen<TResult extends Object?>({
+    TResult Function()? initial,
+    TResult Function()? authenticating,
+    TResult Function()? success,
+    TResult Function(String email, String password)? codeSent,
+    TResult Function(String message)? fail,
+    required TResult orElse(),
+  }) {
+    if (codeSent != null) {
+      return codeSent(email, password);
+    }
+    return orElse();
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult map<TResult extends Object?>({
+    required TResult Function(_LoginInitial value) initial,
+    required TResult Function(_LoginAuthenticating value) authenticating,
+    required TResult Function(_LoginSuccess value) success,
+    required TResult Function(_LoginCodeSent value) codeSent,
+    required TResult Function(_LoginFail value) fail,
+  }) {
+    return codeSent(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult? mapOrNull<TResult extends Object?>({
+    TResult? Function(_LoginInitial value)? initial,
+    TResult? Function(_LoginAuthenticating value)? authenticating,
+    TResult? Function(_LoginSuccess value)? success,
+    TResult? Function(_LoginCodeSent value)? codeSent,
+    TResult? Function(_LoginFail value)? fail,
+  }) {
+    return codeSent?.call(this);
+  }
+
+  @override
+  @optionalTypeArgs
+  TResult maybeMap<TResult extends Object?>({
+    TResult Function(_LoginInitial value)? initial,
+    TResult Function(_LoginAuthenticating value)? authenticating,
+    TResult Function(_LoginSuccess value)? success,
+    TResult Function(_LoginCodeSent value)? codeSent,
+    TResult Function(_LoginFail value)? fail,
+    required TResult orElse(),
+  }) {
+    if (codeSent != null) {
+      return codeSent(this);
+    }
+    return orElse();
+  }
+}
+
+abstract class _LoginCodeSent extends LoginState {
+  const factory _LoginCodeSent(final String email, final String password) =
+      _$LoginCodeSentImpl;
+  const _LoginCodeSent._() : super._();
+
+  String get email;
+  String get password;
+  @JsonKey(ignore: true)
+  _$$LoginCodeSentImplCopyWith<_$LoginCodeSentImpl> get copyWith =>
+      throw _privateConstructorUsedError;
+}
+
+/// @nodoc
+abstract class _$$LoginFailImplCopyWith<$Res> {
+  factory _$$LoginFailImplCopyWith(
+          _$LoginFailImpl value, $Res Function(_$LoginFailImpl) then) =
+      __$$LoginFailImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String message});
 }
 
 /// @nodoc
-class __$$_LoginFailCopyWithImpl<$Res>
-    extends _$LoginStateCopyWithImpl<$Res, _$_LoginFail>
-    implements _$$_LoginFailCopyWith<$Res> {
-  __$$_LoginFailCopyWithImpl(
-      _$_LoginFail _value, $Res Function(_$_LoginFail) _then)
+class __$$LoginFailImplCopyWithImpl<$Res>
+    extends _$LoginStateCopyWithImpl<$Res, _$LoginFailImpl>
+    implements _$$LoginFailImplCopyWith<$Res> {
+  __$$LoginFailImplCopyWithImpl(
+      _$LoginFailImpl _value, $Res Function(_$LoginFailImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -677,7 +866,7 @@ class __$$_LoginFailCopyWithImpl<$Res>
   $Res call({
     Object? message = null,
   }) {
-    return _then(_$_LoginFail(
+    return _then(_$LoginFailImpl(
       message: null == message
           ? _value.message
           : message // ignore: cast_nullable_to_non_nullable
@@ -688,8 +877,8 @@ class __$$_LoginFailCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_LoginFail extends _LoginFail {
-  const _$_LoginFail({required this.message}) : super._();
+class _$LoginFailImpl extends _LoginFail {
+  const _$LoginFailImpl({required this.message}) : super._();
 
   @override
   final String message;
@@ -700,10 +889,10 @@ class _$_LoginFail extends _LoginFail {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_LoginFail &&
+            other is _$LoginFailImpl &&
             (identical(other.message, message) || other.message == message));
   }
 
@@ -713,8 +902,8 @@ class _$_LoginFail extends _LoginFail {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_LoginFailCopyWith<_$_LoginFail> get copyWith =>
-      __$$_LoginFailCopyWithImpl<_$_LoginFail>(this, _$identity);
+  _$$LoginFailImplCopyWith<_$LoginFailImpl> get copyWith =>
+      __$$LoginFailImplCopyWithImpl<_$LoginFailImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -722,6 +911,7 @@ class _$_LoginFail extends _LoginFail {
     required TResult Function() initial,
     required TResult Function() authenticating,
     required TResult Function() success,
+    required TResult Function(String email, String password) codeSent,
     required TResult Function(String message) fail,
   }) {
     return fail(message);
@@ -733,6 +923,7 @@ class _$_LoginFail extends _LoginFail {
     TResult? Function()? initial,
     TResult? Function()? authenticating,
     TResult? Function()? success,
+    TResult? Function(String email, String password)? codeSent,
     TResult? Function(String message)? fail,
   }) {
     return fail?.call(message);
@@ -744,6 +935,7 @@ class _$_LoginFail extends _LoginFail {
     TResult Function()? initial,
     TResult Function()? authenticating,
     TResult Function()? success,
+    TResult Function(String email, String password)? codeSent,
     TResult Function(String message)? fail,
     required TResult orElse(),
   }) {
@@ -759,6 +951,7 @@ class _$_LoginFail extends _LoginFail {
     required TResult Function(_LoginInitial value) initial,
     required TResult Function(_LoginAuthenticating value) authenticating,
     required TResult Function(_LoginSuccess value) success,
+    required TResult Function(_LoginCodeSent value) codeSent,
     required TResult Function(_LoginFail value) fail,
   }) {
     return fail(this);
@@ -770,6 +963,7 @@ class _$_LoginFail extends _LoginFail {
     TResult? Function(_LoginInitial value)? initial,
     TResult? Function(_LoginAuthenticating value)? authenticating,
     TResult? Function(_LoginSuccess value)? success,
+    TResult? Function(_LoginCodeSent value)? codeSent,
     TResult? Function(_LoginFail value)? fail,
   }) {
     return fail?.call(this);
@@ -781,6 +975,7 @@ class _$_LoginFail extends _LoginFail {
     TResult Function(_LoginInitial value)? initial,
     TResult Function(_LoginAuthenticating value)? authenticating,
     TResult Function(_LoginSuccess value)? success,
+    TResult Function(_LoginCodeSent value)? codeSent,
     TResult Function(_LoginFail value)? fail,
     required TResult orElse(),
   }) {
@@ -792,11 +987,11 @@ class _$_LoginFail extends _LoginFail {
 }
 
 abstract class _LoginFail extends LoginState {
-  const factory _LoginFail({required final String message}) = _$_LoginFail;
+  const factory _LoginFail({required final String message}) = _$LoginFailImpl;
   const _LoginFail._() : super._();
 
   String get message;
   @JsonKey(ignore: true)
-  _$$_LoginFailCopyWith<_$_LoginFail> get copyWith =>
+  _$$LoginFailImplCopyWith<_$LoginFailImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

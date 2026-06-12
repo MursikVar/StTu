@@ -9,7 +9,7 @@ part of 'invitation_details_dto.dart';
 InvitationDetailsDto _$InvitationDetailsDtoFromJson(
         Map<String, dynamic> json) =>
     InvitationDetailsDto(
-      id: json['id'] as int,
+      id: (json['id'] as num).toInt(),
       project: ProjectDto.fromJson(json['project'] as Map<String, dynamic>),
       company: CompanyDto.fromJson(json['company'] as Map<String, dynamic>),
       createdAt: json['createdAt'] as String,

@@ -12,7 +12,7 @@ part of 'subject_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$SubjectEvent {
@@ -89,22 +89,22 @@ class _$SubjectEventCopyWithImpl<$Res, $Val extends SubjectEvent>
 }
 
 /// @nodoc
-abstract class _$$_SubjectFetchedCopyWith<$Res>
+abstract class _$$SubjectFetchedImplCopyWith<$Res>
     implements $SubjectEventCopyWith<$Res> {
-  factory _$$_SubjectFetchedCopyWith(
-          _$_SubjectFetched value, $Res Function(_$_SubjectFetched) then) =
-      __$$_SubjectFetchedCopyWithImpl<$Res>;
+  factory _$$SubjectFetchedImplCopyWith(_$SubjectFetchedImpl value,
+          $Res Function(_$SubjectFetchedImpl) then) =
+      __$$SubjectFetchedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id});
 }
 
 /// @nodoc
-class __$$_SubjectFetchedCopyWithImpl<$Res>
-    extends _$SubjectEventCopyWithImpl<$Res, _$_SubjectFetched>
-    implements _$$_SubjectFetchedCopyWith<$Res> {
-  __$$_SubjectFetchedCopyWithImpl(
-      _$_SubjectFetched _value, $Res Function(_$_SubjectFetched) _then)
+class __$$SubjectFetchedImplCopyWithImpl<$Res>
+    extends _$SubjectEventCopyWithImpl<$Res, _$SubjectFetchedImpl>
+    implements _$$SubjectFetchedImplCopyWith<$Res> {
+  __$$SubjectFetchedImplCopyWithImpl(
+      _$SubjectFetchedImpl _value, $Res Function(_$SubjectFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -112,7 +112,7 @@ class __$$_SubjectFetchedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_SubjectFetched(
+    return _then(_$SubjectFetchedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -123,8 +123,8 @@ class __$$_SubjectFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SubjectFetched implements _SubjectFetched {
-  const _$_SubjectFetched(this.id);
+class _$SubjectFetchedImpl implements _SubjectFetched {
+  const _$SubjectFetchedImpl(this.id);
 
   @override
   final String id;
@@ -135,10 +135,10 @@ class _$_SubjectFetched implements _SubjectFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SubjectFetched &&
+            other is _$SubjectFetchedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -148,8 +148,9 @@ class _$_SubjectFetched implements _SubjectFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SubjectFetchedCopyWith<_$_SubjectFetched> get copyWith =>
-      __$$_SubjectFetchedCopyWithImpl<_$_SubjectFetched>(this, _$identity);
+  _$$SubjectFetchedImplCopyWith<_$SubjectFetchedImpl> get copyWith =>
+      __$$SubjectFetchedImplCopyWithImpl<_$SubjectFetchedImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -209,13 +210,13 @@ class _$_SubjectFetched implements _SubjectFetched {
 }
 
 abstract class _SubjectFetched implements SubjectEvent {
-  const factory _SubjectFetched(final String id) = _$_SubjectFetched;
+  const factory _SubjectFetched(final String id) = _$SubjectFetchedImpl;
 
   @override
   String get id;
   @override
   @JsonKey(ignore: true)
-  _$$_SubjectFetchedCopyWith<_$_SubjectFetched> get copyWith =>
+  _$$SubjectFetchedImplCopyWith<_$SubjectFetchedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -286,25 +287,25 @@ class _$SubjectStateCopyWithImpl<$Res, $Val extends SubjectState>
 }
 
 /// @nodoc
-abstract class _$$_SubjectLoadingCopyWith<$Res> {
-  factory _$$_SubjectLoadingCopyWith(
-          _$_SubjectLoading value, $Res Function(_$_SubjectLoading) then) =
-      __$$_SubjectLoadingCopyWithImpl<$Res>;
+abstract class _$$SubjectLoadingImplCopyWith<$Res> {
+  factory _$$SubjectLoadingImplCopyWith(_$SubjectLoadingImpl value,
+          $Res Function(_$SubjectLoadingImpl) then) =
+      __$$SubjectLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_SubjectLoadingCopyWithImpl<$Res>
-    extends _$SubjectStateCopyWithImpl<$Res, _$_SubjectLoading>
-    implements _$$_SubjectLoadingCopyWith<$Res> {
-  __$$_SubjectLoadingCopyWithImpl(
-      _$_SubjectLoading _value, $Res Function(_$_SubjectLoading) _then)
+class __$$SubjectLoadingImplCopyWithImpl<$Res>
+    extends _$SubjectStateCopyWithImpl<$Res, _$SubjectLoadingImpl>
+    implements _$$SubjectLoadingImplCopyWith<$Res> {
+  __$$SubjectLoadingImplCopyWithImpl(
+      _$SubjectLoadingImpl _value, $Res Function(_$SubjectLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_SubjectLoading implements _SubjectLoading {
-  const _$_SubjectLoading();
+class _$SubjectLoadingImpl implements _SubjectLoading {
+  const _$SubjectLoadingImpl();
 
   @override
   String toString() {
@@ -312,9 +313,9 @@ class _$_SubjectLoading implements _SubjectLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_SubjectLoading);
+        (other.runtimeType == runtimeType && other is _$SubjectLoadingImpl);
   }
 
   @override
@@ -390,29 +391,29 @@ class _$_SubjectLoading implements _SubjectLoading {
 }
 
 abstract class _SubjectLoading implements SubjectState {
-  const factory _SubjectLoading() = _$_SubjectLoading;
+  const factory _SubjectLoading() = _$SubjectLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_SubjectFailureCopyWith<$Res> {
-  factory _$$_SubjectFailureCopyWith(
-          _$_SubjectFailure value, $Res Function(_$_SubjectFailure) then) =
-      __$$_SubjectFailureCopyWithImpl<$Res>;
+abstract class _$$SubjectFailureImplCopyWith<$Res> {
+  factory _$$SubjectFailureImplCopyWith(_$SubjectFailureImpl value,
+          $Res Function(_$SubjectFailureImpl) then) =
+      __$$SubjectFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_SubjectFailureCopyWithImpl<$Res>
-    extends _$SubjectStateCopyWithImpl<$Res, _$_SubjectFailure>
-    implements _$$_SubjectFailureCopyWith<$Res> {
-  __$$_SubjectFailureCopyWithImpl(
-      _$_SubjectFailure _value, $Res Function(_$_SubjectFailure) _then)
+class __$$SubjectFailureImplCopyWithImpl<$Res>
+    extends _$SubjectStateCopyWithImpl<$Res, _$SubjectFailureImpl>
+    implements _$$SubjectFailureImplCopyWith<$Res> {
+  __$$SubjectFailureImplCopyWithImpl(
+      _$SubjectFailureImpl _value, $Res Function(_$SubjectFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_SubjectFailure implements _SubjectFailure {
-  const _$_SubjectFailure();
+class _$SubjectFailureImpl implements _SubjectFailure {
+  const _$SubjectFailureImpl();
 
   @override
   String toString() {
@@ -420,9 +421,9 @@ class _$_SubjectFailure implements _SubjectFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_SubjectFailure);
+        (other.runtimeType == runtimeType && other is _$SubjectFailureImpl);
   }
 
   @override
@@ -498,14 +499,14 @@ class _$_SubjectFailure implements _SubjectFailure {
 }
 
 abstract class _SubjectFailure implements SubjectState {
-  const factory _SubjectFailure() = _$_SubjectFailure;
+  const factory _SubjectFailure() = _$SubjectFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$_SubjectSuccessCopyWith<$Res> {
-  factory _$$_SubjectSuccessCopyWith(
-          _$_SubjectSuccess value, $Res Function(_$_SubjectSuccess) then) =
-      __$$_SubjectSuccessCopyWithImpl<$Res>;
+abstract class _$$SubjectSuccessImplCopyWith<$Res> {
+  factory _$$SubjectSuccessImplCopyWith(_$SubjectSuccessImpl value,
+          $Res Function(_$SubjectSuccessImpl) then) =
+      __$$SubjectSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({SubjectModel subject});
 
@@ -513,11 +514,11 @@ abstract class _$$_SubjectSuccessCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_SubjectSuccessCopyWithImpl<$Res>
-    extends _$SubjectStateCopyWithImpl<$Res, _$_SubjectSuccess>
-    implements _$$_SubjectSuccessCopyWith<$Res> {
-  __$$_SubjectSuccessCopyWithImpl(
-      _$_SubjectSuccess _value, $Res Function(_$_SubjectSuccess) _then)
+class __$$SubjectSuccessImplCopyWithImpl<$Res>
+    extends _$SubjectStateCopyWithImpl<$Res, _$SubjectSuccessImpl>
+    implements _$$SubjectSuccessImplCopyWith<$Res> {
+  __$$SubjectSuccessImplCopyWithImpl(
+      _$SubjectSuccessImpl _value, $Res Function(_$SubjectSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -525,7 +526,7 @@ class __$$_SubjectSuccessCopyWithImpl<$Res>
   $Res call({
     Object? subject = null,
   }) {
-    return _then(_$_SubjectSuccess(
+    return _then(_$SubjectSuccessImpl(
       null == subject
           ? _value.subject
           : subject // ignore: cast_nullable_to_non_nullable
@@ -544,8 +545,8 @@ class __$$_SubjectSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SubjectSuccess implements _SubjectSuccess {
-  const _$_SubjectSuccess(this.subject);
+class _$SubjectSuccessImpl implements _SubjectSuccess {
+  const _$SubjectSuccessImpl(this.subject);
 
   @override
   final SubjectModel subject;
@@ -556,10 +557,10 @@ class _$_SubjectSuccess implements _SubjectSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SubjectSuccess &&
+            other is _$SubjectSuccessImpl &&
             (identical(other.subject, subject) || other.subject == subject));
   }
 
@@ -569,8 +570,9 @@ class _$_SubjectSuccess implements _SubjectSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SubjectSuccessCopyWith<_$_SubjectSuccess> get copyWith =>
-      __$$_SubjectSuccessCopyWithImpl<_$_SubjectSuccess>(this, _$identity);
+  _$$SubjectSuccessImplCopyWith<_$SubjectSuccessImpl> get copyWith =>
+      __$$SubjectSuccessImplCopyWithImpl<_$SubjectSuccessImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -642,10 +644,11 @@ class _$_SubjectSuccess implements _SubjectSuccess {
 }
 
 abstract class _SubjectSuccess implements SubjectState {
-  const factory _SubjectSuccess(final SubjectModel subject) = _$_SubjectSuccess;
+  const factory _SubjectSuccess(final SubjectModel subject) =
+      _$SubjectSuccessImpl;
 
   SubjectModel get subject;
   @JsonKey(ignore: true)
-  _$$_SubjectSuccessCopyWith<_$_SubjectSuccess> get copyWith =>
+  _$$SubjectSuccessImplCopyWith<_$SubjectSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

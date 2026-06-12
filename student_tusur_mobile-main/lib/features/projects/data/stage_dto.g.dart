@@ -6,14 +6,15 @@ part of 'stage_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_StageDto _$$_StageDtoFromJson(Map<String, dynamic> json) => _$_StageDto(
-      id: json['id'] as int,
+_$StageDtoImpl _$$StageDtoImplFromJson(Map<String, dynamic> json) =>
+    _$StageDtoImpl(
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       startDate: DateTime.parse(json['startDate'] as String),
       finishDate: DateTime.parse(json['finishDate'] as String),
     );
 
-Map<String, dynamic> _$$_StageDtoToJson(_$_StageDto instance) =>
+Map<String, dynamic> _$$StageDtoImplToJson(_$StageDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,

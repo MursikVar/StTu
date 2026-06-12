@@ -12,7 +12,7 @@ part of 'stage_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 StageDto _$StageDtoFromJson(Map<String, dynamic> json) {
   return _StageDto.fromJson(json);
@@ -79,21 +79,22 @@ class _$StageDtoCopyWithImpl<$Res, $Val extends StageDto>
 }
 
 /// @nodoc
-abstract class _$$_StageDtoCopyWith<$Res> implements $StageDtoCopyWith<$Res> {
-  factory _$$_StageDtoCopyWith(
-          _$_StageDto value, $Res Function(_$_StageDto) then) =
-      __$$_StageDtoCopyWithImpl<$Res>;
+abstract class _$$StageDtoImplCopyWith<$Res>
+    implements $StageDtoCopyWith<$Res> {
+  factory _$$StageDtoImplCopyWith(
+          _$StageDtoImpl value, $Res Function(_$StageDtoImpl) then) =
+      __$$StageDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int id, String name, DateTime startDate, DateTime finishDate});
 }
 
 /// @nodoc
-class __$$_StageDtoCopyWithImpl<$Res>
-    extends _$StageDtoCopyWithImpl<$Res, _$_StageDto>
-    implements _$$_StageDtoCopyWith<$Res> {
-  __$$_StageDtoCopyWithImpl(
-      _$_StageDto _value, $Res Function(_$_StageDto) _then)
+class __$$StageDtoImplCopyWithImpl<$Res>
+    extends _$StageDtoCopyWithImpl<$Res, _$StageDtoImpl>
+    implements _$$StageDtoImplCopyWith<$Res> {
+  __$$StageDtoImplCopyWithImpl(
+      _$StageDtoImpl _value, $Res Function(_$StageDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -104,7 +105,7 @@ class __$$_StageDtoCopyWithImpl<$Res>
     Object? startDate = null,
     Object? finishDate = null,
   }) {
-    return _then(_$_StageDto(
+    return _then(_$StageDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -127,16 +128,16 @@ class __$$_StageDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_StageDto extends _StageDto {
-  const _$_StageDto(
+class _$StageDtoImpl extends _StageDto {
+  const _$StageDtoImpl(
       {required this.id,
       required this.name,
       required this.startDate,
       required this.finishDate})
       : super._();
 
-  factory _$_StageDto.fromJson(Map<String, dynamic> json) =>
-      _$$_StageDtoFromJson(json);
+  factory _$StageDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$StageDtoImplFromJson(json);
 
   @override
   final int id;
@@ -153,10 +154,10 @@ class _$_StageDto extends _StageDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_StageDto &&
+            other is _$StageDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.startDate, startDate) ||
@@ -172,12 +173,12 @@ class _$_StageDto extends _StageDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_StageDtoCopyWith<_$_StageDto> get copyWith =>
-      __$$_StageDtoCopyWithImpl<_$_StageDto>(this, _$identity);
+  _$$StageDtoImplCopyWith<_$StageDtoImpl> get copyWith =>
+      __$$StageDtoImplCopyWithImpl<_$StageDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_StageDtoToJson(
+    return _$$StageDtoImplToJson(
       this,
     );
   }
@@ -188,10 +189,11 @@ abstract class _StageDto extends StageDto {
       {required final int id,
       required final String name,
       required final DateTime startDate,
-      required final DateTime finishDate}) = _$_StageDto;
+      required final DateTime finishDate}) = _$StageDtoImpl;
   const _StageDto._() : super._();
 
-  factory _StageDto.fromJson(Map<String, dynamic> json) = _$_StageDto.fromJson;
+  factory _StageDto.fromJson(Map<String, dynamic> json) =
+      _$StageDtoImpl.fromJson;
 
   @override
   int get id;
@@ -203,6 +205,6 @@ abstract class _StageDto extends StageDto {
   DateTime get finishDate;
   @override
   @JsonKey(ignore: true)
-  _$$_StageDtoCopyWith<_$_StageDto> get copyWith =>
+  _$$StageDtoImplCopyWith<_$StageDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

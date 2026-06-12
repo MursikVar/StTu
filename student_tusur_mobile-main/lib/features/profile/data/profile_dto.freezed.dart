@@ -12,7 +12,7 @@ part of 'profile_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 ProfileResultDto _$ProfileResultDtoFromJson(Map<String, dynamic> json) {
   return _ProfileResultDto.fromJson(json);
@@ -72,11 +72,11 @@ class _$ProfileResultDtoCopyWithImpl<$Res, $Val extends ProfileResultDto>
 }
 
 /// @nodoc
-abstract class _$$_ProfileResultDtoCopyWith<$Res>
+abstract class _$$ProfileResultDtoImplCopyWith<$Res>
     implements $ProfileResultDtoCopyWith<$Res> {
-  factory _$$_ProfileResultDtoCopyWith(
-          _$_ProfileResultDto value, $Res Function(_$_ProfileResultDto) then) =
-      __$$_ProfileResultDtoCopyWithImpl<$Res>;
+  factory _$$ProfileResultDtoImplCopyWith(_$ProfileResultDtoImpl value,
+          $Res Function(_$ProfileResultDtoImpl) then) =
+      __$$ProfileResultDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({ProfileDto profile});
@@ -86,11 +86,11 @@ abstract class _$$_ProfileResultDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ProfileResultDtoCopyWithImpl<$Res>
-    extends _$ProfileResultDtoCopyWithImpl<$Res, _$_ProfileResultDto>
-    implements _$$_ProfileResultDtoCopyWith<$Res> {
-  __$$_ProfileResultDtoCopyWithImpl(
-      _$_ProfileResultDto _value, $Res Function(_$_ProfileResultDto) _then)
+class __$$ProfileResultDtoImplCopyWithImpl<$Res>
+    extends _$ProfileResultDtoCopyWithImpl<$Res, _$ProfileResultDtoImpl>
+    implements _$$ProfileResultDtoImplCopyWith<$Res> {
+  __$$ProfileResultDtoImplCopyWithImpl(_$ProfileResultDtoImpl _value,
+      $Res Function(_$ProfileResultDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -98,7 +98,7 @@ class __$$_ProfileResultDtoCopyWithImpl<$Res>
   $Res call({
     Object? profile = null,
   }) {
-    return _then(_$_ProfileResultDto(
+    return _then(_$ProfileResultDtoImpl(
       profile: null == profile
           ? _value.profile
           : profile // ignore: cast_nullable_to_non_nullable
@@ -109,11 +109,11 @@ class __$$_ProfileResultDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_ProfileResultDto implements _ProfileResultDto {
-  const _$_ProfileResultDto({required this.profile});
+class _$ProfileResultDtoImpl implements _ProfileResultDto {
+  const _$ProfileResultDtoImpl({required this.profile});
 
-  factory _$_ProfileResultDto.fromJson(Map<String, dynamic> json) =>
-      _$$_ProfileResultDtoFromJson(json);
+  factory _$ProfileResultDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$ProfileResultDtoImplFromJson(json);
 
   @override
   final ProfileDto profile;
@@ -124,10 +124,10 @@ class _$_ProfileResultDto implements _ProfileResultDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProfileResultDto &&
+            other is _$ProfileResultDtoImpl &&
             (identical(other.profile, profile) || other.profile == profile));
   }
 
@@ -138,12 +138,13 @@ class _$_ProfileResultDto implements _ProfileResultDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProfileResultDtoCopyWith<_$_ProfileResultDto> get copyWith =>
-      __$$_ProfileResultDtoCopyWithImpl<_$_ProfileResultDto>(this, _$identity);
+  _$$ProfileResultDtoImplCopyWith<_$ProfileResultDtoImpl> get copyWith =>
+      __$$ProfileResultDtoImplCopyWithImpl<_$ProfileResultDtoImpl>(
+          this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_ProfileResultDtoToJson(
+    return _$$ProfileResultDtoImplToJson(
       this,
     );
   }
@@ -151,16 +152,16 @@ class _$_ProfileResultDto implements _ProfileResultDto {
 
 abstract class _ProfileResultDto implements ProfileResultDto {
   const factory _ProfileResultDto({required final ProfileDto profile}) =
-      _$_ProfileResultDto;
+      _$ProfileResultDtoImpl;
 
   factory _ProfileResultDto.fromJson(Map<String, dynamic> json) =
-      _$_ProfileResultDto.fromJson;
+      _$ProfileResultDtoImpl.fromJson;
 
   @override
   ProfileDto get profile;
   @override
   @JsonKey(ignore: true)
-  _$$_ProfileResultDtoCopyWith<_$_ProfileResultDto> get copyWith =>
+  _$$ProfileResultDtoImplCopyWith<_$ProfileResultDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -405,11 +406,11 @@ class _$ProfileDtoCopyWithImpl<$Res, $Val extends ProfileDto>
 }
 
 /// @nodoc
-abstract class _$$_ProfileDtoCopyWith<$Res>
+abstract class _$$ProfileDtoImplCopyWith<$Res>
     implements $ProfileDtoCopyWith<$Res> {
-  factory _$$_ProfileDtoCopyWith(
-          _$_ProfileDto value, $Res Function(_$_ProfileDto) then) =
-      __$$_ProfileDtoCopyWithImpl<$Res>;
+  factory _$$ProfileDtoImplCopyWith(
+          _$ProfileDtoImpl value, $Res Function(_$ProfileDtoImpl) then) =
+      __$$ProfileDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -444,11 +445,11 @@ abstract class _$$_ProfileDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ProfileDtoCopyWithImpl<$Res>
-    extends _$ProfileDtoCopyWithImpl<$Res, _$_ProfileDto>
-    implements _$$_ProfileDtoCopyWith<$Res> {
-  __$$_ProfileDtoCopyWithImpl(
-      _$_ProfileDto _value, $Res Function(_$_ProfileDto) _then)
+class __$$ProfileDtoImplCopyWithImpl<$Res>
+    extends _$ProfileDtoCopyWithImpl<$Res, _$ProfileDtoImpl>
+    implements _$$ProfileDtoImplCopyWith<$Res> {
+  __$$ProfileDtoImplCopyWithImpl(
+      _$ProfileDtoImpl _value, $Res Function(_$ProfileDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -483,7 +484,7 @@ class __$$_ProfileDtoCopyWithImpl<$Res>
     Object? sex = null,
     Object? snils = null,
   }) {
-    return _then(_$_ProfileDto(
+    return _then(_$ProfileDtoImpl(
       about: null == about
           ? _value.about
           : about // ignore: cast_nullable_to_non_nullable
@@ -602,8 +603,8 @@ class __$$_ProfileDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_ProfileDto extends _ProfileDto {
-  const _$_ProfileDto(
+class _$ProfileDtoImpl extends _ProfileDto {
+  const _$ProfileDtoImpl(
       {this.about = '',
       this.averageBallByCredit = 0,
       this.birthDate,
@@ -635,8 +636,8 @@ class _$_ProfileDto extends _ProfileDto {
       : _cousins = cousins,
         super._();
 
-  factory _$_ProfileDto.fromJson(Map<String, dynamic> json) =>
-      _$$_ProfileDtoFromJson(json);
+  factory _$ProfileDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$ProfileDtoImplFromJson(json);
 
   @override
   @JsonKey()
@@ -731,10 +732,10 @@ class _$_ProfileDto extends _ProfileDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProfileDto &&
+            other is _$ProfileDtoImpl &&
             (identical(other.about, about) || other.about == about) &&
             (identical(other.averageBallByCredit, averageBallByCredit) ||
                 other.averageBallByCredit == averageBallByCredit) &&
@@ -818,12 +819,12 @@ class _$_ProfileDto extends _ProfileDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProfileDtoCopyWith<_$_ProfileDto> get copyWith =>
-      __$$_ProfileDtoCopyWithImpl<_$_ProfileDto>(this, _$identity);
+  _$$ProfileDtoImplCopyWith<_$ProfileDtoImpl> get copyWith =>
+      __$$ProfileDtoImplCopyWithImpl<_$ProfileDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_ProfileDtoToJson(
+    return _$$ProfileDtoImplToJson(
       this,
     );
   }
@@ -858,11 +859,11 @@ abstract class _ProfileDto extends ProfileDto {
       final String resume,
       required final String secondName,
       final String sex,
-      final String snils}) = _$_ProfileDto;
+      final String snils}) = _$ProfileDtoImpl;
   const _ProfileDto._() : super._();
 
   factory _ProfileDto.fromJson(Map<String, dynamic> json) =
-      _$_ProfileDto.fromJson;
+      _$ProfileDtoImpl.fromJson;
 
   @override
   String get about;
@@ -925,7 +926,7 @@ abstract class _ProfileDto extends ProfileDto {
   String get snils;
   @override
   @JsonKey(ignore: true)
-  _$$_ProfileDtoCopyWith<_$_ProfileDto> get copyWith =>
+  _$$ProfileDtoImplCopyWith<_$ProfileDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -1005,10 +1006,11 @@ class _$CousinDtoCopyWithImpl<$Res, $Val extends CousinDto>
 }
 
 /// @nodoc
-abstract class _$$_CousinDtoCopyWith<$Res> implements $CousinDtoCopyWith<$Res> {
-  factory _$$_CousinDtoCopyWith(
-          _$_CousinDto value, $Res Function(_$_CousinDto) then) =
-      __$$_CousinDtoCopyWithImpl<$Res>;
+abstract class _$$CousinDtoImplCopyWith<$Res>
+    implements $CousinDtoCopyWith<$Res> {
+  factory _$$CousinDtoImplCopyWith(
+          _$CousinDtoImpl value, $Res Function(_$CousinDtoImpl) then) =
+      __$$CousinDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -1020,11 +1022,11 @@ abstract class _$$_CousinDtoCopyWith<$Res> implements $CousinDtoCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_CousinDtoCopyWithImpl<$Res>
-    extends _$CousinDtoCopyWithImpl<$Res, _$_CousinDto>
-    implements _$$_CousinDtoCopyWith<$Res> {
-  __$$_CousinDtoCopyWithImpl(
-      _$_CousinDto _value, $Res Function(_$_CousinDto) _then)
+class __$$CousinDtoImplCopyWithImpl<$Res>
+    extends _$CousinDtoCopyWithImpl<$Res, _$CousinDtoImpl>
+    implements _$$CousinDtoImplCopyWith<$Res> {
+  __$$CousinDtoImplCopyWithImpl(
+      _$CousinDtoImpl _value, $Res Function(_$CousinDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -1036,7 +1038,7 @@ class __$$_CousinDtoCopyWithImpl<$Res>
     Object? phone = null,
     Object? secondName = null,
   }) {
-    return _then(_$_CousinDto(
+    return _then(_$CousinDtoImpl(
       cousinType: null == cousinType
           ? _value.cousinType
           : cousinType // ignore: cast_nullable_to_non_nullable
@@ -1063,8 +1065,8 @@ class __$$_CousinDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CousinDto extends _CousinDto {
-  const _$_CousinDto(
+class _$CousinDtoImpl extends _CousinDto {
+  const _$CousinDtoImpl(
       {this.cousinType = '',
       this.firstName = '',
       this.lastName = '',
@@ -1072,8 +1074,8 @@ class _$_CousinDto extends _CousinDto {
       this.secondName = ''})
       : super._();
 
-  factory _$_CousinDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CousinDtoFromJson(json);
+  factory _$CousinDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CousinDtoImplFromJson(json);
 
   @override
   @JsonKey()
@@ -1097,10 +1099,10 @@ class _$_CousinDto extends _CousinDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CousinDto &&
+            other is _$CousinDtoImpl &&
             (identical(other.cousinType, cousinType) ||
                 other.cousinType == cousinType) &&
             (identical(other.firstName, firstName) ||
@@ -1120,12 +1122,12 @@ class _$_CousinDto extends _CousinDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CousinDtoCopyWith<_$_CousinDto> get copyWith =>
-      __$$_CousinDtoCopyWithImpl<_$_CousinDto>(this, _$identity);
+  _$$CousinDtoImplCopyWith<_$CousinDtoImpl> get copyWith =>
+      __$$CousinDtoImplCopyWithImpl<_$CousinDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CousinDtoToJson(
+    return _$$CousinDtoImplToJson(
       this,
     );
   }
@@ -1137,11 +1139,11 @@ abstract class _CousinDto extends CousinDto {
       final String firstName,
       final String lastName,
       final String phone,
-      final String secondName}) = _$_CousinDto;
+      final String secondName}) = _$CousinDtoImpl;
   const _CousinDto._() : super._();
 
   factory _CousinDto.fromJson(Map<String, dynamic> json) =
-      _$_CousinDto.fromJson;
+      _$CousinDtoImpl.fromJson;
 
   @override
   String get cousinType;
@@ -1155,6 +1157,6 @@ abstract class _CousinDto extends CousinDto {
   String get secondName;
   @override
   @JsonKey(ignore: true)
-  _$$_CousinDtoCopyWith<_$_CousinDto> get copyWith =>
+  _$$CousinDtoImplCopyWith<_$CousinDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

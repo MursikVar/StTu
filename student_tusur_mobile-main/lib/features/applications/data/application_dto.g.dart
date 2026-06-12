@@ -8,8 +8,8 @@ part of 'application_dto.dart';
 
 ApplicationDto _$ApplicationDtoFromJson(Map<String, dynamic> json) =>
     ApplicationDto(
-      id: json['id'] as int,
-      contingentPersonId: json['contingentPersonId'] as int,
+      id: (json['id'] as num).toInt(),
+      contingentPersonId: (json['contingentPersonId'] as num).toInt(),
       projectName: json['projectName'] as String,
       projectDescription: json['projectDescription'] as String,
       roleName: json['roleName'] as String,

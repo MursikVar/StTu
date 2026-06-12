@@ -12,7 +12,7 @@ part of 'application_details_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ApplicationDetailsEvent {
@@ -90,25 +90,25 @@ class _$ApplicationDetailsEventCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_ApplicationDetailsFetchedCopyWith<$Res>
+abstract class _$$ApplicationDetailsFetchedImplCopyWith<$Res>
     implements $ApplicationDetailsEventCopyWith<$Res> {
-  factory _$$_ApplicationDetailsFetchedCopyWith(
-          _$_ApplicationDetailsFetched value,
-          $Res Function(_$_ApplicationDetailsFetched) then) =
-      __$$_ApplicationDetailsFetchedCopyWithImpl<$Res>;
+  factory _$$ApplicationDetailsFetchedImplCopyWith(
+          _$ApplicationDetailsFetchedImpl value,
+          $Res Function(_$ApplicationDetailsFetchedImpl) then) =
+      __$$ApplicationDetailsFetchedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id});
 }
 
 /// @nodoc
-class __$$_ApplicationDetailsFetchedCopyWithImpl<$Res>
+class __$$ApplicationDetailsFetchedImplCopyWithImpl<$Res>
     extends _$ApplicationDetailsEventCopyWithImpl<$Res,
-        _$_ApplicationDetailsFetched>
-    implements _$$_ApplicationDetailsFetchedCopyWith<$Res> {
-  __$$_ApplicationDetailsFetchedCopyWithImpl(
-      _$_ApplicationDetailsFetched _value,
-      $Res Function(_$_ApplicationDetailsFetched) _then)
+        _$ApplicationDetailsFetchedImpl>
+    implements _$$ApplicationDetailsFetchedImplCopyWith<$Res> {
+  __$$ApplicationDetailsFetchedImplCopyWithImpl(
+      _$ApplicationDetailsFetchedImpl _value,
+      $Res Function(_$ApplicationDetailsFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -116,7 +116,7 @@ class __$$_ApplicationDetailsFetchedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_ApplicationDetailsFetched(
+    return _then(_$ApplicationDetailsFetchedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -127,8 +127,8 @@ class __$$_ApplicationDetailsFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ApplicationDetailsFetched implements _ApplicationDetailsFetched {
-  const _$_ApplicationDetailsFetched(this.id);
+class _$ApplicationDetailsFetchedImpl implements _ApplicationDetailsFetched {
+  const _$ApplicationDetailsFetchedImpl(this.id);
 
   @override
   final String id;
@@ -139,10 +139,10 @@ class _$_ApplicationDetailsFetched implements _ApplicationDetailsFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationDetailsFetched &&
+            other is _$ApplicationDetailsFetchedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -152,9 +152,9 @@ class _$_ApplicationDetailsFetched implements _ApplicationDetailsFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ApplicationDetailsFetchedCopyWith<_$_ApplicationDetailsFetched>
-      get copyWith => __$$_ApplicationDetailsFetchedCopyWithImpl<
-          _$_ApplicationDetailsFetched>(this, _$identity);
+  _$$ApplicationDetailsFetchedImplCopyWith<_$ApplicationDetailsFetchedImpl>
+      get copyWith => __$$ApplicationDetailsFetchedImplCopyWithImpl<
+          _$ApplicationDetailsFetchedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -215,13 +215,13 @@ class _$_ApplicationDetailsFetched implements _ApplicationDetailsFetched {
 
 abstract class _ApplicationDetailsFetched implements ApplicationDetailsEvent {
   const factory _ApplicationDetailsFetched(final String id) =
-      _$_ApplicationDetailsFetched;
+      _$ApplicationDetailsFetchedImpl;
 
   @override
   String get id;
   @override
   @JsonKey(ignore: true)
-  _$$_ApplicationDetailsFetchedCopyWith<_$_ApplicationDetailsFetched>
+  _$$ApplicationDetailsFetchedImplCopyWith<_$ApplicationDetailsFetchedImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -293,28 +293,28 @@ class _$ApplicationDetailsStateCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_ApplicationDetailsLoadingCopyWith<$Res> {
-  factory _$$_ApplicationDetailsLoadingCopyWith(
-          _$_ApplicationDetailsLoading value,
-          $Res Function(_$_ApplicationDetailsLoading) then) =
-      __$$_ApplicationDetailsLoadingCopyWithImpl<$Res>;
+abstract class _$$ApplicationDetailsLoadingImplCopyWith<$Res> {
+  factory _$$ApplicationDetailsLoadingImplCopyWith(
+          _$ApplicationDetailsLoadingImpl value,
+          $Res Function(_$ApplicationDetailsLoadingImpl) then) =
+      __$$ApplicationDetailsLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ApplicationDetailsLoadingCopyWithImpl<$Res>
+class __$$ApplicationDetailsLoadingImplCopyWithImpl<$Res>
     extends _$ApplicationDetailsStateCopyWithImpl<$Res,
-        _$_ApplicationDetailsLoading>
-    implements _$$_ApplicationDetailsLoadingCopyWith<$Res> {
-  __$$_ApplicationDetailsLoadingCopyWithImpl(
-      _$_ApplicationDetailsLoading _value,
-      $Res Function(_$_ApplicationDetailsLoading) _then)
+        _$ApplicationDetailsLoadingImpl>
+    implements _$$ApplicationDetailsLoadingImplCopyWith<$Res> {
+  __$$ApplicationDetailsLoadingImplCopyWithImpl(
+      _$ApplicationDetailsLoadingImpl _value,
+      $Res Function(_$ApplicationDetailsLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ApplicationDetailsLoading implements _ApplicationDetailsLoading {
-  const _$_ApplicationDetailsLoading();
+class _$ApplicationDetailsLoadingImpl implements _ApplicationDetailsLoading {
+  const _$ApplicationDetailsLoadingImpl();
 
   @override
   String toString() {
@@ -322,10 +322,10 @@ class _$_ApplicationDetailsLoading implements _ApplicationDetailsLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationDetailsLoading);
+            other is _$ApplicationDetailsLoadingImpl);
   }
 
   @override
@@ -401,32 +401,32 @@ class _$_ApplicationDetailsLoading implements _ApplicationDetailsLoading {
 }
 
 abstract class _ApplicationDetailsLoading implements ApplicationDetailsState {
-  const factory _ApplicationDetailsLoading() = _$_ApplicationDetailsLoading;
+  const factory _ApplicationDetailsLoading() = _$ApplicationDetailsLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_ApplicationDetailsFailureCopyWith<$Res> {
-  factory _$$_ApplicationDetailsFailureCopyWith(
-          _$_ApplicationDetailsFailure value,
-          $Res Function(_$_ApplicationDetailsFailure) then) =
-      __$$_ApplicationDetailsFailureCopyWithImpl<$Res>;
+abstract class _$$ApplicationDetailsFailureImplCopyWith<$Res> {
+  factory _$$ApplicationDetailsFailureImplCopyWith(
+          _$ApplicationDetailsFailureImpl value,
+          $Res Function(_$ApplicationDetailsFailureImpl) then) =
+      __$$ApplicationDetailsFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ApplicationDetailsFailureCopyWithImpl<$Res>
+class __$$ApplicationDetailsFailureImplCopyWithImpl<$Res>
     extends _$ApplicationDetailsStateCopyWithImpl<$Res,
-        _$_ApplicationDetailsFailure>
-    implements _$$_ApplicationDetailsFailureCopyWith<$Res> {
-  __$$_ApplicationDetailsFailureCopyWithImpl(
-      _$_ApplicationDetailsFailure _value,
-      $Res Function(_$_ApplicationDetailsFailure) _then)
+        _$ApplicationDetailsFailureImpl>
+    implements _$$ApplicationDetailsFailureImplCopyWith<$Res> {
+  __$$ApplicationDetailsFailureImplCopyWithImpl(
+      _$ApplicationDetailsFailureImpl _value,
+      $Res Function(_$ApplicationDetailsFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ApplicationDetailsFailure implements _ApplicationDetailsFailure {
-  const _$_ApplicationDetailsFailure();
+class _$ApplicationDetailsFailureImpl implements _ApplicationDetailsFailure {
+  const _$ApplicationDetailsFailureImpl();
 
   @override
   String toString() {
@@ -434,10 +434,10 @@ class _$_ApplicationDetailsFailure implements _ApplicationDetailsFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationDetailsFailure);
+            other is _$ApplicationDetailsFailureImpl);
   }
 
   @override
@@ -513,27 +513,27 @@ class _$_ApplicationDetailsFailure implements _ApplicationDetailsFailure {
 }
 
 abstract class _ApplicationDetailsFailure implements ApplicationDetailsState {
-  const factory _ApplicationDetailsFailure() = _$_ApplicationDetailsFailure;
+  const factory _ApplicationDetailsFailure() = _$ApplicationDetailsFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$_ApplicationDetailsSuccessCopyWith<$Res> {
-  factory _$$_ApplicationDetailsSuccessCopyWith(
-          _$_ApplicationDetailsSuccess value,
-          $Res Function(_$_ApplicationDetailsSuccess) then) =
-      __$$_ApplicationDetailsSuccessCopyWithImpl<$Res>;
+abstract class _$$ApplicationDetailsSuccessImplCopyWith<$Res> {
+  factory _$$ApplicationDetailsSuccessImplCopyWith(
+          _$ApplicationDetailsSuccessImpl value,
+          $Res Function(_$ApplicationDetailsSuccessImpl) then) =
+      __$$ApplicationDetailsSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({ApplicationDetailsModel details});
 }
 
 /// @nodoc
-class __$$_ApplicationDetailsSuccessCopyWithImpl<$Res>
+class __$$ApplicationDetailsSuccessImplCopyWithImpl<$Res>
     extends _$ApplicationDetailsStateCopyWithImpl<$Res,
-        _$_ApplicationDetailsSuccess>
-    implements _$$_ApplicationDetailsSuccessCopyWith<$Res> {
-  __$$_ApplicationDetailsSuccessCopyWithImpl(
-      _$_ApplicationDetailsSuccess _value,
-      $Res Function(_$_ApplicationDetailsSuccess) _then)
+        _$ApplicationDetailsSuccessImpl>
+    implements _$$ApplicationDetailsSuccessImplCopyWith<$Res> {
+  __$$ApplicationDetailsSuccessImplCopyWithImpl(
+      _$ApplicationDetailsSuccessImpl _value,
+      $Res Function(_$ApplicationDetailsSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -541,7 +541,7 @@ class __$$_ApplicationDetailsSuccessCopyWithImpl<$Res>
   $Res call({
     Object? details = null,
   }) {
-    return _then(_$_ApplicationDetailsSuccess(
+    return _then(_$ApplicationDetailsSuccessImpl(
       details: null == details
           ? _value.details
           : details // ignore: cast_nullable_to_non_nullable
@@ -552,8 +552,8 @@ class __$$_ApplicationDetailsSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ApplicationDetailsSuccess implements _ApplicationDetailsSuccess {
-  const _$_ApplicationDetailsSuccess({required this.details});
+class _$ApplicationDetailsSuccessImpl implements _ApplicationDetailsSuccess {
+  const _$ApplicationDetailsSuccessImpl({required this.details});
 
   @override
   final ApplicationDetailsModel details;
@@ -564,10 +564,10 @@ class _$_ApplicationDetailsSuccess implements _ApplicationDetailsSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationDetailsSuccess &&
+            other is _$ApplicationDetailsSuccessImpl &&
             (identical(other.details, details) || other.details == details));
   }
 
@@ -577,9 +577,9 @@ class _$_ApplicationDetailsSuccess implements _ApplicationDetailsSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ApplicationDetailsSuccessCopyWith<_$_ApplicationDetailsSuccess>
-      get copyWith => __$$_ApplicationDetailsSuccessCopyWithImpl<
-          _$_ApplicationDetailsSuccess>(this, _$identity);
+  _$$ApplicationDetailsSuccessImplCopyWith<_$ApplicationDetailsSuccessImpl>
+      get copyWith => __$$ApplicationDetailsSuccessImplCopyWithImpl<
+          _$ApplicationDetailsSuccessImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -653,10 +653,10 @@ class _$_ApplicationDetailsSuccess implements _ApplicationDetailsSuccess {
 abstract class _ApplicationDetailsSuccess implements ApplicationDetailsState {
   const factory _ApplicationDetailsSuccess(
           {required final ApplicationDetailsModel details}) =
-      _$_ApplicationDetailsSuccess;
+      _$ApplicationDetailsSuccessImpl;
 
   ApplicationDetailsModel get details;
   @JsonKey(ignore: true)
-  _$$_ApplicationDetailsSuccessCopyWith<_$_ApplicationDetailsSuccess>
+  _$$ApplicationDetailsSuccessImplCopyWith<_$ApplicationDetailsSuccessImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

@@ -9,7 +9,7 @@ part of 'application_status_dto.dart';
 ApplicationStatusDto _$ApplicationStatusDtoFromJson(
         Map<String, dynamic> json) =>
     ApplicationStatusDto(
-      id: json['id'] as int,
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
     );
 

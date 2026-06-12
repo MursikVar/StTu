@@ -6,9 +6,10 @@ part of 'student_report_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_StudentReportDto _$$_StudentReportDtoFromJson(Map<String, dynamic> json) =>
-    _$_StudentReportDto(
-      id: json['id'] as int,
+_$StudentReportDtoImpl _$$StudentReportDtoImplFromJson(
+        Map<String, dynamic> json) =>
+    _$StudentReportDtoImpl(
+      id: (json['id'] as num).toInt(),
       filename: json['filename'] as String,
       fileUrl: json['fileUrl'] as String,
       isAccepted: json['isAccepted'] as bool? ?? false,
@@ -25,7 +26,8 @@ _$_StudentReportDto _$$_StudentReportDtoFromJson(Map<String, dynamic> json) =>
           : ValueDto.fromJson(json['role'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$_StudentReportDtoToJson(_$_StudentReportDto instance) =>
+Map<String, dynamic> _$$StudentReportDtoImplToJson(
+        _$StudentReportDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'filename': instance.filename,

@@ -12,7 +12,7 @@ part of 'project_role_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ProjectRoleModel {
@@ -104,11 +104,11 @@ class _$ProjectRoleModelCopyWithImpl<$Res, $Val extends ProjectRoleModel>
 }
 
 /// @nodoc
-abstract class _$$_ProjectRoleModelCopyWith<$Res>
+abstract class _$$ProjectRoleModelImplCopyWith<$Res>
     implements $ProjectRoleModelCopyWith<$Res> {
-  factory _$$_ProjectRoleModelCopyWith(
-          _$_ProjectRoleModel value, $Res Function(_$_ProjectRoleModel) then) =
-      __$$_ProjectRoleModelCopyWithImpl<$Res>;
+  factory _$$ProjectRoleModelImplCopyWith(_$ProjectRoleModelImpl value,
+          $Res Function(_$ProjectRoleModelImpl) then) =
+      __$$ProjectRoleModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -122,11 +122,11 @@ abstract class _$$_ProjectRoleModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ProjectRoleModelCopyWithImpl<$Res>
-    extends _$ProjectRoleModelCopyWithImpl<$Res, _$_ProjectRoleModel>
-    implements _$$_ProjectRoleModelCopyWith<$Res> {
-  __$$_ProjectRoleModelCopyWithImpl(
-      _$_ProjectRoleModel _value, $Res Function(_$_ProjectRoleModel) _then)
+class __$$ProjectRoleModelImplCopyWithImpl<$Res>
+    extends _$ProjectRoleModelCopyWithImpl<$Res, _$ProjectRoleModelImpl>
+    implements _$$ProjectRoleModelImplCopyWith<$Res> {
+  __$$ProjectRoleModelImplCopyWithImpl(_$ProjectRoleModelImpl _value,
+      $Res Function(_$ProjectRoleModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -140,7 +140,7 @@ class __$$_ProjectRoleModelCopyWithImpl<$Res>
     Object? requiredCompetencies = null,
     Object? acquiredCompetencies = null,
   }) {
-    return _then(_$_ProjectRoleModel(
+    return _then(_$ProjectRoleModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -175,8 +175,8 @@ class __$$_ProjectRoleModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ProjectRoleModel implements _ProjectRoleModel {
-  const _$_ProjectRoleModel(
+class _$ProjectRoleModelImpl implements _ProjectRoleModel {
+  const _$ProjectRoleModelImpl(
       {required this.id,
       required this.title,
       this.imageUrl = '',
@@ -231,10 +231,10 @@ class _$_ProjectRoleModel implements _ProjectRoleModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProjectRoleModel &&
+            other is _$ProjectRoleModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.imageUrl, imageUrl) ||
@@ -263,8 +263,9 @@ class _$_ProjectRoleModel implements _ProjectRoleModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProjectRoleModelCopyWith<_$_ProjectRoleModel> get copyWith =>
-      __$$_ProjectRoleModelCopyWithImpl<_$_ProjectRoleModel>(this, _$identity);
+  _$$ProjectRoleModelImplCopyWith<_$ProjectRoleModelImpl> get copyWith =>
+      __$$ProjectRoleModelImplCopyWithImpl<_$ProjectRoleModelImpl>(
+          this, _$identity);
 }
 
 abstract class _ProjectRoleModel implements ProjectRoleModel {
@@ -275,7 +276,7 @@ abstract class _ProjectRoleModel implements ProjectRoleModel {
       required final String workLoad,
       required final String workFormat,
       final List<String> requiredCompetencies,
-      final List<String> acquiredCompetencies}) = _$_ProjectRoleModel;
+      final List<String> acquiredCompetencies}) = _$ProjectRoleModelImpl;
 
   @override
   String get id;
@@ -297,6 +298,6 @@ abstract class _ProjectRoleModel implements ProjectRoleModel {
   List<String> get acquiredCompetencies;
   @override
   @JsonKey(ignore: true)
-  _$$_ProjectRoleModelCopyWith<_$_ProjectRoleModel> get copyWith =>
+  _$$ProjectRoleModelImplCopyWith<_$ProjectRoleModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

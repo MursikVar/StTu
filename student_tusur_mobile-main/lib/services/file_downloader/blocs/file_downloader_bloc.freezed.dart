@@ -12,7 +12,7 @@ part of 'file_downloader_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$FileDownloaderEvent {
@@ -75,20 +75,20 @@ class _$FileDownloaderEventCopyWithImpl<$Res, $Val extends FileDownloaderEvent>
 }
 
 /// @nodoc
-abstract class _$$_FileDownloaderLoadedCopyWith<$Res> {
-  factory _$$_FileDownloaderLoadedCopyWith(_$_FileDownloaderLoaded value,
-          $Res Function(_$_FileDownloaderLoaded) then) =
-      __$$_FileDownloaderLoadedCopyWithImpl<$Res>;
+abstract class _$$FileDownloaderLoadedImplCopyWith<$Res> {
+  factory _$$FileDownloaderLoadedImplCopyWith(_$FileDownloaderLoadedImpl value,
+          $Res Function(_$FileDownloaderLoadedImpl) then) =
+      __$$FileDownloaderLoadedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String url, String? filename});
 }
 
 /// @nodoc
-class __$$_FileDownloaderLoadedCopyWithImpl<$Res>
-    extends _$FileDownloaderEventCopyWithImpl<$Res, _$_FileDownloaderLoaded>
-    implements _$$_FileDownloaderLoadedCopyWith<$Res> {
-  __$$_FileDownloaderLoadedCopyWithImpl(_$_FileDownloaderLoaded _value,
-      $Res Function(_$_FileDownloaderLoaded) _then)
+class __$$FileDownloaderLoadedImplCopyWithImpl<$Res>
+    extends _$FileDownloaderEventCopyWithImpl<$Res, _$FileDownloaderLoadedImpl>
+    implements _$$FileDownloaderLoadedImplCopyWith<$Res> {
+  __$$FileDownloaderLoadedImplCopyWithImpl(_$FileDownloaderLoadedImpl _value,
+      $Res Function(_$FileDownloaderLoadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -97,7 +97,7 @@ class __$$_FileDownloaderLoadedCopyWithImpl<$Res>
     Object? url = null,
     Object? filename = freezed,
   }) {
-    return _then(_$_FileDownloaderLoaded(
+    return _then(_$FileDownloaderLoadedImpl(
       null == url
           ? _value.url
           : url // ignore: cast_nullable_to_non_nullable
@@ -112,8 +112,8 @@ class __$$_FileDownloaderLoadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_FileDownloaderLoaded implements _FileDownloaderLoaded {
-  const _$_FileDownloaderLoaded(this.url, {this.filename});
+class _$FileDownloaderLoadedImpl implements _FileDownloaderLoaded {
+  const _$FileDownloaderLoadedImpl(this.url, {this.filename});
 
   @override
   final String url;
@@ -128,10 +128,10 @@ class _$_FileDownloaderLoaded implements _FileDownloaderLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_FileDownloaderLoaded &&
+            other is _$FileDownloaderLoadedImpl &&
             (identical(other.url, url) || other.url == url) &&
             (identical(other.filename, filename) ||
                 other.filename == filename));
@@ -143,9 +143,10 @@ class _$_FileDownloaderLoaded implements _FileDownloaderLoaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_FileDownloaderLoadedCopyWith<_$_FileDownloaderLoaded> get copyWith =>
-      __$$_FileDownloaderLoadedCopyWithImpl<_$_FileDownloaderLoaded>(
-          this, _$identity);
+  _$$FileDownloaderLoadedImplCopyWith<_$FileDownloaderLoadedImpl>
+      get copyWith =>
+          __$$FileDownloaderLoadedImplCopyWithImpl<_$FileDownloaderLoadedImpl>(
+              this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -212,22 +213,23 @@ class _$_FileDownloaderLoaded implements _FileDownloaderLoaded {
 
 abstract class _FileDownloaderLoaded implements FileDownloaderEvent {
   const factory _FileDownloaderLoaded(final String url,
-      {final String? filename}) = _$_FileDownloaderLoaded;
+      {final String? filename}) = _$FileDownloaderLoadedImpl;
 
   String get url;
 
   /// Если нужно задать имя файла отличное от того, что в ссылке
   String? get filename;
   @JsonKey(ignore: true)
-  _$$_FileDownloaderLoadedCopyWith<_$_FileDownloaderLoaded> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$FileDownloaderLoadedImplCopyWith<_$FileDownloaderLoadedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_FileDownloaderUpdatedCopyWith<$Res> {
-  factory _$$_FileDownloaderUpdatedCopyWith(_$_FileDownloaderUpdated value,
-          $Res Function(_$_FileDownloaderUpdated) then) =
-      __$$_FileDownloaderUpdatedCopyWithImpl<$Res>;
+abstract class _$$FileDownloaderUpdatedImplCopyWith<$Res> {
+  factory _$$FileDownloaderUpdatedImplCopyWith(
+          _$FileDownloaderUpdatedImpl value,
+          $Res Function(_$FileDownloaderUpdatedImpl) then) =
+      __$$FileDownloaderUpdatedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({DownloadProgress data});
 
@@ -235,11 +237,11 @@ abstract class _$$_FileDownloaderUpdatedCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_FileDownloaderUpdatedCopyWithImpl<$Res>
-    extends _$FileDownloaderEventCopyWithImpl<$Res, _$_FileDownloaderUpdated>
-    implements _$$_FileDownloaderUpdatedCopyWith<$Res> {
-  __$$_FileDownloaderUpdatedCopyWithImpl(_$_FileDownloaderUpdated _value,
-      $Res Function(_$_FileDownloaderUpdated) _then)
+class __$$FileDownloaderUpdatedImplCopyWithImpl<$Res>
+    extends _$FileDownloaderEventCopyWithImpl<$Res, _$FileDownloaderUpdatedImpl>
+    implements _$$FileDownloaderUpdatedImplCopyWith<$Res> {
+  __$$FileDownloaderUpdatedImplCopyWithImpl(_$FileDownloaderUpdatedImpl _value,
+      $Res Function(_$FileDownloaderUpdatedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -247,7 +249,7 @@ class __$$_FileDownloaderUpdatedCopyWithImpl<$Res>
   $Res call({
     Object? data = null,
   }) {
-    return _then(_$_FileDownloaderUpdated(
+    return _then(_$FileDownloaderUpdatedImpl(
       null == data
           ? _value.data
           : data // ignore: cast_nullable_to_non_nullable
@@ -266,8 +268,8 @@ class __$$_FileDownloaderUpdatedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_FileDownloaderUpdated implements _FileDownloaderUpdated {
-  const _$_FileDownloaderUpdated(this.data);
+class _$FileDownloaderUpdatedImpl implements _FileDownloaderUpdated {
+  const _$FileDownloaderUpdatedImpl(this.data);
 
   @override
   final DownloadProgress data;
@@ -278,10 +280,10 @@ class _$_FileDownloaderUpdated implements _FileDownloaderUpdated {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_FileDownloaderUpdated &&
+            other is _$FileDownloaderUpdatedImpl &&
             (identical(other.data, data) || other.data == data));
   }
 
@@ -291,9 +293,9 @@ class _$_FileDownloaderUpdated implements _FileDownloaderUpdated {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_FileDownloaderUpdatedCopyWith<_$_FileDownloaderUpdated> get copyWith =>
-      __$$_FileDownloaderUpdatedCopyWithImpl<_$_FileDownloaderUpdated>(
-          this, _$identity);
+  _$$FileDownloaderUpdatedImplCopyWith<_$FileDownloaderUpdatedImpl>
+      get copyWith => __$$FileDownloaderUpdatedImplCopyWithImpl<
+          _$FileDownloaderUpdatedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -360,12 +362,12 @@ class _$_FileDownloaderUpdated implements _FileDownloaderUpdated {
 
 abstract class _FileDownloaderUpdated implements FileDownloaderEvent {
   const factory _FileDownloaderUpdated(final DownloadProgress data) =
-      _$_FileDownloaderUpdated;
+      _$FileDownloaderUpdatedImpl;
 
   DownloadProgress get data;
   @JsonKey(ignore: true)
-  _$$_FileDownloaderUpdatedCopyWith<_$_FileDownloaderUpdated> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$FileDownloaderUpdatedImplCopyWith<_$FileDownloaderUpdatedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
@@ -481,11 +483,11 @@ class _$FileDownloaderStateCopyWithImpl<$Res, $Val extends FileDownloaderState>
 }
 
 /// @nodoc
-abstract class _$$_FileDownloaderStateCopyWith<$Res>
+abstract class _$$FileDownloaderStateImplCopyWith<$Res>
     implements $FileDownloaderStateCopyWith<$Res> {
-  factory _$$_FileDownloaderStateCopyWith(_$_FileDownloaderState value,
-          $Res Function(_$_FileDownloaderState) then) =
-      __$$_FileDownloaderStateCopyWithImpl<$Res>;
+  factory _$$FileDownloaderStateImplCopyWith(_$FileDownloaderStateImpl value,
+          $Res Function(_$FileDownloaderStateImpl) then) =
+      __$$FileDownloaderStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({Map<String, DownloadProgress> links, DownloadProgress? link});
@@ -495,11 +497,11 @@ abstract class _$$_FileDownloaderStateCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_FileDownloaderStateCopyWithImpl<$Res>
-    extends _$FileDownloaderStateCopyWithImpl<$Res, _$_FileDownloaderState>
-    implements _$$_FileDownloaderStateCopyWith<$Res> {
-  __$$_FileDownloaderStateCopyWithImpl(_$_FileDownloaderState _value,
-      $Res Function(_$_FileDownloaderState) _then)
+class __$$FileDownloaderStateImplCopyWithImpl<$Res>
+    extends _$FileDownloaderStateCopyWithImpl<$Res, _$FileDownloaderStateImpl>
+    implements _$$FileDownloaderStateImplCopyWith<$Res> {
+  __$$FileDownloaderStateImplCopyWithImpl(_$FileDownloaderStateImpl _value,
+      $Res Function(_$FileDownloaderStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -508,7 +510,7 @@ class __$$_FileDownloaderStateCopyWithImpl<$Res>
     Object? links = null,
     Object? link = freezed,
   }) {
-    return _then(_$_FileDownloaderState(
+    return _then(_$FileDownloaderStateImpl(
       null == links
           ? _value._links
           : links // ignore: cast_nullable_to_non_nullable
@@ -523,8 +525,8 @@ class __$$_FileDownloaderStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_FileDownloaderState implements _FileDownloaderState {
-  const _$_FileDownloaderState(
+class _$FileDownloaderStateImpl implements _FileDownloaderState {
+  const _$FileDownloaderStateImpl(
       final Map<String, DownloadProgress> links, this.link)
       : _links = links;
 
@@ -545,10 +547,10 @@ class _$_FileDownloaderState implements _FileDownloaderState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_FileDownloaderState &&
+            other is _$FileDownloaderStateImpl &&
             const DeepCollectionEquality().equals(other._links, _links) &&
             (identical(other.link, link) || other.link == link));
   }
@@ -560,8 +562,8 @@ class _$_FileDownloaderState implements _FileDownloaderState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_FileDownloaderStateCopyWith<_$_FileDownloaderState> get copyWith =>
-      __$$_FileDownloaderStateCopyWithImpl<_$_FileDownloaderState>(
+  _$$FileDownloaderStateImplCopyWith<_$FileDownloaderStateImpl> get copyWith =>
+      __$$FileDownloaderStateImplCopyWithImpl<_$FileDownloaderStateImpl>(
           this, _$identity);
 
   @override
@@ -641,7 +643,7 @@ class _$_FileDownloaderState implements _FileDownloaderState {
 
 abstract class _FileDownloaderState implements FileDownloaderState {
   const factory _FileDownloaderState(final Map<String, DownloadProgress> links,
-      final DownloadProgress? link) = _$_FileDownloaderState;
+      final DownloadProgress? link) = _$FileDownloaderStateImpl;
 
   @override
   Map<String, DownloadProgress> get links;
@@ -649,17 +651,17 @@ abstract class _FileDownloaderState implements FileDownloaderState {
   DownloadProgress? get link;
   @override
   @JsonKey(ignore: true)
-  _$$_FileDownloaderStateCopyWith<_$_FileDownloaderState> get copyWith =>
+  _$$FileDownloaderStateImplCopyWith<_$FileDownloaderStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_FileDownloaderFailedOpenCopyWith<$Res>
+abstract class _$$FileDownloaderFailedOpenImplCopyWith<$Res>
     implements $FileDownloaderStateCopyWith<$Res> {
-  factory _$$_FileDownloaderFailedOpenCopyWith(
-          _$_FileDownloaderFailedOpen value,
-          $Res Function(_$_FileDownloaderFailedOpen) then) =
-      __$$_FileDownloaderFailedOpenCopyWithImpl<$Res>;
+  factory _$$FileDownloaderFailedOpenImplCopyWith(
+          _$FileDownloaderFailedOpenImpl value,
+          $Res Function(_$FileDownloaderFailedOpenImpl) then) =
+      __$$FileDownloaderFailedOpenImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({Map<String, DownloadProgress> links, DownloadProgress? link});
@@ -669,11 +671,13 @@ abstract class _$$_FileDownloaderFailedOpenCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_FileDownloaderFailedOpenCopyWithImpl<$Res>
-    extends _$FileDownloaderStateCopyWithImpl<$Res, _$_FileDownloaderFailedOpen>
-    implements _$$_FileDownloaderFailedOpenCopyWith<$Res> {
-  __$$_FileDownloaderFailedOpenCopyWithImpl(_$_FileDownloaderFailedOpen _value,
-      $Res Function(_$_FileDownloaderFailedOpen) _then)
+class __$$FileDownloaderFailedOpenImplCopyWithImpl<$Res>
+    extends _$FileDownloaderStateCopyWithImpl<$Res,
+        _$FileDownloaderFailedOpenImpl>
+    implements _$$FileDownloaderFailedOpenImplCopyWith<$Res> {
+  __$$FileDownloaderFailedOpenImplCopyWithImpl(
+      _$FileDownloaderFailedOpenImpl _value,
+      $Res Function(_$FileDownloaderFailedOpenImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -682,7 +686,7 @@ class __$$_FileDownloaderFailedOpenCopyWithImpl<$Res>
     Object? links = null,
     Object? link = freezed,
   }) {
-    return _then(_$_FileDownloaderFailedOpen(
+    return _then(_$FileDownloaderFailedOpenImpl(
       null == links
           ? _value._links
           : links // ignore: cast_nullable_to_non_nullable
@@ -697,8 +701,8 @@ class __$$_FileDownloaderFailedOpenCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_FileDownloaderFailedOpen implements _FileDownloaderFailedOpen {
-  const _$_FileDownloaderFailedOpen(
+class _$FileDownloaderFailedOpenImpl implements _FileDownloaderFailedOpen {
+  const _$FileDownloaderFailedOpenImpl(
       final Map<String, DownloadProgress> links, this.link)
       : _links = links;
 
@@ -719,10 +723,10 @@ class _$_FileDownloaderFailedOpen implements _FileDownloaderFailedOpen {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_FileDownloaderFailedOpen &&
+            other is _$FileDownloaderFailedOpenImpl &&
             const DeepCollectionEquality().equals(other._links, _links) &&
             (identical(other.link, link) || other.link == link));
   }
@@ -734,9 +738,9 @@ class _$_FileDownloaderFailedOpen implements _FileDownloaderFailedOpen {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_FileDownloaderFailedOpenCopyWith<_$_FileDownloaderFailedOpen>
-      get copyWith => __$$_FileDownloaderFailedOpenCopyWithImpl<
-          _$_FileDownloaderFailedOpen>(this, _$identity);
+  _$$FileDownloaderFailedOpenImplCopyWith<_$FileDownloaderFailedOpenImpl>
+      get copyWith => __$$FileDownloaderFailedOpenImplCopyWithImpl<
+          _$FileDownloaderFailedOpenImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -816,7 +820,7 @@ class _$_FileDownloaderFailedOpen implements _FileDownloaderFailedOpen {
 abstract class _FileDownloaderFailedOpen implements FileDownloaderState {
   const factory _FileDownloaderFailedOpen(
       final Map<String, DownloadProgress> links,
-      final DownloadProgress? link) = _$_FileDownloaderFailedOpen;
+      final DownloadProgress? link) = _$FileDownloaderFailedOpenImpl;
 
   @override
   Map<String, DownloadProgress> get links;
@@ -824,6 +828,6 @@ abstract class _FileDownloaderFailedOpen implements FileDownloaderState {
   DownloadProgress? get link;
   @override
   @JsonKey(ignore: true)
-  _$$_FileDownloaderFailedOpenCopyWith<_$_FileDownloaderFailedOpen>
+  _$$FileDownloaderFailedOpenImplCopyWith<_$FileDownloaderFailedOpenImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

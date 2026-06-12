@@ -6,18 +6,20 @@ part of 'profile_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_ProfileResultDto _$$_ProfileResultDtoFromJson(Map<String, dynamic> json) =>
-    _$_ProfileResultDto(
+_$ProfileResultDtoImpl _$$ProfileResultDtoImplFromJson(
+        Map<String, dynamic> json) =>
+    _$ProfileResultDtoImpl(
       profile: ProfileDto.fromJson(json['profile'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$_ProfileResultDtoToJson(_$_ProfileResultDto instance) =>
+Map<String, dynamic> _$$ProfileResultDtoImplToJson(
+        _$ProfileResultDtoImpl instance) =>
     <String, dynamic>{
       'profile': instance.profile,
     };
 
-_$_ProfileDto _$$_ProfileDtoFromJson(Map<String, dynamic> json) =>
-    _$_ProfileDto(
+_$ProfileDtoImpl _$$ProfileDtoImplFromJson(Map<String, dynamic> json) =>
+    _$ProfileDtoImpl(
       about: json['about'] as String? ?? '',
       averageBallByCredit:
           (json['averageBallByCredit'] as num?)?.toDouble() ?? 0,
@@ -25,8 +27,8 @@ _$_ProfileDto _$$_ProfileDtoFromJson(Map<String, dynamic> json) =>
           ? null
           : DateTime.parse(json['birthDate'] as String),
       chair: json['chair'] as String? ?? '',
-      contingentPersonId: json['contingentPersonId'] as int,
-      course: json['course'] as int,
+      contingentPersonId: (json['contingentPersonId'] as num).toInt(),
+      course: (json['course'] as num).toInt(),
       cousins: (json['cousins'] as List<dynamic>?)
               ?.map((e) => CousinDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
@@ -47,14 +49,14 @@ _$_ProfileDto _$$_ProfileDtoFromJson(Map<String, dynamic> json) =>
       phoneMobile: json['phoneMobile'] as String? ?? '',
       photo: json['photo'] as String? ?? '',
       profile: json['profile'] as String? ?? '',
-      recordBookNumber: json['recordBookNumber'] as int?,
+      recordBookNumber: (json['recordBookNumber'] as num?)?.toInt(),
       resume: json['resume'] as String? ?? '',
       secondName: json['secondName'] as String,
       sex: json['sex'] as String? ?? '',
       snils: json['snils'] as String? ?? '',
     );
 
-Map<String, dynamic> _$$_ProfileDtoToJson(_$_ProfileDto instance) =>
+Map<String, dynamic> _$$ProfileDtoImplToJson(_$ProfileDtoImpl instance) =>
     <String, dynamic>{
       'about': instance.about,
       'averageBallByCredit': instance.averageBallByCredit,
@@ -86,7 +88,8 @@ Map<String, dynamic> _$$_ProfileDtoToJson(_$_ProfileDto instance) =>
       'snils': instance.snils,
     };
 
-_$_CousinDto _$$_CousinDtoFromJson(Map<String, dynamic> json) => _$_CousinDto(
+_$CousinDtoImpl _$$CousinDtoImplFromJson(Map<String, dynamic> json) =>
+    _$CousinDtoImpl(
       cousinType: json['cousinType'] as String? ?? '',
       firstName: json['firstName'] as String? ?? '',
       lastName: json['lastName'] as String? ?? '',
@@ -94,7 +97,7 @@ _$_CousinDto _$$_CousinDtoFromJson(Map<String, dynamic> json) => _$_CousinDto(
       secondName: json['secondName'] as String? ?? '',
     );
 
-Map<String, dynamic> _$$_CousinDtoToJson(_$_CousinDto instance) =>
+Map<String, dynamic> _$$CousinDtoImplToJson(_$CousinDtoImpl instance) =>
     <String, dynamic>{
       'cousinType': instance.cousinType,
       'firstName': instance.firstName,

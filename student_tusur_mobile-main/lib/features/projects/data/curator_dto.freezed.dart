@@ -12,7 +12,7 @@ part of 'curator_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CuratorDto _$CuratorDtoFromJson(Map<String, dynamic> json) {
   return _CuratorDto.fromJson(json);
@@ -92,11 +92,11 @@ class _$CuratorDtoCopyWithImpl<$Res, $Val extends CuratorDto>
 }
 
 /// @nodoc
-abstract class _$$_CuratorDtoCopyWith<$Res>
+abstract class _$$CuratorDtoImplCopyWith<$Res>
     implements $CuratorDtoCopyWith<$Res> {
-  factory _$$_CuratorDtoCopyWith(
-          _$_CuratorDto value, $Res Function(_$_CuratorDto) then) =
-      __$$_CuratorDtoCopyWithImpl<$Res>;
+  factory _$$CuratorDtoImplCopyWith(
+          _$CuratorDtoImpl value, $Res Function(_$CuratorDtoImpl) then) =
+      __$$CuratorDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -108,11 +108,11 @@ abstract class _$$_CuratorDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CuratorDtoCopyWithImpl<$Res>
-    extends _$CuratorDtoCopyWithImpl<$Res, _$_CuratorDto>
-    implements _$$_CuratorDtoCopyWith<$Res> {
-  __$$_CuratorDtoCopyWithImpl(
-      _$_CuratorDto _value, $Res Function(_$_CuratorDto) _then)
+class __$$CuratorDtoImplCopyWithImpl<$Res>
+    extends _$CuratorDtoCopyWithImpl<$Res, _$CuratorDtoImpl>
+    implements _$$CuratorDtoImplCopyWith<$Res> {
+  __$$CuratorDtoImplCopyWithImpl(
+      _$CuratorDtoImpl _value, $Res Function(_$CuratorDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -124,7 +124,7 @@ class __$$_CuratorDtoCopyWithImpl<$Res>
     Object? secondName = null,
     Object? photo = freezed,
   }) {
-    return _then(_$_CuratorDto(
+    return _then(_$CuratorDtoImpl(
       userId: null == userId
           ? _value.userId
           : userId // ignore: cast_nullable_to_non_nullable
@@ -151,8 +151,8 @@ class __$$_CuratorDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CuratorDto extends _CuratorDto {
-  const _$_CuratorDto(
+class _$CuratorDtoImpl extends _CuratorDto {
+  const _$CuratorDtoImpl(
       {required this.userId,
       required this.firstName,
       required this.lastName,
@@ -160,8 +160,8 @@ class _$_CuratorDto extends _CuratorDto {
       @ImagePathConverter() this.photo})
       : super._();
 
-  factory _$_CuratorDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CuratorDtoFromJson(json);
+  factory _$CuratorDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CuratorDtoImplFromJson(json);
 
   @override
   final String userId;
@@ -182,10 +182,10 @@ class _$_CuratorDto extends _CuratorDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CuratorDto &&
+            other is _$CuratorDtoImpl &&
             (identical(other.userId, userId) || other.userId == userId) &&
             (identical(other.firstName, firstName) ||
                 other.firstName == firstName) &&
@@ -204,12 +204,12 @@ class _$_CuratorDto extends _CuratorDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CuratorDtoCopyWith<_$_CuratorDto> get copyWith =>
-      __$$_CuratorDtoCopyWithImpl<_$_CuratorDto>(this, _$identity);
+  _$$CuratorDtoImplCopyWith<_$CuratorDtoImpl> get copyWith =>
+      __$$CuratorDtoImplCopyWithImpl<_$CuratorDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CuratorDtoToJson(
+    return _$$CuratorDtoImplToJson(
       this,
     );
   }
@@ -221,11 +221,11 @@ abstract class _CuratorDto extends CuratorDto {
       required final String firstName,
       required final String lastName,
       final String secondName,
-      @ImagePathConverter() final String? photo}) = _$_CuratorDto;
+      @ImagePathConverter() final String? photo}) = _$CuratorDtoImpl;
   const _CuratorDto._() : super._();
 
   factory _CuratorDto.fromJson(Map<String, dynamic> json) =
-      _$_CuratorDto.fromJson;
+      _$CuratorDtoImpl.fromJson;
 
   @override
   String get userId;
@@ -240,6 +240,6 @@ abstract class _CuratorDto extends CuratorDto {
   String? get photo;
   @override
   @JsonKey(ignore: true)
-  _$$_CuratorDtoCopyWith<_$_CuratorDto> get copyWith =>
+  _$$CuratorDtoImplCopyWith<_$CuratorDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

@@ -12,7 +12,7 @@ MediaDto _$MediaDtoFromJson(Map<String, dynamic> json) => MediaDto(
       preview: json['preview'] as String?,
       date: DateTime.parse(json['date'] as String),
       category: $enumDecode(_$MediaCategoryEnumMap, json['category']),
-      photoCount: json['photoCount'] as int? ?? 0,
+      photoCount: (json['photoCount'] as num?)?.toInt() ?? 0,
     );
 
 const _$MediaCategoryEnumMap = {
@@ -27,7 +27,7 @@ MediaDetailsDto _$MediaDetailsDtoFromJson(Map<String, dynamic> json) =>
       preview: json['preview'] as String?,
       date: DateTime.parse(json['date'] as String),
       category: $enumDecode(_$MediaCategoryEnumMap, json['category']),
-      photoCount: json['photoCount'] as int? ?? 0,
+      photoCount: (json['photoCount'] as num?)?.toInt() ?? 0,
       content: json['content'] as String?,
       url: json['url'] as String,
       videoUrl: json['videoUrl'] as String?,

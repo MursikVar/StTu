@@ -12,7 +12,7 @@ part of 'day_attendance_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$DayAttendanceModel {
@@ -63,22 +63,22 @@ class _$DayAttendanceModelCopyWithImpl<$Res, $Val extends DayAttendanceModel>
 }
 
 /// @nodoc
-abstract class _$$_DayAttendanceModelCopyWith<$Res>
+abstract class _$$DayAttendanceModelImplCopyWith<$Res>
     implements $DayAttendanceModelCopyWith<$Res> {
-  factory _$$_DayAttendanceModelCopyWith(_$_DayAttendanceModel value,
-          $Res Function(_$_DayAttendanceModel) then) =
-      __$$_DayAttendanceModelCopyWithImpl<$Res>;
+  factory _$$DayAttendanceModelImplCopyWith(_$DayAttendanceModelImpl value,
+          $Res Function(_$DayAttendanceModelImpl) then) =
+      __$$DayAttendanceModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({double percent, DateTime dateTime});
 }
 
 /// @nodoc
-class __$$_DayAttendanceModelCopyWithImpl<$Res>
-    extends _$DayAttendanceModelCopyWithImpl<$Res, _$_DayAttendanceModel>
-    implements _$$_DayAttendanceModelCopyWith<$Res> {
-  __$$_DayAttendanceModelCopyWithImpl(
-      _$_DayAttendanceModel _value, $Res Function(_$_DayAttendanceModel) _then)
+class __$$DayAttendanceModelImplCopyWithImpl<$Res>
+    extends _$DayAttendanceModelCopyWithImpl<$Res, _$DayAttendanceModelImpl>
+    implements _$$DayAttendanceModelImplCopyWith<$Res> {
+  __$$DayAttendanceModelImplCopyWithImpl(_$DayAttendanceModelImpl _value,
+      $Res Function(_$DayAttendanceModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -87,7 +87,7 @@ class __$$_DayAttendanceModelCopyWithImpl<$Res>
     Object? percent = null,
     Object? dateTime = null,
   }) {
-    return _then(_$_DayAttendanceModel(
+    return _then(_$DayAttendanceModelImpl(
       percent: null == percent
           ? _value.percent
           : percent // ignore: cast_nullable_to_non_nullable
@@ -102,8 +102,9 @@ class __$$_DayAttendanceModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_DayAttendanceModel implements _DayAttendanceModel {
-  const _$_DayAttendanceModel({required this.percent, required this.dateTime});
+class _$DayAttendanceModelImpl implements _DayAttendanceModel {
+  const _$DayAttendanceModelImpl(
+      {required this.percent, required this.dateTime});
 
   @override
   final double percent;
@@ -116,10 +117,10 @@ class _$_DayAttendanceModel implements _DayAttendanceModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_DayAttendanceModel &&
+            other is _$DayAttendanceModelImpl &&
             (identical(other.percent, percent) || other.percent == percent) &&
             (identical(other.dateTime, dateTime) ||
                 other.dateTime == dateTime));
@@ -131,15 +132,15 @@ class _$_DayAttendanceModel implements _DayAttendanceModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_DayAttendanceModelCopyWith<_$_DayAttendanceModel> get copyWith =>
-      __$$_DayAttendanceModelCopyWithImpl<_$_DayAttendanceModel>(
+  _$$DayAttendanceModelImplCopyWith<_$DayAttendanceModelImpl> get copyWith =>
+      __$$DayAttendanceModelImplCopyWithImpl<_$DayAttendanceModelImpl>(
           this, _$identity);
 }
 
 abstract class _DayAttendanceModel implements DayAttendanceModel {
   const factory _DayAttendanceModel(
       {required final double percent,
-      required final DateTime dateTime}) = _$_DayAttendanceModel;
+      required final DateTime dateTime}) = _$DayAttendanceModelImpl;
 
   @override
   double get percent;
@@ -147,6 +148,6 @@ abstract class _DayAttendanceModel implements DayAttendanceModel {
   DateTime get dateTime;
   @override
   @JsonKey(ignore: true)
-  _$$_DayAttendanceModelCopyWith<_$_DayAttendanceModel> get copyWith =>
+  _$$DayAttendanceModelImplCopyWith<_$DayAttendanceModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

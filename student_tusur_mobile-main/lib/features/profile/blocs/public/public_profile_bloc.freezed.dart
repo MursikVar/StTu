@@ -12,7 +12,7 @@ part of 'public_profile_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PublicProfileEvent {
@@ -75,20 +75,20 @@ class _$PublicProfileEventCopyWithImpl<$Res, $Val extends PublicProfileEvent>
 }
 
 /// @nodoc
-abstract class _$$_PublicProfileFetchedCopyWith<$Res> {
-  factory _$$_PublicProfileFetchedCopyWith(_$_PublicProfileFetched value,
-          $Res Function(_$_PublicProfileFetched) then) =
-      __$$_PublicProfileFetchedCopyWithImpl<$Res>;
+abstract class _$$PublicProfileFetchedImplCopyWith<$Res> {
+  factory _$$PublicProfileFetchedImplCopyWith(_$PublicProfileFetchedImpl value,
+          $Res Function(_$PublicProfileFetchedImpl) then) =
+      __$$PublicProfileFetchedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({int id});
 }
 
 /// @nodoc
-class __$$_PublicProfileFetchedCopyWithImpl<$Res>
-    extends _$PublicProfileEventCopyWithImpl<$Res, _$_PublicProfileFetched>
-    implements _$$_PublicProfileFetchedCopyWith<$Res> {
-  __$$_PublicProfileFetchedCopyWithImpl(_$_PublicProfileFetched _value,
-      $Res Function(_$_PublicProfileFetched) _then)
+class __$$PublicProfileFetchedImplCopyWithImpl<$Res>
+    extends _$PublicProfileEventCopyWithImpl<$Res, _$PublicProfileFetchedImpl>
+    implements _$$PublicProfileFetchedImplCopyWith<$Res> {
+  __$$PublicProfileFetchedImplCopyWithImpl(_$PublicProfileFetchedImpl _value,
+      $Res Function(_$PublicProfileFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -96,7 +96,7 @@ class __$$_PublicProfileFetchedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_PublicProfileFetched(
+    return _then(_$PublicProfileFetchedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -107,8 +107,8 @@ class __$$_PublicProfileFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PublicProfileFetched implements _PublicProfileFetched {
-  const _$_PublicProfileFetched(this.id);
+class _$PublicProfileFetchedImpl implements _PublicProfileFetched {
+  const _$PublicProfileFetchedImpl(this.id);
 
   @override
   final int id;
@@ -119,10 +119,10 @@ class _$_PublicProfileFetched implements _PublicProfileFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PublicProfileFetched &&
+            other is _$PublicProfileFetchedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -132,9 +132,10 @@ class _$_PublicProfileFetched implements _PublicProfileFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PublicProfileFetchedCopyWith<_$_PublicProfileFetched> get copyWith =>
-      __$$_PublicProfileFetchedCopyWithImpl<_$_PublicProfileFetched>(
-          this, _$identity);
+  _$$PublicProfileFetchedImplCopyWith<_$PublicProfileFetchedImpl>
+      get copyWith =>
+          __$$PublicProfileFetchedImplCopyWithImpl<_$PublicProfileFetchedImpl>(
+              this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -200,34 +201,36 @@ class _$_PublicProfileFetched implements _PublicProfileFetched {
 }
 
 abstract class _PublicProfileFetched implements PublicProfileEvent {
-  const factory _PublicProfileFetched(final int id) = _$_PublicProfileFetched;
+  const factory _PublicProfileFetched(final int id) =
+      _$PublicProfileFetchedImpl;
 
   int get id;
   @JsonKey(ignore: true)
-  _$$_PublicProfileFetchedCopyWith<_$_PublicProfileFetched> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$PublicProfileFetchedImplCopyWith<_$PublicProfileFetchedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_PublicProfileHideHintCopyWith<$Res> {
-  factory _$$_PublicProfileHideHintCopyWith(_$_PublicProfileHideHint value,
-          $Res Function(_$_PublicProfileHideHint) then) =
-      __$$_PublicProfileHideHintCopyWithImpl<$Res>;
+abstract class _$$PublicProfileHideHintImplCopyWith<$Res> {
+  factory _$$PublicProfileHideHintImplCopyWith(
+          _$PublicProfileHideHintImpl value,
+          $Res Function(_$PublicProfileHideHintImpl) then) =
+      __$$PublicProfileHideHintImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PublicProfileHideHintCopyWithImpl<$Res>
-    extends _$PublicProfileEventCopyWithImpl<$Res, _$_PublicProfileHideHint>
-    implements _$$_PublicProfileHideHintCopyWith<$Res> {
-  __$$_PublicProfileHideHintCopyWithImpl(_$_PublicProfileHideHint _value,
-      $Res Function(_$_PublicProfileHideHint) _then)
+class __$$PublicProfileHideHintImplCopyWithImpl<$Res>
+    extends _$PublicProfileEventCopyWithImpl<$Res, _$PublicProfileHideHintImpl>
+    implements _$$PublicProfileHideHintImplCopyWith<$Res> {
+  __$$PublicProfileHideHintImplCopyWithImpl(_$PublicProfileHideHintImpl _value,
+      $Res Function(_$PublicProfileHideHintImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PublicProfileHideHint implements _PublicProfileHideHint {
-  const _$_PublicProfileHideHint();
+class _$PublicProfileHideHintImpl implements _PublicProfileHideHint {
+  const _$PublicProfileHideHintImpl();
 
   @override
   String toString() {
@@ -235,9 +238,10 @@ class _$_PublicProfileHideHint implements _PublicProfileHideHint {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_PublicProfileHideHint);
+        (other.runtimeType == runtimeType &&
+            other is _$PublicProfileHideHintImpl);
   }
 
   @override
@@ -307,7 +311,7 @@ class _$_PublicProfileHideHint implements _PublicProfileHideHint {
 }
 
 abstract class _PublicProfileHideHint implements PublicProfileEvent {
-  const factory _PublicProfileHideHint() = _$_PublicProfileHideHint;
+  const factory _PublicProfileHideHint() = _$PublicProfileHideHintImpl;
 }
 
 /// @nodoc
@@ -377,25 +381,25 @@ class _$PublicProfileStateCopyWithImpl<$Res, $Val extends PublicProfileState>
 }
 
 /// @nodoc
-abstract class _$$_PublicProfileLoadingCopyWith<$Res> {
-  factory _$$_PublicProfileLoadingCopyWith(_$_PublicProfileLoading value,
-          $Res Function(_$_PublicProfileLoading) then) =
-      __$$_PublicProfileLoadingCopyWithImpl<$Res>;
+abstract class _$$PublicProfileLoadingImplCopyWith<$Res> {
+  factory _$$PublicProfileLoadingImplCopyWith(_$PublicProfileLoadingImpl value,
+          $Res Function(_$PublicProfileLoadingImpl) then) =
+      __$$PublicProfileLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PublicProfileLoadingCopyWithImpl<$Res>
-    extends _$PublicProfileStateCopyWithImpl<$Res, _$_PublicProfileLoading>
-    implements _$$_PublicProfileLoadingCopyWith<$Res> {
-  __$$_PublicProfileLoadingCopyWithImpl(_$_PublicProfileLoading _value,
-      $Res Function(_$_PublicProfileLoading) _then)
+class __$$PublicProfileLoadingImplCopyWithImpl<$Res>
+    extends _$PublicProfileStateCopyWithImpl<$Res, _$PublicProfileLoadingImpl>
+    implements _$$PublicProfileLoadingImplCopyWith<$Res> {
+  __$$PublicProfileLoadingImplCopyWithImpl(_$PublicProfileLoadingImpl _value,
+      $Res Function(_$PublicProfileLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PublicProfileLoading implements _PublicProfileLoading {
-  const _$_PublicProfileLoading();
+class _$PublicProfileLoadingImpl implements _PublicProfileLoading {
+  const _$PublicProfileLoadingImpl();
 
   @override
   String toString() {
@@ -403,9 +407,10 @@ class _$_PublicProfileLoading implements _PublicProfileLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_PublicProfileLoading);
+        (other.runtimeType == runtimeType &&
+            other is _$PublicProfileLoadingImpl);
   }
 
   @override
@@ -481,29 +486,29 @@ class _$_PublicProfileLoading implements _PublicProfileLoading {
 }
 
 abstract class _PublicProfileLoading implements PublicProfileState {
-  const factory _PublicProfileLoading() = _$_PublicProfileLoading;
+  const factory _PublicProfileLoading() = _$PublicProfileLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_PublicProfileFailureCopyWith<$Res> {
-  factory _$$_PublicProfileFailureCopyWith(_$_PublicProfileFailure value,
-          $Res Function(_$_PublicProfileFailure) then) =
-      __$$_PublicProfileFailureCopyWithImpl<$Res>;
+abstract class _$$PublicProfileFailureImplCopyWith<$Res> {
+  factory _$$PublicProfileFailureImplCopyWith(_$PublicProfileFailureImpl value,
+          $Res Function(_$PublicProfileFailureImpl) then) =
+      __$$PublicProfileFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PublicProfileFailureCopyWithImpl<$Res>
-    extends _$PublicProfileStateCopyWithImpl<$Res, _$_PublicProfileFailure>
-    implements _$$_PublicProfileFailureCopyWith<$Res> {
-  __$$_PublicProfileFailureCopyWithImpl(_$_PublicProfileFailure _value,
-      $Res Function(_$_PublicProfileFailure) _then)
+class __$$PublicProfileFailureImplCopyWithImpl<$Res>
+    extends _$PublicProfileStateCopyWithImpl<$Res, _$PublicProfileFailureImpl>
+    implements _$$PublicProfileFailureImplCopyWith<$Res> {
+  __$$PublicProfileFailureImplCopyWithImpl(_$PublicProfileFailureImpl _value,
+      $Res Function(_$PublicProfileFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PublicProfileFailure implements _PublicProfileFailure {
-  const _$_PublicProfileFailure();
+class _$PublicProfileFailureImpl implements _PublicProfileFailure {
+  const _$PublicProfileFailureImpl();
 
   @override
   String toString() {
@@ -511,9 +516,10 @@ class _$_PublicProfileFailure implements _PublicProfileFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_PublicProfileFailure);
+        (other.runtimeType == runtimeType &&
+            other is _$PublicProfileFailureImpl);
   }
 
   @override
@@ -589,14 +595,14 @@ class _$_PublicProfileFailure implements _PublicProfileFailure {
 }
 
 abstract class _PublicProfileFailure implements PublicProfileState {
-  const factory _PublicProfileFailure() = _$_PublicProfileFailure;
+  const factory _PublicProfileFailure() = _$PublicProfileFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$PublicProfileLoadedCopyWith<$Res> {
-  factory _$$PublicProfileLoadedCopyWith(_$PublicProfileLoaded value,
-          $Res Function(_$PublicProfileLoaded) then) =
-      __$$PublicProfileLoadedCopyWithImpl<$Res>;
+abstract class _$$PublicProfileLoadedImplCopyWith<$Res> {
+  factory _$$PublicProfileLoadedImplCopyWith(_$PublicProfileLoadedImpl value,
+          $Res Function(_$PublicProfileLoadedImpl) then) =
+      __$$PublicProfileLoadedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({ProfileModel profile, bool showHint});
 
@@ -604,11 +610,11 @@ abstract class _$$PublicProfileLoadedCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$PublicProfileLoadedCopyWithImpl<$Res>
-    extends _$PublicProfileStateCopyWithImpl<$Res, _$PublicProfileLoaded>
-    implements _$$PublicProfileLoadedCopyWith<$Res> {
-  __$$PublicProfileLoadedCopyWithImpl(
-      _$PublicProfileLoaded _value, $Res Function(_$PublicProfileLoaded) _then)
+class __$$PublicProfileLoadedImplCopyWithImpl<$Res>
+    extends _$PublicProfileStateCopyWithImpl<$Res, _$PublicProfileLoadedImpl>
+    implements _$$PublicProfileLoadedImplCopyWith<$Res> {
+  __$$PublicProfileLoadedImplCopyWithImpl(_$PublicProfileLoadedImpl _value,
+      $Res Function(_$PublicProfileLoadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -617,7 +623,7 @@ class __$$PublicProfileLoadedCopyWithImpl<$Res>
     Object? profile = null,
     Object? showHint = null,
   }) {
-    return _then(_$PublicProfileLoaded(
+    return _then(_$PublicProfileLoadedImpl(
       null == profile
           ? _value.profile
           : profile // ignore: cast_nullable_to_non_nullable
@@ -640,8 +646,8 @@ class __$$PublicProfileLoadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$PublicProfileLoaded implements PublicProfileLoaded {
-  const _$PublicProfileLoaded(this.profile, {required this.showHint});
+class _$PublicProfileLoadedImpl implements PublicProfileLoaded {
+  const _$PublicProfileLoadedImpl(this.profile, {required this.showHint});
 
   @override
   final ProfileModel profile;
@@ -654,10 +660,10 @@ class _$PublicProfileLoaded implements PublicProfileLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$PublicProfileLoaded &&
+            other is _$PublicProfileLoadedImpl &&
             (identical(other.profile, profile) || other.profile == profile) &&
             (identical(other.showHint, showHint) ||
                 other.showHint == showHint));
@@ -669,8 +675,8 @@ class _$PublicProfileLoaded implements PublicProfileLoaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$PublicProfileLoadedCopyWith<_$PublicProfileLoaded> get copyWith =>
-      __$$PublicProfileLoadedCopyWithImpl<_$PublicProfileLoaded>(
+  _$$PublicProfileLoadedImplCopyWith<_$PublicProfileLoadedImpl> get copyWith =>
+      __$$PublicProfileLoadedImplCopyWithImpl<_$PublicProfileLoadedImpl>(
           this, _$identity);
 
   @override
@@ -744,11 +750,11 @@ class _$PublicProfileLoaded implements PublicProfileLoaded {
 
 abstract class PublicProfileLoaded implements PublicProfileState {
   const factory PublicProfileLoaded(final ProfileModel profile,
-      {required final bool showHint}) = _$PublicProfileLoaded;
+      {required final bool showHint}) = _$PublicProfileLoadedImpl;
 
   ProfileModel get profile;
   bool get showHint;
   @JsonKey(ignore: true)
-  _$$PublicProfileLoadedCopyWith<_$PublicProfileLoaded> get copyWith =>
+  _$$PublicProfileLoadedImplCopyWith<_$PublicProfileLoadedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

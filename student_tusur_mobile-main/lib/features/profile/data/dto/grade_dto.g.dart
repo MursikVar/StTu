@@ -7,12 +7,12 @@ part of 'grade_dto.dart';
 // **************************************************************************
 
 GradeDto _$GradeDtoFromJson(Map<String, dynamic> json) => GradeDto(
-      id: json['id'] as int,
-      grade: json['grade'] as int,
+      id: (json['id'] as num).toInt(),
+      grade: (json['grade'] as num).toInt(),
       gradeLabel: json['gradeLabel'] as String,
       kind: json['kind'] as String,
       kindLabel: json['kindLabel'] as String,
-      onTime: json['onTime'] as int,
+      onTime: (json['onTime'] as num).toInt(),
       reAttested: json['reAttested'] as bool,
     );
 

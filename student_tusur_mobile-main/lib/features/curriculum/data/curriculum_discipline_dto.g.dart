@@ -6,18 +6,18 @@ part of 'curriculum_discipline_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_CurriculumDisciplineDto _$$_CurriculumDisciplineDtoFromJson(
+_$CurriculumDisciplineDtoImpl _$$CurriculumDisciplineDtoImplFromJson(
         Map<String, dynamic> json) =>
-    _$_CurriculumDisciplineDto(
+    _$CurriculumDisciplineDtoImpl(
       disciplineId: json['disciplineId'] as String,
       title: json['title'] as String,
       isAdaptive: json['isAdaptive'] as bool? ?? false,
-      semesterNumber: json['semesterNumber'] as int,
+      semesterNumber: (json['semesterNumber'] as num).toInt(),
       kind: json['kind'] as String? ?? '',
     );
 
-Map<String, dynamic> _$$_CurriculumDisciplineDtoToJson(
-        _$_CurriculumDisciplineDto instance) =>
+Map<String, dynamic> _$$CurriculumDisciplineDtoImplToJson(
+        _$CurriculumDisciplineDtoImpl instance) =>
     <String, dynamic>{
       'disciplineId': instance.disciplineId,
       'title': instance.title,

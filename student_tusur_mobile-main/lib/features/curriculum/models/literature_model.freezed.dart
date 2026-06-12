@@ -12,7 +12,7 @@ part of 'literature_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$LiteratureModel {
@@ -135,11 +135,11 @@ class _$LiteratureModelCopyWithImpl<$Res, $Val extends LiteratureModel>
 }
 
 /// @nodoc
-abstract class _$$_LiteratureModelCopyWith<$Res>
+abstract class _$$LiteratureModelImplCopyWith<$Res>
     implements $LiteratureModelCopyWith<$Res> {
-  factory _$$_LiteratureModelCopyWith(
-          _$_LiteratureModel value, $Res Function(_$_LiteratureModel) then) =
-      __$$_LiteratureModelCopyWithImpl<$Res>;
+  factory _$$LiteratureModelImplCopyWith(_$LiteratureModelImpl value,
+          $Res Function(_$LiteratureModelImpl) then) =
+      __$$LiteratureModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -158,11 +158,11 @@ abstract class _$$_LiteratureModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_LiteratureModelCopyWithImpl<$Res>
-    extends _$LiteratureModelCopyWithImpl<$Res, _$_LiteratureModel>
-    implements _$$_LiteratureModelCopyWith<$Res> {
-  __$$_LiteratureModelCopyWithImpl(
-      _$_LiteratureModel _value, $Res Function(_$_LiteratureModel) _then)
+class __$$LiteratureModelImplCopyWithImpl<$Res>
+    extends _$LiteratureModelCopyWithImpl<$Res, _$LiteratureModelImpl>
+    implements _$$LiteratureModelImplCopyWith<$Res> {
+  __$$LiteratureModelImplCopyWithImpl(
+      _$LiteratureModelImpl _value, $Res Function(_$LiteratureModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -181,7 +181,7 @@ class __$$_LiteratureModelCopyWithImpl<$Res>
     Object? content = null,
     Object? hasFullView = null,
   }) {
-    return _then(_$_LiteratureModel(
+    return _then(_$LiteratureModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -236,8 +236,8 @@ class __$$_LiteratureModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_LiteratureModel implements _LiteratureModel {
-  const _$_LiteratureModel(
+class _$LiteratureModelImpl implements _LiteratureModel {
+  const _$LiteratureModelImpl(
       {required this.id,
       required this.title,
       required this.url,
@@ -285,10 +285,10 @@ class _$_LiteratureModel implements _LiteratureModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_LiteratureModel &&
+            other is _$LiteratureModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.url, url) || other.url == url) &&
@@ -328,8 +328,9 @@ class _$_LiteratureModel implements _LiteratureModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_LiteratureModelCopyWith<_$_LiteratureModel> get copyWith =>
-      __$$_LiteratureModelCopyWithImpl<_$_LiteratureModel>(this, _$identity);
+  _$$LiteratureModelImplCopyWith<_$LiteratureModelImpl> get copyWith =>
+      __$$LiteratureModelImplCopyWithImpl<_$LiteratureModelImpl>(
+          this, _$identity);
 }
 
 abstract class _LiteratureModel implements LiteratureModel {
@@ -345,7 +346,7 @@ abstract class _LiteratureModel implements LiteratureModel {
       required final int pageCount,
       required final String type,
       required final String content,
-      required final bool hasFullView}) = _$_LiteratureModel;
+      required final bool hasFullView}) = _$LiteratureModelImpl;
 
   @override
   String get id;
@@ -373,6 +374,6 @@ abstract class _LiteratureModel implements LiteratureModel {
   bool get hasFullView;
   @override
   @JsonKey(ignore: true)
-  _$$_LiteratureModelCopyWith<_$_LiteratureModel> get copyWith =>
+  _$$LiteratureModelImplCopyWith<_$LiteratureModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

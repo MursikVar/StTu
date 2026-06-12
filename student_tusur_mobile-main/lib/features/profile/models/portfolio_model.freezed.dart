@@ -12,7 +12,7 @@ part of 'portfolio_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PortfolioResultModel {
@@ -97,11 +97,11 @@ class _$PortfolioResultModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_PortfolioResultModelCopyWith<$Res>
+abstract class _$$PortfolioResultModelImplCopyWith<$Res>
     implements $PortfolioResultModelCopyWith<$Res> {
-  factory _$$_PortfolioResultModelCopyWith(_$_PortfolioResultModel value,
-          $Res Function(_$_PortfolioResultModel) then) =
-      __$$_PortfolioResultModelCopyWithImpl<$Res>;
+  factory _$$PortfolioResultModelImplCopyWith(_$PortfolioResultModelImpl value,
+          $Res Function(_$PortfolioResultModelImpl) then) =
+      __$$PortfolioResultModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -114,11 +114,11 @@ abstract class _$$_PortfolioResultModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_PortfolioResultModelCopyWithImpl<$Res>
-    extends _$PortfolioResultModelCopyWithImpl<$Res, _$_PortfolioResultModel>
-    implements _$$_PortfolioResultModelCopyWith<$Res> {
-  __$$_PortfolioResultModelCopyWithImpl(_$_PortfolioResultModel _value,
-      $Res Function(_$_PortfolioResultModel) _then)
+class __$$PortfolioResultModelImplCopyWithImpl<$Res>
+    extends _$PortfolioResultModelCopyWithImpl<$Res, _$PortfolioResultModelImpl>
+    implements _$$PortfolioResultModelImplCopyWith<$Res> {
+  __$$PortfolioResultModelImplCopyWithImpl(_$PortfolioResultModelImpl _value,
+      $Res Function(_$PortfolioResultModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -131,7 +131,7 @@ class __$$_PortfolioResultModelCopyWithImpl<$Res>
     Object? scientificActivityResults = null,
     Object? finalQualifyingWorks = null,
   }) {
-    return _then(_$_PortfolioResultModel(
+    return _then(_$PortfolioResultModelImpl(
       courseProjects: null == courseProjects
           ? _value._courseProjects
           : courseProjects // ignore: cast_nullable_to_non_nullable
@@ -162,8 +162,8 @@ class __$$_PortfolioResultModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PortfolioResultModel extends _PortfolioResultModel {
-  const _$_PortfolioResultModel(
+class _$PortfolioResultModelImpl extends _PortfolioResultModel {
+  const _$PortfolioResultModelImpl(
       {final List<PortfolioModel> courseProjects = const [],
       final List<PortfolioModel> practices = const [],
       final List<PortfolioModel> essays = const [],
@@ -241,10 +241,10 @@ class _$_PortfolioResultModel extends _PortfolioResultModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PortfolioResultModel &&
+            other is _$PortfolioResultModelImpl &&
             const DeepCollectionEquality()
                 .equals(other._courseProjects, _courseProjects) &&
             const DeepCollectionEquality()
@@ -271,9 +271,10 @@ class _$_PortfolioResultModel extends _PortfolioResultModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PortfolioResultModelCopyWith<_$_PortfolioResultModel> get copyWith =>
-      __$$_PortfolioResultModelCopyWithImpl<_$_PortfolioResultModel>(
-          this, _$identity);
+  _$$PortfolioResultModelImplCopyWith<_$PortfolioResultModelImpl>
+      get copyWith =>
+          __$$PortfolioResultModelImplCopyWithImpl<_$PortfolioResultModelImpl>(
+              this, _$identity);
 }
 
 abstract class _PortfolioResultModel extends PortfolioResultModel {
@@ -284,7 +285,7 @@ abstract class _PortfolioResultModel extends PortfolioResultModel {
           final List<PortfolioModel> groupProjectTraining,
           final List<PortfolioModel> scientificActivityResults,
           final List<PortfolioModel> finalQualifyingWorks}) =
-      _$_PortfolioResultModel;
+      _$PortfolioResultModelImpl;
   const _PortfolioResultModel._() : super._();
 
   @override
@@ -301,8 +302,8 @@ abstract class _PortfolioResultModel extends PortfolioResultModel {
   List<PortfolioModel> get finalQualifyingWorks;
   @override
   @JsonKey(ignore: true)
-  _$$_PortfolioResultModelCopyWith<_$_PortfolioResultModel> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$PortfolioResultModelImplCopyWith<_$PortfolioResultModelImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
@@ -412,11 +413,11 @@ class _$PortfolioModelCopyWithImpl<$Res, $Val extends PortfolioModel>
 }
 
 /// @nodoc
-abstract class _$$_PortfolioModelCopyWith<$Res>
+abstract class _$$PortfolioModelImplCopyWith<$Res>
     implements $PortfolioModelCopyWith<$Res> {
-  factory _$$_PortfolioModelCopyWith(
-          _$_PortfolioModel value, $Res Function(_$_PortfolioModel) then) =
-      __$$_PortfolioModelCopyWithImpl<$Res>;
+  factory _$$PortfolioModelImplCopyWith(_$PortfolioModelImpl value,
+          $Res Function(_$PortfolioModelImpl) then) =
+      __$$PortfolioModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -433,11 +434,11 @@ abstract class _$$_PortfolioModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_PortfolioModelCopyWithImpl<$Res>
-    extends _$PortfolioModelCopyWithImpl<$Res, _$_PortfolioModel>
-    implements _$$_PortfolioModelCopyWith<$Res> {
-  __$$_PortfolioModelCopyWithImpl(
-      _$_PortfolioModel _value, $Res Function(_$_PortfolioModel) _then)
+class __$$PortfolioModelImplCopyWithImpl<$Res>
+    extends _$PortfolioModelCopyWithImpl<$Res, _$PortfolioModelImpl>
+    implements _$$PortfolioModelImplCopyWith<$Res> {
+  __$$PortfolioModelImplCopyWithImpl(
+      _$PortfolioModelImpl _value, $Res Function(_$PortfolioModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -454,7 +455,7 @@ class __$$_PortfolioModelCopyWithImpl<$Res>
     Object? stage = null,
     Object? plagiarism = null,
   }) {
-    return _then(_$_PortfolioModel(
+    return _then(_$PortfolioModelImpl(
       title: null == title
           ? _value.title
           : title // ignore: cast_nullable_to_non_nullable
@@ -501,8 +502,8 @@ class __$$_PortfolioModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PortfolioModel implements _PortfolioModel {
-  const _$_PortfolioModel(
+class _$PortfolioModelImpl implements _PortfolioModel {
+  const _$PortfolioModelImpl(
       {required this.title,
       required this.link,
       this.reviewLink = '',
@@ -549,10 +550,10 @@ class _$_PortfolioModel implements _PortfolioModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PortfolioModel &&
+            other is _$PortfolioModelImpl &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.link, link) || other.link == link) &&
             (identical(other.reviewLink, reviewLink) ||
@@ -577,8 +578,9 @@ class _$_PortfolioModel implements _PortfolioModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PortfolioModelCopyWith<_$_PortfolioModel> get copyWith =>
-      __$$_PortfolioModelCopyWithImpl<_$_PortfolioModel>(this, _$identity);
+  _$$PortfolioModelImplCopyWith<_$PortfolioModelImpl> get copyWith =>
+      __$$PortfolioModelImplCopyWithImpl<_$PortfolioModelImpl>(
+          this, _$identity);
 }
 
 abstract class _PortfolioModel implements PortfolioModel {
@@ -592,7 +594,7 @@ abstract class _PortfolioModel implements PortfolioModel {
       final String semester,
       final String type,
       final String stage,
-      final String plagiarism}) = _$_PortfolioModel;
+      final String plagiarism}) = _$PortfolioModelImpl;
 
   @override
   String get title;
@@ -616,6 +618,6 @@ abstract class _PortfolioModel implements PortfolioModel {
   String get plagiarism;
   @override
   @JsonKey(ignore: true)
-  _$$_PortfolioModelCopyWith<_$_PortfolioModel> get copyWith =>
+  _$$PortfolioModelImplCopyWith<_$PortfolioModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

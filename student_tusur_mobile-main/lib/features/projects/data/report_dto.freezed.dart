@@ -12,7 +12,7 @@ part of 'report_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 ReportDto _$ReportDtoFromJson(Map<String, dynamic> json) {
   return _ReportDto.fromJson(json);
@@ -90,10 +90,11 @@ class _$ReportDtoCopyWithImpl<$Res, $Val extends ReportDto>
 }
 
 /// @nodoc
-abstract class _$$_ReportDtoCopyWith<$Res> implements $ReportDtoCopyWith<$Res> {
-  factory _$$_ReportDtoCopyWith(
-          _$_ReportDto value, $Res Function(_$_ReportDto) then) =
-      __$$_ReportDtoCopyWithImpl<$Res>;
+abstract class _$$ReportDtoImplCopyWith<$Res>
+    implements $ReportDtoCopyWith<$Res> {
+  factory _$$ReportDtoImplCopyWith(
+          _$ReportDtoImpl value, $Res Function(_$ReportDtoImpl) then) =
+      __$$ReportDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -105,11 +106,11 @@ abstract class _$$_ReportDtoCopyWith<$Res> implements $ReportDtoCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_ReportDtoCopyWithImpl<$Res>
-    extends _$ReportDtoCopyWithImpl<$Res, _$_ReportDto>
-    implements _$$_ReportDtoCopyWith<$Res> {
-  __$$_ReportDtoCopyWithImpl(
-      _$_ReportDto _value, $Res Function(_$_ReportDto) _then)
+class __$$ReportDtoImplCopyWithImpl<$Res>
+    extends _$ReportDtoCopyWithImpl<$Res, _$ReportDtoImpl>
+    implements _$$ReportDtoImplCopyWith<$Res> {
+  __$$ReportDtoImplCopyWithImpl(
+      _$ReportDtoImpl _value, $Res Function(_$ReportDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -121,7 +122,7 @@ class __$$_ReportDtoCopyWithImpl<$Res>
     Object? finishDate = null,
     Object? studentReports = null,
   }) {
-    return _then(_$_ReportDto(
+    return _then(_$ReportDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -148,8 +149,8 @@ class __$$_ReportDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_ReportDto implements _ReportDto {
-  const _$_ReportDto(
+class _$ReportDtoImpl implements _ReportDto {
+  const _$ReportDtoImpl(
       {required this.id,
       required this.name,
       required this.startDate,
@@ -157,8 +158,8 @@ class _$_ReportDto implements _ReportDto {
       final List<dynamic> studentReports = const []})
       : _studentReports = studentReports;
 
-  factory _$_ReportDto.fromJson(Map<String, dynamic> json) =>
-      _$$_ReportDtoFromJson(json);
+  factory _$ReportDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$ReportDtoImplFromJson(json);
 
   @override
   final int id;
@@ -183,10 +184,10 @@ class _$_ReportDto implements _ReportDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ReportDto &&
+            other is _$ReportDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.startDate, startDate) ||
@@ -205,12 +206,12 @@ class _$_ReportDto implements _ReportDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ReportDtoCopyWith<_$_ReportDto> get copyWith =>
-      __$$_ReportDtoCopyWithImpl<_$_ReportDto>(this, _$identity);
+  _$$ReportDtoImplCopyWith<_$ReportDtoImpl> get copyWith =>
+      __$$ReportDtoImplCopyWithImpl<_$ReportDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_ReportDtoToJson(
+    return _$$ReportDtoImplToJson(
       this,
     );
   }
@@ -222,10 +223,10 @@ abstract class _ReportDto implements ReportDto {
       required final String name,
       required final DateTime startDate,
       required final DateTime finishDate,
-      final List<dynamic> studentReports}) = _$_ReportDto;
+      final List<dynamic> studentReports}) = _$ReportDtoImpl;
 
   factory _ReportDto.fromJson(Map<String, dynamic> json) =
-      _$_ReportDto.fromJson;
+      _$ReportDtoImpl.fromJson;
 
   @override
   int get id;
@@ -239,6 +240,6 @@ abstract class _ReportDto implements ReportDto {
   List<dynamic> get studentReports;
   @override
   @JsonKey(ignore: true)
-  _$$_ReportDtoCopyWith<_$_ReportDto> get copyWith =>
+  _$$ReportDtoImplCopyWith<_$ReportDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

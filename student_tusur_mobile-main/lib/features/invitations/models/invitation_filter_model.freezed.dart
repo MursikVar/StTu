@@ -12,7 +12,7 @@ part of 'invitation_filter_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$InvitationFilterModel {
@@ -73,11 +73,12 @@ class _$InvitationFilterModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_InvitationFilterModelCopyWith<$Res>
+abstract class _$$InvitationFilterModelImplCopyWith<$Res>
     implements $InvitationFilterModelCopyWith<$Res> {
-  factory _$$_InvitationFilterModelCopyWith(_$_InvitationFilterModel value,
-          $Res Function(_$_InvitationFilterModel) then) =
-      __$$_InvitationFilterModelCopyWithImpl<$Res>;
+  factory _$$InvitationFilterModelImplCopyWith(
+          _$InvitationFilterModelImpl value,
+          $Res Function(_$InvitationFilterModelImpl) then) =
+      __$$InvitationFilterModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -87,11 +88,12 @@ abstract class _$$_InvitationFilterModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_InvitationFilterModelCopyWithImpl<$Res>
-    extends _$InvitationFilterModelCopyWithImpl<$Res, _$_InvitationFilterModel>
-    implements _$$_InvitationFilterModelCopyWith<$Res> {
-  __$$_InvitationFilterModelCopyWithImpl(_$_InvitationFilterModel _value,
-      $Res Function(_$_InvitationFilterModel) _then)
+class __$$InvitationFilterModelImplCopyWithImpl<$Res>
+    extends _$InvitationFilterModelCopyWithImpl<$Res,
+        _$InvitationFilterModelImpl>
+    implements _$$InvitationFilterModelImplCopyWith<$Res> {
+  __$$InvitationFilterModelImplCopyWithImpl(_$InvitationFilterModelImpl _value,
+      $Res Function(_$InvitationFilterModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -101,7 +103,7 @@ class __$$_InvitationFilterModelCopyWithImpl<$Res>
     Object? companies = null,
     Object? roles = null,
   }) {
-    return _then(_$_InvitationFilterModel(
+    return _then(_$InvitationFilterModelImpl(
       statuses: null == statuses
           ? _value._statuses
           : statuses // ignore: cast_nullable_to_non_nullable
@@ -120,8 +122,8 @@ class __$$_InvitationFilterModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_InvitationFilterModel extends _InvitationFilterModel {
-  const _$_InvitationFilterModel(
+class _$InvitationFilterModelImpl extends _InvitationFilterModel {
+  const _$InvitationFilterModelImpl(
       {final List<InvitationStatus> statuses = const [],
       final List<FilterItemModel> companies = const [],
       final List<FilterItemModel> roles = const []})
@@ -163,10 +165,10 @@ class _$_InvitationFilterModel extends _InvitationFilterModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_InvitationFilterModel &&
+            other is _$InvitationFilterModelImpl &&
             const DeepCollectionEquality().equals(other._statuses, _statuses) &&
             const DeepCollectionEquality()
                 .equals(other._companies, _companies) &&
@@ -183,16 +185,16 @@ class _$_InvitationFilterModel extends _InvitationFilterModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_InvitationFilterModelCopyWith<_$_InvitationFilterModel> get copyWith =>
-      __$$_InvitationFilterModelCopyWithImpl<_$_InvitationFilterModel>(
-          this, _$identity);
+  _$$InvitationFilterModelImplCopyWith<_$InvitationFilterModelImpl>
+      get copyWith => __$$InvitationFilterModelImplCopyWithImpl<
+          _$InvitationFilterModelImpl>(this, _$identity);
 }
 
 abstract class _InvitationFilterModel extends InvitationFilterModel {
   const factory _InvitationFilterModel(
       {final List<InvitationStatus> statuses,
       final List<FilterItemModel> companies,
-      final List<FilterItemModel> roles}) = _$_InvitationFilterModel;
+      final List<FilterItemModel> roles}) = _$InvitationFilterModelImpl;
   const _InvitationFilterModel._() : super._();
 
   @override
@@ -203,6 +205,6 @@ abstract class _InvitationFilterModel extends InvitationFilterModel {
   List<FilterItemModel> get roles;
   @override
   @JsonKey(ignore: true)
-  _$$_InvitationFilterModelCopyWith<_$_InvitationFilterModel> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$InvitationFilterModelImplCopyWith<_$InvitationFilterModelImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }

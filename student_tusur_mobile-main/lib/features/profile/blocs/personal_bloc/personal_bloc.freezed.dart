@@ -12,7 +12,7 @@ part of 'personal_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PersonalEvent {
@@ -81,20 +81,20 @@ class _$PersonalEventCopyWithImpl<$Res, $Val extends PersonalEvent>
 }
 
 /// @nodoc
-abstract class _$$_PersonalRequestedCopyWith<$Res> {
-  factory _$$_PersonalRequestedCopyWith(_$_PersonalRequested value,
-          $Res Function(_$_PersonalRequested) then) =
-      __$$_PersonalRequestedCopyWithImpl<$Res>;
+abstract class _$$PersonalRequestedImplCopyWith<$Res> {
+  factory _$$PersonalRequestedImplCopyWith(_$PersonalRequestedImpl value,
+          $Res Function(_$PersonalRequestedImpl) then) =
+      __$$PersonalRequestedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({int profileId});
 }
 
 /// @nodoc
-class __$$_PersonalRequestedCopyWithImpl<$Res>
-    extends _$PersonalEventCopyWithImpl<$Res, _$_PersonalRequested>
-    implements _$$_PersonalRequestedCopyWith<$Res> {
-  __$$_PersonalRequestedCopyWithImpl(
-      _$_PersonalRequested _value, $Res Function(_$_PersonalRequested) _then)
+class __$$PersonalRequestedImplCopyWithImpl<$Res>
+    extends _$PersonalEventCopyWithImpl<$Res, _$PersonalRequestedImpl>
+    implements _$$PersonalRequestedImplCopyWith<$Res> {
+  __$$PersonalRequestedImplCopyWithImpl(_$PersonalRequestedImpl _value,
+      $Res Function(_$PersonalRequestedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -102,7 +102,7 @@ class __$$_PersonalRequestedCopyWithImpl<$Res>
   $Res call({
     Object? profileId = null,
   }) {
-    return _then(_$_PersonalRequested(
+    return _then(_$PersonalRequestedImpl(
       null == profileId
           ? _value.profileId
           : profileId // ignore: cast_nullable_to_non_nullable
@@ -113,8 +113,8 @@ class __$$_PersonalRequestedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PersonalRequested implements _PersonalRequested {
-  const _$_PersonalRequested(this.profileId);
+class _$PersonalRequestedImpl implements _PersonalRequested {
+  const _$PersonalRequestedImpl(this.profileId);
 
   @override
   final int profileId;
@@ -125,10 +125,10 @@ class _$_PersonalRequested implements _PersonalRequested {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PersonalRequested &&
+            other is _$PersonalRequestedImpl &&
             (identical(other.profileId, profileId) ||
                 other.profileId == profileId));
   }
@@ -139,8 +139,8 @@ class _$_PersonalRequested implements _PersonalRequested {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PersonalRequestedCopyWith<_$_PersonalRequested> get copyWith =>
-      __$$_PersonalRequestedCopyWithImpl<_$_PersonalRequested>(
+  _$$PersonalRequestedImplCopyWith<_$PersonalRequestedImpl> get copyWith =>
+      __$$PersonalRequestedImplCopyWithImpl<_$PersonalRequestedImpl>(
           this, _$identity);
 
   @override
@@ -213,34 +213,35 @@ class _$_PersonalRequested implements _PersonalRequested {
 }
 
 abstract class _PersonalRequested implements PersonalEvent {
-  const factory _PersonalRequested(final int profileId) = _$_PersonalRequested;
+  const factory _PersonalRequested(final int profileId) =
+      _$PersonalRequestedImpl;
 
   int get profileId;
   @JsonKey(ignore: true)
-  _$$_PersonalRequestedCopyWith<_$_PersonalRequested> get copyWith =>
+  _$$PersonalRequestedImplCopyWith<_$PersonalRequestedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_PersonalHideHintCopyWith<$Res> {
-  factory _$$_PersonalHideHintCopyWith(
-          _$_PersonalHideHint value, $Res Function(_$_PersonalHideHint) then) =
-      __$$_PersonalHideHintCopyWithImpl<$Res>;
+abstract class _$$PersonalHideHintImplCopyWith<$Res> {
+  factory _$$PersonalHideHintImplCopyWith(_$PersonalHideHintImpl value,
+          $Res Function(_$PersonalHideHintImpl) then) =
+      __$$PersonalHideHintImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PersonalHideHintCopyWithImpl<$Res>
-    extends _$PersonalEventCopyWithImpl<$Res, _$_PersonalHideHint>
-    implements _$$_PersonalHideHintCopyWith<$Res> {
-  __$$_PersonalHideHintCopyWithImpl(
-      _$_PersonalHideHint _value, $Res Function(_$_PersonalHideHint) _then)
+class __$$PersonalHideHintImplCopyWithImpl<$Res>
+    extends _$PersonalEventCopyWithImpl<$Res, _$PersonalHideHintImpl>
+    implements _$$PersonalHideHintImplCopyWith<$Res> {
+  __$$PersonalHideHintImplCopyWithImpl(_$PersonalHideHintImpl _value,
+      $Res Function(_$PersonalHideHintImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PersonalHideHint implements _PersonalHideHint {
-  const _$_PersonalHideHint();
+class _$PersonalHideHintImpl implements _PersonalHideHint {
+  const _$PersonalHideHintImpl();
 
   @override
   String toString() {
@@ -248,9 +249,9 @@ class _$_PersonalHideHint implements _PersonalHideHint {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_PersonalHideHint);
+        (other.runtimeType == runtimeType && other is _$PersonalHideHintImpl);
   }
 
   @override
@@ -326,24 +327,24 @@ class _$_PersonalHideHint implements _PersonalHideHint {
 }
 
 abstract class _PersonalHideHint implements PersonalEvent {
-  const factory _PersonalHideHint() = _$_PersonalHideHint;
+  const factory _PersonalHideHint() = _$PersonalHideHintImpl;
 }
 
 /// @nodoc
-abstract class _$$_PersonalUpdateAboutCopyWith<$Res> {
-  factory _$$_PersonalUpdateAboutCopyWith(_$_PersonalUpdateAbout value,
-          $Res Function(_$_PersonalUpdateAbout) then) =
-      __$$_PersonalUpdateAboutCopyWithImpl<$Res>;
+abstract class _$$PersonalUpdateAboutImplCopyWith<$Res> {
+  factory _$$PersonalUpdateAboutImplCopyWith(_$PersonalUpdateAboutImpl value,
+          $Res Function(_$PersonalUpdateAboutImpl) then) =
+      __$$PersonalUpdateAboutImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String text});
 }
 
 /// @nodoc
-class __$$_PersonalUpdateAboutCopyWithImpl<$Res>
-    extends _$PersonalEventCopyWithImpl<$Res, _$_PersonalUpdateAbout>
-    implements _$$_PersonalUpdateAboutCopyWith<$Res> {
-  __$$_PersonalUpdateAboutCopyWithImpl(_$_PersonalUpdateAbout _value,
-      $Res Function(_$_PersonalUpdateAbout) _then)
+class __$$PersonalUpdateAboutImplCopyWithImpl<$Res>
+    extends _$PersonalEventCopyWithImpl<$Res, _$PersonalUpdateAboutImpl>
+    implements _$$PersonalUpdateAboutImplCopyWith<$Res> {
+  __$$PersonalUpdateAboutImplCopyWithImpl(_$PersonalUpdateAboutImpl _value,
+      $Res Function(_$PersonalUpdateAboutImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -351,7 +352,7 @@ class __$$_PersonalUpdateAboutCopyWithImpl<$Res>
   $Res call({
     Object? text = null,
   }) {
-    return _then(_$_PersonalUpdateAbout(
+    return _then(_$PersonalUpdateAboutImpl(
       null == text
           ? _value.text
           : text // ignore: cast_nullable_to_non_nullable
@@ -362,8 +363,8 @@ class __$$_PersonalUpdateAboutCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PersonalUpdateAbout implements _PersonalUpdateAbout {
-  const _$_PersonalUpdateAbout(this.text);
+class _$PersonalUpdateAboutImpl implements _PersonalUpdateAbout {
+  const _$PersonalUpdateAboutImpl(this.text);
 
   @override
   final String text;
@@ -374,10 +375,10 @@ class _$_PersonalUpdateAbout implements _PersonalUpdateAbout {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PersonalUpdateAbout &&
+            other is _$PersonalUpdateAboutImpl &&
             (identical(other.text, text) || other.text == text));
   }
 
@@ -387,8 +388,8 @@ class _$_PersonalUpdateAbout implements _PersonalUpdateAbout {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PersonalUpdateAboutCopyWith<_$_PersonalUpdateAbout> get copyWith =>
-      __$$_PersonalUpdateAboutCopyWithImpl<_$_PersonalUpdateAbout>(
+  _$$PersonalUpdateAboutImplCopyWith<_$PersonalUpdateAboutImpl> get copyWith =>
+      __$$PersonalUpdateAboutImplCopyWithImpl<_$PersonalUpdateAboutImpl>(
           this, _$identity);
 
   @override
@@ -462,11 +463,11 @@ class _$_PersonalUpdateAbout implements _PersonalUpdateAbout {
 
 abstract class _PersonalUpdateAbout implements PersonalEvent {
   const factory _PersonalUpdateAbout(final String text) =
-      _$_PersonalUpdateAbout;
+      _$PersonalUpdateAboutImpl;
 
   String get text;
   @JsonKey(ignore: true)
-  _$$_PersonalUpdateAboutCopyWith<_$_PersonalUpdateAbout> get copyWith =>
+  _$$PersonalUpdateAboutImplCopyWith<_$PersonalUpdateAboutImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -546,11 +547,11 @@ class _$PersonalStateCopyWithImpl<$Res, $Val extends PersonalState>
 }
 
 /// @nodoc
-abstract class _$$_PersonalStateCopyWith<$Res>
+abstract class _$$PersonalStateImplCopyWith<$Res>
     implements $PersonalStateCopyWith<$Res> {
-  factory _$$_PersonalStateCopyWith(
-          _$_PersonalState value, $Res Function(_$_PersonalState) then) =
-      __$$_PersonalStateCopyWithImpl<$Res>;
+  factory _$$PersonalStateImplCopyWith(
+          _$PersonalStateImpl value, $Res Function(_$PersonalStateImpl) then) =
+      __$$PersonalStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -561,11 +562,11 @@ abstract class _$$_PersonalStateCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_PersonalStateCopyWithImpl<$Res>
-    extends _$PersonalStateCopyWithImpl<$Res, _$_PersonalState>
-    implements _$$_PersonalStateCopyWith<$Res> {
-  __$$_PersonalStateCopyWithImpl(
-      _$_PersonalState _value, $Res Function(_$_PersonalState) _then)
+class __$$PersonalStateImplCopyWithImpl<$Res>
+    extends _$PersonalStateCopyWithImpl<$Res, _$PersonalStateImpl>
+    implements _$$PersonalStateImplCopyWith<$Res> {
+  __$$PersonalStateImplCopyWithImpl(
+      _$PersonalStateImpl _value, $Res Function(_$PersonalStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -576,7 +577,7 @@ class __$$_PersonalStateCopyWithImpl<$Res>
     Object? isLoading = null,
     Object? showHint = null,
   }) {
-    return _then(_$_PersonalState(
+    return _then(_$PersonalStateImpl(
       profile: freezed == profile
           ? _value.profile
           : profile // ignore: cast_nullable_to_non_nullable
@@ -599,8 +600,8 @@ class __$$_PersonalStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PersonalState extends _PersonalState {
-  const _$_PersonalState(
+class _$PersonalStateImpl extends _PersonalState {
+  const _$PersonalStateImpl(
       {this.profile, this.error, this.isLoading = true, this.showHint = false})
       : super._();
 
@@ -621,10 +622,10 @@ class _$_PersonalState extends _PersonalState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PersonalState &&
+            other is _$PersonalStateImpl &&
             (identical(other.profile, profile) || other.profile == profile) &&
             (identical(other.error, error) || other.error == error) &&
             (identical(other.isLoading, isLoading) ||
@@ -640,8 +641,8 @@ class _$_PersonalState extends _PersonalState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PersonalStateCopyWith<_$_PersonalState> get copyWith =>
-      __$$_PersonalStateCopyWithImpl<_$_PersonalState>(this, _$identity);
+  _$$PersonalStateImplCopyWith<_$PersonalStateImpl> get copyWith =>
+      __$$PersonalStateImplCopyWithImpl<_$PersonalStateImpl>(this, _$identity);
 }
 
 abstract class _PersonalState extends PersonalState {
@@ -649,7 +650,7 @@ abstract class _PersonalState extends PersonalState {
       {final ProfileModel? profile,
       final String? error,
       final bool isLoading,
-      final bool showHint}) = _$_PersonalState;
+      final bool showHint}) = _$PersonalStateImpl;
   const _PersonalState._() : super._();
 
   @override
@@ -662,6 +663,6 @@ abstract class _PersonalState extends PersonalState {
   bool get showHint;
   @override
   @JsonKey(ignore: true)
-  _$$_PersonalStateCopyWith<_$_PersonalState> get copyWith =>
+  _$$PersonalStateImplCopyWith<_$PersonalStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

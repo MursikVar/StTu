@@ -12,7 +12,7 @@ part of 'loadings_semester_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 LoadingsSemesterDto _$LoadingsSemesterDtoFromJson(Map<String, dynamic> json) {
   return _LoadingsSemesterDto.fromJson(json);
@@ -73,22 +73,22 @@ class _$LoadingsSemesterDtoCopyWithImpl<$Res, $Val extends LoadingsSemesterDto>
 }
 
 /// @nodoc
-abstract class _$$_LoadingsSemesterDtoCopyWith<$Res>
+abstract class _$$LoadingsSemesterDtoImplCopyWith<$Res>
     implements $LoadingsSemesterDtoCopyWith<$Res> {
-  factory _$$_LoadingsSemesterDtoCopyWith(_$_LoadingsSemesterDto value,
-          $Res Function(_$_LoadingsSemesterDto) then) =
-      __$$_LoadingsSemesterDtoCopyWithImpl<$Res>;
+  factory _$$LoadingsSemesterDtoImplCopyWith(_$LoadingsSemesterDtoImpl value,
+          $Res Function(_$LoadingsSemesterDtoImpl) then) =
+      __$$LoadingsSemesterDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int? semesterNumber, List<SubjectHoursDto> list, int totalHours});
 }
 
 /// @nodoc
-class __$$_LoadingsSemesterDtoCopyWithImpl<$Res>
-    extends _$LoadingsSemesterDtoCopyWithImpl<$Res, _$_LoadingsSemesterDto>
-    implements _$$_LoadingsSemesterDtoCopyWith<$Res> {
-  __$$_LoadingsSemesterDtoCopyWithImpl(_$_LoadingsSemesterDto _value,
-      $Res Function(_$_LoadingsSemesterDto) _then)
+class __$$LoadingsSemesterDtoImplCopyWithImpl<$Res>
+    extends _$LoadingsSemesterDtoCopyWithImpl<$Res, _$LoadingsSemesterDtoImpl>
+    implements _$$LoadingsSemesterDtoImplCopyWith<$Res> {
+  __$$LoadingsSemesterDtoImplCopyWithImpl(_$LoadingsSemesterDtoImpl _value,
+      $Res Function(_$LoadingsSemesterDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -98,7 +98,7 @@ class __$$_LoadingsSemesterDtoCopyWithImpl<$Res>
     Object? list = null,
     Object? totalHours = null,
   }) {
-    return _then(_$_LoadingsSemesterDto(
+    return _then(_$LoadingsSemesterDtoImpl(
       semesterNumber: freezed == semesterNumber
           ? _value.semesterNumber
           : semesterNumber // ignore: cast_nullable_to_non_nullable
@@ -117,16 +117,16 @@ class __$$_LoadingsSemesterDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable(createToJson: false)
-class _$_LoadingsSemesterDto extends _LoadingsSemesterDto {
-  const _$_LoadingsSemesterDto(
+class _$LoadingsSemesterDtoImpl extends _LoadingsSemesterDto {
+  const _$LoadingsSemesterDtoImpl(
       {this.semesterNumber,
       final List<SubjectHoursDto> list = const [],
       required this.totalHours})
       : _list = list,
         super._();
 
-  factory _$_LoadingsSemesterDto.fromJson(Map<String, dynamic> json) =>
-      _$$_LoadingsSemesterDtoFromJson(json);
+  factory _$LoadingsSemesterDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$LoadingsSemesterDtoImplFromJson(json);
 
   @override
   final int? semesterNumber;
@@ -148,10 +148,10 @@ class _$_LoadingsSemesterDto extends _LoadingsSemesterDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_LoadingsSemesterDto &&
+            other is _$LoadingsSemesterDtoImpl &&
             (identical(other.semesterNumber, semesterNumber) ||
                 other.semesterNumber == semesterNumber) &&
             const DeepCollectionEquality().equals(other._list, _list) &&
@@ -167,8 +167,8 @@ class _$_LoadingsSemesterDto extends _LoadingsSemesterDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_LoadingsSemesterDtoCopyWith<_$_LoadingsSemesterDto> get copyWith =>
-      __$$_LoadingsSemesterDtoCopyWithImpl<_$_LoadingsSemesterDto>(
+  _$$LoadingsSemesterDtoImplCopyWith<_$LoadingsSemesterDtoImpl> get copyWith =>
+      __$$LoadingsSemesterDtoImplCopyWithImpl<_$LoadingsSemesterDtoImpl>(
           this, _$identity);
 }
 
@@ -176,11 +176,11 @@ abstract class _LoadingsSemesterDto extends LoadingsSemesterDto {
   const factory _LoadingsSemesterDto(
       {final int? semesterNumber,
       final List<SubjectHoursDto> list,
-      required final int totalHours}) = _$_LoadingsSemesterDto;
+      required final int totalHours}) = _$LoadingsSemesterDtoImpl;
   const _LoadingsSemesterDto._() : super._();
 
   factory _LoadingsSemesterDto.fromJson(Map<String, dynamic> json) =
-      _$_LoadingsSemesterDto.fromJson;
+      _$LoadingsSemesterDtoImpl.fromJson;
 
   @override
   int? get semesterNumber;
@@ -190,6 +190,6 @@ abstract class _LoadingsSemesterDto extends LoadingsSemesterDto {
   int get totalHours;
   @override
   @JsonKey(ignore: true)
-  _$$_LoadingsSemesterDtoCopyWith<_$_LoadingsSemesterDto> get copyWith =>
+  _$$LoadingsSemesterDtoImplCopyWith<_$LoadingsSemesterDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

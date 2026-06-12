@@ -12,7 +12,7 @@ part of 'add_report_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$AddReportEvent {
@@ -101,11 +101,11 @@ class _$AddReportEventCopyWithImpl<$Res, $Val extends AddReportEvent>
 }
 
 /// @nodoc
-abstract class _$$_AddReportAddedCopyWith<$Res>
+abstract class _$$AddReportAddedImplCopyWith<$Res>
     implements $AddReportEventCopyWith<$Res> {
-  factory _$$_AddReportAddedCopyWith(
-          _$_AddReportAdded value, $Res Function(_$_AddReportAdded) then) =
-      __$$_AddReportAddedCopyWithImpl<$Res>;
+  factory _$$AddReportAddedImplCopyWith(_$AddReportAddedImpl value,
+          $Res Function(_$AddReportAddedImpl) then) =
+      __$$AddReportAddedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -116,11 +116,11 @@ abstract class _$$_AddReportAddedCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_AddReportAddedCopyWithImpl<$Res>
-    extends _$AddReportEventCopyWithImpl<$Res, _$_AddReportAdded>
-    implements _$$_AddReportAddedCopyWith<$Res> {
-  __$$_AddReportAddedCopyWithImpl(
-      _$_AddReportAdded _value, $Res Function(_$_AddReportAdded) _then)
+class __$$AddReportAddedImplCopyWithImpl<$Res>
+    extends _$AddReportEventCopyWithImpl<$Res, _$AddReportAddedImpl>
+    implements _$$AddReportAddedImplCopyWith<$Res> {
+  __$$AddReportAddedImplCopyWithImpl(
+      _$AddReportAddedImpl _value, $Res Function(_$AddReportAddedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -130,7 +130,7 @@ class __$$_AddReportAddedCopyWithImpl<$Res>
     Object? period = null,
     Object? document = null,
   }) {
-    return _then(_$_AddReportAdded(
+    return _then(_$AddReportAddedImpl(
       project: null == project
           ? _value.project
           : project // ignore: cast_nullable_to_non_nullable
@@ -165,8 +165,8 @@ class __$$_AddReportAddedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AddReportAdded implements _AddReportAdded {
-  const _$_AddReportAdded(
+class _$AddReportAddedImpl implements _AddReportAdded {
+  const _$AddReportAddedImpl(
       {required this.project, required this.period, required this.document});
 
   @override
@@ -182,10 +182,10 @@ class _$_AddReportAdded implements _AddReportAdded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AddReportAdded &&
+            other is _$AddReportAddedImpl &&
             (identical(other.project, project) || other.project == project) &&
             (identical(other.period, period) || other.period == period) &&
             (identical(other.document, document) ||
@@ -198,8 +198,9 @@ class _$_AddReportAdded implements _AddReportAdded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AddReportAddedCopyWith<_$_AddReportAdded> get copyWith =>
-      __$$_AddReportAddedCopyWithImpl<_$_AddReportAdded>(this, _$identity);
+  _$$AddReportAddedImplCopyWith<_$AddReportAddedImpl> get copyWith =>
+      __$$AddReportAddedImplCopyWithImpl<_$AddReportAddedImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -274,7 +275,7 @@ abstract class _AddReportAdded implements AddReportEvent {
   const factory _AddReportAdded(
       {required final ReportProjectModel project,
       required final ReportPeriodModel period,
-      required final File document}) = _$_AddReportAdded;
+      required final File document}) = _$AddReportAddedImpl;
 
   ReportProjectModel get project;
   ReportPeriodModel get period;
@@ -282,27 +283,27 @@ abstract class _AddReportAdded implements AddReportEvent {
   File get document;
   @override
   @JsonKey(ignore: true)
-  _$$_AddReportAddedCopyWith<_$_AddReportAdded> get copyWith =>
+  _$$AddReportAddedImplCopyWith<_$AddReportAddedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_AddReportUpdatedCopyWith<$Res>
+abstract class _$$AddReportUpdatedImplCopyWith<$Res>
     implements $AddReportEventCopyWith<$Res> {
-  factory _$$_AddReportUpdatedCopyWith(
-          _$_AddReportUpdated value, $Res Function(_$_AddReportUpdated) then) =
-      __$$_AddReportUpdatedCopyWithImpl<$Res>;
+  factory _$$AddReportUpdatedImplCopyWith(_$AddReportUpdatedImpl value,
+          $Res Function(_$AddReportUpdatedImpl) then) =
+      __$$AddReportUpdatedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String reportId, File document});
 }
 
 /// @nodoc
-class __$$_AddReportUpdatedCopyWithImpl<$Res>
-    extends _$AddReportEventCopyWithImpl<$Res, _$_AddReportUpdated>
-    implements _$$_AddReportUpdatedCopyWith<$Res> {
-  __$$_AddReportUpdatedCopyWithImpl(
-      _$_AddReportUpdated _value, $Res Function(_$_AddReportUpdated) _then)
+class __$$AddReportUpdatedImplCopyWithImpl<$Res>
+    extends _$AddReportEventCopyWithImpl<$Res, _$AddReportUpdatedImpl>
+    implements _$$AddReportUpdatedImplCopyWith<$Res> {
+  __$$AddReportUpdatedImplCopyWithImpl(_$AddReportUpdatedImpl _value,
+      $Res Function(_$AddReportUpdatedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -311,7 +312,7 @@ class __$$_AddReportUpdatedCopyWithImpl<$Res>
     Object? reportId = null,
     Object? document = null,
   }) {
-    return _then(_$_AddReportUpdated(
+    return _then(_$AddReportUpdatedImpl(
       reportId: null == reportId
           ? _value.reportId
           : reportId // ignore: cast_nullable_to_non_nullable
@@ -326,8 +327,9 @@ class __$$_AddReportUpdatedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AddReportUpdated implements _AddReportUpdated {
-  const _$_AddReportUpdated({required this.reportId, required this.document});
+class _$AddReportUpdatedImpl implements _AddReportUpdated {
+  const _$AddReportUpdatedImpl(
+      {required this.reportId, required this.document});
 
   @override
   final String reportId;
@@ -340,10 +342,10 @@ class _$_AddReportUpdated implements _AddReportUpdated {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AddReportUpdated &&
+            other is _$AddReportUpdatedImpl &&
             (identical(other.reportId, reportId) ||
                 other.reportId == reportId) &&
             (identical(other.document, document) ||
@@ -356,8 +358,9 @@ class _$_AddReportUpdated implements _AddReportUpdated {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AddReportUpdatedCopyWith<_$_AddReportUpdated> get copyWith =>
-      __$$_AddReportUpdatedCopyWithImpl<_$_AddReportUpdated>(this, _$identity);
+  _$$AddReportUpdatedImplCopyWith<_$AddReportUpdatedImpl> get copyWith =>
+      __$$AddReportUpdatedImplCopyWithImpl<_$AddReportUpdatedImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -431,14 +434,14 @@ class _$_AddReportUpdated implements _AddReportUpdated {
 abstract class _AddReportUpdated implements AddReportEvent {
   const factory _AddReportUpdated(
       {required final String reportId,
-      required final File document}) = _$_AddReportUpdated;
+      required final File document}) = _$AddReportUpdatedImpl;
 
   String get reportId;
   @override
   File get document;
   @override
   @JsonKey(ignore: true)
-  _$$_AddReportUpdatedCopyWith<_$_AddReportUpdated> get copyWith =>
+  _$$AddReportUpdatedImplCopyWith<_$AddReportUpdatedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -515,25 +518,25 @@ class _$AddReportStateCopyWithImpl<$Res, $Val extends AddReportState>
 }
 
 /// @nodoc
-abstract class _$$_AddReportInitialCopyWith<$Res> {
-  factory _$$_AddReportInitialCopyWith(
-          _$_AddReportInitial value, $Res Function(_$_AddReportInitial) then) =
-      __$$_AddReportInitialCopyWithImpl<$Res>;
+abstract class _$$AddReportInitialImplCopyWith<$Res> {
+  factory _$$AddReportInitialImplCopyWith(_$AddReportInitialImpl value,
+          $Res Function(_$AddReportInitialImpl) then) =
+      __$$AddReportInitialImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_AddReportInitialCopyWithImpl<$Res>
-    extends _$AddReportStateCopyWithImpl<$Res, _$_AddReportInitial>
-    implements _$$_AddReportInitialCopyWith<$Res> {
-  __$$_AddReportInitialCopyWithImpl(
-      _$_AddReportInitial _value, $Res Function(_$_AddReportInitial) _then)
+class __$$AddReportInitialImplCopyWithImpl<$Res>
+    extends _$AddReportStateCopyWithImpl<$Res, _$AddReportInitialImpl>
+    implements _$$AddReportInitialImplCopyWith<$Res> {
+  __$$AddReportInitialImplCopyWithImpl(_$AddReportInitialImpl _value,
+      $Res Function(_$AddReportInitialImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_AddReportInitial implements _AddReportInitial {
-  const _$_AddReportInitial();
+class _$AddReportInitialImpl implements _AddReportInitial {
+  const _$AddReportInitialImpl();
 
   @override
   String toString() {
@@ -541,9 +544,9 @@ class _$_AddReportInitial implements _AddReportInitial {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_AddReportInitial);
+        (other.runtimeType == runtimeType && other is _$AddReportInitialImpl);
   }
 
   @override
@@ -625,29 +628,29 @@ class _$_AddReportInitial implements _AddReportInitial {
 }
 
 abstract class _AddReportInitial implements AddReportState {
-  const factory _AddReportInitial() = _$_AddReportInitial;
+  const factory _AddReportInitial() = _$AddReportInitialImpl;
 }
 
 /// @nodoc
-abstract class _$$_AddReportLoadingCopyWith<$Res> {
-  factory _$$_AddReportLoadingCopyWith(
-          _$_AddReportLoading value, $Res Function(_$_AddReportLoading) then) =
-      __$$_AddReportLoadingCopyWithImpl<$Res>;
+abstract class _$$AddReportLoadingImplCopyWith<$Res> {
+  factory _$$AddReportLoadingImplCopyWith(_$AddReportLoadingImpl value,
+          $Res Function(_$AddReportLoadingImpl) then) =
+      __$$AddReportLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_AddReportLoadingCopyWithImpl<$Res>
-    extends _$AddReportStateCopyWithImpl<$Res, _$_AddReportLoading>
-    implements _$$_AddReportLoadingCopyWith<$Res> {
-  __$$_AddReportLoadingCopyWithImpl(
-      _$_AddReportLoading _value, $Res Function(_$_AddReportLoading) _then)
+class __$$AddReportLoadingImplCopyWithImpl<$Res>
+    extends _$AddReportStateCopyWithImpl<$Res, _$AddReportLoadingImpl>
+    implements _$$AddReportLoadingImplCopyWith<$Res> {
+  __$$AddReportLoadingImplCopyWithImpl(_$AddReportLoadingImpl _value,
+      $Res Function(_$AddReportLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_AddReportLoading implements _AddReportLoading {
-  const _$_AddReportLoading();
+class _$AddReportLoadingImpl implements _AddReportLoading {
+  const _$AddReportLoadingImpl();
 
   @override
   String toString() {
@@ -655,9 +658,9 @@ class _$_AddReportLoading implements _AddReportLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_AddReportLoading);
+        (other.runtimeType == runtimeType && other is _$AddReportLoadingImpl);
   }
 
   @override
@@ -739,14 +742,14 @@ class _$_AddReportLoading implements _AddReportLoading {
 }
 
 abstract class _AddReportLoading implements AddReportState {
-  const factory _AddReportLoading() = _$_AddReportLoading;
+  const factory _AddReportLoading() = _$AddReportLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_AddReportSuccessCopyWith<$Res> {
-  factory _$$_AddReportSuccessCopyWith(
-          _$_AddReportSuccess value, $Res Function(_$_AddReportSuccess) then) =
-      __$$_AddReportSuccessCopyWithImpl<$Res>;
+abstract class _$$AddReportSuccessImplCopyWith<$Res> {
+  factory _$$AddReportSuccessImplCopyWith(_$AddReportSuccessImpl value,
+          $Res Function(_$AddReportSuccessImpl) then) =
+      __$$AddReportSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({ReportModel report});
 
@@ -754,11 +757,11 @@ abstract class _$$_AddReportSuccessCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_AddReportSuccessCopyWithImpl<$Res>
-    extends _$AddReportStateCopyWithImpl<$Res, _$_AddReportSuccess>
-    implements _$$_AddReportSuccessCopyWith<$Res> {
-  __$$_AddReportSuccessCopyWithImpl(
-      _$_AddReportSuccess _value, $Res Function(_$_AddReportSuccess) _then)
+class __$$AddReportSuccessImplCopyWithImpl<$Res>
+    extends _$AddReportStateCopyWithImpl<$Res, _$AddReportSuccessImpl>
+    implements _$$AddReportSuccessImplCopyWith<$Res> {
+  __$$AddReportSuccessImplCopyWithImpl(_$AddReportSuccessImpl _value,
+      $Res Function(_$AddReportSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -766,7 +769,7 @@ class __$$_AddReportSuccessCopyWithImpl<$Res>
   $Res call({
     Object? report = null,
   }) {
-    return _then(_$_AddReportSuccess(
+    return _then(_$AddReportSuccessImpl(
       null == report
           ? _value.report
           : report // ignore: cast_nullable_to_non_nullable
@@ -785,8 +788,8 @@ class __$$_AddReportSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AddReportSuccess implements _AddReportSuccess {
-  const _$_AddReportSuccess(this.report);
+class _$AddReportSuccessImpl implements _AddReportSuccess {
+  const _$AddReportSuccessImpl(this.report);
 
   @override
   final ReportModel report;
@@ -797,10 +800,10 @@ class _$_AddReportSuccess implements _AddReportSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AddReportSuccess &&
+            other is _$AddReportSuccessImpl &&
             (identical(other.report, report) || other.report == report));
   }
 
@@ -810,8 +813,9 @@ class _$_AddReportSuccess implements _AddReportSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AddReportSuccessCopyWith<_$_AddReportSuccess> get copyWith =>
-      __$$_AddReportSuccessCopyWithImpl<_$_AddReportSuccess>(this, _$identity);
+  _$$AddReportSuccessImplCopyWith<_$AddReportSuccessImpl> get copyWith =>
+      __$$AddReportSuccessImplCopyWithImpl<_$AddReportSuccessImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -890,34 +894,34 @@ class _$_AddReportSuccess implements _AddReportSuccess {
 
 abstract class _AddReportSuccess implements AddReportState {
   const factory _AddReportSuccess(final ReportModel report) =
-      _$_AddReportSuccess;
+      _$AddReportSuccessImpl;
 
   ReportModel get report;
   @JsonKey(ignore: true)
-  _$$_AddReportSuccessCopyWith<_$_AddReportSuccess> get copyWith =>
+  _$$AddReportSuccessImplCopyWith<_$AddReportSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_AddReportErrorCopyWith<$Res> {
-  factory _$$_AddReportErrorCopyWith(
-          _$_AddReportError value, $Res Function(_$_AddReportError) then) =
-      __$$_AddReportErrorCopyWithImpl<$Res>;
+abstract class _$$AddReportErrorImplCopyWith<$Res> {
+  factory _$$AddReportErrorImplCopyWith(_$AddReportErrorImpl value,
+          $Res Function(_$AddReportErrorImpl) then) =
+      __$$AddReportErrorImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_AddReportErrorCopyWithImpl<$Res>
-    extends _$AddReportStateCopyWithImpl<$Res, _$_AddReportError>
-    implements _$$_AddReportErrorCopyWith<$Res> {
-  __$$_AddReportErrorCopyWithImpl(
-      _$_AddReportError _value, $Res Function(_$_AddReportError) _then)
+class __$$AddReportErrorImplCopyWithImpl<$Res>
+    extends _$AddReportStateCopyWithImpl<$Res, _$AddReportErrorImpl>
+    implements _$$AddReportErrorImplCopyWith<$Res> {
+  __$$AddReportErrorImplCopyWithImpl(
+      _$AddReportErrorImpl _value, $Res Function(_$AddReportErrorImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_AddReportError implements _AddReportError {
-  const _$_AddReportError();
+class _$AddReportErrorImpl implements _AddReportError {
+  const _$AddReportErrorImpl();
 
   @override
   String toString() {
@@ -925,9 +929,9 @@ class _$_AddReportError implements _AddReportError {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_AddReportError);
+        (other.runtimeType == runtimeType && other is _$AddReportErrorImpl);
   }
 
   @override
@@ -1009,5 +1013,5 @@ class _$_AddReportError implements _AddReportError {
 }
 
 abstract class _AddReportError implements AddReportState {
-  const factory _AddReportError() = _$_AddReportError;
+  const factory _AddReportError() = _$AddReportErrorImpl;
 }

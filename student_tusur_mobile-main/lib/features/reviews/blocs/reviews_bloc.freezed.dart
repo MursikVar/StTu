@@ -12,7 +12,7 @@ part of 'reviews_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ReviewsEvent {
@@ -69,25 +69,25 @@ class _$ReviewsEventCopyWithImpl<$Res, $Val extends ReviewsEvent>
 }
 
 /// @nodoc
-abstract class _$$_ReviewsFetchedCopyWith<$Res> {
-  factory _$$_ReviewsFetchedCopyWith(
-          _$_ReviewsFetched value, $Res Function(_$_ReviewsFetched) then) =
-      __$$_ReviewsFetchedCopyWithImpl<$Res>;
+abstract class _$$ReviewsFetchedImplCopyWith<$Res> {
+  factory _$$ReviewsFetchedImplCopyWith(_$ReviewsFetchedImpl value,
+          $Res Function(_$ReviewsFetchedImpl) then) =
+      __$$ReviewsFetchedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ReviewsFetchedCopyWithImpl<$Res>
-    extends _$ReviewsEventCopyWithImpl<$Res, _$_ReviewsFetched>
-    implements _$$_ReviewsFetchedCopyWith<$Res> {
-  __$$_ReviewsFetchedCopyWithImpl(
-      _$_ReviewsFetched _value, $Res Function(_$_ReviewsFetched) _then)
+class __$$ReviewsFetchedImplCopyWithImpl<$Res>
+    extends _$ReviewsEventCopyWithImpl<$Res, _$ReviewsFetchedImpl>
+    implements _$$ReviewsFetchedImplCopyWith<$Res> {
+  __$$ReviewsFetchedImplCopyWithImpl(
+      _$ReviewsFetchedImpl _value, $Res Function(_$ReviewsFetchedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ReviewsFetched implements _ReviewsFetched {
-  const _$_ReviewsFetched();
+class _$ReviewsFetchedImpl implements _ReviewsFetched {
+  const _$ReviewsFetchedImpl();
 
   @override
   String toString() {
@@ -95,9 +95,9 @@ class _$_ReviewsFetched implements _ReviewsFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ReviewsFetched);
+        (other.runtimeType == runtimeType && other is _$ReviewsFetchedImpl);
   }
 
   @override
@@ -161,7 +161,7 @@ class _$_ReviewsFetched implements _ReviewsFetched {
 }
 
 abstract class _ReviewsFetched implements ReviewsEvent {
-  const factory _ReviewsFetched() = _$_ReviewsFetched;
+  const factory _ReviewsFetched() = _$ReviewsFetchedImpl;
 }
 
 /// @nodoc
@@ -237,25 +237,25 @@ class _$ReviewsStateCopyWithImpl<$Res, $Val extends ReviewsState>
 }
 
 /// @nodoc
-abstract class _$$_ReviewsLoadingCopyWith<$Res> {
-  factory _$$_ReviewsLoadingCopyWith(
-          _$_ReviewsLoading value, $Res Function(_$_ReviewsLoading) then) =
-      __$$_ReviewsLoadingCopyWithImpl<$Res>;
+abstract class _$$ReviewsLoadingImplCopyWith<$Res> {
+  factory _$$ReviewsLoadingImplCopyWith(_$ReviewsLoadingImpl value,
+          $Res Function(_$ReviewsLoadingImpl) then) =
+      __$$ReviewsLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ReviewsLoadingCopyWithImpl<$Res>
-    extends _$ReviewsStateCopyWithImpl<$Res, _$_ReviewsLoading>
-    implements _$$_ReviewsLoadingCopyWith<$Res> {
-  __$$_ReviewsLoadingCopyWithImpl(
-      _$_ReviewsLoading _value, $Res Function(_$_ReviewsLoading) _then)
+class __$$ReviewsLoadingImplCopyWithImpl<$Res>
+    extends _$ReviewsStateCopyWithImpl<$Res, _$ReviewsLoadingImpl>
+    implements _$$ReviewsLoadingImplCopyWith<$Res> {
+  __$$ReviewsLoadingImplCopyWithImpl(
+      _$ReviewsLoadingImpl _value, $Res Function(_$ReviewsLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ReviewsLoading implements _ReviewsLoading {
-  const _$_ReviewsLoading();
+class _$ReviewsLoadingImpl implements _ReviewsLoading {
+  const _$ReviewsLoadingImpl();
 
   @override
   String toString() {
@@ -263,9 +263,9 @@ class _$_ReviewsLoading implements _ReviewsLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ReviewsLoading);
+        (other.runtimeType == runtimeType && other is _$ReviewsLoadingImpl);
   }
 
   @override
@@ -347,29 +347,29 @@ class _$_ReviewsLoading implements _ReviewsLoading {
 }
 
 abstract class _ReviewsLoading implements ReviewsState {
-  const factory _ReviewsLoading() = _$_ReviewsLoading;
+  const factory _ReviewsLoading() = _$ReviewsLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_ReviewsFailureCopyWith<$Res> {
-  factory _$$_ReviewsFailureCopyWith(
-          _$_ReviewsFailure value, $Res Function(_$_ReviewsFailure) then) =
-      __$$_ReviewsFailureCopyWithImpl<$Res>;
+abstract class _$$ReviewsFailureImplCopyWith<$Res> {
+  factory _$$ReviewsFailureImplCopyWith(_$ReviewsFailureImpl value,
+          $Res Function(_$ReviewsFailureImpl) then) =
+      __$$ReviewsFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ReviewsFailureCopyWithImpl<$Res>
-    extends _$ReviewsStateCopyWithImpl<$Res, _$_ReviewsFailure>
-    implements _$$_ReviewsFailureCopyWith<$Res> {
-  __$$_ReviewsFailureCopyWithImpl(
-      _$_ReviewsFailure _value, $Res Function(_$_ReviewsFailure) _then)
+class __$$ReviewsFailureImplCopyWithImpl<$Res>
+    extends _$ReviewsStateCopyWithImpl<$Res, _$ReviewsFailureImpl>
+    implements _$$ReviewsFailureImplCopyWith<$Res> {
+  __$$ReviewsFailureImplCopyWithImpl(
+      _$ReviewsFailureImpl _value, $Res Function(_$ReviewsFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ReviewsFailure implements _ReviewsFailure {
-  const _$_ReviewsFailure();
+class _$ReviewsFailureImpl implements _ReviewsFailure {
+  const _$ReviewsFailureImpl();
 
   @override
   String toString() {
@@ -377,9 +377,9 @@ class _$_ReviewsFailure implements _ReviewsFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ReviewsFailure);
+        (other.runtimeType == runtimeType && other is _$ReviewsFailureImpl);
   }
 
   @override
@@ -461,24 +461,24 @@ class _$_ReviewsFailure implements _ReviewsFailure {
 }
 
 abstract class _ReviewsFailure implements ReviewsState {
-  const factory _ReviewsFailure() = _$_ReviewsFailure;
+  const factory _ReviewsFailure() = _$ReviewsFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$_ReviewsLoadedCopyWith<$Res> {
-  factory _$$_ReviewsLoadedCopyWith(
-          _$_ReviewsLoaded value, $Res Function(_$_ReviewsLoaded) then) =
-      __$$_ReviewsLoadedCopyWithImpl<$Res>;
+abstract class _$$ReviewsLoadedImplCopyWith<$Res> {
+  factory _$$ReviewsLoadedImplCopyWith(
+          _$ReviewsLoadedImpl value, $Res Function(_$ReviewsLoadedImpl) then) =
+      __$$ReviewsLoadedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({List<ReviewModel> reviews});
 }
 
 /// @nodoc
-class __$$_ReviewsLoadedCopyWithImpl<$Res>
-    extends _$ReviewsStateCopyWithImpl<$Res, _$_ReviewsLoaded>
-    implements _$$_ReviewsLoadedCopyWith<$Res> {
-  __$$_ReviewsLoadedCopyWithImpl(
-      _$_ReviewsLoaded _value, $Res Function(_$_ReviewsLoaded) _then)
+class __$$ReviewsLoadedImplCopyWithImpl<$Res>
+    extends _$ReviewsStateCopyWithImpl<$Res, _$ReviewsLoadedImpl>
+    implements _$$ReviewsLoadedImplCopyWith<$Res> {
+  __$$ReviewsLoadedImplCopyWithImpl(
+      _$ReviewsLoadedImpl _value, $Res Function(_$ReviewsLoadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -486,7 +486,7 @@ class __$$_ReviewsLoadedCopyWithImpl<$Res>
   $Res call({
     Object? reviews = null,
   }) {
-    return _then(_$_ReviewsLoaded(
+    return _then(_$ReviewsLoadedImpl(
       null == reviews
           ? _value._reviews
           : reviews // ignore: cast_nullable_to_non_nullable
@@ -497,8 +497,9 @@ class __$$_ReviewsLoadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ReviewsLoaded implements _ReviewsLoaded {
-  const _$_ReviewsLoaded(final List<ReviewModel> reviews) : _reviews = reviews;
+class _$ReviewsLoadedImpl implements _ReviewsLoaded {
+  const _$ReviewsLoadedImpl(final List<ReviewModel> reviews)
+      : _reviews = reviews;
 
   final List<ReviewModel> _reviews;
   @override
@@ -514,10 +515,10 @@ class _$_ReviewsLoaded implements _ReviewsLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ReviewsLoaded &&
+            other is _$ReviewsLoadedImpl &&
             const DeepCollectionEquality().equals(other._reviews, _reviews));
   }
 
@@ -528,8 +529,8 @@ class _$_ReviewsLoaded implements _ReviewsLoaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ReviewsLoadedCopyWith<_$_ReviewsLoaded> get copyWith =>
-      __$$_ReviewsLoadedCopyWithImpl<_$_ReviewsLoaded>(this, _$identity);
+  _$$ReviewsLoadedImplCopyWith<_$ReviewsLoadedImpl> get copyWith =>
+      __$$ReviewsLoadedImplCopyWithImpl<_$ReviewsLoadedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -608,34 +609,34 @@ class _$_ReviewsLoaded implements _ReviewsLoaded {
 
 abstract class _ReviewsLoaded implements ReviewsState {
   const factory _ReviewsLoaded(final List<ReviewModel> reviews) =
-      _$_ReviewsLoaded;
+      _$ReviewsLoadedImpl;
 
   List<ReviewModel> get reviews;
   @JsonKey(ignore: true)
-  _$$_ReviewsLoadedCopyWith<_$_ReviewsLoaded> get copyWith =>
+  _$$ReviewsLoadedImplCopyWith<_$ReviewsLoadedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_ReviewsEmptyCopyWith<$Res> {
-  factory _$$_ReviewsEmptyCopyWith(
-          _$_ReviewsEmpty value, $Res Function(_$_ReviewsEmpty) then) =
-      __$$_ReviewsEmptyCopyWithImpl<$Res>;
+abstract class _$$ReviewsEmptyImplCopyWith<$Res> {
+  factory _$$ReviewsEmptyImplCopyWith(
+          _$ReviewsEmptyImpl value, $Res Function(_$ReviewsEmptyImpl) then) =
+      __$$ReviewsEmptyImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ReviewsEmptyCopyWithImpl<$Res>
-    extends _$ReviewsStateCopyWithImpl<$Res, _$_ReviewsEmpty>
-    implements _$$_ReviewsEmptyCopyWith<$Res> {
-  __$$_ReviewsEmptyCopyWithImpl(
-      _$_ReviewsEmpty _value, $Res Function(_$_ReviewsEmpty) _then)
+class __$$ReviewsEmptyImplCopyWithImpl<$Res>
+    extends _$ReviewsStateCopyWithImpl<$Res, _$ReviewsEmptyImpl>
+    implements _$$ReviewsEmptyImplCopyWith<$Res> {
+  __$$ReviewsEmptyImplCopyWithImpl(
+      _$ReviewsEmptyImpl _value, $Res Function(_$ReviewsEmptyImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ReviewsEmpty implements _ReviewsEmpty {
-  const _$_ReviewsEmpty();
+class _$ReviewsEmptyImpl implements _ReviewsEmpty {
+  const _$ReviewsEmptyImpl();
 
   @override
   String toString() {
@@ -643,9 +644,9 @@ class _$_ReviewsEmpty implements _ReviewsEmpty {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ReviewsEmpty);
+        (other.runtimeType == runtimeType && other is _$ReviewsEmptyImpl);
   }
 
   @override
@@ -727,5 +728,5 @@ class _$_ReviewsEmpty implements _ReviewsEmpty {
 }
 
 abstract class _ReviewsEmpty implements ReviewsState {
-  const factory _ReviewsEmpty() = _$_ReviewsEmpty;
+  const factory _ReviewsEmpty() = _$ReviewsEmptyImpl;
 }

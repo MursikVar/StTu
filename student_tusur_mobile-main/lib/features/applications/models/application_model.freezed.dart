@@ -12,7 +12,7 @@ part of 'application_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ApplicationModel {
@@ -107,11 +107,11 @@ class _$ApplicationModelCopyWithImpl<$Res, $Val extends ApplicationModel>
 }
 
 /// @nodoc
-abstract class _$$_ApplicationModelCopyWith<$Res>
+abstract class _$$ApplicationModelImplCopyWith<$Res>
     implements $ApplicationModelCopyWith<$Res> {
-  factory _$$_ApplicationModelCopyWith(
-          _$_ApplicationModel value, $Res Function(_$_ApplicationModel) then) =
-      __$$_ApplicationModelCopyWithImpl<$Res>;
+  factory _$$ApplicationModelImplCopyWith(_$ApplicationModelImpl value,
+          $Res Function(_$ApplicationModelImpl) then) =
+      __$$ApplicationModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -126,11 +126,11 @@ abstract class _$$_ApplicationModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ApplicationModelCopyWithImpl<$Res>
-    extends _$ApplicationModelCopyWithImpl<$Res, _$_ApplicationModel>
-    implements _$$_ApplicationModelCopyWith<$Res> {
-  __$$_ApplicationModelCopyWithImpl(
-      _$_ApplicationModel _value, $Res Function(_$_ApplicationModel) _then)
+class __$$ApplicationModelImplCopyWithImpl<$Res>
+    extends _$ApplicationModelCopyWithImpl<$Res, _$ApplicationModelImpl>
+    implements _$$ApplicationModelImplCopyWith<$Res> {
+  __$$ApplicationModelImplCopyWithImpl(_$ApplicationModelImpl _value,
+      $Res Function(_$ApplicationModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -145,7 +145,7 @@ class __$$_ApplicationModelCopyWithImpl<$Res>
     Object? isArchived = null,
     Object? companyLogoUrl = null,
   }) {
-    return _then(_$_ApplicationModel(
+    return _then(_$ApplicationModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -184,8 +184,8 @@ class __$$_ApplicationModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ApplicationModel implements _ApplicationModel {
-  const _$_ApplicationModel(
+class _$ApplicationModelImpl implements _ApplicationModel {
+  const _$ApplicationModelImpl(
       {required this.id,
       required this.title,
       required this.description,
@@ -220,10 +220,10 @@ class _$_ApplicationModel implements _ApplicationModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationModel &&
+            other is _$ApplicationModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.description, description) ||
@@ -245,8 +245,9 @@ class _$_ApplicationModel implements _ApplicationModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ApplicationModelCopyWith<_$_ApplicationModel> get copyWith =>
-      __$$_ApplicationModelCopyWithImpl<_$_ApplicationModel>(this, _$identity);
+  _$$ApplicationModelImplCopyWith<_$ApplicationModelImpl> get copyWith =>
+      __$$ApplicationModelImplCopyWithImpl<_$ApplicationModelImpl>(
+          this, _$identity);
 }
 
 abstract class _ApplicationModel implements ApplicationModel {
@@ -258,7 +259,7 @@ abstract class _ApplicationModel implements ApplicationModel {
       required final ApplicationStatus status,
       required final String companyTitle,
       final bool isArchived,
-      final String companyLogoUrl}) = _$_ApplicationModel;
+      final String companyLogoUrl}) = _$ApplicationModelImpl;
 
   @override
   String get id;
@@ -278,6 +279,6 @@ abstract class _ApplicationModel implements ApplicationModel {
   String get companyLogoUrl;
   @override
   @JsonKey(ignore: true)
-  _$$_ApplicationModelCopyWith<_$_ApplicationModel> get copyWith =>
+  _$$ApplicationModelImplCopyWith<_$ApplicationModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

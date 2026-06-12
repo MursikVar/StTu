@@ -12,7 +12,7 @@ part of 'edit_personal_data_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$EditPersonalDataEvent {
@@ -96,23 +96,25 @@ class _$EditPersonalDataEventCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_EditPersonalDataUpdatedCopyWith<$Res>
+abstract class _$$EditPersonalDataUpdatedImplCopyWith<$Res>
     implements $EditPersonalDataEventCopyWith<$Res> {
-  factory _$$_EditPersonalDataUpdatedCopyWith(_$_EditPersonalDataUpdated value,
-          $Res Function(_$_EditPersonalDataUpdated) then) =
-      __$$_EditPersonalDataUpdatedCopyWithImpl<$Res>;
+  factory _$$EditPersonalDataUpdatedImplCopyWith(
+          _$EditPersonalDataUpdatedImpl value,
+          $Res Function(_$EditPersonalDataUpdatedImpl) then) =
+      __$$EditPersonalDataUpdatedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int profileId, String text});
 }
 
 /// @nodoc
-class __$$_EditPersonalDataUpdatedCopyWithImpl<$Res>
+class __$$EditPersonalDataUpdatedImplCopyWithImpl<$Res>
     extends _$EditPersonalDataEventCopyWithImpl<$Res,
-        _$_EditPersonalDataUpdated>
-    implements _$$_EditPersonalDataUpdatedCopyWith<$Res> {
-  __$$_EditPersonalDataUpdatedCopyWithImpl(_$_EditPersonalDataUpdated _value,
-      $Res Function(_$_EditPersonalDataUpdated) _then)
+        _$EditPersonalDataUpdatedImpl>
+    implements _$$EditPersonalDataUpdatedImplCopyWith<$Res> {
+  __$$EditPersonalDataUpdatedImplCopyWithImpl(
+      _$EditPersonalDataUpdatedImpl _value,
+      $Res Function(_$EditPersonalDataUpdatedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -121,7 +123,7 @@ class __$$_EditPersonalDataUpdatedCopyWithImpl<$Res>
     Object? profileId = null,
     Object? text = null,
   }) {
-    return _then(_$_EditPersonalDataUpdated(
+    return _then(_$EditPersonalDataUpdatedImpl(
       profileId: null == profileId
           ? _value.profileId
           : profileId // ignore: cast_nullable_to_non_nullable
@@ -136,8 +138,8 @@ class __$$_EditPersonalDataUpdatedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_EditPersonalDataUpdated implements _EditPersonalDataUpdated {
-  const _$_EditPersonalDataUpdated(
+class _$EditPersonalDataUpdatedImpl implements _EditPersonalDataUpdated {
+  const _$EditPersonalDataUpdatedImpl(
       {required this.profileId, required this.text});
 
   @override
@@ -151,10 +153,10 @@ class _$_EditPersonalDataUpdated implements _EditPersonalDataUpdated {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_EditPersonalDataUpdated &&
+            other is _$EditPersonalDataUpdatedImpl &&
             (identical(other.profileId, profileId) ||
                 other.profileId == profileId) &&
             (identical(other.text, text) || other.text == text));
@@ -166,10 +168,9 @@ class _$_EditPersonalDataUpdated implements _EditPersonalDataUpdated {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_EditPersonalDataUpdatedCopyWith<_$_EditPersonalDataUpdated>
-      get copyWith =>
-          __$$_EditPersonalDataUpdatedCopyWithImpl<_$_EditPersonalDataUpdated>(
-              this, _$identity);
+  _$$EditPersonalDataUpdatedImplCopyWith<_$EditPersonalDataUpdatedImpl>
+      get copyWith => __$$EditPersonalDataUpdatedImplCopyWithImpl<
+          _$EditPersonalDataUpdatedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -231,7 +232,7 @@ class _$_EditPersonalDataUpdated implements _EditPersonalDataUpdated {
 abstract class _EditPersonalDataUpdated implements EditPersonalDataEvent {
   const factory _EditPersonalDataUpdated(
       {required final int profileId,
-      required final String text}) = _$_EditPersonalDataUpdated;
+      required final String text}) = _$EditPersonalDataUpdatedImpl;
 
   @override
   int get profileId;
@@ -239,7 +240,7 @@ abstract class _EditPersonalDataUpdated implements EditPersonalDataEvent {
   String get text;
   @override
   @JsonKey(ignore: true)
-  _$$_EditPersonalDataUpdatedCopyWith<_$_EditPersonalDataUpdated>
+  _$$EditPersonalDataUpdatedImplCopyWith<_$EditPersonalDataUpdatedImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -317,26 +318,28 @@ class _$EditPersonalDataStateCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_EditPersonalDataInitialCopyWith<$Res> {
-  factory _$$_EditPersonalDataInitialCopyWith(_$_EditPersonalDataInitial value,
-          $Res Function(_$_EditPersonalDataInitial) then) =
-      __$$_EditPersonalDataInitialCopyWithImpl<$Res>;
+abstract class _$$EditPersonalDataInitialImplCopyWith<$Res> {
+  factory _$$EditPersonalDataInitialImplCopyWith(
+          _$EditPersonalDataInitialImpl value,
+          $Res Function(_$EditPersonalDataInitialImpl) then) =
+      __$$EditPersonalDataInitialImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_EditPersonalDataInitialCopyWithImpl<$Res>
+class __$$EditPersonalDataInitialImplCopyWithImpl<$Res>
     extends _$EditPersonalDataStateCopyWithImpl<$Res,
-        _$_EditPersonalDataInitial>
-    implements _$$_EditPersonalDataInitialCopyWith<$Res> {
-  __$$_EditPersonalDataInitialCopyWithImpl(_$_EditPersonalDataInitial _value,
-      $Res Function(_$_EditPersonalDataInitial) _then)
+        _$EditPersonalDataInitialImpl>
+    implements _$$EditPersonalDataInitialImplCopyWith<$Res> {
+  __$$EditPersonalDataInitialImplCopyWithImpl(
+      _$EditPersonalDataInitialImpl _value,
+      $Res Function(_$EditPersonalDataInitialImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_EditPersonalDataInitial implements _EditPersonalDataInitial {
-  const _$_EditPersonalDataInitial();
+class _$EditPersonalDataInitialImpl implements _EditPersonalDataInitial {
+  const _$EditPersonalDataInitialImpl();
 
   @override
   String toString() {
@@ -344,10 +347,10 @@ class _$_EditPersonalDataInitial implements _EditPersonalDataInitial {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_EditPersonalDataInitial);
+            other is _$EditPersonalDataInitialImpl);
   }
 
   @override
@@ -429,30 +432,32 @@ class _$_EditPersonalDataInitial implements _EditPersonalDataInitial {
 }
 
 abstract class _EditPersonalDataInitial implements EditPersonalDataState {
-  const factory _EditPersonalDataInitial() = _$_EditPersonalDataInitial;
+  const factory _EditPersonalDataInitial() = _$EditPersonalDataInitialImpl;
 }
 
 /// @nodoc
-abstract class _$$_EditPersonalDataLoadingCopyWith<$Res> {
-  factory _$$_EditPersonalDataLoadingCopyWith(_$_EditPersonalDataLoading value,
-          $Res Function(_$_EditPersonalDataLoading) then) =
-      __$$_EditPersonalDataLoadingCopyWithImpl<$Res>;
+abstract class _$$EditPersonalDataLoadingImplCopyWith<$Res> {
+  factory _$$EditPersonalDataLoadingImplCopyWith(
+          _$EditPersonalDataLoadingImpl value,
+          $Res Function(_$EditPersonalDataLoadingImpl) then) =
+      __$$EditPersonalDataLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_EditPersonalDataLoadingCopyWithImpl<$Res>
+class __$$EditPersonalDataLoadingImplCopyWithImpl<$Res>
     extends _$EditPersonalDataStateCopyWithImpl<$Res,
-        _$_EditPersonalDataLoading>
-    implements _$$_EditPersonalDataLoadingCopyWith<$Res> {
-  __$$_EditPersonalDataLoadingCopyWithImpl(_$_EditPersonalDataLoading _value,
-      $Res Function(_$_EditPersonalDataLoading) _then)
+        _$EditPersonalDataLoadingImpl>
+    implements _$$EditPersonalDataLoadingImplCopyWith<$Res> {
+  __$$EditPersonalDataLoadingImplCopyWithImpl(
+      _$EditPersonalDataLoadingImpl _value,
+      $Res Function(_$EditPersonalDataLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_EditPersonalDataLoading implements _EditPersonalDataLoading {
-  const _$_EditPersonalDataLoading();
+class _$EditPersonalDataLoadingImpl implements _EditPersonalDataLoading {
+  const _$EditPersonalDataLoadingImpl();
 
   @override
   String toString() {
@@ -460,10 +465,10 @@ class _$_EditPersonalDataLoading implements _EditPersonalDataLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_EditPersonalDataLoading);
+            other is _$EditPersonalDataLoadingImpl);
   }
 
   @override
@@ -545,30 +550,32 @@ class _$_EditPersonalDataLoading implements _EditPersonalDataLoading {
 }
 
 abstract class _EditPersonalDataLoading implements EditPersonalDataState {
-  const factory _EditPersonalDataLoading() = _$_EditPersonalDataLoading;
+  const factory _EditPersonalDataLoading() = _$EditPersonalDataLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_EditPersonalDataSuccessCopyWith<$Res> {
-  factory _$$_EditPersonalDataSuccessCopyWith(_$_EditPersonalDataSuccess value,
-          $Res Function(_$_EditPersonalDataSuccess) then) =
-      __$$_EditPersonalDataSuccessCopyWithImpl<$Res>;
+abstract class _$$EditPersonalDataSuccessImplCopyWith<$Res> {
+  factory _$$EditPersonalDataSuccessImplCopyWith(
+          _$EditPersonalDataSuccessImpl value,
+          $Res Function(_$EditPersonalDataSuccessImpl) then) =
+      __$$EditPersonalDataSuccessImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_EditPersonalDataSuccessCopyWithImpl<$Res>
+class __$$EditPersonalDataSuccessImplCopyWithImpl<$Res>
     extends _$EditPersonalDataStateCopyWithImpl<$Res,
-        _$_EditPersonalDataSuccess>
-    implements _$$_EditPersonalDataSuccessCopyWith<$Res> {
-  __$$_EditPersonalDataSuccessCopyWithImpl(_$_EditPersonalDataSuccess _value,
-      $Res Function(_$_EditPersonalDataSuccess) _then)
+        _$EditPersonalDataSuccessImpl>
+    implements _$$EditPersonalDataSuccessImplCopyWith<$Res> {
+  __$$EditPersonalDataSuccessImplCopyWithImpl(
+      _$EditPersonalDataSuccessImpl _value,
+      $Res Function(_$EditPersonalDataSuccessImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_EditPersonalDataSuccess implements _EditPersonalDataSuccess {
-  const _$_EditPersonalDataSuccess();
+class _$EditPersonalDataSuccessImpl implements _EditPersonalDataSuccess {
+  const _$EditPersonalDataSuccessImpl();
 
   @override
   String toString() {
@@ -576,10 +583,10 @@ class _$_EditPersonalDataSuccess implements _EditPersonalDataSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_EditPersonalDataSuccess);
+            other is _$EditPersonalDataSuccessImpl);
   }
 
   @override
@@ -661,29 +668,31 @@ class _$_EditPersonalDataSuccess implements _EditPersonalDataSuccess {
 }
 
 abstract class _EditPersonalDataSuccess implements EditPersonalDataState {
-  const factory _EditPersonalDataSuccess() = _$_EditPersonalDataSuccess;
+  const factory _EditPersonalDataSuccess() = _$EditPersonalDataSuccessImpl;
 }
 
 /// @nodoc
-abstract class _$$_EditPersonalDataErrorCopyWith<$Res> {
-  factory _$$_EditPersonalDataErrorCopyWith(_$_EditPersonalDataError value,
-          $Res Function(_$_EditPersonalDataError) then) =
-      __$$_EditPersonalDataErrorCopyWithImpl<$Res>;
+abstract class _$$EditPersonalDataErrorImplCopyWith<$Res> {
+  factory _$$EditPersonalDataErrorImplCopyWith(
+          _$EditPersonalDataErrorImpl value,
+          $Res Function(_$EditPersonalDataErrorImpl) then) =
+      __$$EditPersonalDataErrorImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_EditPersonalDataErrorCopyWithImpl<$Res>
-    extends _$EditPersonalDataStateCopyWithImpl<$Res, _$_EditPersonalDataError>
-    implements _$$_EditPersonalDataErrorCopyWith<$Res> {
-  __$$_EditPersonalDataErrorCopyWithImpl(_$_EditPersonalDataError _value,
-      $Res Function(_$_EditPersonalDataError) _then)
+class __$$EditPersonalDataErrorImplCopyWithImpl<$Res>
+    extends _$EditPersonalDataStateCopyWithImpl<$Res,
+        _$EditPersonalDataErrorImpl>
+    implements _$$EditPersonalDataErrorImplCopyWith<$Res> {
+  __$$EditPersonalDataErrorImplCopyWithImpl(_$EditPersonalDataErrorImpl _value,
+      $Res Function(_$EditPersonalDataErrorImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_EditPersonalDataError implements _EditPersonalDataError {
-  const _$_EditPersonalDataError();
+class _$EditPersonalDataErrorImpl implements _EditPersonalDataError {
+  const _$EditPersonalDataErrorImpl();
 
   @override
   String toString() {
@@ -691,9 +700,10 @@ class _$_EditPersonalDataError implements _EditPersonalDataError {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_EditPersonalDataError);
+        (other.runtimeType == runtimeType &&
+            other is _$EditPersonalDataErrorImpl);
   }
 
   @override
@@ -775,5 +785,5 @@ class _$_EditPersonalDataError implements _EditPersonalDataError {
 }
 
 abstract class _EditPersonalDataError implements EditPersonalDataState {
-  const factory _EditPersonalDataError() = _$_EditPersonalDataError;
+  const factory _EditPersonalDataError() = _$EditPersonalDataErrorImpl;
 }

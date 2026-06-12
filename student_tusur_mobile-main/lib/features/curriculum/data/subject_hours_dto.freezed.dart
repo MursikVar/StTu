@@ -12,7 +12,7 @@ part of 'subject_hours_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 SubjectHoursDto _$SubjectHoursDtoFromJson(Map<String, dynamic> json) {
   return _SubjectHoursDto.fromJson(json);
@@ -73,22 +73,22 @@ class _$SubjectHoursDtoCopyWithImpl<$Res, $Val extends SubjectHoursDto>
 }
 
 /// @nodoc
-abstract class _$$_SubjectHoursDtoCopyWith<$Res>
+abstract class _$$SubjectHoursDtoImplCopyWith<$Res>
     implements $SubjectHoursDtoCopyWith<$Res> {
-  factory _$$_SubjectHoursDtoCopyWith(
-          _$_SubjectHoursDto value, $Res Function(_$_SubjectHoursDto) then) =
-      __$$_SubjectHoursDtoCopyWithImpl<$Res>;
+  factory _$$SubjectHoursDtoImplCopyWith(_$SubjectHoursDtoImpl value,
+          $Res Function(_$SubjectHoursDtoImpl) then) =
+      __$$SubjectHoursDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String kind, String title, int hours});
 }
 
 /// @nodoc
-class __$$_SubjectHoursDtoCopyWithImpl<$Res>
-    extends _$SubjectHoursDtoCopyWithImpl<$Res, _$_SubjectHoursDto>
-    implements _$$_SubjectHoursDtoCopyWith<$Res> {
-  __$$_SubjectHoursDtoCopyWithImpl(
-      _$_SubjectHoursDto _value, $Res Function(_$_SubjectHoursDto) _then)
+class __$$SubjectHoursDtoImplCopyWithImpl<$Res>
+    extends _$SubjectHoursDtoCopyWithImpl<$Res, _$SubjectHoursDtoImpl>
+    implements _$$SubjectHoursDtoImplCopyWith<$Res> {
+  __$$SubjectHoursDtoImplCopyWithImpl(
+      _$SubjectHoursDtoImpl _value, $Res Function(_$SubjectHoursDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -98,7 +98,7 @@ class __$$_SubjectHoursDtoCopyWithImpl<$Res>
     Object? title = null,
     Object? hours = null,
   }) {
-    return _then(_$_SubjectHoursDto(
+    return _then(_$SubjectHoursDtoImpl(
       kind: null == kind
           ? _value.kind
           : kind // ignore: cast_nullable_to_non_nullable
@@ -117,12 +117,12 @@ class __$$_SubjectHoursDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable(createToJson: false)
-class _$_SubjectHoursDto implements _SubjectHoursDto {
-  const _$_SubjectHoursDto(
+class _$SubjectHoursDtoImpl implements _SubjectHoursDto {
+  const _$SubjectHoursDtoImpl(
       {required this.kind, required this.title, required this.hours});
 
-  factory _$_SubjectHoursDto.fromJson(Map<String, dynamic> json) =>
-      _$$_SubjectHoursDtoFromJson(json);
+  factory _$SubjectHoursDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$SubjectHoursDtoImplFromJson(json);
 
   @override
   final String kind;
@@ -137,10 +137,10 @@ class _$_SubjectHoursDto implements _SubjectHoursDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SubjectHoursDto &&
+            other is _$SubjectHoursDtoImpl &&
             (identical(other.kind, kind) || other.kind == kind) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.hours, hours) || other.hours == hours));
@@ -153,18 +153,19 @@ class _$_SubjectHoursDto implements _SubjectHoursDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SubjectHoursDtoCopyWith<_$_SubjectHoursDto> get copyWith =>
-      __$$_SubjectHoursDtoCopyWithImpl<_$_SubjectHoursDto>(this, _$identity);
+  _$$SubjectHoursDtoImplCopyWith<_$SubjectHoursDtoImpl> get copyWith =>
+      __$$SubjectHoursDtoImplCopyWithImpl<_$SubjectHoursDtoImpl>(
+          this, _$identity);
 }
 
 abstract class _SubjectHoursDto implements SubjectHoursDto {
   const factory _SubjectHoursDto(
       {required final String kind,
       required final String title,
-      required final int hours}) = _$_SubjectHoursDto;
+      required final int hours}) = _$SubjectHoursDtoImpl;
 
   factory _SubjectHoursDto.fromJson(Map<String, dynamic> json) =
-      _$_SubjectHoursDto.fromJson;
+      _$SubjectHoursDtoImpl.fromJson;
 
   @override
   String get kind;
@@ -174,6 +175,6 @@ abstract class _SubjectHoursDto implements SubjectHoursDto {
   int get hours;
   @override
   @JsonKey(ignore: true)
-  _$$_SubjectHoursDtoCopyWith<_$_SubjectHoursDto> get copyWith =>
+  _$$SubjectHoursDtoImplCopyWith<_$SubjectHoursDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

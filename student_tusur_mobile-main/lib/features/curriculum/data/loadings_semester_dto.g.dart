@@ -6,13 +6,13 @@ part of 'loadings_semester_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_LoadingsSemesterDto _$$_LoadingsSemesterDtoFromJson(
+_$LoadingsSemesterDtoImpl _$$LoadingsSemesterDtoImplFromJson(
         Map<String, dynamic> json) =>
-    _$_LoadingsSemesterDto(
-      semesterNumber: json['semesterNumber'] as int?,
+    _$LoadingsSemesterDtoImpl(
+      semesterNumber: (json['semesterNumber'] as num?)?.toInt(),
       list: (json['list'] as List<dynamic>?)
               ?.map((e) => SubjectHoursDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           const [],
-      totalHours: json['totalHours'] as int,
+      totalHours: (json['totalHours'] as num).toInt(),
     );

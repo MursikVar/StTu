@@ -9,9 +9,9 @@ part of 'search_post_dto.dart';
 SearchPostDto _$SearchPostDtoFromJson(Map<String, dynamic> json) =>
     SearchPostDto(
       title: json['title'] as String,
-      id: json['id'] as int,
+      id: (json['id'] as num).toInt(),
       subdivision: json['subdivision'] as String? ?? '',
-      subdivisionId: json['subdivisionId'] as int?,
+      subdivisionId: (json['subdivisionId'] as num?)?.toInt(),
       contacts: json['contacts'] == null
           ? null
           : SearchContactDto.fromJson(json['contacts'] as Map<String, dynamic>),

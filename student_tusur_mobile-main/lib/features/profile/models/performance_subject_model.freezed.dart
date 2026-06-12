@@ -12,7 +12,7 @@ part of 'performance_subject_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PerformanceSubjectModel {
@@ -119,11 +119,12 @@ class _$PerformanceSubjectModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_PerformanceSubjectModelCopyWith<$Res>
+abstract class _$$PerformanceSubjectModelImplCopyWith<$Res>
     implements $PerformanceSubjectModelCopyWith<$Res> {
-  factory _$$_PerformanceSubjectModelCopyWith(_$_PerformanceSubjectModel value,
-          $Res Function(_$_PerformanceSubjectModel) then) =
-      __$$_PerformanceSubjectModelCopyWithImpl<$Res>;
+  factory _$$PerformanceSubjectModelImplCopyWith(
+          _$PerformanceSubjectModelImpl value,
+          $Res Function(_$PerformanceSubjectModelImpl) then) =
+      __$$PerformanceSubjectModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -142,12 +143,13 @@ abstract class _$$_PerformanceSubjectModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_PerformanceSubjectModelCopyWithImpl<$Res>
+class __$$PerformanceSubjectModelImplCopyWithImpl<$Res>
     extends _$PerformanceSubjectModelCopyWithImpl<$Res,
-        _$_PerformanceSubjectModel>
-    implements _$$_PerformanceSubjectModelCopyWith<$Res> {
-  __$$_PerformanceSubjectModelCopyWithImpl(_$_PerformanceSubjectModel _value,
-      $Res Function(_$_PerformanceSubjectModel) _then)
+        _$PerformanceSubjectModelImpl>
+    implements _$$PerformanceSubjectModelImplCopyWith<$Res> {
+  __$$PerformanceSubjectModelImplCopyWithImpl(
+      _$PerformanceSubjectModelImpl _value,
+      $Res Function(_$PerformanceSubjectModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -159,7 +161,7 @@ class __$$_PerformanceSubjectModelCopyWithImpl<$Res>
     Object? secondControlTest = null,
     Object? exam = null,
   }) {
-    return _then(_$_PerformanceSubjectModel(
+    return _then(_$PerformanceSubjectModelImpl(
       shortName: null == shortName
           ? _value.shortName
           : shortName // ignore: cast_nullable_to_non_nullable
@@ -186,8 +188,8 @@ class __$$_PerformanceSubjectModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PerformanceSubjectModel implements _PerformanceSubjectModel {
-  const _$_PerformanceSubjectModel(
+class _$PerformanceSubjectModelImpl implements _PerformanceSubjectModel {
+  const _$PerformanceSubjectModelImpl(
       {required this.shortName,
       required this.fullName,
       required this.firstControlTest,
@@ -211,10 +213,10 @@ class _$_PerformanceSubjectModel implements _PerformanceSubjectModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PerformanceSubjectModel &&
+            other is _$PerformanceSubjectModelImpl &&
             (identical(other.shortName, shortName) ||
                 other.shortName == shortName) &&
             (identical(other.fullName, fullName) ||
@@ -233,19 +235,19 @@ class _$_PerformanceSubjectModel implements _PerformanceSubjectModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PerformanceSubjectModelCopyWith<_$_PerformanceSubjectModel>
-      get copyWith =>
-          __$$_PerformanceSubjectModelCopyWithImpl<_$_PerformanceSubjectModel>(
-              this, _$identity);
+  _$$PerformanceSubjectModelImplCopyWith<_$PerformanceSubjectModelImpl>
+      get copyWith => __$$PerformanceSubjectModelImplCopyWithImpl<
+          _$PerformanceSubjectModelImpl>(this, _$identity);
 }
 
 abstract class _PerformanceSubjectModel implements PerformanceSubjectModel {
   const factory _PerformanceSubjectModel(
-      {required final String shortName,
-      required final String fullName,
-      required final PerformanceGradeModel firstControlTest,
-      required final PerformanceGradeModel secondControlTest,
-      required final PerformanceGradeModel exam}) = _$_PerformanceSubjectModel;
+          {required final String shortName,
+          required final String fullName,
+          required final PerformanceGradeModel firstControlTest,
+          required final PerformanceGradeModel secondControlTest,
+          required final PerformanceGradeModel exam}) =
+      _$PerformanceSubjectModelImpl;
 
   @override
   String get shortName;
@@ -259,6 +261,6 @@ abstract class _PerformanceSubjectModel implements PerformanceSubjectModel {
   PerformanceGradeModel get exam;
   @override
   @JsonKey(ignore: true)
-  _$$_PerformanceSubjectModelCopyWith<_$_PerformanceSubjectModel>
+  _$$PerformanceSubjectModelImplCopyWith<_$PerformanceSubjectModelImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

@@ -6,8 +6,9 @@ part of 'project_filters_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_ProjectFiltersDto _$$_ProjectFiltersDtoFromJson(Map<String, dynamic> json) =>
-    _$_ProjectFiltersDto(
+_$ProjectFiltersDtoImpl _$$ProjectFiltersDtoImplFromJson(
+        Map<String, dynamic> json) =>
+    _$ProjectFiltersDtoImpl(
       projectStatuses: (json['projectStatuses'] as List<dynamic>?)
               ?.map((e) => ValueDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
@@ -38,8 +39,8 @@ _$_ProjectFiltersDto _$$_ProjectFiltersDtoFromJson(Map<String, dynamic> json) =>
           const [],
     );
 
-Map<String, dynamic> _$$_ProjectFiltersDtoToJson(
-        _$_ProjectFiltersDto instance) =>
+Map<String, dynamic> _$$ProjectFiltersDtoImplToJson(
+        _$ProjectFiltersDtoImpl instance) =>
     <String, dynamic>{
       'projectStatuses': instance.projectStatuses,
       'projectTypes': instance.projectTypes,

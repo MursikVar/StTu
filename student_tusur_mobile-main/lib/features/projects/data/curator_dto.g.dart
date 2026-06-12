@@ -6,8 +6,8 @@ part of 'curator_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_CuratorDto _$$_CuratorDtoFromJson(Map<String, dynamic> json) =>
-    _$_CuratorDto(
+_$CuratorDtoImpl _$$CuratorDtoImplFromJson(Map<String, dynamic> json) =>
+    _$CuratorDtoImpl(
       userId: json['userId'] as String,
       firstName: json['firstName'] as String,
       lastName: json['lastName'] as String,
@@ -16,7 +16,7 @@ _$_CuratorDto _$$_CuratorDtoFromJson(Map<String, dynamic> json) =>
           json['photo'], const ImagePathConverter().fromJson),
     );
 
-Map<String, dynamic> _$$_CuratorDtoToJson(_$_CuratorDto instance) =>
+Map<String, dynamic> _$$CuratorDtoImplToJson(_$CuratorDtoImpl instance) =>
     <String, dynamic>{
       'userId': instance.userId,
       'firstName': instance.firstName,

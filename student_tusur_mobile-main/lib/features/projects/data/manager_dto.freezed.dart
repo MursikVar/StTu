@@ -12,7 +12,7 @@ part of 'manager_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 ManagerDto _$ManagerDtoFromJson(Map<String, dynamic> json) {
   return _ManagerDto.fromJson(json);
@@ -107,11 +107,11 @@ class _$ManagerDtoCopyWithImpl<$Res, $Val extends ManagerDto>
 }
 
 /// @nodoc
-abstract class _$$_ManagerDtoCopyWith<$Res>
+abstract class _$$ManagerDtoImplCopyWith<$Res>
     implements $ManagerDtoCopyWith<$Res> {
-  factory _$$_ManagerDtoCopyWith(
-          _$_ManagerDto value, $Res Function(_$_ManagerDto) then) =
-      __$$_ManagerDtoCopyWithImpl<$Res>;
+  factory _$$ManagerDtoImplCopyWith(
+          _$ManagerDtoImpl value, $Res Function(_$ManagerDtoImpl) then) =
+      __$$ManagerDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -125,11 +125,11 @@ abstract class _$$_ManagerDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ManagerDtoCopyWithImpl<$Res>
-    extends _$ManagerDtoCopyWithImpl<$Res, _$_ManagerDto>
-    implements _$$_ManagerDtoCopyWith<$Res> {
-  __$$_ManagerDtoCopyWithImpl(
-      _$_ManagerDto _value, $Res Function(_$_ManagerDto) _then)
+class __$$ManagerDtoImplCopyWithImpl<$Res>
+    extends _$ManagerDtoCopyWithImpl<$Res, _$ManagerDtoImpl>
+    implements _$$ManagerDtoImplCopyWith<$Res> {
+  __$$ManagerDtoImplCopyWithImpl(
+      _$ManagerDtoImpl _value, $Res Function(_$ManagerDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -143,7 +143,7 @@ class __$$_ManagerDtoCopyWithImpl<$Res>
     Object? telegram = freezed,
     Object? communicationType = freezed,
   }) {
-    return _then(_$_ManagerDto(
+    return _then(_$ManagerDtoImpl(
       fio: null == fio
           ? _value.fio
           : fio // ignore: cast_nullable_to_non_nullable
@@ -178,8 +178,8 @@ class __$$_ManagerDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_ManagerDto extends _ManagerDto {
-  const _$_ManagerDto(
+class _$ManagerDtoImpl extends _ManagerDto {
+  const _$ManagerDtoImpl(
       {required this.fio,
       required this.position,
       this.participant = '',
@@ -189,8 +189,8 @@ class _$_ManagerDto extends _ManagerDto {
       this.communicationType})
       : super._();
 
-  factory _$_ManagerDto.fromJson(Map<String, dynamic> json) =>
-      _$$_ManagerDtoFromJson(json);
+  factory _$ManagerDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$ManagerDtoImplFromJson(json);
 
 // required int id, // todo: в сваггере указано non nullable, хотя по факту это не так, вернуть когда поправят
   @override
@@ -215,10 +215,10 @@ class _$_ManagerDto extends _ManagerDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ManagerDto &&
+            other is _$ManagerDtoImpl &&
             (identical(other.fio, fio) || other.fio == fio) &&
             (identical(other.position, position) ||
                 other.position == position) &&
@@ -240,12 +240,12 @@ class _$_ManagerDto extends _ManagerDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ManagerDtoCopyWith<_$_ManagerDto> get copyWith =>
-      __$$_ManagerDtoCopyWithImpl<_$_ManagerDto>(this, _$identity);
+  _$$ManagerDtoImplCopyWith<_$ManagerDtoImpl> get copyWith =>
+      __$$ManagerDtoImplCopyWithImpl<_$ManagerDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_ManagerDtoToJson(
+    return _$$ManagerDtoImplToJson(
       this,
     );
   }
@@ -259,11 +259,11 @@ abstract class _ManagerDto extends ManagerDto {
       final String? phone,
       final String? email,
       final String? telegram,
-      final CommunicationType? communicationType}) = _$_ManagerDto;
+      final CommunicationType? communicationType}) = _$ManagerDtoImpl;
   const _ManagerDto._() : super._();
 
   factory _ManagerDto.fromJson(Map<String, dynamic> json) =
-      _$_ManagerDto.fromJson;
+      _$ManagerDtoImpl.fromJson;
 
   @override // required int id, // todo: в сваггере указано non nullable, хотя по факту это не так, вернуть когда поправят
   String get fio;
@@ -281,6 +281,6 @@ abstract class _ManagerDto extends ManagerDto {
   CommunicationType? get communicationType;
   @override
   @JsonKey(ignore: true)
-  _$$_ManagerDtoCopyWith<_$_ManagerDto> get copyWith =>
+  _$$ManagerDtoImplCopyWith<_$ManagerDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

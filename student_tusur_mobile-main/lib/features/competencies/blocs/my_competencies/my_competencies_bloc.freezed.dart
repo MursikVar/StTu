@@ -12,7 +12,7 @@ part of 'my_competencies_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$MyCompetenciesEvent {
@@ -75,20 +75,21 @@ class _$MyCompetenciesEventCopyWithImpl<$Res, $Val extends MyCompetenciesEvent>
 }
 
 /// @nodoc
-abstract class _$$_MyCompetenciesFetchedCopyWith<$Res> {
-  factory _$$_MyCompetenciesFetchedCopyWith(_$_MyCompetenciesFetched value,
-          $Res Function(_$_MyCompetenciesFetched) then) =
-      __$$_MyCompetenciesFetchedCopyWithImpl<$Res>;
+abstract class _$$MyCompetenciesFetchedImplCopyWith<$Res> {
+  factory _$$MyCompetenciesFetchedImplCopyWith(
+          _$MyCompetenciesFetchedImpl value,
+          $Res Function(_$MyCompetenciesFetchedImpl) then) =
+      __$$MyCompetenciesFetchedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({int profileId});
 }
 
 /// @nodoc
-class __$$_MyCompetenciesFetchedCopyWithImpl<$Res>
-    extends _$MyCompetenciesEventCopyWithImpl<$Res, _$_MyCompetenciesFetched>
-    implements _$$_MyCompetenciesFetchedCopyWith<$Res> {
-  __$$_MyCompetenciesFetchedCopyWithImpl(_$_MyCompetenciesFetched _value,
-      $Res Function(_$_MyCompetenciesFetched) _then)
+class __$$MyCompetenciesFetchedImplCopyWithImpl<$Res>
+    extends _$MyCompetenciesEventCopyWithImpl<$Res, _$MyCompetenciesFetchedImpl>
+    implements _$$MyCompetenciesFetchedImplCopyWith<$Res> {
+  __$$MyCompetenciesFetchedImplCopyWithImpl(_$MyCompetenciesFetchedImpl _value,
+      $Res Function(_$MyCompetenciesFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -96,7 +97,7 @@ class __$$_MyCompetenciesFetchedCopyWithImpl<$Res>
   $Res call({
     Object? profileId = null,
   }) {
-    return _then(_$_MyCompetenciesFetched(
+    return _then(_$MyCompetenciesFetchedImpl(
       null == profileId
           ? _value.profileId
           : profileId // ignore: cast_nullable_to_non_nullable
@@ -107,8 +108,8 @@ class __$$_MyCompetenciesFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_MyCompetenciesFetched implements _MyCompetenciesFetched {
-  const _$_MyCompetenciesFetched(this.profileId);
+class _$MyCompetenciesFetchedImpl implements _MyCompetenciesFetched {
+  const _$MyCompetenciesFetchedImpl(this.profileId);
 
   @override
   final int profileId;
@@ -119,10 +120,10 @@ class _$_MyCompetenciesFetched implements _MyCompetenciesFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_MyCompetenciesFetched &&
+            other is _$MyCompetenciesFetchedImpl &&
             (identical(other.profileId, profileId) ||
                 other.profileId == profileId));
   }
@@ -133,9 +134,9 @@ class _$_MyCompetenciesFetched implements _MyCompetenciesFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_MyCompetenciesFetchedCopyWith<_$_MyCompetenciesFetched> get copyWith =>
-      __$$_MyCompetenciesFetchedCopyWithImpl<_$_MyCompetenciesFetched>(
-          this, _$identity);
+  _$$MyCompetenciesFetchedImplCopyWith<_$MyCompetenciesFetchedImpl>
+      get copyWith => __$$MyCompetenciesFetchedImplCopyWithImpl<
+          _$MyCompetenciesFetchedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -202,19 +203,20 @@ class _$_MyCompetenciesFetched implements _MyCompetenciesFetched {
 
 abstract class _MyCompetenciesFetched implements MyCompetenciesEvent {
   const factory _MyCompetenciesFetched(final int profileId) =
-      _$_MyCompetenciesFetched;
+      _$MyCompetenciesFetchedImpl;
 
   int get profileId;
   @JsonKey(ignore: true)
-  _$$_MyCompetenciesFetchedCopyWith<_$_MyCompetenciesFetched> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$MyCompetenciesFetchedImplCopyWith<_$MyCompetenciesFetchedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_MyCompetenciesUpdatedCopyWith<$Res> {
-  factory _$$_MyCompetenciesUpdatedCopyWith(_$_MyCompetenciesUpdated value,
-          $Res Function(_$_MyCompetenciesUpdated) then) =
-      __$$_MyCompetenciesUpdatedCopyWithImpl<$Res>;
+abstract class _$$MyCompetenciesUpdatedImplCopyWith<$Res> {
+  factory _$$MyCompetenciesUpdatedImplCopyWith(
+          _$MyCompetenciesUpdatedImpl value,
+          $Res Function(_$MyCompetenciesUpdatedImpl) then) =
+      __$$MyCompetenciesUpdatedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({CompetenciesResultModel result});
 
@@ -222,11 +224,11 @@ abstract class _$$_MyCompetenciesUpdatedCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_MyCompetenciesUpdatedCopyWithImpl<$Res>
-    extends _$MyCompetenciesEventCopyWithImpl<$Res, _$_MyCompetenciesUpdated>
-    implements _$$_MyCompetenciesUpdatedCopyWith<$Res> {
-  __$$_MyCompetenciesUpdatedCopyWithImpl(_$_MyCompetenciesUpdated _value,
-      $Res Function(_$_MyCompetenciesUpdated) _then)
+class __$$MyCompetenciesUpdatedImplCopyWithImpl<$Res>
+    extends _$MyCompetenciesEventCopyWithImpl<$Res, _$MyCompetenciesUpdatedImpl>
+    implements _$$MyCompetenciesUpdatedImplCopyWith<$Res> {
+  __$$MyCompetenciesUpdatedImplCopyWithImpl(_$MyCompetenciesUpdatedImpl _value,
+      $Res Function(_$MyCompetenciesUpdatedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -234,7 +236,7 @@ class __$$_MyCompetenciesUpdatedCopyWithImpl<$Res>
   $Res call({
     Object? result = null,
   }) {
-    return _then(_$_MyCompetenciesUpdated(
+    return _then(_$MyCompetenciesUpdatedImpl(
       null == result
           ? _value.result
           : result // ignore: cast_nullable_to_non_nullable
@@ -253,8 +255,8 @@ class __$$_MyCompetenciesUpdatedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_MyCompetenciesUpdated implements _MyCompetenciesUpdated {
-  const _$_MyCompetenciesUpdated(this.result);
+class _$MyCompetenciesUpdatedImpl implements _MyCompetenciesUpdated {
+  const _$MyCompetenciesUpdatedImpl(this.result);
 
   @override
   final CompetenciesResultModel result;
@@ -265,10 +267,10 @@ class _$_MyCompetenciesUpdated implements _MyCompetenciesUpdated {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_MyCompetenciesUpdated &&
+            other is _$MyCompetenciesUpdatedImpl &&
             (identical(other.result, result) || other.result == result));
   }
 
@@ -278,9 +280,9 @@ class _$_MyCompetenciesUpdated implements _MyCompetenciesUpdated {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_MyCompetenciesUpdatedCopyWith<_$_MyCompetenciesUpdated> get copyWith =>
-      __$$_MyCompetenciesUpdatedCopyWithImpl<_$_MyCompetenciesUpdated>(
-          this, _$identity);
+  _$$MyCompetenciesUpdatedImplCopyWith<_$MyCompetenciesUpdatedImpl>
+      get copyWith => __$$MyCompetenciesUpdatedImplCopyWithImpl<
+          _$MyCompetenciesUpdatedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -347,12 +349,12 @@ class _$_MyCompetenciesUpdated implements _MyCompetenciesUpdated {
 
 abstract class _MyCompetenciesUpdated implements MyCompetenciesEvent {
   const factory _MyCompetenciesUpdated(final CompetenciesResultModel result) =
-      _$_MyCompetenciesUpdated;
+      _$MyCompetenciesUpdatedImpl;
 
   CompetenciesResultModel get result;
   @JsonKey(ignore: true)
-  _$$_MyCompetenciesUpdatedCopyWith<_$_MyCompetenciesUpdated> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$MyCompetenciesUpdatedImplCopyWith<_$MyCompetenciesUpdatedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
@@ -435,25 +437,26 @@ class _$MyCompetenciesStateCopyWithImpl<$Res, $Val extends MyCompetenciesState>
 }
 
 /// @nodoc
-abstract class _$$_MyCompetenciesLoadingCopyWith<$Res> {
-  factory _$$_MyCompetenciesLoadingCopyWith(_$_MyCompetenciesLoading value,
-          $Res Function(_$_MyCompetenciesLoading) then) =
-      __$$_MyCompetenciesLoadingCopyWithImpl<$Res>;
+abstract class _$$MyCompetenciesLoadingImplCopyWith<$Res> {
+  factory _$$MyCompetenciesLoadingImplCopyWith(
+          _$MyCompetenciesLoadingImpl value,
+          $Res Function(_$MyCompetenciesLoadingImpl) then) =
+      __$$MyCompetenciesLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_MyCompetenciesLoadingCopyWithImpl<$Res>
-    extends _$MyCompetenciesStateCopyWithImpl<$Res, _$_MyCompetenciesLoading>
-    implements _$$_MyCompetenciesLoadingCopyWith<$Res> {
-  __$$_MyCompetenciesLoadingCopyWithImpl(_$_MyCompetenciesLoading _value,
-      $Res Function(_$_MyCompetenciesLoading) _then)
+class __$$MyCompetenciesLoadingImplCopyWithImpl<$Res>
+    extends _$MyCompetenciesStateCopyWithImpl<$Res, _$MyCompetenciesLoadingImpl>
+    implements _$$MyCompetenciesLoadingImplCopyWith<$Res> {
+  __$$MyCompetenciesLoadingImplCopyWithImpl(_$MyCompetenciesLoadingImpl _value,
+      $Res Function(_$MyCompetenciesLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_MyCompetenciesLoading implements _MyCompetenciesLoading {
-  const _$_MyCompetenciesLoading();
+class _$MyCompetenciesLoadingImpl implements _MyCompetenciesLoading {
+  const _$MyCompetenciesLoadingImpl();
 
   @override
   String toString() {
@@ -461,9 +464,10 @@ class _$_MyCompetenciesLoading implements _MyCompetenciesLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_MyCompetenciesLoading);
+        (other.runtimeType == runtimeType &&
+            other is _$MyCompetenciesLoadingImpl);
   }
 
   @override
@@ -552,29 +556,30 @@ class _$_MyCompetenciesLoading implements _MyCompetenciesLoading {
 }
 
 abstract class _MyCompetenciesLoading implements MyCompetenciesState {
-  const factory _MyCompetenciesLoading() = _$_MyCompetenciesLoading;
+  const factory _MyCompetenciesLoading() = _$MyCompetenciesLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_MyCompetenciesFailureCopyWith<$Res> {
-  factory _$$_MyCompetenciesFailureCopyWith(_$_MyCompetenciesFailure value,
-          $Res Function(_$_MyCompetenciesFailure) then) =
-      __$$_MyCompetenciesFailureCopyWithImpl<$Res>;
+abstract class _$$MyCompetenciesFailureImplCopyWith<$Res> {
+  factory _$$MyCompetenciesFailureImplCopyWith(
+          _$MyCompetenciesFailureImpl value,
+          $Res Function(_$MyCompetenciesFailureImpl) then) =
+      __$$MyCompetenciesFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_MyCompetenciesFailureCopyWithImpl<$Res>
-    extends _$MyCompetenciesStateCopyWithImpl<$Res, _$_MyCompetenciesFailure>
-    implements _$$_MyCompetenciesFailureCopyWith<$Res> {
-  __$$_MyCompetenciesFailureCopyWithImpl(_$_MyCompetenciesFailure _value,
-      $Res Function(_$_MyCompetenciesFailure) _then)
+class __$$MyCompetenciesFailureImplCopyWithImpl<$Res>
+    extends _$MyCompetenciesStateCopyWithImpl<$Res, _$MyCompetenciesFailureImpl>
+    implements _$$MyCompetenciesFailureImplCopyWith<$Res> {
+  __$$MyCompetenciesFailureImplCopyWithImpl(_$MyCompetenciesFailureImpl _value,
+      $Res Function(_$MyCompetenciesFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_MyCompetenciesFailure implements _MyCompetenciesFailure {
-  const _$_MyCompetenciesFailure();
+class _$MyCompetenciesFailureImpl implements _MyCompetenciesFailure {
+  const _$MyCompetenciesFailureImpl();
 
   @override
   String toString() {
@@ -582,9 +587,10 @@ class _$_MyCompetenciesFailure implements _MyCompetenciesFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_MyCompetenciesFailure);
+        (other.runtimeType == runtimeType &&
+            other is _$MyCompetenciesFailureImpl);
   }
 
   @override
@@ -673,14 +679,14 @@ class _$_MyCompetenciesFailure implements _MyCompetenciesFailure {
 }
 
 abstract class _MyCompetenciesFailure implements MyCompetenciesState {
-  const factory _MyCompetenciesFailure() = _$_MyCompetenciesFailure;
+  const factory _MyCompetenciesFailure() = _$MyCompetenciesFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$_MyCompetenciesEmptyCopyWith<$Res> {
-  factory _$$_MyCompetenciesEmptyCopyWith(_$_MyCompetenciesEmpty value,
-          $Res Function(_$_MyCompetenciesEmpty) then) =
-      __$$_MyCompetenciesEmptyCopyWithImpl<$Res>;
+abstract class _$$MyCompetenciesEmptyImplCopyWith<$Res> {
+  factory _$$MyCompetenciesEmptyImplCopyWith(_$MyCompetenciesEmptyImpl value,
+          $Res Function(_$MyCompetenciesEmptyImpl) then) =
+      __$$MyCompetenciesEmptyImplCopyWithImpl<$Res>;
   @useResult
   $Res call({CompetenciesResultModel availableCompetencies});
 
@@ -688,11 +694,11 @@ abstract class _$$_MyCompetenciesEmptyCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_MyCompetenciesEmptyCopyWithImpl<$Res>
-    extends _$MyCompetenciesStateCopyWithImpl<$Res, _$_MyCompetenciesEmpty>
-    implements _$$_MyCompetenciesEmptyCopyWith<$Res> {
-  __$$_MyCompetenciesEmptyCopyWithImpl(_$_MyCompetenciesEmpty _value,
-      $Res Function(_$_MyCompetenciesEmpty) _then)
+class __$$MyCompetenciesEmptyImplCopyWithImpl<$Res>
+    extends _$MyCompetenciesStateCopyWithImpl<$Res, _$MyCompetenciesEmptyImpl>
+    implements _$$MyCompetenciesEmptyImplCopyWith<$Res> {
+  __$$MyCompetenciesEmptyImplCopyWithImpl(_$MyCompetenciesEmptyImpl _value,
+      $Res Function(_$MyCompetenciesEmptyImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -700,7 +706,7 @@ class __$$_MyCompetenciesEmptyCopyWithImpl<$Res>
   $Res call({
     Object? availableCompetencies = null,
   }) {
-    return _then(_$_MyCompetenciesEmpty(
+    return _then(_$MyCompetenciesEmptyImpl(
       null == availableCompetencies
           ? _value.availableCompetencies
           : availableCompetencies // ignore: cast_nullable_to_non_nullable
@@ -720,8 +726,8 @@ class __$$_MyCompetenciesEmptyCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_MyCompetenciesEmpty implements _MyCompetenciesEmpty {
-  const _$_MyCompetenciesEmpty(this.availableCompetencies);
+class _$MyCompetenciesEmptyImpl implements _MyCompetenciesEmpty {
+  const _$MyCompetenciesEmptyImpl(this.availableCompetencies);
 
   @override
   final CompetenciesResultModel availableCompetencies;
@@ -732,10 +738,10 @@ class _$_MyCompetenciesEmpty implements _MyCompetenciesEmpty {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_MyCompetenciesEmpty &&
+            other is _$MyCompetenciesEmptyImpl &&
             (identical(other.availableCompetencies, availableCompetencies) ||
                 other.availableCompetencies == availableCompetencies));
   }
@@ -746,8 +752,8 @@ class _$_MyCompetenciesEmpty implements _MyCompetenciesEmpty {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_MyCompetenciesEmptyCopyWith<_$_MyCompetenciesEmpty> get copyWith =>
-      __$$_MyCompetenciesEmptyCopyWithImpl<_$_MyCompetenciesEmpty>(
+  _$$MyCompetenciesEmptyImplCopyWith<_$MyCompetenciesEmptyImpl> get copyWith =>
+      __$$MyCompetenciesEmptyImplCopyWithImpl<_$MyCompetenciesEmptyImpl>(
           this, _$identity);
 
   @override
@@ -835,19 +841,19 @@ class _$_MyCompetenciesEmpty implements _MyCompetenciesEmpty {
 abstract class _MyCompetenciesEmpty implements MyCompetenciesState {
   const factory _MyCompetenciesEmpty(
           final CompetenciesResultModel availableCompetencies) =
-      _$_MyCompetenciesEmpty;
+      _$MyCompetenciesEmptyImpl;
 
   CompetenciesResultModel get availableCompetencies;
   @JsonKey(ignore: true)
-  _$$_MyCompetenciesEmptyCopyWith<_$_MyCompetenciesEmpty> get copyWith =>
+  _$$MyCompetenciesEmptyImplCopyWith<_$MyCompetenciesEmptyImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_MyCompetenciesDataCopyWith<$Res> {
-  factory _$$_MyCompetenciesDataCopyWith(_$_MyCompetenciesData value,
-          $Res Function(_$_MyCompetenciesData) then) =
-      __$$_MyCompetenciesDataCopyWithImpl<$Res>;
+abstract class _$$MyCompetenciesDataImplCopyWith<$Res> {
+  factory _$$MyCompetenciesDataImplCopyWith(_$MyCompetenciesDataImpl value,
+          $Res Function(_$MyCompetenciesDataImpl) then) =
+      __$$MyCompetenciesDataImplCopyWithImpl<$Res>;
   @useResult
   $Res call(
       {CompetenciesResultModel selectedCompetencies,
@@ -858,11 +864,11 @@ abstract class _$$_MyCompetenciesDataCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_MyCompetenciesDataCopyWithImpl<$Res>
-    extends _$MyCompetenciesStateCopyWithImpl<$Res, _$_MyCompetenciesData>
-    implements _$$_MyCompetenciesDataCopyWith<$Res> {
-  __$$_MyCompetenciesDataCopyWithImpl(
-      _$_MyCompetenciesData _value, $Res Function(_$_MyCompetenciesData) _then)
+class __$$MyCompetenciesDataImplCopyWithImpl<$Res>
+    extends _$MyCompetenciesStateCopyWithImpl<$Res, _$MyCompetenciesDataImpl>
+    implements _$$MyCompetenciesDataImplCopyWith<$Res> {
+  __$$MyCompetenciesDataImplCopyWithImpl(_$MyCompetenciesDataImpl _value,
+      $Res Function(_$MyCompetenciesDataImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -871,7 +877,7 @@ class __$$_MyCompetenciesDataCopyWithImpl<$Res>
     Object? selectedCompetencies = null,
     Object? availableCompetencies = null,
   }) {
-    return _then(_$_MyCompetenciesData(
+    return _then(_$MyCompetenciesDataImpl(
       null == selectedCompetencies
           ? _value.selectedCompetencies
           : selectedCompetencies // ignore: cast_nullable_to_non_nullable
@@ -904,8 +910,8 @@ class __$$_MyCompetenciesDataCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_MyCompetenciesData implements _MyCompetenciesData {
-  const _$_MyCompetenciesData(
+class _$MyCompetenciesDataImpl implements _MyCompetenciesData {
+  const _$MyCompetenciesDataImpl(
       this.selectedCompetencies, this.availableCompetencies);
 
   @override
@@ -919,10 +925,10 @@ class _$_MyCompetenciesData implements _MyCompetenciesData {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_MyCompetenciesData &&
+            other is _$MyCompetenciesDataImpl &&
             (identical(other.selectedCompetencies, selectedCompetencies) ||
                 other.selectedCompetencies == selectedCompetencies) &&
             (identical(other.availableCompetencies, availableCompetencies) ||
@@ -936,8 +942,8 @@ class _$_MyCompetenciesData implements _MyCompetenciesData {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_MyCompetenciesDataCopyWith<_$_MyCompetenciesData> get copyWith =>
-      __$$_MyCompetenciesDataCopyWithImpl<_$_MyCompetenciesData>(
+  _$$MyCompetenciesDataImplCopyWith<_$MyCompetenciesDataImpl> get copyWith =>
+      __$$MyCompetenciesDataImplCopyWithImpl<_$MyCompetenciesDataImpl>(
           this, _$identity);
 
   @override
@@ -1026,11 +1032,11 @@ abstract class _MyCompetenciesData implements MyCompetenciesState {
   const factory _MyCompetenciesData(
           final CompetenciesResultModel selectedCompetencies,
           final CompetenciesResultModel availableCompetencies) =
-      _$_MyCompetenciesData;
+      _$MyCompetenciesDataImpl;
 
   CompetenciesResultModel get selectedCompetencies;
   CompetenciesResultModel get availableCompetencies;
   @JsonKey(ignore: true)
-  _$$_MyCompetenciesDataCopyWith<_$_MyCompetenciesData> get copyWith =>
+  _$$MyCompetenciesDataImplCopyWith<_$MyCompetenciesDataImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

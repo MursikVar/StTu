@@ -12,7 +12,7 @@ part of 'value_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 ValueDto _$ValueDtoFromJson(Map<String, dynamic> json) {
   return _ValueDto.fromJson(json);
@@ -67,21 +67,22 @@ class _$ValueDtoCopyWithImpl<$Res, $Val extends ValueDto>
 }
 
 /// @nodoc
-abstract class _$$_ValueDtoCopyWith<$Res> implements $ValueDtoCopyWith<$Res> {
-  factory _$$_ValueDtoCopyWith(
-          _$_ValueDto value, $Res Function(_$_ValueDto) then) =
-      __$$_ValueDtoCopyWithImpl<$Res>;
+abstract class _$$ValueDtoImplCopyWith<$Res>
+    implements $ValueDtoCopyWith<$Res> {
+  factory _$$ValueDtoImplCopyWith(
+          _$ValueDtoImpl value, $Res Function(_$ValueDtoImpl) then) =
+      __$$ValueDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int id, String name});
 }
 
 /// @nodoc
-class __$$_ValueDtoCopyWithImpl<$Res>
-    extends _$ValueDtoCopyWithImpl<$Res, _$_ValueDto>
-    implements _$$_ValueDtoCopyWith<$Res> {
-  __$$_ValueDtoCopyWithImpl(
-      _$_ValueDto _value, $Res Function(_$_ValueDto) _then)
+class __$$ValueDtoImplCopyWithImpl<$Res>
+    extends _$ValueDtoCopyWithImpl<$Res, _$ValueDtoImpl>
+    implements _$$ValueDtoImplCopyWith<$Res> {
+  __$$ValueDtoImplCopyWithImpl(
+      _$ValueDtoImpl _value, $Res Function(_$ValueDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -90,7 +91,7 @@ class __$$_ValueDtoCopyWithImpl<$Res>
     Object? id = null,
     Object? name = null,
   }) {
-    return _then(_$_ValueDto(
+    return _then(_$ValueDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -105,11 +106,11 @@ class __$$_ValueDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_ValueDto extends _ValueDto {
-  const _$_ValueDto({required this.id, required this.name}) : super._();
+class _$ValueDtoImpl extends _ValueDto {
+  const _$ValueDtoImpl({required this.id, required this.name}) : super._();
 
-  factory _$_ValueDto.fromJson(Map<String, dynamic> json) =>
-      _$$_ValueDtoFromJson(json);
+  factory _$ValueDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$ValueDtoImplFromJson(json);
 
   @override
   final int id;
@@ -122,10 +123,10 @@ class _$_ValueDto extends _ValueDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ValueDto &&
+            other is _$ValueDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name));
   }
@@ -137,12 +138,12 @@ class _$_ValueDto extends _ValueDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ValueDtoCopyWith<_$_ValueDto> get copyWith =>
-      __$$_ValueDtoCopyWithImpl<_$_ValueDto>(this, _$identity);
+  _$$ValueDtoImplCopyWith<_$ValueDtoImpl> get copyWith =>
+      __$$ValueDtoImplCopyWithImpl<_$ValueDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_ValueDtoToJson(
+    return _$$ValueDtoImplToJson(
       this,
     );
   }
@@ -150,10 +151,11 @@ class _$_ValueDto extends _ValueDto {
 
 abstract class _ValueDto extends ValueDto {
   const factory _ValueDto({required final int id, required final String name}) =
-      _$_ValueDto;
+      _$ValueDtoImpl;
   const _ValueDto._() : super._();
 
-  factory _ValueDto.fromJson(Map<String, dynamic> json) = _$_ValueDto.fromJson;
+  factory _ValueDto.fromJson(Map<String, dynamic> json) =
+      _$ValueDtoImpl.fromJson;
 
   @override
   int get id;
@@ -161,6 +163,6 @@ abstract class _ValueDto extends ValueDto {
   String get name;
   @override
   @JsonKey(ignore: true)
-  _$$_ValueDtoCopyWith<_$_ValueDto> get copyWith =>
+  _$$ValueDtoImplCopyWith<_$ValueDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

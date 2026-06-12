@@ -12,7 +12,7 @@ part of 'person_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PersonEvent {
@@ -89,22 +89,22 @@ class _$PersonEventCopyWithImpl<$Res, $Val extends PersonEvent>
 }
 
 /// @nodoc
-abstract class _$$_PersonLoadedCopyWith<$Res>
+abstract class _$$PersonLoadedImplCopyWith<$Res>
     implements $PersonEventCopyWith<$Res> {
-  factory _$$_PersonLoadedCopyWith(
-          _$_PersonLoaded value, $Res Function(_$_PersonLoaded) then) =
-      __$$_PersonLoadedCopyWithImpl<$Res>;
+  factory _$$PersonLoadedImplCopyWith(
+          _$PersonLoadedImpl value, $Res Function(_$PersonLoadedImpl) then) =
+      __$$PersonLoadedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id});
 }
 
 /// @nodoc
-class __$$_PersonLoadedCopyWithImpl<$Res>
-    extends _$PersonEventCopyWithImpl<$Res, _$_PersonLoaded>
-    implements _$$_PersonLoadedCopyWith<$Res> {
-  __$$_PersonLoadedCopyWithImpl(
-      _$_PersonLoaded _value, $Res Function(_$_PersonLoaded) _then)
+class __$$PersonLoadedImplCopyWithImpl<$Res>
+    extends _$PersonEventCopyWithImpl<$Res, _$PersonLoadedImpl>
+    implements _$$PersonLoadedImplCopyWith<$Res> {
+  __$$PersonLoadedImplCopyWithImpl(
+      _$PersonLoadedImpl _value, $Res Function(_$PersonLoadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -112,7 +112,7 @@ class __$$_PersonLoadedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_PersonLoaded(
+    return _then(_$PersonLoadedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -123,8 +123,8 @@ class __$$_PersonLoadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PersonLoaded implements _PersonLoaded {
-  const _$_PersonLoaded(this.id);
+class _$PersonLoadedImpl implements _PersonLoaded {
+  const _$PersonLoadedImpl(this.id);
 
   @override
   final String id;
@@ -135,10 +135,10 @@ class _$_PersonLoaded implements _PersonLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PersonLoaded &&
+            other is _$PersonLoadedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -148,8 +148,8 @@ class _$_PersonLoaded implements _PersonLoaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PersonLoadedCopyWith<_$_PersonLoaded> get copyWith =>
-      __$$_PersonLoadedCopyWithImpl<_$_PersonLoaded>(this, _$identity);
+  _$$PersonLoadedImplCopyWith<_$PersonLoadedImpl> get copyWith =>
+      __$$PersonLoadedImplCopyWithImpl<_$PersonLoadedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -209,13 +209,13 @@ class _$_PersonLoaded implements _PersonLoaded {
 }
 
 abstract class _PersonLoaded implements PersonEvent {
-  const factory _PersonLoaded(final String id) = _$_PersonLoaded;
+  const factory _PersonLoaded(final String id) = _$PersonLoadedImpl;
 
   @override
   String get id;
   @override
   @JsonKey(ignore: true)
-  _$$_PersonLoadedCopyWith<_$_PersonLoaded> get copyWith =>
+  _$$PersonLoadedImplCopyWith<_$PersonLoadedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -286,25 +286,25 @@ class _$PersonStateCopyWithImpl<$Res, $Val extends PersonState>
 }
 
 /// @nodoc
-abstract class _$$_PersonLoadingCopyWith<$Res> {
-  factory _$$_PersonLoadingCopyWith(
-          _$_PersonLoading value, $Res Function(_$_PersonLoading) then) =
-      __$$_PersonLoadingCopyWithImpl<$Res>;
+abstract class _$$PersonLoadingImplCopyWith<$Res> {
+  factory _$$PersonLoadingImplCopyWith(
+          _$PersonLoadingImpl value, $Res Function(_$PersonLoadingImpl) then) =
+      __$$PersonLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PersonLoadingCopyWithImpl<$Res>
-    extends _$PersonStateCopyWithImpl<$Res, _$_PersonLoading>
-    implements _$$_PersonLoadingCopyWith<$Res> {
-  __$$_PersonLoadingCopyWithImpl(
-      _$_PersonLoading _value, $Res Function(_$_PersonLoading) _then)
+class __$$PersonLoadingImplCopyWithImpl<$Res>
+    extends _$PersonStateCopyWithImpl<$Res, _$PersonLoadingImpl>
+    implements _$$PersonLoadingImplCopyWith<$Res> {
+  __$$PersonLoadingImplCopyWithImpl(
+      _$PersonLoadingImpl _value, $Res Function(_$PersonLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PersonLoading implements _PersonLoading {
-  const _$_PersonLoading();
+class _$PersonLoadingImpl implements _PersonLoading {
+  const _$PersonLoadingImpl();
 
   @override
   String toString() {
@@ -312,9 +312,9 @@ class _$_PersonLoading implements _PersonLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_PersonLoading);
+        (other.runtimeType == runtimeType && other is _$PersonLoadingImpl);
   }
 
   @override
@@ -390,14 +390,14 @@ class _$_PersonLoading implements _PersonLoading {
 }
 
 abstract class _PersonLoading implements PersonState {
-  const factory _PersonLoading() = _$_PersonLoading;
+  const factory _PersonLoading() = _$PersonLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_PersonSuccessCopyWith<$Res> {
-  factory _$$_PersonSuccessCopyWith(
-          _$_PersonSuccess value, $Res Function(_$_PersonSuccess) then) =
-      __$$_PersonSuccessCopyWithImpl<$Res>;
+abstract class _$$PersonSuccessImplCopyWith<$Res> {
+  factory _$$PersonSuccessImplCopyWith(
+          _$PersonSuccessImpl value, $Res Function(_$PersonSuccessImpl) then) =
+      __$$PersonSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({PersonModel person});
 
@@ -405,11 +405,11 @@ abstract class _$$_PersonSuccessCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_PersonSuccessCopyWithImpl<$Res>
-    extends _$PersonStateCopyWithImpl<$Res, _$_PersonSuccess>
-    implements _$$_PersonSuccessCopyWith<$Res> {
-  __$$_PersonSuccessCopyWithImpl(
-      _$_PersonSuccess _value, $Res Function(_$_PersonSuccess) _then)
+class __$$PersonSuccessImplCopyWithImpl<$Res>
+    extends _$PersonStateCopyWithImpl<$Res, _$PersonSuccessImpl>
+    implements _$$PersonSuccessImplCopyWith<$Res> {
+  __$$PersonSuccessImplCopyWithImpl(
+      _$PersonSuccessImpl _value, $Res Function(_$PersonSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -417,7 +417,7 @@ class __$$_PersonSuccessCopyWithImpl<$Res>
   $Res call({
     Object? person = null,
   }) {
-    return _then(_$_PersonSuccess(
+    return _then(_$PersonSuccessImpl(
       null == person
           ? _value.person
           : person // ignore: cast_nullable_to_non_nullable
@@ -436,8 +436,8 @@ class __$$_PersonSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PersonSuccess implements _PersonSuccess {
-  const _$_PersonSuccess(this.person);
+class _$PersonSuccessImpl implements _PersonSuccess {
+  const _$PersonSuccessImpl(this.person);
 
   @override
   final PersonModel person;
@@ -448,10 +448,10 @@ class _$_PersonSuccess implements _PersonSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PersonSuccess &&
+            other is _$PersonSuccessImpl &&
             (identical(other.person, person) || other.person == person));
   }
 
@@ -461,8 +461,8 @@ class _$_PersonSuccess implements _PersonSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PersonSuccessCopyWith<_$_PersonSuccess> get copyWith =>
-      __$$_PersonSuccessCopyWithImpl<_$_PersonSuccess>(this, _$identity);
+  _$$PersonSuccessImplCopyWith<_$PersonSuccessImpl> get copyWith =>
+      __$$PersonSuccessImplCopyWithImpl<_$PersonSuccessImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -534,34 +534,34 @@ class _$_PersonSuccess implements _PersonSuccess {
 }
 
 abstract class _PersonSuccess implements PersonState {
-  const factory _PersonSuccess(final PersonModel person) = _$_PersonSuccess;
+  const factory _PersonSuccess(final PersonModel person) = _$PersonSuccessImpl;
 
   PersonModel get person;
   @JsonKey(ignore: true)
-  _$$_PersonSuccessCopyWith<_$_PersonSuccess> get copyWith =>
+  _$$PersonSuccessImplCopyWith<_$PersonSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_PersonErrorCopyWith<$Res> {
-  factory _$$_PersonErrorCopyWith(
-          _$_PersonError value, $Res Function(_$_PersonError) then) =
-      __$$_PersonErrorCopyWithImpl<$Res>;
+abstract class _$$PersonErrorImplCopyWith<$Res> {
+  factory _$$PersonErrorImplCopyWith(
+          _$PersonErrorImpl value, $Res Function(_$PersonErrorImpl) then) =
+      __$$PersonErrorImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PersonErrorCopyWithImpl<$Res>
-    extends _$PersonStateCopyWithImpl<$Res, _$_PersonError>
-    implements _$$_PersonErrorCopyWith<$Res> {
-  __$$_PersonErrorCopyWithImpl(
-      _$_PersonError _value, $Res Function(_$_PersonError) _then)
+class __$$PersonErrorImplCopyWithImpl<$Res>
+    extends _$PersonStateCopyWithImpl<$Res, _$PersonErrorImpl>
+    implements _$$PersonErrorImplCopyWith<$Res> {
+  __$$PersonErrorImplCopyWithImpl(
+      _$PersonErrorImpl _value, $Res Function(_$PersonErrorImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PersonError implements _PersonError {
-  const _$_PersonError();
+class _$PersonErrorImpl implements _PersonError {
+  const _$PersonErrorImpl();
 
   @override
   String toString() {
@@ -569,9 +569,9 @@ class _$_PersonError implements _PersonError {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_PersonError);
+        (other.runtimeType == runtimeType && other is _$PersonErrorImpl);
   }
 
   @override
@@ -647,5 +647,5 @@ class _$_PersonError implements _PersonError {
 }
 
 abstract class _PersonError implements PersonState {
-  const factory _PersonError() = _$_PersonError;
+  const factory _PersonError() = _$PersonErrorImpl;
 }

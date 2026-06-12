@@ -9,7 +9,7 @@ part of 'search_result_dto.dart';
 SearchResultDto _$SearchResultDtoFromJson(Map<String, dynamic> json) =>
     SearchResultDto(
       fullName: json['fullName'] as String,
-      id: json['id'] as int,
+      id: (json['id'] as num).toInt(),
       academic: json['academic'] as String,
       posts: (json['posts'] as List<dynamic>)
           .map((e) => SearchPostDto.fromJson(e as Map<String, dynamic>))

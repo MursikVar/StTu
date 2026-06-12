@@ -89,6 +89,8 @@ import 'package:marketplace/screens/root_page.dart';
 import 'package:marketplace/widgets/bottom_sheet_container.dart';
 import 'package:modal_bottom_sheet/modal_bottom_sheet.dart';
 
+import 'package:marketplace/features/authentication/pages/email_totp_page.dart';
+
 part 'router.gr.dart';
 
 const _projectRoute = AutoRoute(path: 'projects/:id', page: ProjectDetailsPage);
@@ -253,7 +255,9 @@ const _shared = [
     AutoRoute(path: '/recover/info', page: RecoverAccessInfoPage),
     AutoRoute(path: '/recover/email', page: RecoverEmailPage),
     AutoRoute(path: '/recover/password/new', page: NewPasswordPage),
+    AutoRoute(path: '/auth/email-totp', page: EmailTotpPage),
     AutoRoute(path: 'competencies/add', page: AddCompetencesPage),
+
     CustomRoute(
       path: '/review',
       page: ReviewDetailsPage,

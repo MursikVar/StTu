@@ -12,7 +12,7 @@ part of 'company_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CompanyDto _$CompanyDtoFromJson(Map<String, dynamic> json) {
   return _CompanyDto.fromJson(json);
@@ -75,22 +75,22 @@ class _$CompanyDtoCopyWithImpl<$Res, $Val extends CompanyDto>
 }
 
 /// @nodoc
-abstract class _$$_CompanyDtoCopyWith<$Res>
+abstract class _$$CompanyDtoImplCopyWith<$Res>
     implements $CompanyDtoCopyWith<$Res> {
-  factory _$$_CompanyDtoCopyWith(
-          _$_CompanyDto value, $Res Function(_$_CompanyDto) then) =
-      __$$_CompanyDtoCopyWithImpl<$Res>;
+  factory _$$CompanyDtoImplCopyWith(
+          _$CompanyDtoImpl value, $Res Function(_$CompanyDtoImpl) then) =
+      __$$CompanyDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int id, @ImagePathConverter() String? logo, String name});
 }
 
 /// @nodoc
-class __$$_CompanyDtoCopyWithImpl<$Res>
-    extends _$CompanyDtoCopyWithImpl<$Res, _$_CompanyDto>
-    implements _$$_CompanyDtoCopyWith<$Res> {
-  __$$_CompanyDtoCopyWithImpl(
-      _$_CompanyDto _value, $Res Function(_$_CompanyDto) _then)
+class __$$CompanyDtoImplCopyWithImpl<$Res>
+    extends _$CompanyDtoCopyWithImpl<$Res, _$CompanyDtoImpl>
+    implements _$$CompanyDtoImplCopyWith<$Res> {
+  __$$CompanyDtoImplCopyWithImpl(
+      _$CompanyDtoImpl _value, $Res Function(_$CompanyDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -100,7 +100,7 @@ class __$$_CompanyDtoCopyWithImpl<$Res>
     Object? logo = freezed,
     Object? name = null,
   }) {
-    return _then(_$_CompanyDto(
+    return _then(_$CompanyDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -119,13 +119,13 @@ class __$$_CompanyDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CompanyDto extends _CompanyDto {
-  const _$_CompanyDto(
+class _$CompanyDtoImpl extends _CompanyDto {
+  const _$CompanyDtoImpl(
       {required this.id, @ImagePathConverter() this.logo, required this.name})
       : super._();
 
-  factory _$_CompanyDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CompanyDtoFromJson(json);
+  factory _$CompanyDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CompanyDtoImplFromJson(json);
 
   @override
   final int id;
@@ -141,10 +141,10 @@ class _$_CompanyDto extends _CompanyDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompanyDto &&
+            other is _$CompanyDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.logo, logo) || other.logo == logo) &&
             (identical(other.name, name) || other.name == name));
@@ -157,12 +157,12 @@ class _$_CompanyDto extends _CompanyDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompanyDtoCopyWith<_$_CompanyDto> get copyWith =>
-      __$$_CompanyDtoCopyWithImpl<_$_CompanyDto>(this, _$identity);
+  _$$CompanyDtoImplCopyWith<_$CompanyDtoImpl> get copyWith =>
+      __$$CompanyDtoImplCopyWithImpl<_$CompanyDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CompanyDtoToJson(
+    return _$$CompanyDtoImplToJson(
       this,
     );
   }
@@ -172,11 +172,11 @@ abstract class _CompanyDto extends CompanyDto {
   const factory _CompanyDto(
       {required final int id,
       @ImagePathConverter() final String? logo,
-      required final String name}) = _$_CompanyDto;
+      required final String name}) = _$CompanyDtoImpl;
   const _CompanyDto._() : super._();
 
   factory _CompanyDto.fromJson(Map<String, dynamic> json) =
-      _$_CompanyDto.fromJson;
+      _$CompanyDtoImpl.fromJson;
 
   @override
   int get id;
@@ -187,6 +187,6 @@ abstract class _CompanyDto extends CompanyDto {
   String get name;
   @override
   @JsonKey(ignore: true)
-  _$$_CompanyDtoCopyWith<_$_CompanyDto> get copyWith =>
+  _$$CompanyDtoImplCopyWith<_$CompanyDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

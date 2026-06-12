@@ -12,7 +12,7 @@ part of 'recover_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$RecoverEvent {
@@ -89,22 +89,22 @@ class _$RecoverEventCopyWithImpl<$Res, $Val extends RecoverEvent>
 }
 
 /// @nodoc
-abstract class _$$_RecoverSubmittedCopyWith<$Res>
+abstract class _$$RecoverSubmittedImplCopyWith<$Res>
     implements $RecoverEventCopyWith<$Res> {
-  factory _$$_RecoverSubmittedCopyWith(
-          _$_RecoverSubmitted value, $Res Function(_$_RecoverSubmitted) then) =
-      __$$_RecoverSubmittedCopyWithImpl<$Res>;
+  factory _$$RecoverSubmittedImplCopyWith(_$RecoverSubmittedImpl value,
+          $Res Function(_$RecoverSubmittedImpl) then) =
+      __$$RecoverSubmittedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String email});
 }
 
 /// @nodoc
-class __$$_RecoverSubmittedCopyWithImpl<$Res>
-    extends _$RecoverEventCopyWithImpl<$Res, _$_RecoverSubmitted>
-    implements _$$_RecoverSubmittedCopyWith<$Res> {
-  __$$_RecoverSubmittedCopyWithImpl(
-      _$_RecoverSubmitted _value, $Res Function(_$_RecoverSubmitted) _then)
+class __$$RecoverSubmittedImplCopyWithImpl<$Res>
+    extends _$RecoverEventCopyWithImpl<$Res, _$RecoverSubmittedImpl>
+    implements _$$RecoverSubmittedImplCopyWith<$Res> {
+  __$$RecoverSubmittedImplCopyWithImpl(_$RecoverSubmittedImpl _value,
+      $Res Function(_$RecoverSubmittedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -112,7 +112,7 @@ class __$$_RecoverSubmittedCopyWithImpl<$Res>
   $Res call({
     Object? email = null,
   }) {
-    return _then(_$_RecoverSubmitted(
+    return _then(_$RecoverSubmittedImpl(
       null == email
           ? _value.email
           : email // ignore: cast_nullable_to_non_nullable
@@ -123,8 +123,8 @@ class __$$_RecoverSubmittedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_RecoverSubmitted implements _RecoverSubmitted {
-  const _$_RecoverSubmitted(this.email);
+class _$RecoverSubmittedImpl implements _RecoverSubmitted {
+  const _$RecoverSubmittedImpl(this.email);
 
   @override
   final String email;
@@ -135,10 +135,10 @@ class _$_RecoverSubmitted implements _RecoverSubmitted {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_RecoverSubmitted &&
+            other is _$RecoverSubmittedImpl &&
             (identical(other.email, email) || other.email == email));
   }
 
@@ -148,8 +148,9 @@ class _$_RecoverSubmitted implements _RecoverSubmitted {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_RecoverSubmittedCopyWith<_$_RecoverSubmitted> get copyWith =>
-      __$$_RecoverSubmittedCopyWithImpl<_$_RecoverSubmitted>(this, _$identity);
+  _$$RecoverSubmittedImplCopyWith<_$RecoverSubmittedImpl> get copyWith =>
+      __$$RecoverSubmittedImplCopyWithImpl<_$RecoverSubmittedImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -209,13 +210,13 @@ class _$_RecoverSubmitted implements _RecoverSubmitted {
 }
 
 abstract class _RecoverSubmitted implements RecoverEvent {
-  const factory _RecoverSubmitted(final String email) = _$_RecoverSubmitted;
+  const factory _RecoverSubmitted(final String email) = _$RecoverSubmittedImpl;
 
   @override
   String get email;
   @override
   @JsonKey(ignore: true)
-  _$$_RecoverSubmittedCopyWith<_$_RecoverSubmitted> get copyWith =>
+  _$$RecoverSubmittedImplCopyWith<_$RecoverSubmittedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -292,25 +293,25 @@ class _$RecoverStateCopyWithImpl<$Res, $Val extends RecoverState>
 }
 
 /// @nodoc
-abstract class _$$_RecoverInitialCopyWith<$Res> {
-  factory _$$_RecoverInitialCopyWith(
-          _$_RecoverInitial value, $Res Function(_$_RecoverInitial) then) =
-      __$$_RecoverInitialCopyWithImpl<$Res>;
+abstract class _$$RecoverInitialImplCopyWith<$Res> {
+  factory _$$RecoverInitialImplCopyWith(_$RecoverInitialImpl value,
+          $Res Function(_$RecoverInitialImpl) then) =
+      __$$RecoverInitialImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_RecoverInitialCopyWithImpl<$Res>
-    extends _$RecoverStateCopyWithImpl<$Res, _$_RecoverInitial>
-    implements _$$_RecoverInitialCopyWith<$Res> {
-  __$$_RecoverInitialCopyWithImpl(
-      _$_RecoverInitial _value, $Res Function(_$_RecoverInitial) _then)
+class __$$RecoverInitialImplCopyWithImpl<$Res>
+    extends _$RecoverStateCopyWithImpl<$Res, _$RecoverInitialImpl>
+    implements _$$RecoverInitialImplCopyWith<$Res> {
+  __$$RecoverInitialImplCopyWithImpl(
+      _$RecoverInitialImpl _value, $Res Function(_$RecoverInitialImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_RecoverInitial implements _RecoverInitial {
-  const _$_RecoverInitial();
+class _$RecoverInitialImpl implements _RecoverInitial {
+  const _$RecoverInitialImpl();
 
   @override
   String toString() {
@@ -318,9 +319,9 @@ class _$_RecoverInitial implements _RecoverInitial {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_RecoverInitial);
+        (other.runtimeType == runtimeType && other is _$RecoverInitialImpl);
   }
 
   @override
@@ -402,29 +403,29 @@ class _$_RecoverInitial implements _RecoverInitial {
 }
 
 abstract class _RecoverInitial implements RecoverState {
-  const factory _RecoverInitial() = _$_RecoverInitial;
+  const factory _RecoverInitial() = _$RecoverInitialImpl;
 }
 
 /// @nodoc
-abstract class _$$RecoverLoadingCopyWith<$Res> {
-  factory _$$RecoverLoadingCopyWith(
-          _$RecoverLoading value, $Res Function(_$RecoverLoading) then) =
-      __$$RecoverLoadingCopyWithImpl<$Res>;
+abstract class _$$RecoverLoadingImplCopyWith<$Res> {
+  factory _$$RecoverLoadingImplCopyWith(_$RecoverLoadingImpl value,
+          $Res Function(_$RecoverLoadingImpl) then) =
+      __$$RecoverLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$RecoverLoadingCopyWithImpl<$Res>
-    extends _$RecoverStateCopyWithImpl<$Res, _$RecoverLoading>
-    implements _$$RecoverLoadingCopyWith<$Res> {
-  __$$RecoverLoadingCopyWithImpl(
-      _$RecoverLoading _value, $Res Function(_$RecoverLoading) _then)
+class __$$RecoverLoadingImplCopyWithImpl<$Res>
+    extends _$RecoverStateCopyWithImpl<$Res, _$RecoverLoadingImpl>
+    implements _$$RecoverLoadingImplCopyWith<$Res> {
+  __$$RecoverLoadingImplCopyWithImpl(
+      _$RecoverLoadingImpl _value, $Res Function(_$RecoverLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$RecoverLoading implements RecoverLoading {
-  const _$RecoverLoading();
+class _$RecoverLoadingImpl implements RecoverLoading {
+  const _$RecoverLoadingImpl();
 
   @override
   String toString() {
@@ -432,9 +433,9 @@ class _$RecoverLoading implements RecoverLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$RecoverLoading);
+        (other.runtimeType == runtimeType && other is _$RecoverLoadingImpl);
   }
 
   @override
@@ -516,29 +517,29 @@ class _$RecoverLoading implements RecoverLoading {
 }
 
 abstract class RecoverLoading implements RecoverState {
-  const factory RecoverLoading() = _$RecoverLoading;
+  const factory RecoverLoading() = _$RecoverLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_RecoverFailureCopyWith<$Res> {
-  factory _$$_RecoverFailureCopyWith(
-          _$_RecoverFailure value, $Res Function(_$_RecoverFailure) then) =
-      __$$_RecoverFailureCopyWithImpl<$Res>;
+abstract class _$$RecoverFailureImplCopyWith<$Res> {
+  factory _$$RecoverFailureImplCopyWith(_$RecoverFailureImpl value,
+          $Res Function(_$RecoverFailureImpl) then) =
+      __$$RecoverFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_RecoverFailureCopyWithImpl<$Res>
-    extends _$RecoverStateCopyWithImpl<$Res, _$_RecoverFailure>
-    implements _$$_RecoverFailureCopyWith<$Res> {
-  __$$_RecoverFailureCopyWithImpl(
-      _$_RecoverFailure _value, $Res Function(_$_RecoverFailure) _then)
+class __$$RecoverFailureImplCopyWithImpl<$Res>
+    extends _$RecoverStateCopyWithImpl<$Res, _$RecoverFailureImpl>
+    implements _$$RecoverFailureImplCopyWith<$Res> {
+  __$$RecoverFailureImplCopyWithImpl(
+      _$RecoverFailureImpl _value, $Res Function(_$RecoverFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_RecoverFailure implements _RecoverFailure {
-  const _$_RecoverFailure();
+class _$RecoverFailureImpl implements _RecoverFailure {
+  const _$RecoverFailureImpl();
 
   @override
   String toString() {
@@ -546,9 +547,9 @@ class _$_RecoverFailure implements _RecoverFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_RecoverFailure);
+        (other.runtimeType == runtimeType && other is _$RecoverFailureImpl);
   }
 
   @override
@@ -630,24 +631,24 @@ class _$_RecoverFailure implements _RecoverFailure {
 }
 
 abstract class _RecoverFailure implements RecoverState {
-  const factory _RecoverFailure() = _$_RecoverFailure;
+  const factory _RecoverFailure() = _$RecoverFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$_RecoverSuccessCopyWith<$Res> {
-  factory _$$_RecoverSuccessCopyWith(
-          _$_RecoverSuccess value, $Res Function(_$_RecoverSuccess) then) =
-      __$$_RecoverSuccessCopyWithImpl<$Res>;
+abstract class _$$RecoverSuccessImplCopyWith<$Res> {
+  factory _$$RecoverSuccessImplCopyWith(_$RecoverSuccessImpl value,
+          $Res Function(_$RecoverSuccessImpl) then) =
+      __$$RecoverSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String email});
 }
 
 /// @nodoc
-class __$$_RecoverSuccessCopyWithImpl<$Res>
-    extends _$RecoverStateCopyWithImpl<$Res, _$_RecoverSuccess>
-    implements _$$_RecoverSuccessCopyWith<$Res> {
-  __$$_RecoverSuccessCopyWithImpl(
-      _$_RecoverSuccess _value, $Res Function(_$_RecoverSuccess) _then)
+class __$$RecoverSuccessImplCopyWithImpl<$Res>
+    extends _$RecoverStateCopyWithImpl<$Res, _$RecoverSuccessImpl>
+    implements _$$RecoverSuccessImplCopyWith<$Res> {
+  __$$RecoverSuccessImplCopyWithImpl(
+      _$RecoverSuccessImpl _value, $Res Function(_$RecoverSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -655,7 +656,7 @@ class __$$_RecoverSuccessCopyWithImpl<$Res>
   $Res call({
     Object? email = null,
   }) {
-    return _then(_$_RecoverSuccess(
+    return _then(_$RecoverSuccessImpl(
       null == email
           ? _value.email
           : email // ignore: cast_nullable_to_non_nullable
@@ -666,8 +667,8 @@ class __$$_RecoverSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_RecoverSuccess implements _RecoverSuccess {
-  const _$_RecoverSuccess(this.email);
+class _$RecoverSuccessImpl implements _RecoverSuccess {
+  const _$RecoverSuccessImpl(this.email);
 
   @override
   final String email;
@@ -678,10 +679,10 @@ class _$_RecoverSuccess implements _RecoverSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_RecoverSuccess &&
+            other is _$RecoverSuccessImpl &&
             (identical(other.email, email) || other.email == email));
   }
 
@@ -691,8 +692,9 @@ class _$_RecoverSuccess implements _RecoverSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_RecoverSuccessCopyWith<_$_RecoverSuccess> get copyWith =>
-      __$$_RecoverSuccessCopyWithImpl<_$_RecoverSuccess>(this, _$identity);
+  _$$RecoverSuccessImplCopyWith<_$RecoverSuccessImpl> get copyWith =>
+      __$$RecoverSuccessImplCopyWithImpl<_$RecoverSuccessImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -770,10 +772,10 @@ class _$_RecoverSuccess implements _RecoverSuccess {
 }
 
 abstract class _RecoverSuccess implements RecoverState {
-  const factory _RecoverSuccess(final String email) = _$_RecoverSuccess;
+  const factory _RecoverSuccess(final String email) = _$RecoverSuccessImpl;
 
   String get email;
   @JsonKey(ignore: true)
-  _$$_RecoverSuccessCopyWith<_$_RecoverSuccess> get copyWith =>
+  _$$RecoverSuccessImplCopyWith<_$RecoverSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

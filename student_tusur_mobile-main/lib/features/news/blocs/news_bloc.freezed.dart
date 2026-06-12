@@ -12,7 +12,7 @@ part of 'news_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$NewsEvent {
@@ -68,25 +68,25 @@ class _$NewsEventCopyWithImpl<$Res, $Val extends NewsEvent>
 }
 
 /// @nodoc
-abstract class _$$_NewsFetchedCopyWith<$Res> {
-  factory _$$_NewsFetchedCopyWith(
-          _$_NewsFetched value, $Res Function(_$_NewsFetched) then) =
-      __$$_NewsFetchedCopyWithImpl<$Res>;
+abstract class _$$NewsFetchedImplCopyWith<$Res> {
+  factory _$$NewsFetchedImplCopyWith(
+          _$NewsFetchedImpl value, $Res Function(_$NewsFetchedImpl) then) =
+      __$$NewsFetchedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_NewsFetchedCopyWithImpl<$Res>
-    extends _$NewsEventCopyWithImpl<$Res, _$_NewsFetched>
-    implements _$$_NewsFetchedCopyWith<$Res> {
-  __$$_NewsFetchedCopyWithImpl(
-      _$_NewsFetched _value, $Res Function(_$_NewsFetched) _then)
+class __$$NewsFetchedImplCopyWithImpl<$Res>
+    extends _$NewsEventCopyWithImpl<$Res, _$NewsFetchedImpl>
+    implements _$$NewsFetchedImplCopyWith<$Res> {
+  __$$NewsFetchedImplCopyWithImpl(
+      _$NewsFetchedImpl _value, $Res Function(_$NewsFetchedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_NewsFetched implements _NewsFetched {
-  const _$_NewsFetched();
+class _$NewsFetchedImpl implements _NewsFetched {
+  const _$NewsFetchedImpl();
 
   @override
   String toString() {
@@ -94,9 +94,9 @@ class _$_NewsFetched implements _NewsFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_NewsFetched);
+        (other.runtimeType == runtimeType && other is _$NewsFetchedImpl);
   }
 
   @override
@@ -160,7 +160,7 @@ class _$_NewsFetched implements _NewsFetched {
 }
 
 abstract class _NewsFetched implements NewsEvent, InfiniteListFetched {
-  const factory _NewsFetched() = _$_NewsFetched;
+  const factory _NewsFetched() = _$NewsFetchedImpl;
 }
 
 /// @nodoc
@@ -234,10 +234,11 @@ class _$NewsStateCopyWithImpl<$Res, $Val extends NewsState>
 }
 
 /// @nodoc
-abstract class _$$_NewsStateCopyWith<$Res> implements $NewsStateCopyWith<$Res> {
-  factory _$$_NewsStateCopyWith(
-          _$_NewsState value, $Res Function(_$_NewsState) then) =
-      __$$_NewsStateCopyWithImpl<$Res>;
+abstract class _$$NewsStateImplCopyWith<$Res>
+    implements $NewsStateCopyWith<$Res> {
+  factory _$$NewsStateImplCopyWith(
+          _$NewsStateImpl value, $Res Function(_$NewsStateImpl) then) =
+      __$$NewsStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -249,11 +250,11 @@ abstract class _$$_NewsStateCopyWith<$Res> implements $NewsStateCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_NewsStateCopyWithImpl<$Res>
-    extends _$NewsStateCopyWithImpl<$Res, _$_NewsState>
-    implements _$$_NewsStateCopyWith<$Res> {
-  __$$_NewsStateCopyWithImpl(
-      _$_NewsState _value, $Res Function(_$_NewsState) _then)
+class __$$NewsStateImplCopyWithImpl<$Res>
+    extends _$NewsStateCopyWithImpl<$Res, _$NewsStateImpl>
+    implements _$$NewsStateImplCopyWith<$Res> {
+  __$$NewsStateImplCopyWithImpl(
+      _$NewsStateImpl _value, $Res Function(_$NewsStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -265,7 +266,7 @@ class __$$_NewsStateCopyWithImpl<$Res>
     Object? hasReachedMax = null,
     Object? cancelToken = null,
   }) {
-    return _then(_$_NewsState(
+    return _then(_$NewsStateImpl(
       page: null == page
           ? _value.page
           : page // ignore: cast_nullable_to_non_nullable
@@ -292,8 +293,8 @@ class __$$_NewsStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_NewsState extends _NewsState {
-  const _$_NewsState(
+class _$NewsStateImpl extends _NewsState {
+  const _$NewsStateImpl(
       {this.page = 0,
       required final List<NewsModel> items,
       this.status = ListStatus.loading,
@@ -328,10 +329,10 @@ class _$_NewsState extends _NewsState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_NewsState &&
+            other is _$NewsStateImpl &&
             (identical(other.page, page) || other.page == page) &&
             const DeepCollectionEquality().equals(other._items, _items) &&
             (identical(other.status, status) || other.status == status) &&
@@ -353,8 +354,8 @@ class _$_NewsState extends _NewsState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_NewsStateCopyWith<_$_NewsState> get copyWith =>
-      __$$_NewsStateCopyWithImpl<_$_NewsState>(this, _$identity);
+  _$$NewsStateImplCopyWith<_$NewsStateImpl> get copyWith =>
+      __$$NewsStateImplCopyWithImpl<_$NewsStateImpl>(this, _$identity);
 }
 
 abstract class _NewsState extends NewsState {
@@ -363,7 +364,7 @@ abstract class _NewsState extends NewsState {
       required final List<NewsModel> items,
       final ListStatus status,
       final bool hasReachedMax,
-      required final CancelToken cancelToken}) = _$_NewsState;
+      required final CancelToken cancelToken}) = _$NewsStateImpl;
   const _NewsState._() : super._();
 
   @override
@@ -378,6 +379,6 @@ abstract class _NewsState extends NewsState {
   CancelToken get cancelToken;
   @override
   @JsonKey(ignore: true)
-  _$$_NewsStateCopyWith<_$_NewsState> get copyWith =>
+  _$$NewsStateImplCopyWith<_$NewsStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

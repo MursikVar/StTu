@@ -6,8 +6,9 @@ part of 'role_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_RoleDto _$$_RoleDtoFromJson(Map<String, dynamic> json) => _$_RoleDto(
-      id: json['id'] as int,
+_$RoleDtoImpl _$$RoleDtoImplFromJson(Map<String, dynamic> json) =>
+    _$RoleDtoImpl(
+      id: (json['id'] as num).toInt(),
       role: RoleValueDto.fromJson(json['role'] as Map<String, dynamic>),
       workload: json['workload'] as String? ?? '',
       workFormat: json['workFormat'] == null
@@ -23,7 +24,7 @@ _$_RoleDto _$$_RoleDtoFromJson(Map<String, dynamic> json) => _$_RoleDto(
           const [],
     );
 
-Map<String, dynamic> _$$_RoleDtoToJson(_$_RoleDto instance) =>
+Map<String, dynamic> _$$RoleDtoImplToJson(_$RoleDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'role': instance.role,
@@ -33,29 +34,30 @@ Map<String, dynamic> _$$_RoleDtoToJson(_$_RoleDto instance) =>
       'willCompetencies': instance.willCompetencies,
     };
 
-_$_RoleValueDto _$$_RoleValueDtoFromJson(Map<String, dynamic> json) =>
-    _$_RoleValueDto(
-      id: json['id'] as int,
+_$RoleValueDtoImpl _$$RoleValueDtoImplFromJson(Map<String, dynamic> json) =>
+    _$RoleValueDtoImpl(
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       icon: json['icon'] == null
           ? null
           : RoleIcon.fromJson(json['icon'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$_RoleValueDtoToJson(_$_RoleValueDto instance) =>
+Map<String, dynamic> _$$RoleValueDtoImplToJson(_$RoleValueDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,
       'icon': instance.icon,
     };
 
-_$_RoleIcon _$$_RoleIconFromJson(Map<String, dynamic> json) => _$_RoleIcon(
-      id: json['id'] as int,
+_$RoleIconImpl _$$RoleIconImplFromJson(Map<String, dynamic> json) =>
+    _$RoleIconImpl(
+      id: (json['id'] as num).toInt(),
       url: _$JsonConverterFromJson<String, String?>(
           json['url'], const ImagePathConverter().fromJson),
     );
 
-Map<String, dynamic> _$$_RoleIconToJson(_$_RoleIcon instance) =>
+Map<String, dynamic> _$$RoleIconImplToJson(_$RoleIconImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'url': const ImagePathConverter().toJson(instance.url),

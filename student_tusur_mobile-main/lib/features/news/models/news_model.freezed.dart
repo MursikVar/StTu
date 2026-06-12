@@ -12,7 +12,7 @@ part of 'news_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$NewsModel {
@@ -99,10 +99,11 @@ class _$NewsModelCopyWithImpl<$Res, $Val extends NewsModel>
 }
 
 /// @nodoc
-abstract class _$$_NewsModelCopyWith<$Res> implements $NewsModelCopyWith<$Res> {
-  factory _$$_NewsModelCopyWith(
-          _$_NewsModel value, $Res Function(_$_NewsModel) then) =
-      __$$_NewsModelCopyWithImpl<$Res>;
+abstract class _$$NewsModelImplCopyWith<$Res>
+    implements $NewsModelCopyWith<$Res> {
+  factory _$$NewsModelImplCopyWith(
+          _$NewsModelImpl value, $Res Function(_$NewsModelImpl) then) =
+      __$$NewsModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -116,11 +117,11 @@ abstract class _$$_NewsModelCopyWith<$Res> implements $NewsModelCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_NewsModelCopyWithImpl<$Res>
-    extends _$NewsModelCopyWithImpl<$Res, _$_NewsModel>
-    implements _$$_NewsModelCopyWith<$Res> {
-  __$$_NewsModelCopyWithImpl(
-      _$_NewsModel _value, $Res Function(_$_NewsModel) _then)
+class __$$NewsModelImplCopyWithImpl<$Res>
+    extends _$NewsModelCopyWithImpl<$Res, _$NewsModelImpl>
+    implements _$$NewsModelImplCopyWith<$Res> {
+  __$$NewsModelImplCopyWithImpl(
+      _$NewsModelImpl _value, $Res Function(_$NewsModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -134,7 +135,7 @@ class __$$_NewsModelCopyWithImpl<$Res>
     Object? url = null,
     Object? imageUrl = null,
   }) {
-    return _then(_$_NewsModel(
+    return _then(_$NewsModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -169,8 +170,8 @@ class __$$_NewsModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_NewsModel implements _NewsModel {
-  const _$_NewsModel(
+class _$NewsModelImpl implements _NewsModel {
+  const _$NewsModelImpl(
       {required this.id,
       required this.title,
       required this.date,
@@ -204,10 +205,10 @@ class _$_NewsModel implements _NewsModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_NewsModel &&
+            other is _$NewsModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.date, date) || other.date == date) &&
@@ -227,8 +228,8 @@ class _$_NewsModel implements _NewsModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_NewsModelCopyWith<_$_NewsModel> get copyWith =>
-      __$$_NewsModelCopyWithImpl<_$_NewsModel>(this, _$identity);
+  _$$NewsModelImplCopyWith<_$NewsModelImpl> get copyWith =>
+      __$$NewsModelImplCopyWithImpl<_$NewsModelImpl>(this, _$identity);
 }
 
 abstract class _NewsModel implements NewsModel {
@@ -239,7 +240,7 @@ abstract class _NewsModel implements NewsModel {
       final String annotation,
       final String description,
       final String url,
-      final String imageUrl}) = _$_NewsModel;
+      final String imageUrl}) = _$NewsModelImpl;
 
   @override
   String get id;
@@ -257,6 +258,6 @@ abstract class _NewsModel implements NewsModel {
   String get imageUrl;
   @override
   @JsonKey(ignore: true)
-  _$$_NewsModelCopyWith<_$_NewsModel> get copyWith =>
+  _$$NewsModelImplCopyWith<_$NewsModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

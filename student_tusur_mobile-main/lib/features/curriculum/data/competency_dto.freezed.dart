@@ -12,7 +12,7 @@ part of 'competency_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CompetencyDto _$CompetencyDtoFromJson(Map<String, dynamic> json) {
   return _CompetencyDto.fromJson(json);
@@ -68,22 +68,22 @@ class _$CompetencyDtoCopyWithImpl<$Res, $Val extends CompetencyDto>
 }
 
 /// @nodoc
-abstract class _$$_CompetencyDtoCopyWith<$Res>
+abstract class _$$CompetencyDtoImplCopyWith<$Res>
     implements $CompetencyDtoCopyWith<$Res> {
-  factory _$$_CompetencyDtoCopyWith(
-          _$_CompetencyDto value, $Res Function(_$_CompetencyDto) then) =
-      __$$_CompetencyDtoCopyWithImpl<$Res>;
+  factory _$$CompetencyDtoImplCopyWith(
+          _$CompetencyDtoImpl value, $Res Function(_$CompetencyDtoImpl) then) =
+      __$$CompetencyDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String code, String content});
 }
 
 /// @nodoc
-class __$$_CompetencyDtoCopyWithImpl<$Res>
-    extends _$CompetencyDtoCopyWithImpl<$Res, _$_CompetencyDto>
-    implements _$$_CompetencyDtoCopyWith<$Res> {
-  __$$_CompetencyDtoCopyWithImpl(
-      _$_CompetencyDto _value, $Res Function(_$_CompetencyDto) _then)
+class __$$CompetencyDtoImplCopyWithImpl<$Res>
+    extends _$CompetencyDtoCopyWithImpl<$Res, _$CompetencyDtoImpl>
+    implements _$$CompetencyDtoImplCopyWith<$Res> {
+  __$$CompetencyDtoImplCopyWithImpl(
+      _$CompetencyDtoImpl _value, $Res Function(_$CompetencyDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -92,7 +92,7 @@ class __$$_CompetencyDtoCopyWithImpl<$Res>
     Object? code = null,
     Object? content = null,
   }) {
-    return _then(_$_CompetencyDto(
+    return _then(_$CompetencyDtoImpl(
       code: null == code
           ? _value.code
           : code // ignore: cast_nullable_to_non_nullable
@@ -107,12 +107,12 @@ class __$$_CompetencyDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CompetencyDto extends _CompetencyDto {
-  const _$_CompetencyDto({required this.code, required this.content})
+class _$CompetencyDtoImpl extends _CompetencyDto {
+  const _$CompetencyDtoImpl({required this.code, required this.content})
       : super._();
 
-  factory _$_CompetencyDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CompetencyDtoFromJson(json);
+  factory _$CompetencyDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CompetencyDtoImplFromJson(json);
 
   @override
   final String code;
@@ -125,10 +125,10 @@ class _$_CompetencyDto extends _CompetencyDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompetencyDto &&
+            other is _$CompetencyDtoImpl &&
             (identical(other.code, code) || other.code == code) &&
             (identical(other.content, content) || other.content == content));
   }
@@ -140,12 +140,12 @@ class _$_CompetencyDto extends _CompetencyDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompetencyDtoCopyWith<_$_CompetencyDto> get copyWith =>
-      __$$_CompetencyDtoCopyWithImpl<_$_CompetencyDto>(this, _$identity);
+  _$$CompetencyDtoImplCopyWith<_$CompetencyDtoImpl> get copyWith =>
+      __$$CompetencyDtoImplCopyWithImpl<_$CompetencyDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CompetencyDtoToJson(
+    return _$$CompetencyDtoImplToJson(
       this,
     );
   }
@@ -154,11 +154,11 @@ class _$_CompetencyDto extends _CompetencyDto {
 abstract class _CompetencyDto extends CompetencyDto {
   const factory _CompetencyDto(
       {required final String code,
-      required final String content}) = _$_CompetencyDto;
+      required final String content}) = _$CompetencyDtoImpl;
   const _CompetencyDto._() : super._();
 
   factory _CompetencyDto.fromJson(Map<String, dynamic> json) =
-      _$_CompetencyDto.fromJson;
+      _$CompetencyDtoImpl.fromJson;
 
   @override
   String get code;
@@ -166,6 +166,6 @@ abstract class _CompetencyDto extends CompetencyDto {
   String get content;
   @override
   @JsonKey(ignore: true)
-  _$$_CompetencyDtoCopyWith<_$_CompetencyDto> get copyWith =>
+  _$$CompetencyDtoImplCopyWith<_$CompetencyDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

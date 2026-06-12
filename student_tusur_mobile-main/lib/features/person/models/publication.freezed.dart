@@ -12,7 +12,7 @@ part of 'publication.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PublicationModel {
@@ -69,22 +69,22 @@ class _$PublicationModelCopyWithImpl<$Res, $Val extends PublicationModel>
 }
 
 /// @nodoc
-abstract class _$$_PublicationModelCopyWith<$Res>
+abstract class _$$PublicationModelImplCopyWith<$Res>
     implements $PublicationModelCopyWith<$Res> {
-  factory _$$_PublicationModelCopyWith(
-          _$_PublicationModel value, $Res Function(_$_PublicationModel) then) =
-      __$$_PublicationModelCopyWithImpl<$Res>;
+  factory _$$PublicationModelImplCopyWith(_$PublicationModelImpl value,
+          $Res Function(_$PublicationModelImpl) then) =
+      __$$PublicationModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String title, String description, String url});
 }
 
 /// @nodoc
-class __$$_PublicationModelCopyWithImpl<$Res>
-    extends _$PublicationModelCopyWithImpl<$Res, _$_PublicationModel>
-    implements _$$_PublicationModelCopyWith<$Res> {
-  __$$_PublicationModelCopyWithImpl(
-      _$_PublicationModel _value, $Res Function(_$_PublicationModel) _then)
+class __$$PublicationModelImplCopyWithImpl<$Res>
+    extends _$PublicationModelCopyWithImpl<$Res, _$PublicationModelImpl>
+    implements _$$PublicationModelImplCopyWith<$Res> {
+  __$$PublicationModelImplCopyWithImpl(_$PublicationModelImpl _value,
+      $Res Function(_$PublicationModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -94,7 +94,7 @@ class __$$_PublicationModelCopyWithImpl<$Res>
     Object? description = null,
     Object? url = null,
   }) {
-    return _then(_$_PublicationModel(
+    return _then(_$PublicationModelImpl(
       title: null == title
           ? _value.title
           : title // ignore: cast_nullable_to_non_nullable
@@ -113,8 +113,8 @@ class __$$_PublicationModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PublicationModel implements _PublicationModel {
-  const _$_PublicationModel(
+class _$PublicationModelImpl implements _PublicationModel {
+  const _$PublicationModelImpl(
       {required this.title, required this.description, required this.url});
 
   @override
@@ -130,10 +130,10 @@ class _$_PublicationModel implements _PublicationModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PublicationModel &&
+            other is _$PublicationModelImpl &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.description, description) ||
                 other.description == description) &&
@@ -146,15 +146,16 @@ class _$_PublicationModel implements _PublicationModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PublicationModelCopyWith<_$_PublicationModel> get copyWith =>
-      __$$_PublicationModelCopyWithImpl<_$_PublicationModel>(this, _$identity);
+  _$$PublicationModelImplCopyWith<_$PublicationModelImpl> get copyWith =>
+      __$$PublicationModelImplCopyWithImpl<_$PublicationModelImpl>(
+          this, _$identity);
 }
 
 abstract class _PublicationModel implements PublicationModel {
   const factory _PublicationModel(
       {required final String title,
       required final String description,
-      required final String url}) = _$_PublicationModel;
+      required final String url}) = _$PublicationModelImpl;
 
   @override
   String get title;
@@ -164,6 +165,6 @@ abstract class _PublicationModel implements PublicationModel {
   String get url;
   @override
   @JsonKey(ignore: true)
-  _$$_PublicationModelCopyWith<_$_PublicationModel> get copyWith =>
+  _$$PublicationModelImplCopyWith<_$PublicationModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

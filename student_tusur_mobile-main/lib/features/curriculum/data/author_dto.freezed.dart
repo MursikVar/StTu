@@ -12,7 +12,7 @@ part of 'author_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 AuthorDto _$AuthorDtoFromJson(Map<String, dynamic> json) {
   return _AuthorDto.fromJson(json);
@@ -79,21 +79,22 @@ class _$AuthorDtoCopyWithImpl<$Res, $Val extends AuthorDto>
 }
 
 /// @nodoc
-abstract class _$$_AuthorDtoCopyWith<$Res> implements $AuthorDtoCopyWith<$Res> {
-  factory _$$_AuthorDtoCopyWith(
-          _$_AuthorDto value, $Res Function(_$_AuthorDto) then) =
-      __$$_AuthorDtoCopyWithImpl<$Res>;
+abstract class _$$AuthorDtoImplCopyWith<$Res>
+    implements $AuthorDtoCopyWith<$Res> {
+  factory _$$AuthorDtoImplCopyWith(
+          _$AuthorDtoImpl value, $Res Function(_$AuthorDtoImpl) then) =
+      __$$AuthorDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int id, String firstName, String secondName, String lastName});
 }
 
 /// @nodoc
-class __$$_AuthorDtoCopyWithImpl<$Res>
-    extends _$AuthorDtoCopyWithImpl<$Res, _$_AuthorDto>
-    implements _$$_AuthorDtoCopyWith<$Res> {
-  __$$_AuthorDtoCopyWithImpl(
-      _$_AuthorDto _value, $Res Function(_$_AuthorDto) _then)
+class __$$AuthorDtoImplCopyWithImpl<$Res>
+    extends _$AuthorDtoCopyWithImpl<$Res, _$AuthorDtoImpl>
+    implements _$$AuthorDtoImplCopyWith<$Res> {
+  __$$AuthorDtoImplCopyWithImpl(
+      _$AuthorDtoImpl _value, $Res Function(_$AuthorDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -104,7 +105,7 @@ class __$$_AuthorDtoCopyWithImpl<$Res>
     Object? secondName = null,
     Object? lastName = null,
   }) {
-    return _then(_$_AuthorDto(
+    return _then(_$AuthorDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -127,16 +128,16 @@ class __$$_AuthorDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_AuthorDto extends _AuthorDto {
-  const _$_AuthorDto(
+class _$AuthorDtoImpl extends _AuthorDto {
+  const _$AuthorDtoImpl(
       {required this.id,
       this.firstName = '',
       this.secondName = '',
       this.lastName = ''})
       : super._();
 
-  factory _$_AuthorDto.fromJson(Map<String, dynamic> json) =>
-      _$$_AuthorDtoFromJson(json);
+  factory _$AuthorDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$AuthorDtoImplFromJson(json);
 
   @override
   final int id;
@@ -151,10 +152,10 @@ class _$_AuthorDto extends _AuthorDto {
   final String lastName;
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AuthorDto &&
+            other is _$AuthorDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.firstName, firstName) ||
                 other.firstName == firstName) &&
@@ -172,12 +173,12 @@ class _$_AuthorDto extends _AuthorDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AuthorDtoCopyWith<_$_AuthorDto> get copyWith =>
-      __$$_AuthorDtoCopyWithImpl<_$_AuthorDto>(this, _$identity);
+  _$$AuthorDtoImplCopyWith<_$AuthorDtoImpl> get copyWith =>
+      __$$AuthorDtoImplCopyWithImpl<_$AuthorDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_AuthorDtoToJson(
+    return _$$AuthorDtoImplToJson(
       this,
     );
   }
@@ -188,11 +189,11 @@ abstract class _AuthorDto extends AuthorDto {
       {required final int id,
       final String firstName,
       final String secondName,
-      final String lastName}) = _$_AuthorDto;
+      final String lastName}) = _$AuthorDtoImpl;
   const _AuthorDto._() : super._();
 
   factory _AuthorDto.fromJson(Map<String, dynamic> json) =
-      _$_AuthorDto.fromJson;
+      _$AuthorDtoImpl.fromJson;
 
   @override
   int get id;
@@ -204,6 +205,6 @@ abstract class _AuthorDto extends AuthorDto {
   String get lastName;
   @override
   @JsonKey(ignore: true)
-  _$$_AuthorDtoCopyWith<_$_AuthorDto> get copyWith =>
+  _$$AuthorDtoImplCopyWith<_$AuthorDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

@@ -12,7 +12,7 @@ part of 'performance_semesters_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PerformanceSemestersModel {
@@ -65,25 +65,25 @@ class _$PerformanceSemestersModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_PerformanceSemestersModelCopyWith<$Res>
+abstract class _$$PerformanceSemestersModelImplCopyWith<$Res>
     implements $PerformanceSemestersModelCopyWith<$Res> {
-  factory _$$_PerformanceSemestersModelCopyWith(
-          _$_PerformanceSemestersModel value,
-          $Res Function(_$_PerformanceSemestersModel) then) =
-      __$$_PerformanceSemestersModelCopyWithImpl<$Res>;
+  factory _$$PerformanceSemestersModelImplCopyWith(
+          _$PerformanceSemestersModelImpl value,
+          $Res Function(_$PerformanceSemestersModelImpl) then) =
+      __$$PerformanceSemestersModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<PerformanceSemesterModel> models, double average});
 }
 
 /// @nodoc
-class __$$_PerformanceSemestersModelCopyWithImpl<$Res>
+class __$$PerformanceSemestersModelImplCopyWithImpl<$Res>
     extends _$PerformanceSemestersModelCopyWithImpl<$Res,
-        _$_PerformanceSemestersModel>
-    implements _$$_PerformanceSemestersModelCopyWith<$Res> {
-  __$$_PerformanceSemestersModelCopyWithImpl(
-      _$_PerformanceSemestersModel _value,
-      $Res Function(_$_PerformanceSemestersModel) _then)
+        _$PerformanceSemestersModelImpl>
+    implements _$$PerformanceSemestersModelImplCopyWith<$Res> {
+  __$$PerformanceSemestersModelImplCopyWithImpl(
+      _$PerformanceSemestersModelImpl _value,
+      $Res Function(_$PerformanceSemestersModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -92,7 +92,7 @@ class __$$_PerformanceSemestersModelCopyWithImpl<$Res>
     Object? models = null,
     Object? average = null,
   }) {
-    return _then(_$_PerformanceSemestersModel(
+    return _then(_$PerformanceSemestersModelImpl(
       models: null == models
           ? _value._models
           : models // ignore: cast_nullable_to_non_nullable
@@ -107,8 +107,8 @@ class __$$_PerformanceSemestersModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PerformanceSemestersModel implements _PerformanceSemestersModel {
-  const _$_PerformanceSemestersModel(
+class _$PerformanceSemestersModelImpl implements _PerformanceSemestersModel {
+  const _$PerformanceSemestersModelImpl(
       {required final List<PerformanceSemesterModel> models,
       required this.average})
       : _models = models;
@@ -130,10 +130,10 @@ class _$_PerformanceSemestersModel implements _PerformanceSemestersModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PerformanceSemestersModel &&
+            other is _$PerformanceSemestersModelImpl &&
             const DeepCollectionEquality().equals(other._models, _models) &&
             (identical(other.average, average) || other.average == average));
   }
@@ -145,15 +145,15 @@ class _$_PerformanceSemestersModel implements _PerformanceSemestersModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PerformanceSemestersModelCopyWith<_$_PerformanceSemestersModel>
-      get copyWith => __$$_PerformanceSemestersModelCopyWithImpl<
-          _$_PerformanceSemestersModel>(this, _$identity);
+  _$$PerformanceSemestersModelImplCopyWith<_$PerformanceSemestersModelImpl>
+      get copyWith => __$$PerformanceSemestersModelImplCopyWithImpl<
+          _$PerformanceSemestersModelImpl>(this, _$identity);
 }
 
 abstract class _PerformanceSemestersModel implements PerformanceSemestersModel {
   const factory _PerformanceSemestersModel(
       {required final List<PerformanceSemesterModel> models,
-      required final double average}) = _$_PerformanceSemestersModel;
+      required final double average}) = _$PerformanceSemestersModelImpl;
 
   @override
   List<PerformanceSemesterModel> get models;
@@ -161,6 +161,6 @@ abstract class _PerformanceSemestersModel implements PerformanceSemestersModel {
   double get average;
   @override
   @JsonKey(ignore: true)
-  _$$_PerformanceSemestersModelCopyWith<_$_PerformanceSemestersModel>
+  _$$PerformanceSemestersModelImplCopyWith<_$PerformanceSemestersModelImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

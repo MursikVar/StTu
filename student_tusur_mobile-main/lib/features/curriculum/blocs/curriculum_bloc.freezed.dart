@@ -12,7 +12,7 @@ part of 'curriculum_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$CurriculumEvent {
@@ -110,11 +110,11 @@ class _$CurriculumEventCopyWithImpl<$Res, $Val extends CurriculumEvent>
 }
 
 /// @nodoc
-abstract class _$$_CurriculumFetchedCopyWith<$Res>
+abstract class _$$CurriculumFetchedImplCopyWith<$Res>
     implements $CurriculumEventCopyWith<$Res> {
-  factory _$$_CurriculumFetchedCopyWith(_$_CurriculumFetched value,
-          $Res Function(_$_CurriculumFetched) then) =
-      __$$_CurriculumFetchedCopyWithImpl<$Res>;
+  factory _$$CurriculumFetchedImplCopyWith(_$CurriculumFetchedImpl value,
+          $Res Function(_$CurriculumFetchedImpl) then) =
+      __$$CurriculumFetchedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({SemesterCourseModel? semester, String groupId});
@@ -124,11 +124,11 @@ abstract class _$$_CurriculumFetchedCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CurriculumFetchedCopyWithImpl<$Res>
-    extends _$CurriculumEventCopyWithImpl<$Res, _$_CurriculumFetched>
-    implements _$$_CurriculumFetchedCopyWith<$Res> {
-  __$$_CurriculumFetchedCopyWithImpl(
-      _$_CurriculumFetched _value, $Res Function(_$_CurriculumFetched) _then)
+class __$$CurriculumFetchedImplCopyWithImpl<$Res>
+    extends _$CurriculumEventCopyWithImpl<$Res, _$CurriculumFetchedImpl>
+    implements _$$CurriculumFetchedImplCopyWith<$Res> {
+  __$$CurriculumFetchedImplCopyWithImpl(_$CurriculumFetchedImpl _value,
+      $Res Function(_$CurriculumFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -137,7 +137,7 @@ class __$$_CurriculumFetchedCopyWithImpl<$Res>
     Object? semester = freezed,
     Object? groupId = null,
   }) {
-    return _then(_$_CurriculumFetched(
+    return _then(_$CurriculumFetchedImpl(
       semester: freezed == semester
           ? _value.semester
           : semester // ignore: cast_nullable_to_non_nullable
@@ -152,8 +152,8 @@ class __$$_CurriculumFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CurriculumFetched implements _CurriculumFetched {
-  const _$_CurriculumFetched({this.semester, required this.groupId});
+class _$CurriculumFetchedImpl implements _CurriculumFetched {
+  const _$CurriculumFetchedImpl({this.semester, required this.groupId});
 
   @override
   final SemesterCourseModel? semester;
@@ -166,10 +166,10 @@ class _$_CurriculumFetched implements _CurriculumFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CurriculumFetched &&
+            other is _$CurriculumFetchedImpl &&
             (identical(other.semester, semester) ||
                 other.semester == semester) &&
             (identical(other.groupId, groupId) || other.groupId == groupId));
@@ -181,8 +181,8 @@ class _$_CurriculumFetched implements _CurriculumFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CurriculumFetchedCopyWith<_$_CurriculumFetched> get copyWith =>
-      __$$_CurriculumFetchedCopyWithImpl<_$_CurriculumFetched>(
+  _$$CurriculumFetchedImplCopyWith<_$CurriculumFetchedImpl> get copyWith =>
+      __$$CurriculumFetchedImplCopyWithImpl<_$CurriculumFetchedImpl>(
           this, _$identity);
 
   @override
@@ -246,7 +246,7 @@ class _$_CurriculumFetched implements _CurriculumFetched {
 abstract class _CurriculumFetched implements CurriculumEvent {
   const factory _CurriculumFetched(
       {final SemesterCourseModel? semester,
-      required final String groupId}) = _$_CurriculumFetched;
+      required final String groupId}) = _$CurriculumFetchedImpl;
 
   @override
   SemesterCourseModel? get semester;
@@ -254,7 +254,7 @@ abstract class _CurriculumFetched implements CurriculumEvent {
   String get groupId;
   @override
   @JsonKey(ignore: true)
-  _$$_CurriculumFetchedCopyWith<_$_CurriculumFetched> get copyWith =>
+  _$$CurriculumFetchedImplCopyWith<_$CurriculumFetchedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -367,11 +367,11 @@ class _$CurriculumStateCopyWithImpl<$Res, $Val extends CurriculumState>
 }
 
 /// @nodoc
-abstract class _$$_CurriculumLoadingCopyWith<$Res>
+abstract class _$$CurriculumLoadingImplCopyWith<$Res>
     implements $CurriculumStateCopyWith<$Res> {
-  factory _$$_CurriculumLoadingCopyWith(_$_CurriculumLoading value,
-          $Res Function(_$_CurriculumLoading) then) =
-      __$$_CurriculumLoadingCopyWithImpl<$Res>;
+  factory _$$CurriculumLoadingImplCopyWith(_$CurriculumLoadingImpl value,
+          $Res Function(_$CurriculumLoadingImpl) then) =
+      __$$CurriculumLoadingImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({SemesterCourseModel? selectedSemester});
@@ -381,11 +381,11 @@ abstract class _$$_CurriculumLoadingCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CurriculumLoadingCopyWithImpl<$Res>
-    extends _$CurriculumStateCopyWithImpl<$Res, _$_CurriculumLoading>
-    implements _$$_CurriculumLoadingCopyWith<$Res> {
-  __$$_CurriculumLoadingCopyWithImpl(
-      _$_CurriculumLoading _value, $Res Function(_$_CurriculumLoading) _then)
+class __$$CurriculumLoadingImplCopyWithImpl<$Res>
+    extends _$CurriculumStateCopyWithImpl<$Res, _$CurriculumLoadingImpl>
+    implements _$$CurriculumLoadingImplCopyWith<$Res> {
+  __$$CurriculumLoadingImplCopyWithImpl(_$CurriculumLoadingImpl _value,
+      $Res Function(_$CurriculumLoadingImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -393,7 +393,7 @@ class __$$_CurriculumLoadingCopyWithImpl<$Res>
   $Res call({
     Object? selectedSemester = freezed,
   }) {
-    return _then(_$_CurriculumLoading(
+    return _then(_$CurriculumLoadingImpl(
       selectedSemester: freezed == selectedSemester
           ? _value.selectedSemester
           : selectedSemester // ignore: cast_nullable_to_non_nullable
@@ -404,8 +404,8 @@ class __$$_CurriculumLoadingCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CurriculumLoading implements _CurriculumLoading {
-  const _$_CurriculumLoading({this.selectedSemester});
+class _$CurriculumLoadingImpl implements _CurriculumLoading {
+  const _$CurriculumLoadingImpl({this.selectedSemester});
 
   @override
   final SemesterCourseModel? selectedSemester;
@@ -416,10 +416,10 @@ class _$_CurriculumLoading implements _CurriculumLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CurriculumLoading &&
+            other is _$CurriculumLoadingImpl &&
             (identical(other.selectedSemester, selectedSemester) ||
                 other.selectedSemester == selectedSemester));
   }
@@ -430,8 +430,8 @@ class _$_CurriculumLoading implements _CurriculumLoading {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CurriculumLoadingCopyWith<_$_CurriculumLoading> get copyWith =>
-      __$$_CurriculumLoadingCopyWithImpl<_$_CurriculumLoading>(
+  _$$CurriculumLoadingImplCopyWith<_$CurriculumLoadingImpl> get copyWith =>
+      __$$CurriculumLoadingImplCopyWithImpl<_$CurriculumLoadingImpl>(
           this, _$identity);
 
   @override
@@ -511,22 +511,22 @@ class _$_CurriculumLoading implements _CurriculumLoading {
 
 abstract class _CurriculumLoading implements CurriculumState {
   const factory _CurriculumLoading(
-      {final SemesterCourseModel? selectedSemester}) = _$_CurriculumLoading;
+      {final SemesterCourseModel? selectedSemester}) = _$CurriculumLoadingImpl;
 
   @override
   SemesterCourseModel? get selectedSemester;
   @override
   @JsonKey(ignore: true)
-  _$$_CurriculumLoadingCopyWith<_$_CurriculumLoading> get copyWith =>
+  _$$CurriculumLoadingImplCopyWith<_$CurriculumLoadingImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_CurriculumFailureCopyWith<$Res>
+abstract class _$$CurriculumFailureImplCopyWith<$Res>
     implements $CurriculumStateCopyWith<$Res> {
-  factory _$$_CurriculumFailureCopyWith(_$_CurriculumFailure value,
-          $Res Function(_$_CurriculumFailure) then) =
-      __$$_CurriculumFailureCopyWithImpl<$Res>;
+  factory _$$CurriculumFailureImplCopyWith(_$CurriculumFailureImpl value,
+          $Res Function(_$CurriculumFailureImpl) then) =
+      __$$CurriculumFailureImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({SemesterCourseModel? selectedSemester});
@@ -536,11 +536,11 @@ abstract class _$$_CurriculumFailureCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CurriculumFailureCopyWithImpl<$Res>
-    extends _$CurriculumStateCopyWithImpl<$Res, _$_CurriculumFailure>
-    implements _$$_CurriculumFailureCopyWith<$Res> {
-  __$$_CurriculumFailureCopyWithImpl(
-      _$_CurriculumFailure _value, $Res Function(_$_CurriculumFailure) _then)
+class __$$CurriculumFailureImplCopyWithImpl<$Res>
+    extends _$CurriculumStateCopyWithImpl<$Res, _$CurriculumFailureImpl>
+    implements _$$CurriculumFailureImplCopyWith<$Res> {
+  __$$CurriculumFailureImplCopyWithImpl(_$CurriculumFailureImpl _value,
+      $Res Function(_$CurriculumFailureImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -548,7 +548,7 @@ class __$$_CurriculumFailureCopyWithImpl<$Res>
   $Res call({
     Object? selectedSemester = freezed,
   }) {
-    return _then(_$_CurriculumFailure(
+    return _then(_$CurriculumFailureImpl(
       freezed == selectedSemester
           ? _value.selectedSemester
           : selectedSemester // ignore: cast_nullable_to_non_nullable
@@ -559,8 +559,8 @@ class __$$_CurriculumFailureCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CurriculumFailure implements _CurriculumFailure {
-  const _$_CurriculumFailure([this.selectedSemester]);
+class _$CurriculumFailureImpl implements _CurriculumFailure {
+  const _$CurriculumFailureImpl([this.selectedSemester]);
 
   @override
   final SemesterCourseModel? selectedSemester;
@@ -571,10 +571,10 @@ class _$_CurriculumFailure implements _CurriculumFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CurriculumFailure &&
+            other is _$CurriculumFailureImpl &&
             (identical(other.selectedSemester, selectedSemester) ||
                 other.selectedSemester == selectedSemester));
   }
@@ -585,8 +585,8 @@ class _$_CurriculumFailure implements _CurriculumFailure {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CurriculumFailureCopyWith<_$_CurriculumFailure> get copyWith =>
-      __$$_CurriculumFailureCopyWithImpl<_$_CurriculumFailure>(
+  _$$CurriculumFailureImplCopyWith<_$CurriculumFailureImpl> get copyWith =>
+      __$$CurriculumFailureImplCopyWithImpl<_$CurriculumFailureImpl>(
           this, _$identity);
 
   @override
@@ -666,22 +666,22 @@ class _$_CurriculumFailure implements _CurriculumFailure {
 
 abstract class _CurriculumFailure implements CurriculumState {
   const factory _CurriculumFailure(
-      [final SemesterCourseModel? selectedSemester]) = _$_CurriculumFailure;
+      [final SemesterCourseModel? selectedSemester]) = _$CurriculumFailureImpl;
 
   @override
   SemesterCourseModel? get selectedSemester;
   @override
   @JsonKey(ignore: true)
-  _$$_CurriculumFailureCopyWith<_$_CurriculumFailure> get copyWith =>
+  _$$CurriculumFailureImplCopyWith<_$CurriculumFailureImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_CurriculumSuccessCopyWith<$Res>
+abstract class _$$CurriculumSuccessImplCopyWith<$Res>
     implements $CurriculumStateCopyWith<$Res> {
-  factory _$$_CurriculumSuccessCopyWith(_$_CurriculumSuccess value,
-          $Res Function(_$_CurriculumSuccess) then) =
-      __$$_CurriculumSuccessCopyWithImpl<$Res>;
+  factory _$$CurriculumSuccessImplCopyWith(_$CurriculumSuccessImpl value,
+          $Res Function(_$CurriculumSuccessImpl) then) =
+      __$$CurriculumSuccessImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -693,11 +693,11 @@ abstract class _$$_CurriculumSuccessCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CurriculumSuccessCopyWithImpl<$Res>
-    extends _$CurriculumStateCopyWithImpl<$Res, _$_CurriculumSuccess>
-    implements _$$_CurriculumSuccessCopyWith<$Res> {
-  __$$_CurriculumSuccessCopyWithImpl(
-      _$_CurriculumSuccess _value, $Res Function(_$_CurriculumSuccess) _then)
+class __$$CurriculumSuccessImplCopyWithImpl<$Res>
+    extends _$CurriculumStateCopyWithImpl<$Res, _$CurriculumSuccessImpl>
+    implements _$$CurriculumSuccessImplCopyWith<$Res> {
+  __$$CurriculumSuccessImplCopyWithImpl(_$CurriculumSuccessImpl _value,
+      $Res Function(_$CurriculumSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -706,7 +706,7 @@ class __$$_CurriculumSuccessCopyWithImpl<$Res>
     Object? curriculum = null,
     Object? selectedSemester = freezed,
   }) {
-    return _then(_$_CurriculumSuccess(
+    return _then(_$CurriculumSuccessImpl(
       null == curriculum
           ? _value.curriculum
           : curriculum // ignore: cast_nullable_to_non_nullable
@@ -729,8 +729,8 @@ class __$$_CurriculumSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CurriculumSuccess implements _CurriculumSuccess {
-  const _$_CurriculumSuccess(this.curriculum, {this.selectedSemester});
+class _$CurriculumSuccessImpl implements _CurriculumSuccess {
+  const _$CurriculumSuccessImpl(this.curriculum, {this.selectedSemester});
 
   @override
   final CurriculumModel curriculum;
@@ -743,10 +743,10 @@ class _$_CurriculumSuccess implements _CurriculumSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CurriculumSuccess &&
+            other is _$CurriculumSuccessImpl &&
             (identical(other.curriculum, curriculum) ||
                 other.curriculum == curriculum) &&
             (identical(other.selectedSemester, selectedSemester) ||
@@ -759,8 +759,8 @@ class _$_CurriculumSuccess implements _CurriculumSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CurriculumSuccessCopyWith<_$_CurriculumSuccess> get copyWith =>
-      __$$_CurriculumSuccessCopyWithImpl<_$_CurriculumSuccess>(
+  _$$CurriculumSuccessImplCopyWith<_$CurriculumSuccessImpl> get copyWith =>
+      __$$CurriculumSuccessImplCopyWithImpl<_$CurriculumSuccessImpl>(
           this, _$identity);
 
   @override
@@ -840,13 +840,13 @@ class _$_CurriculumSuccess implements _CurriculumSuccess {
 
 abstract class _CurriculumSuccess implements CurriculumState {
   const factory _CurriculumSuccess(final CurriculumModel curriculum,
-      {final SemesterCourseModel? selectedSemester}) = _$_CurriculumSuccess;
+      {final SemesterCourseModel? selectedSemester}) = _$CurriculumSuccessImpl;
 
   CurriculumModel get curriculum;
   @override
   SemesterCourseModel? get selectedSemester;
   @override
   @JsonKey(ignore: true)
-  _$$_CurriculumSuccessCopyWith<_$_CurriculumSuccess> get copyWith =>
+  _$$CurriculumSuccessImplCopyWith<_$CurriculumSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

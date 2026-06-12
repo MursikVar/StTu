@@ -12,7 +12,7 @@ part of 'competences_body_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CompetencesBodyDto _$CompetencesBodyDtoFromJson(Map<String, dynamic> json) {
   return _CompetencesBodyDto.fromJson(json);
@@ -62,22 +62,22 @@ class _$CompetencesBodyDtoCopyWithImpl<$Res, $Val extends CompetencesBodyDto>
 }
 
 /// @nodoc
-abstract class _$$_CompetencesBodyDtoCopyWith<$Res>
+abstract class _$$CompetencesBodyDtoImplCopyWith<$Res>
     implements $CompetencesBodyDtoCopyWith<$Res> {
-  factory _$$_CompetencesBodyDtoCopyWith(_$_CompetencesBodyDto value,
-          $Res Function(_$_CompetencesBodyDto) then) =
-      __$$_CompetencesBodyDtoCopyWithImpl<$Res>;
+  factory _$$CompetencesBodyDtoImplCopyWith(_$CompetencesBodyDtoImpl value,
+          $Res Function(_$CompetencesBodyDtoImpl) then) =
+      __$$CompetencesBodyDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<int> competencies});
 }
 
 /// @nodoc
-class __$$_CompetencesBodyDtoCopyWithImpl<$Res>
-    extends _$CompetencesBodyDtoCopyWithImpl<$Res, _$_CompetencesBodyDto>
-    implements _$$_CompetencesBodyDtoCopyWith<$Res> {
-  __$$_CompetencesBodyDtoCopyWithImpl(
-      _$_CompetencesBodyDto _value, $Res Function(_$_CompetencesBodyDto) _then)
+class __$$CompetencesBodyDtoImplCopyWithImpl<$Res>
+    extends _$CompetencesBodyDtoCopyWithImpl<$Res, _$CompetencesBodyDtoImpl>
+    implements _$$CompetencesBodyDtoImplCopyWith<$Res> {
+  __$$CompetencesBodyDtoImplCopyWithImpl(_$CompetencesBodyDtoImpl _value,
+      $Res Function(_$CompetencesBodyDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -85,7 +85,7 @@ class __$$_CompetencesBodyDtoCopyWithImpl<$Res>
   $Res call({
     Object? competencies = null,
   }) {
-    return _then(_$_CompetencesBodyDto(
+    return _then(_$CompetencesBodyDtoImpl(
       competencies: null == competencies
           ? _value._competencies
           : competencies // ignore: cast_nullable_to_non_nullable
@@ -97,12 +97,12 @@ class __$$_CompetencesBodyDtoCopyWithImpl<$Res>
 /// @nodoc
 
 @JsonSerializable(explicitToJson: true)
-class _$_CompetencesBodyDto implements _CompetencesBodyDto {
-  const _$_CompetencesBodyDto({required final List<int> competencies})
+class _$CompetencesBodyDtoImpl implements _CompetencesBodyDto {
+  const _$CompetencesBodyDtoImpl({required final List<int> competencies})
       : _competencies = competencies;
 
-  factory _$_CompetencesBodyDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CompetencesBodyDtoFromJson(json);
+  factory _$CompetencesBodyDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CompetencesBodyDtoImplFromJson(json);
 
   final List<int> _competencies;
   @override
@@ -118,10 +118,10 @@ class _$_CompetencesBodyDto implements _CompetencesBodyDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompetencesBodyDto &&
+            other is _$CompetencesBodyDtoImpl &&
             const DeepCollectionEquality()
                 .equals(other._competencies, _competencies));
   }
@@ -134,13 +134,13 @@ class _$_CompetencesBodyDto implements _CompetencesBodyDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompetencesBodyDtoCopyWith<_$_CompetencesBodyDto> get copyWith =>
-      __$$_CompetencesBodyDtoCopyWithImpl<_$_CompetencesBodyDto>(
+  _$$CompetencesBodyDtoImplCopyWith<_$CompetencesBodyDtoImpl> get copyWith =>
+      __$$CompetencesBodyDtoImplCopyWithImpl<_$CompetencesBodyDtoImpl>(
           this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CompetencesBodyDtoToJson(
+    return _$$CompetencesBodyDtoImplToJson(
       this,
     );
   }
@@ -148,15 +148,15 @@ class _$_CompetencesBodyDto implements _CompetencesBodyDto {
 
 abstract class _CompetencesBodyDto implements CompetencesBodyDto {
   const factory _CompetencesBodyDto({required final List<int> competencies}) =
-      _$_CompetencesBodyDto;
+      _$CompetencesBodyDtoImpl;
 
   factory _CompetencesBodyDto.fromJson(Map<String, dynamic> json) =
-      _$_CompetencesBodyDto.fromJson;
+      _$CompetencesBodyDtoImpl.fromJson;
 
   @override
   List<int> get competencies;
   @override
   @JsonKey(ignore: true)
-  _$$_CompetencesBodyDtoCopyWith<_$_CompetencesBodyDto> get copyWith =>
+  _$$CompetencesBodyDtoImplCopyWith<_$CompetencesBodyDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

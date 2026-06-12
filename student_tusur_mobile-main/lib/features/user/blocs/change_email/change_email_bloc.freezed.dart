@@ -12,7 +12,7 @@ part of 'change_email_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ChangeEmailEvent {
@@ -95,22 +95,22 @@ class _$ChangeEmailEventCopyWithImpl<$Res, $Val extends ChangeEmailEvent>
 }
 
 /// @nodoc
-abstract class _$$_ChangeEmailChangedCopyWith<$Res>
+abstract class _$$ChangeEmailChangedImplCopyWith<$Res>
     implements $ChangeEmailEventCopyWith<$Res> {
-  factory _$$_ChangeEmailChangedCopyWith(_$_ChangeEmailChanged value,
-          $Res Function(_$_ChangeEmailChanged) then) =
-      __$$_ChangeEmailChangedCopyWithImpl<$Res>;
+  factory _$$ChangeEmailChangedImplCopyWith(_$ChangeEmailChangedImpl value,
+          $Res Function(_$ChangeEmailChangedImpl) then) =
+      __$$ChangeEmailChangedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String email, String password});
 }
 
 /// @nodoc
-class __$$_ChangeEmailChangedCopyWithImpl<$Res>
-    extends _$ChangeEmailEventCopyWithImpl<$Res, _$_ChangeEmailChanged>
-    implements _$$_ChangeEmailChangedCopyWith<$Res> {
-  __$$_ChangeEmailChangedCopyWithImpl(
-      _$_ChangeEmailChanged _value, $Res Function(_$_ChangeEmailChanged) _then)
+class __$$ChangeEmailChangedImplCopyWithImpl<$Res>
+    extends _$ChangeEmailEventCopyWithImpl<$Res, _$ChangeEmailChangedImpl>
+    implements _$$ChangeEmailChangedImplCopyWith<$Res> {
+  __$$ChangeEmailChangedImplCopyWithImpl(_$ChangeEmailChangedImpl _value,
+      $Res Function(_$ChangeEmailChangedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -119,7 +119,7 @@ class __$$_ChangeEmailChangedCopyWithImpl<$Res>
     Object? email = null,
     Object? password = null,
   }) {
-    return _then(_$_ChangeEmailChanged(
+    return _then(_$ChangeEmailChangedImpl(
       email: null == email
           ? _value.email
           : email // ignore: cast_nullable_to_non_nullable
@@ -134,8 +134,8 @@ class __$$_ChangeEmailChangedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ChangeEmailChanged implements _ChangeEmailChanged {
-  const _$_ChangeEmailChanged({required this.email, required this.password});
+class _$ChangeEmailChangedImpl implements _ChangeEmailChanged {
+  const _$ChangeEmailChangedImpl({required this.email, required this.password});
 
   @override
   final String email;
@@ -148,10 +148,10 @@ class _$_ChangeEmailChanged implements _ChangeEmailChanged {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ChangeEmailChanged &&
+            other is _$ChangeEmailChangedImpl &&
             (identical(other.email, email) || other.email == email) &&
             (identical(other.password, password) ||
                 other.password == password));
@@ -163,8 +163,8 @@ class _$_ChangeEmailChanged implements _ChangeEmailChanged {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ChangeEmailChangedCopyWith<_$_ChangeEmailChanged> get copyWith =>
-      __$$_ChangeEmailChangedCopyWithImpl<_$_ChangeEmailChanged>(
+  _$$ChangeEmailChangedImplCopyWith<_$ChangeEmailChangedImpl> get copyWith =>
+      __$$ChangeEmailChangedImplCopyWithImpl<_$ChangeEmailChangedImpl>(
           this, _$identity);
 
   @override
@@ -227,7 +227,7 @@ class _$_ChangeEmailChanged implements _ChangeEmailChanged {
 abstract class _ChangeEmailChanged implements ChangeEmailEvent {
   const factory _ChangeEmailChanged(
       {required final String email,
-      required final String password}) = _$_ChangeEmailChanged;
+      required final String password}) = _$ChangeEmailChangedImpl;
 
   @override
   String get email;
@@ -235,7 +235,7 @@ abstract class _ChangeEmailChanged implements ChangeEmailEvent {
   String get password;
   @override
   @JsonKey(ignore: true)
-  _$$_ChangeEmailChangedCopyWith<_$_ChangeEmailChanged> get copyWith =>
+  _$$ChangeEmailChangedImplCopyWith<_$ChangeEmailChangedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -312,25 +312,25 @@ class _$ChangeEmailStateCopyWithImpl<$Res, $Val extends ChangeEmailState>
 }
 
 /// @nodoc
-abstract class _$$_ChangeEmailInitialCopyWith<$Res> {
-  factory _$$_ChangeEmailInitialCopyWith(_$_ChangeEmailInitial value,
-          $Res Function(_$_ChangeEmailInitial) then) =
-      __$$_ChangeEmailInitialCopyWithImpl<$Res>;
+abstract class _$$ChangeEmailInitialImplCopyWith<$Res> {
+  factory _$$ChangeEmailInitialImplCopyWith(_$ChangeEmailInitialImpl value,
+          $Res Function(_$ChangeEmailInitialImpl) then) =
+      __$$ChangeEmailInitialImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ChangeEmailInitialCopyWithImpl<$Res>
-    extends _$ChangeEmailStateCopyWithImpl<$Res, _$_ChangeEmailInitial>
-    implements _$$_ChangeEmailInitialCopyWith<$Res> {
-  __$$_ChangeEmailInitialCopyWithImpl(
-      _$_ChangeEmailInitial _value, $Res Function(_$_ChangeEmailInitial) _then)
+class __$$ChangeEmailInitialImplCopyWithImpl<$Res>
+    extends _$ChangeEmailStateCopyWithImpl<$Res, _$ChangeEmailInitialImpl>
+    implements _$$ChangeEmailInitialImplCopyWith<$Res> {
+  __$$ChangeEmailInitialImplCopyWithImpl(_$ChangeEmailInitialImpl _value,
+      $Res Function(_$ChangeEmailInitialImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ChangeEmailInitial implements _ChangeEmailInitial {
-  const _$_ChangeEmailInitial();
+class _$ChangeEmailInitialImpl implements _ChangeEmailInitial {
+  const _$ChangeEmailInitialImpl();
 
   @override
   String toString() {
@@ -338,9 +338,9 @@ class _$_ChangeEmailInitial implements _ChangeEmailInitial {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ChangeEmailInitial);
+        (other.runtimeType == runtimeType && other is _$ChangeEmailInitialImpl);
   }
 
   @override
@@ -422,29 +422,29 @@ class _$_ChangeEmailInitial implements _ChangeEmailInitial {
 }
 
 abstract class _ChangeEmailInitial implements ChangeEmailState {
-  const factory _ChangeEmailInitial() = _$_ChangeEmailInitial;
+  const factory _ChangeEmailInitial() = _$ChangeEmailInitialImpl;
 }
 
 /// @nodoc
-abstract class _$$_ChangeEmailLoadingCopyWith<$Res> {
-  factory _$$_ChangeEmailLoadingCopyWith(_$_ChangeEmailLoading value,
-          $Res Function(_$_ChangeEmailLoading) then) =
-      __$$_ChangeEmailLoadingCopyWithImpl<$Res>;
+abstract class _$$ChangeEmailLoadingImplCopyWith<$Res> {
+  factory _$$ChangeEmailLoadingImplCopyWith(_$ChangeEmailLoadingImpl value,
+          $Res Function(_$ChangeEmailLoadingImpl) then) =
+      __$$ChangeEmailLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ChangeEmailLoadingCopyWithImpl<$Res>
-    extends _$ChangeEmailStateCopyWithImpl<$Res, _$_ChangeEmailLoading>
-    implements _$$_ChangeEmailLoadingCopyWith<$Res> {
-  __$$_ChangeEmailLoadingCopyWithImpl(
-      _$_ChangeEmailLoading _value, $Res Function(_$_ChangeEmailLoading) _then)
+class __$$ChangeEmailLoadingImplCopyWithImpl<$Res>
+    extends _$ChangeEmailStateCopyWithImpl<$Res, _$ChangeEmailLoadingImpl>
+    implements _$$ChangeEmailLoadingImplCopyWith<$Res> {
+  __$$ChangeEmailLoadingImplCopyWithImpl(_$ChangeEmailLoadingImpl _value,
+      $Res Function(_$ChangeEmailLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ChangeEmailLoading implements _ChangeEmailLoading {
-  const _$_ChangeEmailLoading();
+class _$ChangeEmailLoadingImpl implements _ChangeEmailLoading {
+  const _$ChangeEmailLoadingImpl();
 
   @override
   String toString() {
@@ -452,9 +452,9 @@ class _$_ChangeEmailLoading implements _ChangeEmailLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ChangeEmailLoading);
+        (other.runtimeType == runtimeType && other is _$ChangeEmailLoadingImpl);
   }
 
   @override
@@ -536,29 +536,29 @@ class _$_ChangeEmailLoading implements _ChangeEmailLoading {
 }
 
 abstract class _ChangeEmailLoading implements ChangeEmailState {
-  const factory _ChangeEmailLoading() = _$_ChangeEmailLoading;
+  const factory _ChangeEmailLoading() = _$ChangeEmailLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_ChangeEmailFailureCopyWith<$Res> {
-  factory _$$_ChangeEmailFailureCopyWith(_$_ChangeEmailFailure value,
-          $Res Function(_$_ChangeEmailFailure) then) =
-      __$$_ChangeEmailFailureCopyWithImpl<$Res>;
+abstract class _$$ChangeEmailFailureImplCopyWith<$Res> {
+  factory _$$ChangeEmailFailureImplCopyWith(_$ChangeEmailFailureImpl value,
+          $Res Function(_$ChangeEmailFailureImpl) then) =
+      __$$ChangeEmailFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ChangeEmailFailureCopyWithImpl<$Res>
-    extends _$ChangeEmailStateCopyWithImpl<$Res, _$_ChangeEmailFailure>
-    implements _$$_ChangeEmailFailureCopyWith<$Res> {
-  __$$_ChangeEmailFailureCopyWithImpl(
-      _$_ChangeEmailFailure _value, $Res Function(_$_ChangeEmailFailure) _then)
+class __$$ChangeEmailFailureImplCopyWithImpl<$Res>
+    extends _$ChangeEmailStateCopyWithImpl<$Res, _$ChangeEmailFailureImpl>
+    implements _$$ChangeEmailFailureImplCopyWith<$Res> {
+  __$$ChangeEmailFailureImplCopyWithImpl(_$ChangeEmailFailureImpl _value,
+      $Res Function(_$ChangeEmailFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ChangeEmailFailure implements _ChangeEmailFailure {
-  const _$_ChangeEmailFailure();
+class _$ChangeEmailFailureImpl implements _ChangeEmailFailure {
+  const _$ChangeEmailFailureImpl();
 
   @override
   String toString() {
@@ -566,9 +566,9 @@ class _$_ChangeEmailFailure implements _ChangeEmailFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ChangeEmailFailure);
+        (other.runtimeType == runtimeType && other is _$ChangeEmailFailureImpl);
   }
 
   @override
@@ -650,24 +650,24 @@ class _$_ChangeEmailFailure implements _ChangeEmailFailure {
 }
 
 abstract class _ChangeEmailFailure implements ChangeEmailState {
-  const factory _ChangeEmailFailure() = _$_ChangeEmailFailure;
+  const factory _ChangeEmailFailure() = _$ChangeEmailFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$_ChangeEmailSuccessCopyWith<$Res> {
-  factory _$$_ChangeEmailSuccessCopyWith(_$_ChangeEmailSuccess value,
-          $Res Function(_$_ChangeEmailSuccess) then) =
-      __$$_ChangeEmailSuccessCopyWithImpl<$Res>;
+abstract class _$$ChangeEmailSuccessImplCopyWith<$Res> {
+  factory _$$ChangeEmailSuccessImplCopyWith(_$ChangeEmailSuccessImpl value,
+          $Res Function(_$ChangeEmailSuccessImpl) then) =
+      __$$ChangeEmailSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String email});
 }
 
 /// @nodoc
-class __$$_ChangeEmailSuccessCopyWithImpl<$Res>
-    extends _$ChangeEmailStateCopyWithImpl<$Res, _$_ChangeEmailSuccess>
-    implements _$$_ChangeEmailSuccessCopyWith<$Res> {
-  __$$_ChangeEmailSuccessCopyWithImpl(
-      _$_ChangeEmailSuccess _value, $Res Function(_$_ChangeEmailSuccess) _then)
+class __$$ChangeEmailSuccessImplCopyWithImpl<$Res>
+    extends _$ChangeEmailStateCopyWithImpl<$Res, _$ChangeEmailSuccessImpl>
+    implements _$$ChangeEmailSuccessImplCopyWith<$Res> {
+  __$$ChangeEmailSuccessImplCopyWithImpl(_$ChangeEmailSuccessImpl _value,
+      $Res Function(_$ChangeEmailSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -675,7 +675,7 @@ class __$$_ChangeEmailSuccessCopyWithImpl<$Res>
   $Res call({
     Object? email = null,
   }) {
-    return _then(_$_ChangeEmailSuccess(
+    return _then(_$ChangeEmailSuccessImpl(
       null == email
           ? _value.email
           : email // ignore: cast_nullable_to_non_nullable
@@ -686,8 +686,8 @@ class __$$_ChangeEmailSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ChangeEmailSuccess implements _ChangeEmailSuccess {
-  const _$_ChangeEmailSuccess(this.email);
+class _$ChangeEmailSuccessImpl implements _ChangeEmailSuccess {
+  const _$ChangeEmailSuccessImpl(this.email);
 
   @override
   final String email;
@@ -698,10 +698,10 @@ class _$_ChangeEmailSuccess implements _ChangeEmailSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ChangeEmailSuccess &&
+            other is _$ChangeEmailSuccessImpl &&
             (identical(other.email, email) || other.email == email));
   }
 
@@ -711,8 +711,8 @@ class _$_ChangeEmailSuccess implements _ChangeEmailSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ChangeEmailSuccessCopyWith<_$_ChangeEmailSuccess> get copyWith =>
-      __$$_ChangeEmailSuccessCopyWithImpl<_$_ChangeEmailSuccess>(
+  _$$ChangeEmailSuccessImplCopyWith<_$ChangeEmailSuccessImpl> get copyWith =>
+      __$$ChangeEmailSuccessImplCopyWithImpl<_$ChangeEmailSuccessImpl>(
           this, _$identity);
 
   @override
@@ -791,10 +791,11 @@ class _$_ChangeEmailSuccess implements _ChangeEmailSuccess {
 }
 
 abstract class _ChangeEmailSuccess implements ChangeEmailState {
-  const factory _ChangeEmailSuccess(final String email) = _$_ChangeEmailSuccess;
+  const factory _ChangeEmailSuccess(final String email) =
+      _$ChangeEmailSuccessImpl;
 
   String get email;
   @JsonKey(ignore: true)
-  _$$_ChangeEmailSuccessCopyWith<_$_ChangeEmailSuccess> get copyWith =>
+  _$$ChangeEmailSuccessImplCopyWith<_$ChangeEmailSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

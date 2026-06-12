@@ -6,8 +6,8 @@ part of 'loadings_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_LoadingsDto _$$_LoadingsDtoFromJson(Map<String, dynamic> json) =>
-    _$_LoadingsDto(
+_$LoadingsDtoImpl _$$LoadingsDtoImplFromJson(Map<String, dynamic> json) =>
+    _$LoadingsDtoImpl(
       semesters: (json['semesters'] as List<dynamic>?)
               ?.map((e) =>
                   LoadingsSemesterDto.fromJson(e as Map<String, dynamic>))

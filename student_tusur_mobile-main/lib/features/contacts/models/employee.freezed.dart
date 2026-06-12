@@ -12,7 +12,7 @@ part of 'employee.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$EmployeeModel {
@@ -79,11 +79,11 @@ class _$EmployeeModelCopyWithImpl<$Res, $Val extends EmployeeModel>
 }
 
 /// @nodoc
-abstract class _$$_EmployeeModelCopyWith<$Res>
+abstract class _$$EmployeeModelImplCopyWith<$Res>
     implements $EmployeeModelCopyWith<$Res> {
-  factory _$$_EmployeeModelCopyWith(
-          _$_EmployeeModel value, $Res Function(_$_EmployeeModel) then) =
-      __$$_EmployeeModelCopyWithImpl<$Res>;
+  factory _$$EmployeeModelImplCopyWith(
+          _$EmployeeModelImpl value, $Res Function(_$EmployeeModelImpl) then) =
+      __$$EmployeeModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -94,11 +94,11 @@ abstract class _$$_EmployeeModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_EmployeeModelCopyWithImpl<$Res>
-    extends _$EmployeeModelCopyWithImpl<$Res, _$_EmployeeModel>
-    implements _$$_EmployeeModelCopyWith<$Res> {
-  __$$_EmployeeModelCopyWithImpl(
-      _$_EmployeeModel _value, $Res Function(_$_EmployeeModel) _then)
+class __$$EmployeeModelImplCopyWithImpl<$Res>
+    extends _$EmployeeModelCopyWithImpl<$Res, _$EmployeeModelImpl>
+    implements _$$EmployeeModelImplCopyWith<$Res> {
+  __$$EmployeeModelImplCopyWithImpl(
+      _$EmployeeModelImpl _value, $Res Function(_$EmployeeModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -109,7 +109,7 @@ class __$$_EmployeeModelCopyWithImpl<$Res>
     Object? mainPosition = null,
     Object? positions = null,
   }) {
-    return _then(_$_EmployeeModel(
+    return _then(_$EmployeeModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -132,8 +132,8 @@ class __$$_EmployeeModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_EmployeeModel implements _EmployeeModel {
-  const _$_EmployeeModel(
+class _$EmployeeModelImpl implements _EmployeeModel {
+  const _$EmployeeModelImpl(
       {required this.id,
       required this.name,
       this.mainPosition = '',
@@ -162,10 +162,10 @@ class _$_EmployeeModel implements _EmployeeModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_EmployeeModel &&
+            other is _$EmployeeModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.mainPosition, mainPosition) ||
@@ -181,8 +181,8 @@ class _$_EmployeeModel implements _EmployeeModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_EmployeeModelCopyWith<_$_EmployeeModel> get copyWith =>
-      __$$_EmployeeModelCopyWithImpl<_$_EmployeeModel>(this, _$identity);
+  _$$EmployeeModelImplCopyWith<_$EmployeeModelImpl> get copyWith =>
+      __$$EmployeeModelImplCopyWithImpl<_$EmployeeModelImpl>(this, _$identity);
 }
 
 abstract class _EmployeeModel implements EmployeeModel {
@@ -190,7 +190,7 @@ abstract class _EmployeeModel implements EmployeeModel {
       {required final String id,
       required final String name,
       final String mainPosition,
-      final List<PositionModel> positions}) = _$_EmployeeModel;
+      final List<PositionModel> positions}) = _$EmployeeModelImpl;
 
   @override
   String get id;
@@ -202,6 +202,6 @@ abstract class _EmployeeModel implements EmployeeModel {
   List<PositionModel> get positions;
   @override
   @JsonKey(ignore: true)
-  _$$_EmployeeModelCopyWith<_$_EmployeeModel> get copyWith =>
+  _$$EmployeeModelImplCopyWith<_$EmployeeModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

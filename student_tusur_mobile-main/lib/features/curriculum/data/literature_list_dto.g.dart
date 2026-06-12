@@ -6,9 +6,9 @@ part of 'literature_list_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_LiteratureResultDto _$$_LiteratureResultDtoFromJson(
+_$LiteratureResultDtoImpl _$$LiteratureResultDtoImplFromJson(
         Map<String, dynamic> json) =>
-    _$_LiteratureResultDto(
+    _$LiteratureResultDtoImpl(
       main: (json['main'] as List<dynamic>?)
               ?.map((e) => LiteratureDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
@@ -23,8 +23,8 @@ _$_LiteratureResultDto _$$_LiteratureResultDtoFromJson(
           const [],
     );
 
-Map<String, dynamic> _$$_LiteratureResultDtoToJson(
-        _$_LiteratureResultDto instance) =>
+Map<String, dynamic> _$$LiteratureResultDtoImplToJson(
+        _$LiteratureResultDtoImpl instance) =>
     <String, dynamic>{
       'main': instance.main,
       'additional': instance.additional,

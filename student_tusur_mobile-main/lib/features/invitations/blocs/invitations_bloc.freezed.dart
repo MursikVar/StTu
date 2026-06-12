@@ -12,7 +12,7 @@ part of 'invitations_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$InvitationsEvent {
@@ -88,25 +88,25 @@ class _$InvitationsEventCopyWithImpl<$Res, $Val extends InvitationsEvent>
 }
 
 /// @nodoc
-abstract class _$$_InvitationsFetchedCopyWith<$Res> {
-  factory _$$_InvitationsFetchedCopyWith(_$_InvitationsFetched value,
-          $Res Function(_$_InvitationsFetched) then) =
-      __$$_InvitationsFetchedCopyWithImpl<$Res>;
+abstract class _$$InvitationsFetchedImplCopyWith<$Res> {
+  factory _$$InvitationsFetchedImplCopyWith(_$InvitationsFetchedImpl value,
+          $Res Function(_$InvitationsFetchedImpl) then) =
+      __$$InvitationsFetchedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_InvitationsFetchedCopyWithImpl<$Res>
-    extends _$InvitationsEventCopyWithImpl<$Res, _$_InvitationsFetched>
-    implements _$$_InvitationsFetchedCopyWith<$Res> {
-  __$$_InvitationsFetchedCopyWithImpl(
-      _$_InvitationsFetched _value, $Res Function(_$_InvitationsFetched) _then)
+class __$$InvitationsFetchedImplCopyWithImpl<$Res>
+    extends _$InvitationsEventCopyWithImpl<$Res, _$InvitationsFetchedImpl>
+    implements _$$InvitationsFetchedImplCopyWith<$Res> {
+  __$$InvitationsFetchedImplCopyWithImpl(_$InvitationsFetchedImpl _value,
+      $Res Function(_$InvitationsFetchedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_InvitationsFetched implements _InvitationsFetched {
-  const _$_InvitationsFetched();
+class _$InvitationsFetchedImpl implements _InvitationsFetched {
+  const _$InvitationsFetchedImpl();
 
   @override
   String toString() {
@@ -114,9 +114,9 @@ class _$_InvitationsFetched implements _InvitationsFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_InvitationsFetched);
+        (other.runtimeType == runtimeType && other is _$InvitationsFetchedImpl);
   }
 
   @override
@@ -200,29 +200,29 @@ class _$_InvitationsFetched implements _InvitationsFetched {
 
 abstract class _InvitationsFetched
     implements InvitationsEvent, InfiniteListFetched {
-  const factory _InvitationsFetched() = _$_InvitationsFetched;
+  const factory _InvitationsFetched() = _$InvitationsFetchedImpl;
 }
 
 /// @nodoc
-abstract class _$$_InvitationsRefreshedCopyWith<$Res> {
-  factory _$$_InvitationsRefreshedCopyWith(_$_InvitationsRefreshed value,
-          $Res Function(_$_InvitationsRefreshed) then) =
-      __$$_InvitationsRefreshedCopyWithImpl<$Res>;
+abstract class _$$InvitationsRefreshedImplCopyWith<$Res> {
+  factory _$$InvitationsRefreshedImplCopyWith(_$InvitationsRefreshedImpl value,
+          $Res Function(_$InvitationsRefreshedImpl) then) =
+      __$$InvitationsRefreshedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_InvitationsRefreshedCopyWithImpl<$Res>
-    extends _$InvitationsEventCopyWithImpl<$Res, _$_InvitationsRefreshed>
-    implements _$$_InvitationsRefreshedCopyWith<$Res> {
-  __$$_InvitationsRefreshedCopyWithImpl(_$_InvitationsRefreshed _value,
-      $Res Function(_$_InvitationsRefreshed) _then)
+class __$$InvitationsRefreshedImplCopyWithImpl<$Res>
+    extends _$InvitationsEventCopyWithImpl<$Res, _$InvitationsRefreshedImpl>
+    implements _$$InvitationsRefreshedImplCopyWith<$Res> {
+  __$$InvitationsRefreshedImplCopyWithImpl(_$InvitationsRefreshedImpl _value,
+      $Res Function(_$InvitationsRefreshedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_InvitationsRefreshed implements _InvitationsRefreshed {
-  const _$_InvitationsRefreshed();
+class _$InvitationsRefreshedImpl implements _InvitationsRefreshed {
+  const _$InvitationsRefreshedImpl();
 
   @override
   String toString() {
@@ -230,9 +230,10 @@ class _$_InvitationsRefreshed implements _InvitationsRefreshed {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_InvitationsRefreshed);
+        (other.runtimeType == runtimeType &&
+            other is _$InvitationsRefreshedImpl);
   }
 
   @override
@@ -315,26 +316,27 @@ class _$_InvitationsRefreshed implements _InvitationsRefreshed {
 }
 
 abstract class _InvitationsRefreshed implements InvitationsEvent {
-  const factory _InvitationsRefreshed() = _$_InvitationsRefreshed;
+  const factory _InvitationsRefreshed() = _$InvitationsRefreshedImpl;
 }
 
 /// @nodoc
-abstract class _$$_InvitationsCategoryChangedCopyWith<$Res> {
-  factory _$$_InvitationsCategoryChangedCopyWith(
-          _$_InvitationsCategoryChanged value,
-          $Res Function(_$_InvitationsCategoryChanged) then) =
-      __$$_InvitationsCategoryChangedCopyWithImpl<$Res>;
+abstract class _$$InvitationsCategoryChangedImplCopyWith<$Res> {
+  factory _$$InvitationsCategoryChangedImplCopyWith(
+          _$InvitationsCategoryChangedImpl value,
+          $Res Function(_$InvitationsCategoryChangedImpl) then) =
+      __$$InvitationsCategoryChangedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({InvitationCategory category});
 }
 
 /// @nodoc
-class __$$_InvitationsCategoryChangedCopyWithImpl<$Res>
-    extends _$InvitationsEventCopyWithImpl<$Res, _$_InvitationsCategoryChanged>
-    implements _$$_InvitationsCategoryChangedCopyWith<$Res> {
-  __$$_InvitationsCategoryChangedCopyWithImpl(
-      _$_InvitationsCategoryChanged _value,
-      $Res Function(_$_InvitationsCategoryChanged) _then)
+class __$$InvitationsCategoryChangedImplCopyWithImpl<$Res>
+    extends _$InvitationsEventCopyWithImpl<$Res,
+        _$InvitationsCategoryChangedImpl>
+    implements _$$InvitationsCategoryChangedImplCopyWith<$Res> {
+  __$$InvitationsCategoryChangedImplCopyWithImpl(
+      _$InvitationsCategoryChangedImpl _value,
+      $Res Function(_$InvitationsCategoryChangedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -342,7 +344,7 @@ class __$$_InvitationsCategoryChangedCopyWithImpl<$Res>
   $Res call({
     Object? category = null,
   }) {
-    return _then(_$_InvitationsCategoryChanged(
+    return _then(_$InvitationsCategoryChangedImpl(
       null == category
           ? _value.category
           : category // ignore: cast_nullable_to_non_nullable
@@ -353,8 +355,8 @@ class __$$_InvitationsCategoryChangedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_InvitationsCategoryChanged implements _InvitationsCategoryChanged {
-  const _$_InvitationsCategoryChanged(this.category);
+class _$InvitationsCategoryChangedImpl implements _InvitationsCategoryChanged {
+  const _$InvitationsCategoryChangedImpl(this.category);
 
   @override
   final InvitationCategory category;
@@ -365,10 +367,10 @@ class _$_InvitationsCategoryChanged implements _InvitationsCategoryChanged {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_InvitationsCategoryChanged &&
+            other is _$InvitationsCategoryChangedImpl &&
             (identical(other.category, category) ||
                 other.category == category));
   }
@@ -379,9 +381,9 @@ class _$_InvitationsCategoryChanged implements _InvitationsCategoryChanged {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_InvitationsCategoryChangedCopyWith<_$_InvitationsCategoryChanged>
-      get copyWith => __$$_InvitationsCategoryChangedCopyWithImpl<
-          _$_InvitationsCategoryChanged>(this, _$identity);
+  _$$InvitationsCategoryChangedImplCopyWith<_$InvitationsCategoryChangedImpl>
+      get copyWith => __$$InvitationsCategoryChangedImplCopyWithImpl<
+          _$InvitationsCategoryChangedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -461,20 +463,20 @@ class _$_InvitationsCategoryChanged implements _InvitationsCategoryChanged {
 
 abstract class _InvitationsCategoryChanged implements InvitationsEvent {
   const factory _InvitationsCategoryChanged(final InvitationCategory category) =
-      _$_InvitationsCategoryChanged;
+      _$InvitationsCategoryChangedImpl;
 
   InvitationCategory get category;
   @JsonKey(ignore: true)
-  _$$_InvitationsCategoryChangedCopyWith<_$_InvitationsCategoryChanged>
+  _$$InvitationsCategoryChangedImplCopyWith<_$InvitationsCategoryChangedImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_InvitationsFilterChangedCopyWith<$Res> {
-  factory _$$_InvitationsFilterChangedCopyWith(
-          _$_InvitationsFilterChanged value,
-          $Res Function(_$_InvitationsFilterChanged) then) =
-      __$$_InvitationsFilterChangedCopyWithImpl<$Res>;
+abstract class _$$InvitationsFilterChangedImplCopyWith<$Res> {
+  factory _$$InvitationsFilterChangedImplCopyWith(
+          _$InvitationsFilterChangedImpl value,
+          $Res Function(_$InvitationsFilterChangedImpl) then) =
+      __$$InvitationsFilterChangedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({InvitationFilterModel filter});
 
@@ -482,11 +484,12 @@ abstract class _$$_InvitationsFilterChangedCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_InvitationsFilterChangedCopyWithImpl<$Res>
-    extends _$InvitationsEventCopyWithImpl<$Res, _$_InvitationsFilterChanged>
-    implements _$$_InvitationsFilterChangedCopyWith<$Res> {
-  __$$_InvitationsFilterChangedCopyWithImpl(_$_InvitationsFilterChanged _value,
-      $Res Function(_$_InvitationsFilterChanged) _then)
+class __$$InvitationsFilterChangedImplCopyWithImpl<$Res>
+    extends _$InvitationsEventCopyWithImpl<$Res, _$InvitationsFilterChangedImpl>
+    implements _$$InvitationsFilterChangedImplCopyWith<$Res> {
+  __$$InvitationsFilterChangedImplCopyWithImpl(
+      _$InvitationsFilterChangedImpl _value,
+      $Res Function(_$InvitationsFilterChangedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -494,7 +497,7 @@ class __$$_InvitationsFilterChangedCopyWithImpl<$Res>
   $Res call({
     Object? filter = null,
   }) {
-    return _then(_$_InvitationsFilterChanged(
+    return _then(_$InvitationsFilterChangedImpl(
       null == filter
           ? _value.filter
           : filter // ignore: cast_nullable_to_non_nullable
@@ -513,8 +516,8 @@ class __$$_InvitationsFilterChangedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_InvitationsFilterChanged implements _InvitationsFilterChanged {
-  const _$_InvitationsFilterChanged(this.filter);
+class _$InvitationsFilterChangedImpl implements _InvitationsFilterChanged {
+  const _$InvitationsFilterChangedImpl(this.filter);
 
   @override
   final InvitationFilterModel filter;
@@ -525,10 +528,10 @@ class _$_InvitationsFilterChanged implements _InvitationsFilterChanged {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_InvitationsFilterChanged &&
+            other is _$InvitationsFilterChangedImpl &&
             (identical(other.filter, filter) || other.filter == filter));
   }
 
@@ -538,9 +541,9 @@ class _$_InvitationsFilterChanged implements _InvitationsFilterChanged {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_InvitationsFilterChangedCopyWith<_$_InvitationsFilterChanged>
-      get copyWith => __$$_InvitationsFilterChangedCopyWithImpl<
-          _$_InvitationsFilterChanged>(this, _$identity);
+  _$$InvitationsFilterChangedImplCopyWith<_$InvitationsFilterChangedImpl>
+      get copyWith => __$$InvitationsFilterChangedImplCopyWithImpl<
+          _$InvitationsFilterChangedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -620,11 +623,11 @@ class _$_InvitationsFilterChanged implements _InvitationsFilterChanged {
 
 abstract class _InvitationsFilterChanged implements InvitationsEvent {
   const factory _InvitationsFilterChanged(final InvitationFilterModel filter) =
-      _$_InvitationsFilterChanged;
+      _$InvitationsFilterChangedImpl;
 
   InvitationFilterModel get filter;
   @JsonKey(ignore: true)
-  _$$_InvitationsFilterChangedCopyWith<_$_InvitationsFilterChanged>
+  _$$InvitationsFilterChangedImplCopyWith<_$InvitationsFilterChangedImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -751,11 +754,11 @@ class _$InvitationsStateCopyWithImpl<$Res, $Val extends InvitationsState>
 }
 
 /// @nodoc
-abstract class _$$_InvitationsStateCopyWith<$Res>
+abstract class _$$InvitationsStateImplCopyWith<$Res>
     implements $InvitationsStateCopyWith<$Res> {
-  factory _$$_InvitationsStateCopyWith(
-          _$_InvitationsState value, $Res Function(_$_InvitationsState) then) =
-      __$$_InvitationsStateCopyWithImpl<$Res>;
+  factory _$$InvitationsStateImplCopyWith(_$InvitationsStateImpl value,
+          $Res Function(_$InvitationsStateImpl) then) =
+      __$$InvitationsStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -776,11 +779,11 @@ abstract class _$$_InvitationsStateCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_InvitationsStateCopyWithImpl<$Res>
-    extends _$InvitationsStateCopyWithImpl<$Res, _$_InvitationsState>
-    implements _$$_InvitationsStateCopyWith<$Res> {
-  __$$_InvitationsStateCopyWithImpl(
-      _$_InvitationsState _value, $Res Function(_$_InvitationsState) _then)
+class __$$InvitationsStateImplCopyWithImpl<$Res>
+    extends _$InvitationsStateCopyWithImpl<$Res, _$InvitationsStateImpl>
+    implements _$$InvitationsStateImplCopyWith<$Res> {
+  __$$InvitationsStateImplCopyWithImpl(_$InvitationsStateImpl _value,
+      $Res Function(_$InvitationsStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -796,7 +799,7 @@ class __$$_InvitationsStateCopyWithImpl<$Res>
     Object? selectedFilters = null,
     Object? availableFilters = null,
   }) {
-    return _then(_$_InvitationsState(
+    return _then(_$InvitationsStateImpl(
       page: null == page
           ? _value.page
           : page // ignore: cast_nullable_to_non_nullable
@@ -839,8 +842,8 @@ class __$$_InvitationsStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_InvitationsState extends _InvitationsState {
-  const _$_InvitationsState(
+class _$InvitationsStateImpl extends _InvitationsState {
+  const _$InvitationsStateImpl(
       {this.page = 0,
       required final List<InvitationModel> items,
       this.status = ListStatus.loading,
@@ -891,10 +894,10 @@ class _$_InvitationsState extends _InvitationsState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_InvitationsState &&
+            other is _$InvitationsStateImpl &&
             (identical(other.page, page) || other.page == page) &&
             const DeepCollectionEquality().equals(other._items, _items) &&
             (identical(other.status, status) || other.status == status) &&
@@ -926,8 +929,9 @@ class _$_InvitationsState extends _InvitationsState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_InvitationsStateCopyWith<_$_InvitationsState> get copyWith =>
-      __$$_InvitationsStateCopyWithImpl<_$_InvitationsState>(this, _$identity);
+  _$$InvitationsStateImplCopyWith<_$InvitationsStateImpl> get copyWith =>
+      __$$InvitationsStateImplCopyWithImpl<_$InvitationsStateImpl>(
+          this, _$identity);
 }
 
 abstract class _InvitationsState extends InvitationsState {
@@ -940,7 +944,7 @@ abstract class _InvitationsState extends InvitationsState {
       final String error,
       final int userId,
       final InvitationFilterModel selectedFilters,
-      final InvitationFilterModel availableFilters}) = _$_InvitationsState;
+      final InvitationFilterModel availableFilters}) = _$InvitationsStateImpl;
   const _InvitationsState._() : super._();
 
   @override
@@ -963,6 +967,6 @@ abstract class _InvitationsState extends InvitationsState {
   InvitationFilterModel get availableFilters;
   @override
   @JsonKey(ignore: true)
-  _$$_InvitationsStateCopyWith<_$_InvitationsState> get copyWith =>
+  _$$InvitationsStateImplCopyWith<_$InvitationsStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

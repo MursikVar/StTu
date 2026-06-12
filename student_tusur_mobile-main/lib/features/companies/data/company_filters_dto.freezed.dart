@@ -12,7 +12,7 @@ part of 'company_filters_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CompanyFiltersDto _$CompanyFiltersDtoFromJson(Map<String, dynamic> json) {
   return _CompanyFiltersDto.fromJson(json);
@@ -68,22 +68,22 @@ class _$CompanyFiltersDtoCopyWithImpl<$Res, $Val extends CompanyFiltersDto>
 }
 
 /// @nodoc
-abstract class _$$_CompanyFiltersDtoCopyWith<$Res>
+abstract class _$$CompanyFiltersDtoImplCopyWith<$Res>
     implements $CompanyFiltersDtoCopyWith<$Res> {
-  factory _$$_CompanyFiltersDtoCopyWith(_$_CompanyFiltersDto value,
-          $Res Function(_$_CompanyFiltersDto) then) =
-      __$$_CompanyFiltersDtoCopyWithImpl<$Res>;
+  factory _$$CompanyFiltersDtoImplCopyWith(_$CompanyFiltersDtoImpl value,
+          $Res Function(_$CompanyFiltersDtoImpl) then) =
+      __$$CompanyFiltersDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<ValueDto> projectStatuses, List<ValueDto> typeActivities});
 }
 
 /// @nodoc
-class __$$_CompanyFiltersDtoCopyWithImpl<$Res>
-    extends _$CompanyFiltersDtoCopyWithImpl<$Res, _$_CompanyFiltersDto>
-    implements _$$_CompanyFiltersDtoCopyWith<$Res> {
-  __$$_CompanyFiltersDtoCopyWithImpl(
-      _$_CompanyFiltersDto _value, $Res Function(_$_CompanyFiltersDto) _then)
+class __$$CompanyFiltersDtoImplCopyWithImpl<$Res>
+    extends _$CompanyFiltersDtoCopyWithImpl<$Res, _$CompanyFiltersDtoImpl>
+    implements _$$CompanyFiltersDtoImplCopyWith<$Res> {
+  __$$CompanyFiltersDtoImplCopyWithImpl(_$CompanyFiltersDtoImpl _value,
+      $Res Function(_$CompanyFiltersDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -92,7 +92,7 @@ class __$$_CompanyFiltersDtoCopyWithImpl<$Res>
     Object? projectStatuses = null,
     Object? typeActivities = null,
   }) {
-    return _then(_$_CompanyFiltersDto(
+    return _then(_$CompanyFiltersDtoImpl(
       projectStatuses: null == projectStatuses
           ? _value._projectStatuses
           : projectStatuses // ignore: cast_nullable_to_non_nullable
@@ -107,16 +107,16 @@ class __$$_CompanyFiltersDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CompanyFiltersDto extends _CompanyFiltersDto {
-  const _$_CompanyFiltersDto(
+class _$CompanyFiltersDtoImpl extends _CompanyFiltersDto {
+  const _$CompanyFiltersDtoImpl(
       {required final List<ValueDto> projectStatuses,
       required final List<ValueDto> typeActivities})
       : _projectStatuses = projectStatuses,
         _typeActivities = typeActivities,
         super._();
 
-  factory _$_CompanyFiltersDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CompanyFiltersDtoFromJson(json);
+  factory _$CompanyFiltersDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CompanyFiltersDtoImplFromJson(json);
 
   final List<ValueDto> _projectStatuses;
   @override
@@ -140,10 +140,10 @@ class _$_CompanyFiltersDto extends _CompanyFiltersDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompanyFiltersDto &&
+            other is _$CompanyFiltersDtoImpl &&
             const DeepCollectionEquality()
                 .equals(other._projectStatuses, _projectStatuses) &&
             const DeepCollectionEquality()
@@ -160,13 +160,13 @@ class _$_CompanyFiltersDto extends _CompanyFiltersDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompanyFiltersDtoCopyWith<_$_CompanyFiltersDto> get copyWith =>
-      __$$_CompanyFiltersDtoCopyWithImpl<_$_CompanyFiltersDto>(
+  _$$CompanyFiltersDtoImplCopyWith<_$CompanyFiltersDtoImpl> get copyWith =>
+      __$$CompanyFiltersDtoImplCopyWithImpl<_$CompanyFiltersDtoImpl>(
           this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CompanyFiltersDtoToJson(
+    return _$$CompanyFiltersDtoImplToJson(
       this,
     );
   }
@@ -175,11 +175,11 @@ class _$_CompanyFiltersDto extends _CompanyFiltersDto {
 abstract class _CompanyFiltersDto extends CompanyFiltersDto {
   const factory _CompanyFiltersDto(
       {required final List<ValueDto> projectStatuses,
-      required final List<ValueDto> typeActivities}) = _$_CompanyFiltersDto;
+      required final List<ValueDto> typeActivities}) = _$CompanyFiltersDtoImpl;
   const _CompanyFiltersDto._() : super._();
 
   factory _CompanyFiltersDto.fromJson(Map<String, dynamic> json) =
-      _$_CompanyFiltersDto.fromJson;
+      _$CompanyFiltersDtoImpl.fromJson;
 
   @override
   List<ValueDto> get projectStatuses;
@@ -187,6 +187,6 @@ abstract class _CompanyFiltersDto extends CompanyFiltersDto {
   List<ValueDto> get typeActivities;
   @override
   @JsonKey(ignore: true)
-  _$$_CompanyFiltersDtoCopyWith<_$_CompanyFiltersDto> get copyWith =>
+  _$$CompanyFiltersDtoImplCopyWith<_$CompanyFiltersDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

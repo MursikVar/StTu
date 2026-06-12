@@ -12,7 +12,7 @@ part of 'subject_range_of_work_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$SubjectRangeOfWorkModel {
@@ -72,23 +72,25 @@ class _$SubjectRangeOfWorkModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_SubjectRangeOfWorkModelCopyWith<$Res>
+abstract class _$$SubjectRangeOfWorkModelImplCopyWith<$Res>
     implements $SubjectRangeOfWorkModelCopyWith<$Res> {
-  factory _$$_SubjectRangeOfWorkModelCopyWith(_$_SubjectRangeOfWorkModel value,
-          $Res Function(_$_SubjectRangeOfWorkModel) then) =
-      __$$_SubjectRangeOfWorkModelCopyWithImpl<$Res>;
+  factory _$$SubjectRangeOfWorkModelImplCopyWith(
+          _$SubjectRangeOfWorkModelImpl value,
+          $Res Function(_$SubjectRangeOfWorkModelImpl) then) =
+      __$$SubjectRangeOfWorkModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int? semester, Map<String, int> typeHours, int totalHours});
 }
 
 /// @nodoc
-class __$$_SubjectRangeOfWorkModelCopyWithImpl<$Res>
+class __$$SubjectRangeOfWorkModelImplCopyWithImpl<$Res>
     extends _$SubjectRangeOfWorkModelCopyWithImpl<$Res,
-        _$_SubjectRangeOfWorkModel>
-    implements _$$_SubjectRangeOfWorkModelCopyWith<$Res> {
-  __$$_SubjectRangeOfWorkModelCopyWithImpl(_$_SubjectRangeOfWorkModel _value,
-      $Res Function(_$_SubjectRangeOfWorkModel) _then)
+        _$SubjectRangeOfWorkModelImpl>
+    implements _$$SubjectRangeOfWorkModelImplCopyWith<$Res> {
+  __$$SubjectRangeOfWorkModelImplCopyWithImpl(
+      _$SubjectRangeOfWorkModelImpl _value,
+      $Res Function(_$SubjectRangeOfWorkModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -98,7 +100,7 @@ class __$$_SubjectRangeOfWorkModelCopyWithImpl<$Res>
     Object? typeHours = null,
     Object? totalHours = null,
   }) {
-    return _then(_$_SubjectRangeOfWorkModel(
+    return _then(_$SubjectRangeOfWorkModelImpl(
       semester: freezed == semester
           ? _value.semester
           : semester // ignore: cast_nullable_to_non_nullable
@@ -117,8 +119,8 @@ class __$$_SubjectRangeOfWorkModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SubjectRangeOfWorkModel implements _SubjectRangeOfWorkModel {
-  const _$_SubjectRangeOfWorkModel(
+class _$SubjectRangeOfWorkModelImpl implements _SubjectRangeOfWorkModel {
+  const _$SubjectRangeOfWorkModelImpl(
       {required this.semester,
       required final Map<String, int> typeHours,
       required this.totalHours})
@@ -147,10 +149,10 @@ class _$_SubjectRangeOfWorkModel implements _SubjectRangeOfWorkModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SubjectRangeOfWorkModel &&
+            other is _$SubjectRangeOfWorkModelImpl &&
             (identical(other.semester, semester) ||
                 other.semester == semester) &&
             const DeepCollectionEquality()
@@ -166,17 +168,16 @@ class _$_SubjectRangeOfWorkModel implements _SubjectRangeOfWorkModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SubjectRangeOfWorkModelCopyWith<_$_SubjectRangeOfWorkModel>
-      get copyWith =>
-          __$$_SubjectRangeOfWorkModelCopyWithImpl<_$_SubjectRangeOfWorkModel>(
-              this, _$identity);
+  _$$SubjectRangeOfWorkModelImplCopyWith<_$SubjectRangeOfWorkModelImpl>
+      get copyWith => __$$SubjectRangeOfWorkModelImplCopyWithImpl<
+          _$SubjectRangeOfWorkModelImpl>(this, _$identity);
 }
 
 abstract class _SubjectRangeOfWorkModel implements SubjectRangeOfWorkModel {
   const factory _SubjectRangeOfWorkModel(
       {required final int? semester,
       required final Map<String, int> typeHours,
-      required final int totalHours}) = _$_SubjectRangeOfWorkModel;
+      required final int totalHours}) = _$SubjectRangeOfWorkModelImpl;
 
   @override
   int? get semester;
@@ -188,6 +189,6 @@ abstract class _SubjectRangeOfWorkModel implements SubjectRangeOfWorkModel {
   int get totalHours;
   @override
   @JsonKey(ignore: true)
-  _$$_SubjectRangeOfWorkModelCopyWith<_$_SubjectRangeOfWorkModel>
+  _$$SubjectRangeOfWorkModelImplCopyWith<_$SubjectRangeOfWorkModelImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

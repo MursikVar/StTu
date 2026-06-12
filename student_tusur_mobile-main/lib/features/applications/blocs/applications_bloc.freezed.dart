@@ -12,7 +12,7 @@ part of 'applications_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ApplicationsEvent {
@@ -88,25 +88,25 @@ class _$ApplicationsEventCopyWithImpl<$Res, $Val extends ApplicationsEvent>
 }
 
 /// @nodoc
-abstract class _$$_ApplicationsFetchedCopyWith<$Res> {
-  factory _$$_ApplicationsFetchedCopyWith(_$_ApplicationsFetched value,
-          $Res Function(_$_ApplicationsFetched) then) =
-      __$$_ApplicationsFetchedCopyWithImpl<$Res>;
+abstract class _$$ApplicationsFetchedImplCopyWith<$Res> {
+  factory _$$ApplicationsFetchedImplCopyWith(_$ApplicationsFetchedImpl value,
+          $Res Function(_$ApplicationsFetchedImpl) then) =
+      __$$ApplicationsFetchedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ApplicationsFetchedCopyWithImpl<$Res>
-    extends _$ApplicationsEventCopyWithImpl<$Res, _$_ApplicationsFetched>
-    implements _$$_ApplicationsFetchedCopyWith<$Res> {
-  __$$_ApplicationsFetchedCopyWithImpl(_$_ApplicationsFetched _value,
-      $Res Function(_$_ApplicationsFetched) _then)
+class __$$ApplicationsFetchedImplCopyWithImpl<$Res>
+    extends _$ApplicationsEventCopyWithImpl<$Res, _$ApplicationsFetchedImpl>
+    implements _$$ApplicationsFetchedImplCopyWith<$Res> {
+  __$$ApplicationsFetchedImplCopyWithImpl(_$ApplicationsFetchedImpl _value,
+      $Res Function(_$ApplicationsFetchedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ApplicationsFetched implements _ApplicationsFetched {
-  const _$_ApplicationsFetched();
+class _$ApplicationsFetchedImpl implements _ApplicationsFetched {
+  const _$ApplicationsFetchedImpl();
 
   @override
   String toString() {
@@ -114,9 +114,10 @@ class _$_ApplicationsFetched implements _ApplicationsFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ApplicationsFetched);
+        (other.runtimeType == runtimeType &&
+            other is _$ApplicationsFetchedImpl);
   }
 
   @override
@@ -200,29 +201,30 @@ class _$_ApplicationsFetched implements _ApplicationsFetched {
 
 abstract class _ApplicationsFetched
     implements ApplicationsEvent, InfiniteListFetched {
-  const factory _ApplicationsFetched() = _$_ApplicationsFetched;
+  const factory _ApplicationsFetched() = _$ApplicationsFetchedImpl;
 }
 
 /// @nodoc
-abstract class _$$_ApplicationsRefreshedCopyWith<$Res> {
-  factory _$$_ApplicationsRefreshedCopyWith(_$_ApplicationsRefreshed value,
-          $Res Function(_$_ApplicationsRefreshed) then) =
-      __$$_ApplicationsRefreshedCopyWithImpl<$Res>;
+abstract class _$$ApplicationsRefreshedImplCopyWith<$Res> {
+  factory _$$ApplicationsRefreshedImplCopyWith(
+          _$ApplicationsRefreshedImpl value,
+          $Res Function(_$ApplicationsRefreshedImpl) then) =
+      __$$ApplicationsRefreshedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ApplicationsRefreshedCopyWithImpl<$Res>
-    extends _$ApplicationsEventCopyWithImpl<$Res, _$_ApplicationsRefreshed>
-    implements _$$_ApplicationsRefreshedCopyWith<$Res> {
-  __$$_ApplicationsRefreshedCopyWithImpl(_$_ApplicationsRefreshed _value,
-      $Res Function(_$_ApplicationsRefreshed) _then)
+class __$$ApplicationsRefreshedImplCopyWithImpl<$Res>
+    extends _$ApplicationsEventCopyWithImpl<$Res, _$ApplicationsRefreshedImpl>
+    implements _$$ApplicationsRefreshedImplCopyWith<$Res> {
+  __$$ApplicationsRefreshedImplCopyWithImpl(_$ApplicationsRefreshedImpl _value,
+      $Res Function(_$ApplicationsRefreshedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ApplicationsRefreshed implements _ApplicationsRefreshed {
-  const _$_ApplicationsRefreshed();
+class _$ApplicationsRefreshedImpl implements _ApplicationsRefreshed {
+  const _$ApplicationsRefreshedImpl();
 
   @override
   String toString() {
@@ -230,9 +232,10 @@ class _$_ApplicationsRefreshed implements _ApplicationsRefreshed {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ApplicationsRefreshed);
+        (other.runtimeType == runtimeType &&
+            other is _$ApplicationsRefreshedImpl);
   }
 
   @override
@@ -315,27 +318,27 @@ class _$_ApplicationsRefreshed implements _ApplicationsRefreshed {
 }
 
 abstract class _ApplicationsRefreshed implements ApplicationsEvent {
-  const factory _ApplicationsRefreshed() = _$_ApplicationsRefreshed;
+  const factory _ApplicationsRefreshed() = _$ApplicationsRefreshedImpl;
 }
 
 /// @nodoc
-abstract class _$$_ApplicationsCategoryChangedCopyWith<$Res> {
-  factory _$$_ApplicationsCategoryChangedCopyWith(
-          _$_ApplicationsCategoryChanged value,
-          $Res Function(_$_ApplicationsCategoryChanged) then) =
-      __$$_ApplicationsCategoryChangedCopyWithImpl<$Res>;
+abstract class _$$ApplicationsCategoryChangedImplCopyWith<$Res> {
+  factory _$$ApplicationsCategoryChangedImplCopyWith(
+          _$ApplicationsCategoryChangedImpl value,
+          $Res Function(_$ApplicationsCategoryChangedImpl) then) =
+      __$$ApplicationsCategoryChangedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({ApplicationCategory category});
 }
 
 /// @nodoc
-class __$$_ApplicationsCategoryChangedCopyWithImpl<$Res>
+class __$$ApplicationsCategoryChangedImplCopyWithImpl<$Res>
     extends _$ApplicationsEventCopyWithImpl<$Res,
-        _$_ApplicationsCategoryChanged>
-    implements _$$_ApplicationsCategoryChangedCopyWith<$Res> {
-  __$$_ApplicationsCategoryChangedCopyWithImpl(
-      _$_ApplicationsCategoryChanged _value,
-      $Res Function(_$_ApplicationsCategoryChanged) _then)
+        _$ApplicationsCategoryChangedImpl>
+    implements _$$ApplicationsCategoryChangedImplCopyWith<$Res> {
+  __$$ApplicationsCategoryChangedImplCopyWithImpl(
+      _$ApplicationsCategoryChangedImpl _value,
+      $Res Function(_$ApplicationsCategoryChangedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -343,7 +346,7 @@ class __$$_ApplicationsCategoryChangedCopyWithImpl<$Res>
   $Res call({
     Object? category = null,
   }) {
-    return _then(_$_ApplicationsCategoryChanged(
+    return _then(_$ApplicationsCategoryChangedImpl(
       null == category
           ? _value.category
           : category // ignore: cast_nullable_to_non_nullable
@@ -354,8 +357,9 @@ class __$$_ApplicationsCategoryChangedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ApplicationsCategoryChanged implements _ApplicationsCategoryChanged {
-  const _$_ApplicationsCategoryChanged(this.category);
+class _$ApplicationsCategoryChangedImpl
+    implements _ApplicationsCategoryChanged {
+  const _$ApplicationsCategoryChangedImpl(this.category);
 
   @override
   final ApplicationCategory category;
@@ -366,10 +370,10 @@ class _$_ApplicationsCategoryChanged implements _ApplicationsCategoryChanged {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationsCategoryChanged &&
+            other is _$ApplicationsCategoryChangedImpl &&
             (identical(other.category, category) ||
                 other.category == category));
   }
@@ -380,9 +384,9 @@ class _$_ApplicationsCategoryChanged implements _ApplicationsCategoryChanged {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ApplicationsCategoryChangedCopyWith<_$_ApplicationsCategoryChanged>
-      get copyWith => __$$_ApplicationsCategoryChangedCopyWithImpl<
-          _$_ApplicationsCategoryChanged>(this, _$identity);
+  _$$ApplicationsCategoryChangedImplCopyWith<_$ApplicationsCategoryChangedImpl>
+      get copyWith => __$$ApplicationsCategoryChangedImplCopyWithImpl<
+          _$ApplicationsCategoryChangedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -462,20 +466,20 @@ class _$_ApplicationsCategoryChanged implements _ApplicationsCategoryChanged {
 
 abstract class _ApplicationsCategoryChanged implements ApplicationsEvent {
   const factory _ApplicationsCategoryChanged(
-      final ApplicationCategory category) = _$_ApplicationsCategoryChanged;
+      final ApplicationCategory category) = _$ApplicationsCategoryChangedImpl;
 
   ApplicationCategory get category;
   @JsonKey(ignore: true)
-  _$$_ApplicationsCategoryChangedCopyWith<_$_ApplicationsCategoryChanged>
+  _$$ApplicationsCategoryChangedImplCopyWith<_$ApplicationsCategoryChangedImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_ApplicationsFilterChangedCopyWith<$Res> {
-  factory _$$_ApplicationsFilterChangedCopyWith(
-          _$_ApplicationsFilterChanged value,
-          $Res Function(_$_ApplicationsFilterChanged) then) =
-      __$$_ApplicationsFilterChangedCopyWithImpl<$Res>;
+abstract class _$$ApplicationsFilterChangedImplCopyWith<$Res> {
+  factory _$$ApplicationsFilterChangedImplCopyWith(
+          _$ApplicationsFilterChangedImpl value,
+          $Res Function(_$ApplicationsFilterChangedImpl) then) =
+      __$$ApplicationsFilterChangedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({ApplicationFilterModel filter});
 
@@ -483,12 +487,13 @@ abstract class _$$_ApplicationsFilterChangedCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_ApplicationsFilterChangedCopyWithImpl<$Res>
-    extends _$ApplicationsEventCopyWithImpl<$Res, _$_ApplicationsFilterChanged>
-    implements _$$_ApplicationsFilterChangedCopyWith<$Res> {
-  __$$_ApplicationsFilterChangedCopyWithImpl(
-      _$_ApplicationsFilterChanged _value,
-      $Res Function(_$_ApplicationsFilterChanged) _then)
+class __$$ApplicationsFilterChangedImplCopyWithImpl<$Res>
+    extends _$ApplicationsEventCopyWithImpl<$Res,
+        _$ApplicationsFilterChangedImpl>
+    implements _$$ApplicationsFilterChangedImplCopyWith<$Res> {
+  __$$ApplicationsFilterChangedImplCopyWithImpl(
+      _$ApplicationsFilterChangedImpl _value,
+      $Res Function(_$ApplicationsFilterChangedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -496,7 +501,7 @@ class __$$_ApplicationsFilterChangedCopyWithImpl<$Res>
   $Res call({
     Object? filter = null,
   }) {
-    return _then(_$_ApplicationsFilterChanged(
+    return _then(_$ApplicationsFilterChangedImpl(
       null == filter
           ? _value.filter
           : filter // ignore: cast_nullable_to_non_nullable
@@ -515,8 +520,8 @@ class __$$_ApplicationsFilterChangedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ApplicationsFilterChanged implements _ApplicationsFilterChanged {
-  const _$_ApplicationsFilterChanged(this.filter);
+class _$ApplicationsFilterChangedImpl implements _ApplicationsFilterChanged {
+  const _$ApplicationsFilterChangedImpl(this.filter);
 
   @override
   final ApplicationFilterModel filter;
@@ -527,10 +532,10 @@ class _$_ApplicationsFilterChanged implements _ApplicationsFilterChanged {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationsFilterChanged &&
+            other is _$ApplicationsFilterChangedImpl &&
             (identical(other.filter, filter) || other.filter == filter));
   }
 
@@ -540,9 +545,9 @@ class _$_ApplicationsFilterChanged implements _ApplicationsFilterChanged {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ApplicationsFilterChangedCopyWith<_$_ApplicationsFilterChanged>
-      get copyWith => __$$_ApplicationsFilterChangedCopyWithImpl<
-          _$_ApplicationsFilterChanged>(this, _$identity);
+  _$$ApplicationsFilterChangedImplCopyWith<_$ApplicationsFilterChangedImpl>
+      get copyWith => __$$ApplicationsFilterChangedImplCopyWithImpl<
+          _$ApplicationsFilterChangedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -622,11 +627,11 @@ class _$_ApplicationsFilterChanged implements _ApplicationsFilterChanged {
 
 abstract class _ApplicationsFilterChanged implements ApplicationsEvent {
   const factory _ApplicationsFilterChanged(
-      final ApplicationFilterModel filter) = _$_ApplicationsFilterChanged;
+      final ApplicationFilterModel filter) = _$ApplicationsFilterChangedImpl;
 
   ApplicationFilterModel get filter;
   @JsonKey(ignore: true)
-  _$$_ApplicationsFilterChangedCopyWith<_$_ApplicationsFilterChanged>
+  _$$ApplicationsFilterChangedImplCopyWith<_$ApplicationsFilterChangedImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -753,11 +758,11 @@ class _$ApplicationsStateCopyWithImpl<$Res, $Val extends ApplicationsState>
 }
 
 /// @nodoc
-abstract class _$$_ApplicationsStateCopyWith<$Res>
+abstract class _$$ApplicationsStateImplCopyWith<$Res>
     implements $ApplicationsStateCopyWith<$Res> {
-  factory _$$_ApplicationsStateCopyWith(_$_ApplicationsState value,
-          $Res Function(_$_ApplicationsState) then) =
-      __$$_ApplicationsStateCopyWithImpl<$Res>;
+  factory _$$ApplicationsStateImplCopyWith(_$ApplicationsStateImpl value,
+          $Res Function(_$ApplicationsStateImpl) then) =
+      __$$ApplicationsStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -778,11 +783,11 @@ abstract class _$$_ApplicationsStateCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ApplicationsStateCopyWithImpl<$Res>
-    extends _$ApplicationsStateCopyWithImpl<$Res, _$_ApplicationsState>
-    implements _$$_ApplicationsStateCopyWith<$Res> {
-  __$$_ApplicationsStateCopyWithImpl(
-      _$_ApplicationsState _value, $Res Function(_$_ApplicationsState) _then)
+class __$$ApplicationsStateImplCopyWithImpl<$Res>
+    extends _$ApplicationsStateCopyWithImpl<$Res, _$ApplicationsStateImpl>
+    implements _$$ApplicationsStateImplCopyWith<$Res> {
+  __$$ApplicationsStateImplCopyWithImpl(_$ApplicationsStateImpl _value,
+      $Res Function(_$ApplicationsStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -798,7 +803,7 @@ class __$$_ApplicationsStateCopyWithImpl<$Res>
     Object? selectedFilters = null,
     Object? availableFilters = null,
   }) {
-    return _then(_$_ApplicationsState(
+    return _then(_$ApplicationsStateImpl(
       page: null == page
           ? _value.page
           : page // ignore: cast_nullable_to_non_nullable
@@ -841,8 +846,8 @@ class __$$_ApplicationsStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ApplicationsState extends _ApplicationsState {
-  const _$_ApplicationsState(
+class _$ApplicationsStateImpl extends _ApplicationsState {
+  const _$ApplicationsStateImpl(
       {this.page = 0,
       required final List<ApplicationModel> items,
       this.status = ListStatus.loading,
@@ -893,10 +898,10 @@ class _$_ApplicationsState extends _ApplicationsState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationsState &&
+            other is _$ApplicationsStateImpl &&
             (identical(other.page, page) || other.page == page) &&
             const DeepCollectionEquality().equals(other._items, _items) &&
             (identical(other.status, status) || other.status == status) &&
@@ -928,8 +933,8 @@ class _$_ApplicationsState extends _ApplicationsState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ApplicationsStateCopyWith<_$_ApplicationsState> get copyWith =>
-      __$$_ApplicationsStateCopyWithImpl<_$_ApplicationsState>(
+  _$$ApplicationsStateImplCopyWith<_$ApplicationsStateImpl> get copyWith =>
+      __$$ApplicationsStateImplCopyWithImpl<_$ApplicationsStateImpl>(
           this, _$identity);
 }
 
@@ -943,7 +948,7 @@ abstract class _ApplicationsState extends ApplicationsState {
       final String error,
       final int userId,
       final ApplicationFilterModel selectedFilters,
-      final ApplicationFilterModel availableFilters}) = _$_ApplicationsState;
+      final ApplicationFilterModel availableFilters}) = _$ApplicationsStateImpl;
   const _ApplicationsState._() : super._();
 
   @override
@@ -966,6 +971,6 @@ abstract class _ApplicationsState extends ApplicationsState {
   ApplicationFilterModel get availableFilters;
   @override
   @JsonKey(ignore: true)
-  _$$_ApplicationsStateCopyWith<_$_ApplicationsState> get copyWith =>
+  _$$ApplicationsStateImplCopyWith<_$ApplicationsStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

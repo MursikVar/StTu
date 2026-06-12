@@ -12,7 +12,7 @@ part of 'subject_grade_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$SubjectGradeModel {
@@ -63,22 +63,22 @@ class _$SubjectGradeModelCopyWithImpl<$Res, $Val extends SubjectGradeModel>
 }
 
 /// @nodoc
-abstract class _$$_SubjectGradeModelCopyWith<$Res>
+abstract class _$$SubjectGradeModelImplCopyWith<$Res>
     implements $SubjectGradeModelCopyWith<$Res> {
-  factory _$$_SubjectGradeModelCopyWith(_$_SubjectGradeModel value,
-          $Res Function(_$_SubjectGradeModel) then) =
-      __$$_SubjectGradeModelCopyWithImpl<$Res>;
+  factory _$$SubjectGradeModelImplCopyWith(_$SubjectGradeModelImpl value,
+          $Res Function(_$SubjectGradeModelImpl) then) =
+      __$$SubjectGradeModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String type, String semester});
 }
 
 /// @nodoc
-class __$$_SubjectGradeModelCopyWithImpl<$Res>
-    extends _$SubjectGradeModelCopyWithImpl<$Res, _$_SubjectGradeModel>
-    implements _$$_SubjectGradeModelCopyWith<$Res> {
-  __$$_SubjectGradeModelCopyWithImpl(
-      _$_SubjectGradeModel _value, $Res Function(_$_SubjectGradeModel) _then)
+class __$$SubjectGradeModelImplCopyWithImpl<$Res>
+    extends _$SubjectGradeModelCopyWithImpl<$Res, _$SubjectGradeModelImpl>
+    implements _$$SubjectGradeModelImplCopyWith<$Res> {
+  __$$SubjectGradeModelImplCopyWithImpl(_$SubjectGradeModelImpl _value,
+      $Res Function(_$SubjectGradeModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -87,7 +87,7 @@ class __$$_SubjectGradeModelCopyWithImpl<$Res>
     Object? type = null,
     Object? semester = null,
   }) {
-    return _then(_$_SubjectGradeModel(
+    return _then(_$SubjectGradeModelImpl(
       type: null == type
           ? _value.type
           : type // ignore: cast_nullable_to_non_nullable
@@ -102,8 +102,8 @@ class __$$_SubjectGradeModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SubjectGradeModel implements _SubjectGradeModel {
-  const _$_SubjectGradeModel({required this.type, required this.semester});
+class _$SubjectGradeModelImpl implements _SubjectGradeModel {
+  const _$SubjectGradeModelImpl({required this.type, required this.semester});
 
   @override
   final String type;
@@ -116,10 +116,10 @@ class _$_SubjectGradeModel implements _SubjectGradeModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SubjectGradeModel &&
+            other is _$SubjectGradeModelImpl &&
             (identical(other.type, type) || other.type == type) &&
             (identical(other.semester, semester) ||
                 other.semester == semester));
@@ -131,15 +131,15 @@ class _$_SubjectGradeModel implements _SubjectGradeModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SubjectGradeModelCopyWith<_$_SubjectGradeModel> get copyWith =>
-      __$$_SubjectGradeModelCopyWithImpl<_$_SubjectGradeModel>(
+  _$$SubjectGradeModelImplCopyWith<_$SubjectGradeModelImpl> get copyWith =>
+      __$$SubjectGradeModelImplCopyWithImpl<_$SubjectGradeModelImpl>(
           this, _$identity);
 }
 
 abstract class _SubjectGradeModel implements SubjectGradeModel {
   const factory _SubjectGradeModel(
       {required final String type,
-      required final String semester}) = _$_SubjectGradeModel;
+      required final String semester}) = _$SubjectGradeModelImpl;
 
   @override
   String get type;
@@ -147,6 +147,6 @@ abstract class _SubjectGradeModel implements SubjectGradeModel {
   String get semester;
   @override
   @JsonKey(ignore: true)
-  _$$_SubjectGradeModelCopyWith<_$_SubjectGradeModel> get copyWith =>
+  _$$SubjectGradeModelImplCopyWith<_$SubjectGradeModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

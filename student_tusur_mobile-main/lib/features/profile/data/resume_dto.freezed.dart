@@ -12,7 +12,7 @@ part of 'resume_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 ResumeDto _$ResumeDtoFromJson(Map<String, dynamic> json) {
   return _ResumeDto.fromJson(json);
@@ -83,10 +83,11 @@ class _$ResumeDtoCopyWithImpl<$Res, $Val extends ResumeDto>
 }
 
 /// @nodoc
-abstract class _$$_ResumeDtoCopyWith<$Res> implements $ResumeDtoCopyWith<$Res> {
-  factory _$$_ResumeDtoCopyWith(
-          _$_ResumeDto value, $Res Function(_$_ResumeDto) then) =
-      __$$_ResumeDtoCopyWithImpl<$Res>;
+abstract class _$$ResumeDtoImplCopyWith<$Res>
+    implements $ResumeDtoCopyWith<$Res> {
+  factory _$$ResumeDtoImplCopyWith(
+          _$ResumeDtoImpl value, $Res Function(_$ResumeDtoImpl) then) =
+      __$$ResumeDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -97,11 +98,11 @@ abstract class _$$_ResumeDtoCopyWith<$Res> implements $ResumeDtoCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_ResumeDtoCopyWithImpl<$Res>
-    extends _$ResumeDtoCopyWithImpl<$Res, _$_ResumeDto>
-    implements _$$_ResumeDtoCopyWith<$Res> {
-  __$$_ResumeDtoCopyWithImpl(
-      _$_ResumeDto _value, $Res Function(_$_ResumeDto) _then)
+class __$$ResumeDtoImplCopyWithImpl<$Res>
+    extends _$ResumeDtoCopyWithImpl<$Res, _$ResumeDtoImpl>
+    implements _$$ResumeDtoImplCopyWith<$Res> {
+  __$$ResumeDtoImplCopyWithImpl(
+      _$ResumeDtoImpl _value, $Res Function(_$ResumeDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -112,7 +113,7 @@ class __$$_ResumeDtoCopyWithImpl<$Res>
     Object? isFullFeedback = null,
     Object? resume = null,
   }) {
-    return _then(_$_ResumeDto(
+    return _then(_$ResumeDtoImpl(
       about: null == about
           ? _value.about
           : about // ignore: cast_nullable_to_non_nullable
@@ -135,15 +136,15 @@ class __$$_ResumeDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_ResumeDto implements _ResumeDto {
-  const _$_ResumeDto(
+class _$ResumeDtoImpl implements _ResumeDto {
+  const _$ResumeDtoImpl(
       {this.about = '',
       required this.contingentPersonId,
       this.isFullFeedback = false,
       this.resume = ''});
 
-  factory _$_ResumeDto.fromJson(Map<String, dynamic> json) =>
-      _$$_ResumeDtoFromJson(json);
+  factory _$ResumeDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$ResumeDtoImplFromJson(json);
 
   @override
   @JsonKey()
@@ -163,10 +164,10 @@ class _$_ResumeDto implements _ResumeDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ResumeDto &&
+            other is _$ResumeDtoImpl &&
             (identical(other.about, about) || other.about == about) &&
             (identical(other.contingentPersonId, contingentPersonId) ||
                 other.contingentPersonId == contingentPersonId) &&
@@ -183,12 +184,12 @@ class _$_ResumeDto implements _ResumeDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ResumeDtoCopyWith<_$_ResumeDto> get copyWith =>
-      __$$_ResumeDtoCopyWithImpl<_$_ResumeDto>(this, _$identity);
+  _$$ResumeDtoImplCopyWith<_$ResumeDtoImpl> get copyWith =>
+      __$$ResumeDtoImplCopyWithImpl<_$ResumeDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_ResumeDtoToJson(
+    return _$$ResumeDtoImplToJson(
       this,
     );
   }
@@ -199,10 +200,10 @@ abstract class _ResumeDto implements ResumeDto {
       {final String about,
       required final int contingentPersonId,
       final bool isFullFeedback,
-      final String resume}) = _$_ResumeDto;
+      final String resume}) = _$ResumeDtoImpl;
 
   factory _ResumeDto.fromJson(Map<String, dynamic> json) =
-      _$_ResumeDto.fromJson;
+      _$ResumeDtoImpl.fromJson;
 
   @override
   String get about;
@@ -214,6 +215,6 @@ abstract class _ResumeDto implements ResumeDto {
   String get resume;
   @override
   @JsonKey(ignore: true)
-  _$$_ResumeDtoCopyWith<_$_ResumeDto> get copyWith =>
+  _$$ResumeDtoImplCopyWith<_$ResumeDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

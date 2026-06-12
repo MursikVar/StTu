@@ -12,7 +12,7 @@ part of 'performance_statistics_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PerformanceStatisticsEvent {
@@ -91,25 +91,25 @@ class _$PerformanceStatisticsEventCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_PerformanceStatisticsLoadedCopyWith<$Res>
+abstract class _$$PerformanceStatisticsLoadedImplCopyWith<$Res>
     implements $PerformanceStatisticsEventCopyWith<$Res> {
-  factory _$$_PerformanceStatisticsLoadedCopyWith(
-          _$_PerformanceStatisticsLoaded value,
-          $Res Function(_$_PerformanceStatisticsLoaded) then) =
-      __$$_PerformanceStatisticsLoadedCopyWithImpl<$Res>;
+  factory _$$PerformanceStatisticsLoadedImplCopyWith(
+          _$PerformanceStatisticsLoadedImpl value,
+          $Res Function(_$PerformanceStatisticsLoadedImpl) then) =
+      __$$PerformanceStatisticsLoadedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id});
 }
 
 /// @nodoc
-class __$$_PerformanceStatisticsLoadedCopyWithImpl<$Res>
+class __$$PerformanceStatisticsLoadedImplCopyWithImpl<$Res>
     extends _$PerformanceStatisticsEventCopyWithImpl<$Res,
-        _$_PerformanceStatisticsLoaded>
-    implements _$$_PerformanceStatisticsLoadedCopyWith<$Res> {
-  __$$_PerformanceStatisticsLoadedCopyWithImpl(
-      _$_PerformanceStatisticsLoaded _value,
-      $Res Function(_$_PerformanceStatisticsLoaded) _then)
+        _$PerformanceStatisticsLoadedImpl>
+    implements _$$PerformanceStatisticsLoadedImplCopyWith<$Res> {
+  __$$PerformanceStatisticsLoadedImplCopyWithImpl(
+      _$PerformanceStatisticsLoadedImpl _value,
+      $Res Function(_$PerformanceStatisticsLoadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -117,7 +117,7 @@ class __$$_PerformanceStatisticsLoadedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_PerformanceStatisticsLoaded(
+    return _then(_$PerformanceStatisticsLoadedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -128,8 +128,9 @@ class __$$_PerformanceStatisticsLoadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PerformanceStatisticsLoaded implements _PerformanceStatisticsLoaded {
-  const _$_PerformanceStatisticsLoaded(this.id);
+class _$PerformanceStatisticsLoadedImpl
+    implements _PerformanceStatisticsLoaded {
+  const _$PerformanceStatisticsLoadedImpl(this.id);
 
   @override
   final String id;
@@ -140,10 +141,10 @@ class _$_PerformanceStatisticsLoaded implements _PerformanceStatisticsLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PerformanceStatisticsLoaded &&
+            other is _$PerformanceStatisticsLoadedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -153,9 +154,9 @@ class _$_PerformanceStatisticsLoaded implements _PerformanceStatisticsLoaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PerformanceStatisticsLoadedCopyWith<_$_PerformanceStatisticsLoaded>
-      get copyWith => __$$_PerformanceStatisticsLoadedCopyWithImpl<
-          _$_PerformanceStatisticsLoaded>(this, _$identity);
+  _$$PerformanceStatisticsLoadedImplCopyWith<_$PerformanceStatisticsLoadedImpl>
+      get copyWith => __$$PerformanceStatisticsLoadedImplCopyWithImpl<
+          _$PerformanceStatisticsLoadedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -217,13 +218,13 @@ class _$_PerformanceStatisticsLoaded implements _PerformanceStatisticsLoaded {
 abstract class _PerformanceStatisticsLoaded
     implements PerformanceStatisticsEvent {
   const factory _PerformanceStatisticsLoaded(final String id) =
-      _$_PerformanceStatisticsLoaded;
+      _$PerformanceStatisticsLoadedImpl;
 
   @override
   String get id;
   @override
   @JsonKey(ignore: true)
-  _$$_PerformanceStatisticsLoadedCopyWith<_$_PerformanceStatisticsLoaded>
+  _$$PerformanceStatisticsLoadedImplCopyWith<_$PerformanceStatisticsLoadedImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -296,28 +297,29 @@ class _$PerformanceStatisticsStateCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_PerformanceStatisticsLoadingCopyWith<$Res> {
-  factory _$$_PerformanceStatisticsLoadingCopyWith(
-          _$_PerformanceStatisticsLoading value,
-          $Res Function(_$_PerformanceStatisticsLoading) then) =
-      __$$_PerformanceStatisticsLoadingCopyWithImpl<$Res>;
+abstract class _$$PerformanceStatisticsLoadingImplCopyWith<$Res> {
+  factory _$$PerformanceStatisticsLoadingImplCopyWith(
+          _$PerformanceStatisticsLoadingImpl value,
+          $Res Function(_$PerformanceStatisticsLoadingImpl) then) =
+      __$$PerformanceStatisticsLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PerformanceStatisticsLoadingCopyWithImpl<$Res>
+class __$$PerformanceStatisticsLoadingImplCopyWithImpl<$Res>
     extends _$PerformanceStatisticsStateCopyWithImpl<$Res,
-        _$_PerformanceStatisticsLoading>
-    implements _$$_PerformanceStatisticsLoadingCopyWith<$Res> {
-  __$$_PerformanceStatisticsLoadingCopyWithImpl(
-      _$_PerformanceStatisticsLoading _value,
-      $Res Function(_$_PerformanceStatisticsLoading) _then)
+        _$PerformanceStatisticsLoadingImpl>
+    implements _$$PerformanceStatisticsLoadingImplCopyWith<$Res> {
+  __$$PerformanceStatisticsLoadingImplCopyWithImpl(
+      _$PerformanceStatisticsLoadingImpl _value,
+      $Res Function(_$PerformanceStatisticsLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PerformanceStatisticsLoading implements _PerformanceStatisticsLoading {
-  const _$_PerformanceStatisticsLoading();
+class _$PerformanceStatisticsLoadingImpl
+    implements _PerformanceStatisticsLoading {
+  const _$PerformanceStatisticsLoadingImpl();
 
   @override
   String toString() {
@@ -325,10 +327,10 @@ class _$_PerformanceStatisticsLoading implements _PerformanceStatisticsLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PerformanceStatisticsLoading);
+            other is _$PerformanceStatisticsLoadingImpl);
   }
 
   @override
@@ -406,15 +408,15 @@ class _$_PerformanceStatisticsLoading implements _PerformanceStatisticsLoading {
 abstract class _PerformanceStatisticsLoading
     implements PerformanceStatisticsState {
   const factory _PerformanceStatisticsLoading() =
-      _$_PerformanceStatisticsLoading;
+      _$PerformanceStatisticsLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_PerformanceStatisticsSuccessCopyWith<$Res> {
-  factory _$$_PerformanceStatisticsSuccessCopyWith(
-          _$_PerformanceStatisticsSuccess value,
-          $Res Function(_$_PerformanceStatisticsSuccess) then) =
-      __$$_PerformanceStatisticsSuccessCopyWithImpl<$Res>;
+abstract class _$$PerformanceStatisticsSuccessImplCopyWith<$Res> {
+  factory _$$PerformanceStatisticsSuccessImplCopyWith(
+          _$PerformanceStatisticsSuccessImpl value,
+          $Res Function(_$PerformanceStatisticsSuccessImpl) then) =
+      __$$PerformanceStatisticsSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({AverageGradesModel statistics});
 
@@ -422,13 +424,13 @@ abstract class _$$_PerformanceStatisticsSuccessCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_PerformanceStatisticsSuccessCopyWithImpl<$Res>
+class __$$PerformanceStatisticsSuccessImplCopyWithImpl<$Res>
     extends _$PerformanceStatisticsStateCopyWithImpl<$Res,
-        _$_PerformanceStatisticsSuccess>
-    implements _$$_PerformanceStatisticsSuccessCopyWith<$Res> {
-  __$$_PerformanceStatisticsSuccessCopyWithImpl(
-      _$_PerformanceStatisticsSuccess _value,
-      $Res Function(_$_PerformanceStatisticsSuccess) _then)
+        _$PerformanceStatisticsSuccessImpl>
+    implements _$$PerformanceStatisticsSuccessImplCopyWith<$Res> {
+  __$$PerformanceStatisticsSuccessImplCopyWithImpl(
+      _$PerformanceStatisticsSuccessImpl _value,
+      $Res Function(_$PerformanceStatisticsSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -436,7 +438,7 @@ class __$$_PerformanceStatisticsSuccessCopyWithImpl<$Res>
   $Res call({
     Object? statistics = null,
   }) {
-    return _then(_$_PerformanceStatisticsSuccess(
+    return _then(_$PerformanceStatisticsSuccessImpl(
       statistics: null == statistics
           ? _value.statistics
           : statistics // ignore: cast_nullable_to_non_nullable
@@ -455,8 +457,9 @@ class __$$_PerformanceStatisticsSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PerformanceStatisticsSuccess implements _PerformanceStatisticsSuccess {
-  const _$_PerformanceStatisticsSuccess({required this.statistics});
+class _$PerformanceStatisticsSuccessImpl
+    implements _PerformanceStatisticsSuccess {
+  const _$PerformanceStatisticsSuccessImpl({required this.statistics});
 
   @override
   final AverageGradesModel statistics;
@@ -467,10 +470,10 @@ class _$_PerformanceStatisticsSuccess implements _PerformanceStatisticsSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PerformanceStatisticsSuccess &&
+            other is _$PerformanceStatisticsSuccessImpl &&
             (identical(other.statistics, statistics) ||
                 other.statistics == statistics));
   }
@@ -481,9 +484,10 @@ class _$_PerformanceStatisticsSuccess implements _PerformanceStatisticsSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PerformanceStatisticsSuccessCopyWith<_$_PerformanceStatisticsSuccess>
-      get copyWith => __$$_PerformanceStatisticsSuccessCopyWithImpl<
-          _$_PerformanceStatisticsSuccess>(this, _$identity);
+  _$$PerformanceStatisticsSuccessImplCopyWith<
+          _$PerformanceStatisticsSuccessImpl>
+      get copyWith => __$$PerformanceStatisticsSuccessImplCopyWithImpl<
+          _$PerformanceStatisticsSuccessImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -558,37 +562,38 @@ abstract class _PerformanceStatisticsSuccess
     implements PerformanceStatisticsState {
   const factory _PerformanceStatisticsSuccess(
           {required final AverageGradesModel statistics}) =
-      _$_PerformanceStatisticsSuccess;
+      _$PerformanceStatisticsSuccessImpl;
 
   AverageGradesModel get statistics;
   @JsonKey(ignore: true)
-  _$$_PerformanceStatisticsSuccessCopyWith<_$_PerformanceStatisticsSuccess>
+  _$$PerformanceStatisticsSuccessImplCopyWith<
+          _$PerformanceStatisticsSuccessImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_PerformanceStatisticsErrorCopyWith<$Res> {
-  factory _$$_PerformanceStatisticsErrorCopyWith(
-          _$_PerformanceStatisticsError value,
-          $Res Function(_$_PerformanceStatisticsError) then) =
-      __$$_PerformanceStatisticsErrorCopyWithImpl<$Res>;
+abstract class _$$PerformanceStatisticsErrorImplCopyWith<$Res> {
+  factory _$$PerformanceStatisticsErrorImplCopyWith(
+          _$PerformanceStatisticsErrorImpl value,
+          $Res Function(_$PerformanceStatisticsErrorImpl) then) =
+      __$$PerformanceStatisticsErrorImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PerformanceStatisticsErrorCopyWithImpl<$Res>
+class __$$PerformanceStatisticsErrorImplCopyWithImpl<$Res>
     extends _$PerformanceStatisticsStateCopyWithImpl<$Res,
-        _$_PerformanceStatisticsError>
-    implements _$$_PerformanceStatisticsErrorCopyWith<$Res> {
-  __$$_PerformanceStatisticsErrorCopyWithImpl(
-      _$_PerformanceStatisticsError _value,
-      $Res Function(_$_PerformanceStatisticsError) _then)
+        _$PerformanceStatisticsErrorImpl>
+    implements _$$PerformanceStatisticsErrorImplCopyWith<$Res> {
+  __$$PerformanceStatisticsErrorImplCopyWithImpl(
+      _$PerformanceStatisticsErrorImpl _value,
+      $Res Function(_$PerformanceStatisticsErrorImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PerformanceStatisticsError implements _PerformanceStatisticsError {
-  const _$_PerformanceStatisticsError();
+class _$PerformanceStatisticsErrorImpl implements _PerformanceStatisticsError {
+  const _$PerformanceStatisticsErrorImpl();
 
   @override
   String toString() {
@@ -596,10 +601,10 @@ class _$_PerformanceStatisticsError implements _PerformanceStatisticsError {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PerformanceStatisticsError);
+            other is _$PerformanceStatisticsErrorImpl);
   }
 
   @override
@@ -676,5 +681,6 @@ class _$_PerformanceStatisticsError implements _PerformanceStatisticsError {
 
 abstract class _PerformanceStatisticsError
     implements PerformanceStatisticsState {
-  const factory _PerformanceStatisticsError() = _$_PerformanceStatisticsError;
+  const factory _PerformanceStatisticsError() =
+      _$PerformanceStatisticsErrorImpl;
 }

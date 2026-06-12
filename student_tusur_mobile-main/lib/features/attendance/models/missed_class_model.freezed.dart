@@ -12,7 +12,7 @@ part of 'missed_class_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$MissedClassModel {
@@ -69,22 +69,22 @@ class _$MissedClassModelCopyWithImpl<$Res, $Val extends MissedClassModel>
 }
 
 /// @nodoc
-abstract class _$$_MissedClassModelCopyWith<$Res>
+abstract class _$$MissedClassModelImplCopyWith<$Res>
     implements $MissedClassModelCopyWith<$Res> {
-  factory _$$_MissedClassModelCopyWith(
-          _$_MissedClassModel value, $Res Function(_$_MissedClassModel) then) =
-      __$$_MissedClassModelCopyWithImpl<$Res>;
+  factory _$$MissedClassModelImplCopyWith(_$MissedClassModelImpl value,
+          $Res Function(_$MissedClassModelImpl) then) =
+      __$$MissedClassModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String title, String type, DateTime date});
 }
 
 /// @nodoc
-class __$$_MissedClassModelCopyWithImpl<$Res>
-    extends _$MissedClassModelCopyWithImpl<$Res, _$_MissedClassModel>
-    implements _$$_MissedClassModelCopyWith<$Res> {
-  __$$_MissedClassModelCopyWithImpl(
-      _$_MissedClassModel _value, $Res Function(_$_MissedClassModel) _then)
+class __$$MissedClassModelImplCopyWithImpl<$Res>
+    extends _$MissedClassModelCopyWithImpl<$Res, _$MissedClassModelImpl>
+    implements _$$MissedClassModelImplCopyWith<$Res> {
+  __$$MissedClassModelImplCopyWithImpl(_$MissedClassModelImpl _value,
+      $Res Function(_$MissedClassModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -94,7 +94,7 @@ class __$$_MissedClassModelCopyWithImpl<$Res>
     Object? type = null,
     Object? date = null,
   }) {
-    return _then(_$_MissedClassModel(
+    return _then(_$MissedClassModelImpl(
       title: null == title
           ? _value.title
           : title // ignore: cast_nullable_to_non_nullable
@@ -113,8 +113,8 @@ class __$$_MissedClassModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_MissedClassModel implements _MissedClassModel {
-  const _$_MissedClassModel(
+class _$MissedClassModelImpl implements _MissedClassModel {
+  const _$MissedClassModelImpl(
       {required this.title, required this.type, required this.date});
 
   @override
@@ -130,10 +130,10 @@ class _$_MissedClassModel implements _MissedClassModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_MissedClassModel &&
+            other is _$MissedClassModelImpl &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.type, type) || other.type == type) &&
             (identical(other.date, date) || other.date == date));
@@ -145,15 +145,16 @@ class _$_MissedClassModel implements _MissedClassModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_MissedClassModelCopyWith<_$_MissedClassModel> get copyWith =>
-      __$$_MissedClassModelCopyWithImpl<_$_MissedClassModel>(this, _$identity);
+  _$$MissedClassModelImplCopyWith<_$MissedClassModelImpl> get copyWith =>
+      __$$MissedClassModelImplCopyWithImpl<_$MissedClassModelImpl>(
+          this, _$identity);
 }
 
 abstract class _MissedClassModel implements MissedClassModel {
   const factory _MissedClassModel(
       {required final String title,
       required final String type,
-      required final DateTime date}) = _$_MissedClassModel;
+      required final DateTime date}) = _$MissedClassModelImpl;
 
   @override
   String get title;
@@ -163,6 +164,6 @@ abstract class _MissedClassModel implements MissedClassModel {
   DateTime get date;
   @override
   @JsonKey(ignore: true)
-  _$$_MissedClassModelCopyWith<_$_MissedClassModel> get copyWith =>
+  _$$MissedClassModelImplCopyWith<_$MissedClassModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

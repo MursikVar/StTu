@@ -6,10 +6,11 @@ part of 'member_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_MemberDto _$$_MemberDtoFromJson(Map<String, dynamic> json) => _$_MemberDto(
-      contingentPersonId: json['contingentPersonId'] as int,
-      projectRoleId: json['projectRoleId'] as int,
-      id: json['id'] as int?,
+_$MemberDtoImpl _$$MemberDtoImplFromJson(Map<String, dynamic> json) =>
+    _$MemberDtoImpl(
+      contingentPersonId: (json['contingentPersonId'] as num).toInt(),
+      projectRoleId: (json['projectRoleId'] as num).toInt(),
+      id: (json['id'] as num?)?.toInt(),
       student: json['student'] == null
           ? null
           : StudentDto.fromJson(json['student'] as Map<String, dynamic>),
@@ -18,7 +19,7 @@ _$_MemberDto _$$_MemberDtoFromJson(Map<String, dynamic> json) => _$_MemberDto(
           : ReviewDto.fromJson(json['review'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$_MemberDtoToJson(_$_MemberDto instance) =>
+Map<String, dynamic> _$$MemberDtoImplToJson(_$MemberDtoImpl instance) =>
     <String, dynamic>{
       'contingentPersonId': instance.contingentPersonId,
       'projectRoleId': instance.projectRoleId,
@@ -27,20 +28,20 @@ Map<String, dynamic> _$$_MemberDtoToJson(_$_MemberDto instance) =>
       'review': instance.review,
     };
 
-_$_StudentDto _$$_StudentDtoFromJson(Map<String, dynamic> json) =>
-    _$_StudentDto(
-      contingentPersonId: json['contingentPersonId'] as int,
+_$StudentDtoImpl _$$StudentDtoImplFromJson(Map<String, dynamic> json) =>
+    _$StudentDtoImpl(
+      contingentPersonId: (json['contingentPersonId'] as num).toInt(),
       photo: _$JsonConverterFromJson<String, String?>(
           json['photo'], const ImagePathConverter().fromJson),
       lastName: json['lastName'] as String,
       firstName: json['firstName'] as String,
       secondName: json['secondName'] as String? ?? '',
       sex: json['sex'] as String,
-      course: json['course'] as int,
+      course: (json['course'] as num).toInt(),
       group: json['group'] as String,
     );
 
-Map<String, dynamic> _$$_StudentDtoToJson(_$_StudentDto instance) =>
+Map<String, dynamic> _$$StudentDtoImplToJson(_$StudentDtoImpl instance) =>
     <String, dynamic>{
       'contingentPersonId': instance.contingentPersonId,
       'photo': const ImagePathConverter().toJson(instance.photo),

@@ -12,7 +12,7 @@ part of 'competencies_result_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$CompetenciesResultModel {
@@ -64,23 +64,25 @@ class _$CompetenciesResultModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_CompetenciesResultModelCopyWith<$Res>
+abstract class _$$CompetenciesResultModelImplCopyWith<$Res>
     implements $CompetenciesResultModelCopyWith<$Res> {
-  factory _$$_CompetenciesResultModelCopyWith(_$_CompetenciesResultModel value,
-          $Res Function(_$_CompetenciesResultModel) then) =
-      __$$_CompetenciesResultModelCopyWithImpl<$Res>;
+  factory _$$CompetenciesResultModelImplCopyWith(
+          _$CompetenciesResultModelImpl value,
+          $Res Function(_$CompetenciesResultModelImpl) then) =
+      __$$CompetenciesResultModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<CompetencyModel> skills, List<CompetencyModel> subjectAreas});
 }
 
 /// @nodoc
-class __$$_CompetenciesResultModelCopyWithImpl<$Res>
+class __$$CompetenciesResultModelImplCopyWithImpl<$Res>
     extends _$CompetenciesResultModelCopyWithImpl<$Res,
-        _$_CompetenciesResultModel>
-    implements _$$_CompetenciesResultModelCopyWith<$Res> {
-  __$$_CompetenciesResultModelCopyWithImpl(_$_CompetenciesResultModel _value,
-      $Res Function(_$_CompetenciesResultModel) _then)
+        _$CompetenciesResultModelImpl>
+    implements _$$CompetenciesResultModelImplCopyWith<$Res> {
+  __$$CompetenciesResultModelImplCopyWithImpl(
+      _$CompetenciesResultModelImpl _value,
+      $Res Function(_$CompetenciesResultModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -89,7 +91,7 @@ class __$$_CompetenciesResultModelCopyWithImpl<$Res>
     Object? skills = null,
     Object? subjectAreas = null,
   }) {
-    return _then(_$_CompetenciesResultModel(
+    return _then(_$CompetenciesResultModelImpl(
       skills: null == skills
           ? _value._skills
           : skills // ignore: cast_nullable_to_non_nullable
@@ -104,8 +106,8 @@ class __$$_CompetenciesResultModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CompetenciesResultModel extends _CompetenciesResultModel {
-  const _$_CompetenciesResultModel(
+class _$CompetenciesResultModelImpl extends _CompetenciesResultModel {
+  const _$CompetenciesResultModelImpl(
       {final List<CompetencyModel> skills = const [],
       final List<CompetencyModel> subjectAreas = const []})
       : _skills = skills,
@@ -136,10 +138,10 @@ class _$_CompetenciesResultModel extends _CompetenciesResultModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompetenciesResultModel &&
+            other is _$CompetenciesResultModelImpl &&
             const DeepCollectionEquality().equals(other._skills, _skills) &&
             const DeepCollectionEquality()
                 .equals(other._subjectAreas, _subjectAreas));
@@ -154,16 +156,16 @@ class _$_CompetenciesResultModel extends _CompetenciesResultModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompetenciesResultModelCopyWith<_$_CompetenciesResultModel>
-      get copyWith =>
-          __$$_CompetenciesResultModelCopyWithImpl<_$_CompetenciesResultModel>(
-              this, _$identity);
+  _$$CompetenciesResultModelImplCopyWith<_$CompetenciesResultModelImpl>
+      get copyWith => __$$CompetenciesResultModelImplCopyWithImpl<
+          _$CompetenciesResultModelImpl>(this, _$identity);
 }
 
 abstract class _CompetenciesResultModel extends CompetenciesResultModel {
   const factory _CompetenciesResultModel(
-      {final List<CompetencyModel> skills,
-      final List<CompetencyModel> subjectAreas}) = _$_CompetenciesResultModel;
+          {final List<CompetencyModel> skills,
+          final List<CompetencyModel> subjectAreas}) =
+      _$CompetenciesResultModelImpl;
   const _CompetenciesResultModel._() : super._();
 
   @override
@@ -172,6 +174,6 @@ abstract class _CompetenciesResultModel extends CompetenciesResultModel {
   List<CompetencyModel> get subjectAreas;
   @override
   @JsonKey(ignore: true)
-  _$$_CompetenciesResultModelCopyWith<_$_CompetenciesResultModel>
+  _$$CompetenciesResultModelImplCopyWith<_$CompetenciesResultModelImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

@@ -12,7 +12,7 @@ part of 'report_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ReportModel {
@@ -123,11 +123,11 @@ class _$ReportModelCopyWithImpl<$Res, $Val extends ReportModel>
 }
 
 /// @nodoc
-abstract class _$$_ReportModelCopyWith<$Res>
+abstract class _$$ReportModelImplCopyWith<$Res>
     implements $ReportModelCopyWith<$Res> {
-  factory _$$_ReportModelCopyWith(
-          _$_ReportModel value, $Res Function(_$_ReportModel) then) =
-      __$$_ReportModelCopyWithImpl<$Res>;
+  factory _$$ReportModelImplCopyWith(
+          _$ReportModelImpl value, $Res Function(_$ReportModelImpl) then) =
+      __$$ReportModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -146,11 +146,11 @@ abstract class _$$_ReportModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ReportModelCopyWithImpl<$Res>
-    extends _$ReportModelCopyWithImpl<$Res, _$_ReportModel>
-    implements _$$_ReportModelCopyWith<$Res> {
-  __$$_ReportModelCopyWithImpl(
-      _$_ReportModel _value, $Res Function(_$_ReportModel) _then)
+class __$$ReportModelImplCopyWithImpl<$Res>
+    extends _$ReportModelCopyWithImpl<$Res, _$ReportModelImpl>
+    implements _$$ReportModelImplCopyWith<$Res> {
+  __$$ReportModelImplCopyWithImpl(
+      _$ReportModelImpl _value, $Res Function(_$ReportModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -164,7 +164,7 @@ class __$$_ReportModelCopyWithImpl<$Res>
     Object? period = freezed,
     Object? canReplace = null,
   }) {
-    return _then(_$_ReportModel(
+    return _then(_$ReportModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -199,8 +199,8 @@ class __$$_ReportModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ReportModel implements _ReportModel {
-  const _$_ReportModel(
+class _$ReportModelImpl implements _ReportModel {
+  const _$ReportModelImpl(
       {required this.id,
       required this.publicationDate,
       required this.documentLink,
@@ -230,10 +230,10 @@ class _$_ReportModel implements _ReportModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ReportModel &&
+            other is _$ReportModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.publicationDate, publicationDate) ||
                 other.publicationDate == publicationDate) &&
@@ -254,8 +254,8 @@ class _$_ReportModel implements _ReportModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ReportModelCopyWith<_$_ReportModel> get copyWith =>
-      __$$_ReportModelCopyWithImpl<_$_ReportModel>(this, _$identity);
+  _$$ReportModelImplCopyWith<_$ReportModelImpl> get copyWith =>
+      __$$ReportModelImplCopyWithImpl<_$ReportModelImpl>(this, _$identity);
 }
 
 abstract class _ReportModel implements ReportModel {
@@ -266,7 +266,7 @@ abstract class _ReportModel implements ReportModel {
       required final String documentName,
       required final ReportProjectModel project,
       final ReportPeriodModel? period,
-      required final bool canReplace}) = _$_ReportModel;
+      required final bool canReplace}) = _$ReportModelImpl;
 
   @override
   String get id;
@@ -284,6 +284,6 @@ abstract class _ReportModel implements ReportModel {
   bool get canReplace;
   @override
   @JsonKey(ignore: true)
-  _$$_ReportModelCopyWith<_$_ReportModel> get copyWith =>
+  _$$ReportModelImplCopyWith<_$ReportModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

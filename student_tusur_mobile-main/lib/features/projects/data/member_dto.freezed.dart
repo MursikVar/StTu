@@ -12,7 +12,7 @@ part of 'member_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 MemberDto _$MemberDtoFromJson(Map<String, dynamic> json) {
   return _MemberDto.fromJson(json);
@@ -117,10 +117,11 @@ class _$MemberDtoCopyWithImpl<$Res, $Val extends MemberDto>
 }
 
 /// @nodoc
-abstract class _$$_MemberDtoCopyWith<$Res> implements $MemberDtoCopyWith<$Res> {
-  factory _$$_MemberDtoCopyWith(
-          _$_MemberDto value, $Res Function(_$_MemberDto) then) =
-      __$$_MemberDtoCopyWithImpl<$Res>;
+abstract class _$$MemberDtoImplCopyWith<$Res>
+    implements $MemberDtoCopyWith<$Res> {
+  factory _$$MemberDtoImplCopyWith(
+          _$MemberDtoImpl value, $Res Function(_$MemberDtoImpl) then) =
+      __$$MemberDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -137,11 +138,11 @@ abstract class _$$_MemberDtoCopyWith<$Res> implements $MemberDtoCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_MemberDtoCopyWithImpl<$Res>
-    extends _$MemberDtoCopyWithImpl<$Res, _$_MemberDto>
-    implements _$$_MemberDtoCopyWith<$Res> {
-  __$$_MemberDtoCopyWithImpl(
-      _$_MemberDto _value, $Res Function(_$_MemberDto) _then)
+class __$$MemberDtoImplCopyWithImpl<$Res>
+    extends _$MemberDtoCopyWithImpl<$Res, _$MemberDtoImpl>
+    implements _$$MemberDtoImplCopyWith<$Res> {
+  __$$MemberDtoImplCopyWithImpl(
+      _$MemberDtoImpl _value, $Res Function(_$MemberDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -153,7 +154,7 @@ class __$$_MemberDtoCopyWithImpl<$Res>
     Object? student = freezed,
     Object? review = freezed,
   }) {
-    return _then(_$_MemberDto(
+    return _then(_$MemberDtoImpl(
       contingentPersonId: null == contingentPersonId
           ? _value.contingentPersonId
           : contingentPersonId // ignore: cast_nullable_to_non_nullable
@@ -180,16 +181,16 @@ class __$$_MemberDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_MemberDto implements _MemberDto {
-  const _$_MemberDto(
+class _$MemberDtoImpl implements _MemberDto {
+  const _$MemberDtoImpl(
       {required this.contingentPersonId,
       required this.projectRoleId,
       this.id,
       this.student,
       this.review});
 
-  factory _$_MemberDto.fromJson(Map<String, dynamic> json) =>
-      _$$_MemberDtoFromJson(json);
+  factory _$MemberDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$MemberDtoImplFromJson(json);
 
   @override
   final int contingentPersonId;
@@ -208,10 +209,10 @@ class _$_MemberDto implements _MemberDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_MemberDto &&
+            other is _$MemberDtoImpl &&
             (identical(other.contingentPersonId, contingentPersonId) ||
                 other.contingentPersonId == contingentPersonId) &&
             (identical(other.projectRoleId, projectRoleId) ||
@@ -229,12 +230,12 @@ class _$_MemberDto implements _MemberDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_MemberDtoCopyWith<_$_MemberDto> get copyWith =>
-      __$$_MemberDtoCopyWithImpl<_$_MemberDto>(this, _$identity);
+  _$$MemberDtoImplCopyWith<_$MemberDtoImpl> get copyWith =>
+      __$$MemberDtoImplCopyWithImpl<_$MemberDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_MemberDtoToJson(
+    return _$$MemberDtoImplToJson(
       this,
     );
   }
@@ -246,10 +247,10 @@ abstract class _MemberDto implements MemberDto {
       required final int projectRoleId,
       final int? id,
       final StudentDto? student,
-      final ReviewDto? review}) = _$_MemberDto;
+      final ReviewDto? review}) = _$MemberDtoImpl;
 
   factory _MemberDto.fromJson(Map<String, dynamic> json) =
-      _$_MemberDto.fromJson;
+      _$MemberDtoImpl.fromJson;
 
   @override
   int get contingentPersonId;
@@ -263,7 +264,7 @@ abstract class _MemberDto implements MemberDto {
   ReviewDto? get review;
   @override
   @JsonKey(ignore: true)
-  _$$_MemberDtoCopyWith<_$_MemberDto> get copyWith =>
+  _$$MemberDtoImplCopyWith<_$MemberDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -366,11 +367,11 @@ class _$StudentDtoCopyWithImpl<$Res, $Val extends StudentDto>
 }
 
 /// @nodoc
-abstract class _$$_StudentDtoCopyWith<$Res>
+abstract class _$$StudentDtoImplCopyWith<$Res>
     implements $StudentDtoCopyWith<$Res> {
-  factory _$$_StudentDtoCopyWith(
-          _$_StudentDto value, $Res Function(_$_StudentDto) then) =
-      __$$_StudentDtoCopyWithImpl<$Res>;
+  factory _$$StudentDtoImplCopyWith(
+          _$StudentDtoImpl value, $Res Function(_$StudentDtoImpl) then) =
+      __$$StudentDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -385,11 +386,11 @@ abstract class _$$_StudentDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_StudentDtoCopyWithImpl<$Res>
-    extends _$StudentDtoCopyWithImpl<$Res, _$_StudentDto>
-    implements _$$_StudentDtoCopyWith<$Res> {
-  __$$_StudentDtoCopyWithImpl(
-      _$_StudentDto _value, $Res Function(_$_StudentDto) _then)
+class __$$StudentDtoImplCopyWithImpl<$Res>
+    extends _$StudentDtoCopyWithImpl<$Res, _$StudentDtoImpl>
+    implements _$$StudentDtoImplCopyWith<$Res> {
+  __$$StudentDtoImplCopyWithImpl(
+      _$StudentDtoImpl _value, $Res Function(_$StudentDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -404,7 +405,7 @@ class __$$_StudentDtoCopyWithImpl<$Res>
     Object? course = null,
     Object? group = null,
   }) {
-    return _then(_$_StudentDto(
+    return _then(_$StudentDtoImpl(
       contingentPersonId: null == contingentPersonId
           ? _value.contingentPersonId
           : contingentPersonId // ignore: cast_nullable_to_non_nullable
@@ -443,8 +444,8 @@ class __$$_StudentDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_StudentDto extends _StudentDto {
-  const _$_StudentDto(
+class _$StudentDtoImpl extends _StudentDto {
+  const _$StudentDtoImpl(
       {required this.contingentPersonId,
       @ImagePathConverter() this.photo,
       required this.lastName,
@@ -455,8 +456,8 @@ class _$_StudentDto extends _StudentDto {
       required this.group})
       : super._();
 
-  factory _$_StudentDto.fromJson(Map<String, dynamic> json) =>
-      _$$_StudentDtoFromJson(json);
+  factory _$StudentDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$StudentDtoImplFromJson(json);
 
   @override
   final int contingentPersonId;
@@ -483,10 +484,10 @@ class _$_StudentDto extends _StudentDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_StudentDto &&
+            other is _$StudentDtoImpl &&
             (identical(other.contingentPersonId, contingentPersonId) ||
                 other.contingentPersonId == contingentPersonId) &&
             (identical(other.photo, photo) || other.photo == photo) &&
@@ -509,12 +510,12 @@ class _$_StudentDto extends _StudentDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_StudentDtoCopyWith<_$_StudentDto> get copyWith =>
-      __$$_StudentDtoCopyWithImpl<_$_StudentDto>(this, _$identity);
+  _$$StudentDtoImplCopyWith<_$StudentDtoImpl> get copyWith =>
+      __$$StudentDtoImplCopyWithImpl<_$StudentDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_StudentDtoToJson(
+    return _$$StudentDtoImplToJson(
       this,
     );
   }
@@ -529,11 +530,11 @@ abstract class _StudentDto extends StudentDto {
       final String secondName,
       required final String sex,
       required final int course,
-      required final String group}) = _$_StudentDto;
+      required final String group}) = _$StudentDtoImpl;
   const _StudentDto._() : super._();
 
   factory _StudentDto.fromJson(Map<String, dynamic> json) =
-      _$_StudentDto.fromJson;
+      _$StudentDtoImpl.fromJson;
 
   @override
   int get contingentPersonId;
@@ -554,6 +555,6 @@ abstract class _StudentDto extends StudentDto {
   String get group;
   @override
   @JsonKey(ignore: true)
-  _$$_StudentDtoCopyWith<_$_StudentDto> get copyWith =>
+  _$$StudentDtoImplCopyWith<_$StudentDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

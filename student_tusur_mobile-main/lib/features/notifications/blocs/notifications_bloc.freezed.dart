@@ -12,7 +12,7 @@ part of 'notifications_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$NotificationsEvent {
@@ -87,25 +87,25 @@ class _$NotificationsEventCopyWithImpl<$Res, $Val extends NotificationsEvent>
 }
 
 /// @nodoc
-abstract class _$$_NotificationsLoadedCopyWith<$Res> {
-  factory _$$_NotificationsLoadedCopyWith(_$_NotificationsLoaded value,
-          $Res Function(_$_NotificationsLoaded) then) =
-      __$$_NotificationsLoadedCopyWithImpl<$Res>;
+abstract class _$$NotificationsLoadedImplCopyWith<$Res> {
+  factory _$$NotificationsLoadedImplCopyWith(_$NotificationsLoadedImpl value,
+          $Res Function(_$NotificationsLoadedImpl) then) =
+      __$$NotificationsLoadedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_NotificationsLoadedCopyWithImpl<$Res>
-    extends _$NotificationsEventCopyWithImpl<$Res, _$_NotificationsLoaded>
-    implements _$$_NotificationsLoadedCopyWith<$Res> {
-  __$$_NotificationsLoadedCopyWithImpl(_$_NotificationsLoaded _value,
-      $Res Function(_$_NotificationsLoaded) _then)
+class __$$NotificationsLoadedImplCopyWithImpl<$Res>
+    extends _$NotificationsEventCopyWithImpl<$Res, _$NotificationsLoadedImpl>
+    implements _$$NotificationsLoadedImplCopyWith<$Res> {
+  __$$NotificationsLoadedImplCopyWithImpl(_$NotificationsLoadedImpl _value,
+      $Res Function(_$NotificationsLoadedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_NotificationsLoaded implements _NotificationsLoaded {
-  const _$_NotificationsLoaded();
+class _$NotificationsLoadedImpl implements _NotificationsLoaded {
+  const _$NotificationsLoadedImpl();
 
   @override
   String toString() {
@@ -113,9 +113,10 @@ class _$_NotificationsLoaded implements _NotificationsLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_NotificationsLoaded);
+        (other.runtimeType == runtimeType &&
+            other is _$NotificationsLoadedImpl);
   }
 
   @override
@@ -197,24 +198,24 @@ class _$_NotificationsLoaded implements _NotificationsLoaded {
 }
 
 abstract class _NotificationsLoaded implements NotificationsEvent {
-  const factory _NotificationsLoaded() = _$_NotificationsLoaded;
+  const factory _NotificationsLoaded() = _$NotificationsLoadedImpl;
 }
 
 /// @nodoc
-abstract class _$$_NotificationsReadCopyWith<$Res> {
-  factory _$$_NotificationsReadCopyWith(_$_NotificationsRead value,
-          $Res Function(_$_NotificationsRead) then) =
-      __$$_NotificationsReadCopyWithImpl<$Res>;
+abstract class _$$NotificationsReadImplCopyWith<$Res> {
+  factory _$$NotificationsReadImplCopyWith(_$NotificationsReadImpl value,
+          $Res Function(_$NotificationsReadImpl) then) =
+      __$$NotificationsReadImplCopyWithImpl<$Res>;
   @useResult
   $Res call({NotificationModel model});
 }
 
 /// @nodoc
-class __$$_NotificationsReadCopyWithImpl<$Res>
-    extends _$NotificationsEventCopyWithImpl<$Res, _$_NotificationsRead>
-    implements _$$_NotificationsReadCopyWith<$Res> {
-  __$$_NotificationsReadCopyWithImpl(
-      _$_NotificationsRead _value, $Res Function(_$_NotificationsRead) _then)
+class __$$NotificationsReadImplCopyWithImpl<$Res>
+    extends _$NotificationsEventCopyWithImpl<$Res, _$NotificationsReadImpl>
+    implements _$$NotificationsReadImplCopyWith<$Res> {
+  __$$NotificationsReadImplCopyWithImpl(_$NotificationsReadImpl _value,
+      $Res Function(_$NotificationsReadImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -222,7 +223,7 @@ class __$$_NotificationsReadCopyWithImpl<$Res>
   $Res call({
     Object? model = null,
   }) {
-    return _then(_$_NotificationsRead(
+    return _then(_$NotificationsReadImpl(
       null == model
           ? _value.model
           : model // ignore: cast_nullable_to_non_nullable
@@ -233,8 +234,8 @@ class __$$_NotificationsReadCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_NotificationsRead implements _NotificationsRead {
-  const _$_NotificationsRead(this.model);
+class _$NotificationsReadImpl implements _NotificationsRead {
+  const _$NotificationsReadImpl(this.model);
 
   @override
   final NotificationModel model;
@@ -245,10 +246,10 @@ class _$_NotificationsRead implements _NotificationsRead {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_NotificationsRead &&
+            other is _$NotificationsReadImpl &&
             (identical(other.model, model) || other.model == model));
   }
 
@@ -258,8 +259,8 @@ class _$_NotificationsRead implements _NotificationsRead {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_NotificationsReadCopyWith<_$_NotificationsRead> get copyWith =>
-      __$$_NotificationsReadCopyWithImpl<_$_NotificationsRead>(
+  _$$NotificationsReadImplCopyWith<_$NotificationsReadImpl> get copyWith =>
+      __$$NotificationsReadImplCopyWithImpl<_$NotificationsReadImpl>(
           this, _$identity);
 
   @override
@@ -339,29 +340,29 @@ class _$_NotificationsRead implements _NotificationsRead {
 
 abstract class _NotificationsRead implements NotificationsEvent {
   const factory _NotificationsRead(final NotificationModel model) =
-      _$_NotificationsRead;
+      _$NotificationsReadImpl;
 
   NotificationModel get model;
   @JsonKey(ignore: true)
-  _$$_NotificationsReadCopyWith<_$_NotificationsRead> get copyWith =>
+  _$$NotificationsReadImplCopyWith<_$NotificationsReadImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_NotificationsDeletedCopyWith<$Res> {
-  factory _$$_NotificationsDeletedCopyWith(_$_NotificationsDeleted value,
-          $Res Function(_$_NotificationsDeleted) then) =
-      __$$_NotificationsDeletedCopyWithImpl<$Res>;
+abstract class _$$NotificationsDeletedImplCopyWith<$Res> {
+  factory _$$NotificationsDeletedImplCopyWith(_$NotificationsDeletedImpl value,
+          $Res Function(_$NotificationsDeletedImpl) then) =
+      __$$NotificationsDeletedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({NotificationModel model});
 }
 
 /// @nodoc
-class __$$_NotificationsDeletedCopyWithImpl<$Res>
-    extends _$NotificationsEventCopyWithImpl<$Res, _$_NotificationsDeleted>
-    implements _$$_NotificationsDeletedCopyWith<$Res> {
-  __$$_NotificationsDeletedCopyWithImpl(_$_NotificationsDeleted _value,
-      $Res Function(_$_NotificationsDeleted) _then)
+class __$$NotificationsDeletedImplCopyWithImpl<$Res>
+    extends _$NotificationsEventCopyWithImpl<$Res, _$NotificationsDeletedImpl>
+    implements _$$NotificationsDeletedImplCopyWith<$Res> {
+  __$$NotificationsDeletedImplCopyWithImpl(_$NotificationsDeletedImpl _value,
+      $Res Function(_$NotificationsDeletedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -369,7 +370,7 @@ class __$$_NotificationsDeletedCopyWithImpl<$Res>
   $Res call({
     Object? model = null,
   }) {
-    return _then(_$_NotificationsDeleted(
+    return _then(_$NotificationsDeletedImpl(
       null == model
           ? _value.model
           : model // ignore: cast_nullable_to_non_nullable
@@ -380,8 +381,8 @@ class __$$_NotificationsDeletedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_NotificationsDeleted implements _NotificationsDeleted {
-  const _$_NotificationsDeleted(this.model);
+class _$NotificationsDeletedImpl implements _NotificationsDeleted {
+  const _$NotificationsDeletedImpl(this.model);
 
   @override
   final NotificationModel model;
@@ -392,10 +393,10 @@ class _$_NotificationsDeleted implements _NotificationsDeleted {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_NotificationsDeleted &&
+            other is _$NotificationsDeletedImpl &&
             (identical(other.model, model) || other.model == model));
   }
 
@@ -405,9 +406,10 @@ class _$_NotificationsDeleted implements _NotificationsDeleted {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_NotificationsDeletedCopyWith<_$_NotificationsDeleted> get copyWith =>
-      __$$_NotificationsDeletedCopyWithImpl<_$_NotificationsDeleted>(
-          this, _$identity);
+  _$$NotificationsDeletedImplCopyWith<_$NotificationsDeletedImpl>
+      get copyWith =>
+          __$$NotificationsDeletedImplCopyWithImpl<_$NotificationsDeletedImpl>(
+              this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -486,29 +488,29 @@ class _$_NotificationsDeleted implements _NotificationsDeleted {
 
 abstract class _NotificationsDeleted implements NotificationsEvent {
   const factory _NotificationsDeleted(final NotificationModel model) =
-      _$_NotificationsDeleted;
+      _$NotificationsDeletedImpl;
 
   NotificationModel get model;
   @JsonKey(ignore: true)
-  _$$_NotificationsDeletedCopyWith<_$_NotificationsDeleted> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$NotificationsDeletedImplCopyWith<_$NotificationsDeletedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_NotificationsAddedCopyWith<$Res> {
-  factory _$$_NotificationsAddedCopyWith(_$_NotificationsAdded value,
-          $Res Function(_$_NotificationsAdded) then) =
-      __$$_NotificationsAddedCopyWithImpl<$Res>;
+abstract class _$$NotificationsAddedImplCopyWith<$Res> {
+  factory _$$NotificationsAddedImplCopyWith(_$NotificationsAddedImpl value,
+          $Res Function(_$NotificationsAddedImpl) then) =
+      __$$NotificationsAddedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({NotificationModel model});
 }
 
 /// @nodoc
-class __$$_NotificationsAddedCopyWithImpl<$Res>
-    extends _$NotificationsEventCopyWithImpl<$Res, _$_NotificationsAdded>
-    implements _$$_NotificationsAddedCopyWith<$Res> {
-  __$$_NotificationsAddedCopyWithImpl(
-      _$_NotificationsAdded _value, $Res Function(_$_NotificationsAdded) _then)
+class __$$NotificationsAddedImplCopyWithImpl<$Res>
+    extends _$NotificationsEventCopyWithImpl<$Res, _$NotificationsAddedImpl>
+    implements _$$NotificationsAddedImplCopyWith<$Res> {
+  __$$NotificationsAddedImplCopyWithImpl(_$NotificationsAddedImpl _value,
+      $Res Function(_$NotificationsAddedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -516,7 +518,7 @@ class __$$_NotificationsAddedCopyWithImpl<$Res>
   $Res call({
     Object? model = null,
   }) {
-    return _then(_$_NotificationsAdded(
+    return _then(_$NotificationsAddedImpl(
       null == model
           ? _value.model
           : model // ignore: cast_nullable_to_non_nullable
@@ -527,8 +529,8 @@ class __$$_NotificationsAddedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_NotificationsAdded implements _NotificationsAdded {
-  const _$_NotificationsAdded(this.model);
+class _$NotificationsAddedImpl implements _NotificationsAdded {
+  const _$NotificationsAddedImpl(this.model);
 
   @override
   final NotificationModel model;
@@ -539,10 +541,10 @@ class _$_NotificationsAdded implements _NotificationsAdded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_NotificationsAdded &&
+            other is _$NotificationsAddedImpl &&
             (identical(other.model, model) || other.model == model));
   }
 
@@ -552,8 +554,8 @@ class _$_NotificationsAdded implements _NotificationsAdded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_NotificationsAddedCopyWith<_$_NotificationsAdded> get copyWith =>
-      __$$_NotificationsAddedCopyWithImpl<_$_NotificationsAdded>(
+  _$$NotificationsAddedImplCopyWith<_$NotificationsAddedImpl> get copyWith =>
+      __$$NotificationsAddedImplCopyWithImpl<_$NotificationsAddedImpl>(
           this, _$identity);
 
   @override
@@ -633,11 +635,11 @@ class _$_NotificationsAdded implements _NotificationsAdded {
 
 abstract class _NotificationsAdded implements NotificationsEvent {
   const factory _NotificationsAdded(final NotificationModel model) =
-      _$_NotificationsAdded;
+      _$NotificationsAddedImpl;
 
   NotificationModel get model;
   @JsonKey(ignore: true)
-  _$$_NotificationsAddedCopyWith<_$_NotificationsAdded> get copyWith =>
+  _$$NotificationsAddedImplCopyWith<_$NotificationsAddedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -720,25 +722,25 @@ class _$NotificationsStateCopyWithImpl<$Res, $Val extends NotificationsState>
 }
 
 /// @nodoc
-abstract class _$$_NotificationsLoadingCopyWith<$Res> {
-  factory _$$_NotificationsLoadingCopyWith(_$_NotificationsLoading value,
-          $Res Function(_$_NotificationsLoading) then) =
-      __$$_NotificationsLoadingCopyWithImpl<$Res>;
+abstract class _$$NotificationsLoadingImplCopyWith<$Res> {
+  factory _$$NotificationsLoadingImplCopyWith(_$NotificationsLoadingImpl value,
+          $Res Function(_$NotificationsLoadingImpl) then) =
+      __$$NotificationsLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_NotificationsLoadingCopyWithImpl<$Res>
-    extends _$NotificationsStateCopyWithImpl<$Res, _$_NotificationsLoading>
-    implements _$$_NotificationsLoadingCopyWith<$Res> {
-  __$$_NotificationsLoadingCopyWithImpl(_$_NotificationsLoading _value,
-      $Res Function(_$_NotificationsLoading) _then)
+class __$$NotificationsLoadingImplCopyWithImpl<$Res>
+    extends _$NotificationsStateCopyWithImpl<$Res, _$NotificationsLoadingImpl>
+    implements _$$NotificationsLoadingImplCopyWith<$Res> {
+  __$$NotificationsLoadingImplCopyWithImpl(_$NotificationsLoadingImpl _value,
+      $Res Function(_$NotificationsLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_NotificationsLoading implements _NotificationsLoading {
-  const _$_NotificationsLoading();
+class _$NotificationsLoadingImpl implements _NotificationsLoading {
+  const _$NotificationsLoadingImpl();
 
   @override
   String toString() {
@@ -746,9 +748,10 @@ class _$_NotificationsLoading implements _NotificationsLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_NotificationsLoading);
+        (other.runtimeType == runtimeType &&
+            other is _$NotificationsLoadingImpl);
   }
 
   @override
@@ -836,29 +839,29 @@ class _$_NotificationsLoading implements _NotificationsLoading {
 }
 
 abstract class _NotificationsLoading implements NotificationsState {
-  const factory _NotificationsLoading() = _$_NotificationsLoading;
+  const factory _NotificationsLoading() = _$NotificationsLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_NotificationsFailureCopyWith<$Res> {
-  factory _$$_NotificationsFailureCopyWith(_$_NotificationsFailure value,
-          $Res Function(_$_NotificationsFailure) then) =
-      __$$_NotificationsFailureCopyWithImpl<$Res>;
+abstract class _$$NotificationsFailureImplCopyWith<$Res> {
+  factory _$$NotificationsFailureImplCopyWith(_$NotificationsFailureImpl value,
+          $Res Function(_$NotificationsFailureImpl) then) =
+      __$$NotificationsFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_NotificationsFailureCopyWithImpl<$Res>
-    extends _$NotificationsStateCopyWithImpl<$Res, _$_NotificationsFailure>
-    implements _$$_NotificationsFailureCopyWith<$Res> {
-  __$$_NotificationsFailureCopyWithImpl(_$_NotificationsFailure _value,
-      $Res Function(_$_NotificationsFailure) _then)
+class __$$NotificationsFailureImplCopyWithImpl<$Res>
+    extends _$NotificationsStateCopyWithImpl<$Res, _$NotificationsFailureImpl>
+    implements _$$NotificationsFailureImplCopyWith<$Res> {
+  __$$NotificationsFailureImplCopyWithImpl(_$NotificationsFailureImpl _value,
+      $Res Function(_$NotificationsFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_NotificationsFailure implements _NotificationsFailure {
-  const _$_NotificationsFailure();
+class _$NotificationsFailureImpl implements _NotificationsFailure {
+  const _$NotificationsFailureImpl();
 
   @override
   String toString() {
@@ -866,9 +869,10 @@ class _$_NotificationsFailure implements _NotificationsFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_NotificationsFailure);
+        (other.runtimeType == runtimeType &&
+            other is _$NotificationsFailureImpl);
   }
 
   @override
@@ -956,24 +960,24 @@ class _$_NotificationsFailure implements _NotificationsFailure {
 }
 
 abstract class _NotificationsFailure implements NotificationsState {
-  const factory _NotificationsFailure() = _$_NotificationsFailure;
+  const factory _NotificationsFailure() = _$NotificationsFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$_NotificationsSuccessCopyWith<$Res> {
-  factory _$$_NotificationsSuccessCopyWith(_$_NotificationsSuccess value,
-          $Res Function(_$_NotificationsSuccess) then) =
-      __$$_NotificationsSuccessCopyWithImpl<$Res>;
+abstract class _$$NotificationsSuccessImplCopyWith<$Res> {
+  factory _$$NotificationsSuccessImplCopyWith(_$NotificationsSuccessImpl value,
+          $Res Function(_$NotificationsSuccessImpl) then) =
+      __$$NotificationsSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({List<NotificationModel> read, List<NotificationModel> unread});
 }
 
 /// @nodoc
-class __$$_NotificationsSuccessCopyWithImpl<$Res>
-    extends _$NotificationsStateCopyWithImpl<$Res, _$_NotificationsSuccess>
-    implements _$$_NotificationsSuccessCopyWith<$Res> {
-  __$$_NotificationsSuccessCopyWithImpl(_$_NotificationsSuccess _value,
-      $Res Function(_$_NotificationsSuccess) _then)
+class __$$NotificationsSuccessImplCopyWithImpl<$Res>
+    extends _$NotificationsStateCopyWithImpl<$Res, _$NotificationsSuccessImpl>
+    implements _$$NotificationsSuccessImplCopyWith<$Res> {
+  __$$NotificationsSuccessImplCopyWithImpl(_$NotificationsSuccessImpl _value,
+      $Res Function(_$NotificationsSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -982,7 +986,7 @@ class __$$_NotificationsSuccessCopyWithImpl<$Res>
     Object? read = null,
     Object? unread = null,
   }) {
-    return _then(_$_NotificationsSuccess(
+    return _then(_$NotificationsSuccessImpl(
       read: null == read
           ? _value._read
           : read // ignore: cast_nullable_to_non_nullable
@@ -997,8 +1001,8 @@ class __$$_NotificationsSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_NotificationsSuccess implements _NotificationsSuccess {
-  const _$_NotificationsSuccess(
+class _$NotificationsSuccessImpl implements _NotificationsSuccess {
+  const _$NotificationsSuccessImpl(
       {required final List<NotificationModel> read,
       required final List<NotificationModel> unread})
       : _read = read,
@@ -1026,10 +1030,10 @@ class _$_NotificationsSuccess implements _NotificationsSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_NotificationsSuccess &&
+            other is _$NotificationsSuccessImpl &&
             const DeepCollectionEquality().equals(other._read, _read) &&
             const DeepCollectionEquality().equals(other._unread, _unread));
   }
@@ -1043,9 +1047,10 @@ class _$_NotificationsSuccess implements _NotificationsSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_NotificationsSuccessCopyWith<_$_NotificationsSuccess> get copyWith =>
-      __$$_NotificationsSuccessCopyWithImpl<_$_NotificationsSuccess>(
-          this, _$identity);
+  _$$NotificationsSuccessImplCopyWith<_$NotificationsSuccessImpl>
+      get copyWith =>
+          __$$NotificationsSuccessImplCopyWithImpl<_$NotificationsSuccessImpl>(
+              this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -1130,36 +1135,37 @@ class _$_NotificationsSuccess implements _NotificationsSuccess {
 
 abstract class _NotificationsSuccess implements NotificationsState {
   const factory _NotificationsSuccess(
-      {required final List<NotificationModel> read,
-      required final List<NotificationModel> unread}) = _$_NotificationsSuccess;
+          {required final List<NotificationModel> read,
+          required final List<NotificationModel> unread}) =
+      _$NotificationsSuccessImpl;
 
   List<NotificationModel> get read;
   List<NotificationModel> get unread;
   @JsonKey(ignore: true)
-  _$$_NotificationsSuccessCopyWith<_$_NotificationsSuccess> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$NotificationsSuccessImplCopyWith<_$NotificationsSuccessImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_NotificationsEmptyCopyWith<$Res> {
-  factory _$$_NotificationsEmptyCopyWith(_$_NotificationsEmpty value,
-          $Res Function(_$_NotificationsEmpty) then) =
-      __$$_NotificationsEmptyCopyWithImpl<$Res>;
+abstract class _$$NotificationsEmptyImplCopyWith<$Res> {
+  factory _$$NotificationsEmptyImplCopyWith(_$NotificationsEmptyImpl value,
+          $Res Function(_$NotificationsEmptyImpl) then) =
+      __$$NotificationsEmptyImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_NotificationsEmptyCopyWithImpl<$Res>
-    extends _$NotificationsStateCopyWithImpl<$Res, _$_NotificationsEmpty>
-    implements _$$_NotificationsEmptyCopyWith<$Res> {
-  __$$_NotificationsEmptyCopyWithImpl(
-      _$_NotificationsEmpty _value, $Res Function(_$_NotificationsEmpty) _then)
+class __$$NotificationsEmptyImplCopyWithImpl<$Res>
+    extends _$NotificationsStateCopyWithImpl<$Res, _$NotificationsEmptyImpl>
+    implements _$$NotificationsEmptyImplCopyWith<$Res> {
+  __$$NotificationsEmptyImplCopyWithImpl(_$NotificationsEmptyImpl _value,
+      $Res Function(_$NotificationsEmptyImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_NotificationsEmpty implements _NotificationsEmpty {
-  const _$_NotificationsEmpty();
+class _$NotificationsEmptyImpl implements _NotificationsEmpty {
+  const _$NotificationsEmptyImpl();
 
   @override
   String toString() {
@@ -1167,9 +1173,9 @@ class _$_NotificationsEmpty implements _NotificationsEmpty {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_NotificationsEmpty);
+        (other.runtimeType == runtimeType && other is _$NotificationsEmptyImpl);
   }
 
   @override
@@ -1257,5 +1263,5 @@ class _$_NotificationsEmpty implements _NotificationsEmpty {
 }
 
 abstract class _NotificationsEmpty implements NotificationsState {
-  const factory _NotificationsEmpty() = _$_NotificationsEmpty;
+  const factory _NotificationsEmpty() = _$NotificationsEmptyImpl;
 }

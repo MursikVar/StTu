@@ -8,7 +8,7 @@ part of 'invitation_status_dto.dart';
 
 InvitationStatusDto _$InvitationStatusDtoFromJson(Map<String, dynamic> json) =>
     InvitationStatusDto(
-      id: json['id'] as int,
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
     );
 

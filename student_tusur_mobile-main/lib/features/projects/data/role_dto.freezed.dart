@@ -12,7 +12,7 @@ part of 'role_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 RoleDto _$RoleDtoFromJson(Map<String, dynamic> json) {
   return _RoleDto.fromJson(json);
@@ -119,10 +119,10 @@ class _$RoleDtoCopyWithImpl<$Res, $Val extends RoleDto>
 }
 
 /// @nodoc
-abstract class _$$_RoleDtoCopyWith<$Res> implements $RoleDtoCopyWith<$Res> {
-  factory _$$_RoleDtoCopyWith(
-          _$_RoleDto value, $Res Function(_$_RoleDto) then) =
-      __$$_RoleDtoCopyWithImpl<$Res>;
+abstract class _$$RoleDtoImplCopyWith<$Res> implements $RoleDtoCopyWith<$Res> {
+  factory _$$RoleDtoImplCopyWith(
+          _$RoleDtoImpl value, $Res Function(_$RoleDtoImpl) then) =
+      __$$RoleDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -140,10 +140,11 @@ abstract class _$$_RoleDtoCopyWith<$Res> implements $RoleDtoCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_RoleDtoCopyWithImpl<$Res>
-    extends _$RoleDtoCopyWithImpl<$Res, _$_RoleDto>
-    implements _$$_RoleDtoCopyWith<$Res> {
-  __$$_RoleDtoCopyWithImpl(_$_RoleDto _value, $Res Function(_$_RoleDto) _then)
+class __$$RoleDtoImplCopyWithImpl<$Res>
+    extends _$RoleDtoCopyWithImpl<$Res, _$RoleDtoImpl>
+    implements _$$RoleDtoImplCopyWith<$Res> {
+  __$$RoleDtoImplCopyWithImpl(
+      _$RoleDtoImpl _value, $Res Function(_$RoleDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -156,7 +157,7 @@ class __$$_RoleDtoCopyWithImpl<$Res>
     Object? needCompetencies = null,
     Object? willCompetencies = null,
   }) {
-    return _then(_$_RoleDto(
+    return _then(_$RoleDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -187,8 +188,8 @@ class __$$_RoleDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_RoleDto extends _RoleDto {
-  const _$_RoleDto(
+class _$RoleDtoImpl extends _RoleDto {
+  const _$RoleDtoImpl(
       {required this.id,
       required this.role,
       this.workload = '',
@@ -199,8 +200,8 @@ class _$_RoleDto extends _RoleDto {
         _willCompetencies = willCompetencies,
         super._();
 
-  factory _$_RoleDto.fromJson(Map<String, dynamic> json) =>
-      _$$_RoleDtoFromJson(json);
+  factory _$RoleDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$RoleDtoImplFromJson(json);
 
   @override
   final int id;
@@ -237,10 +238,10 @@ class _$_RoleDto extends _RoleDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_RoleDto &&
+            other is _$RoleDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.role, role) || other.role == role) &&
             (identical(other.workload, workload) ||
@@ -267,12 +268,12 @@ class _$_RoleDto extends _RoleDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_RoleDtoCopyWith<_$_RoleDto> get copyWith =>
-      __$$_RoleDtoCopyWithImpl<_$_RoleDto>(this, _$identity);
+  _$$RoleDtoImplCopyWith<_$RoleDtoImpl> get copyWith =>
+      __$$RoleDtoImplCopyWithImpl<_$RoleDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_RoleDtoToJson(
+    return _$$RoleDtoImplToJson(
       this,
     );
   }
@@ -285,10 +286,10 @@ abstract class _RoleDto extends RoleDto {
       final String workload,
       final ValueDto? workFormat,
       final List<ValueDto> needCompetencies,
-      final List<ValueDto> willCompetencies}) = _$_RoleDto;
+      final List<ValueDto> willCompetencies}) = _$RoleDtoImpl;
   const _RoleDto._() : super._();
 
-  factory _RoleDto.fromJson(Map<String, dynamic> json) = _$_RoleDto.fromJson;
+  factory _RoleDto.fromJson(Map<String, dynamic> json) = _$RoleDtoImpl.fromJson;
 
   @override
   int get id;
@@ -304,7 +305,7 @@ abstract class _RoleDto extends RoleDto {
   List<ValueDto> get willCompetencies;
   @override
   @JsonKey(ignore: true)
-  _$$_RoleDtoCopyWith<_$_RoleDto> get copyWith =>
+  _$$RoleDtoImplCopyWith<_$RoleDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -382,11 +383,11 @@ class _$RoleValueDtoCopyWithImpl<$Res, $Val extends RoleValueDto>
 }
 
 /// @nodoc
-abstract class _$$_RoleValueDtoCopyWith<$Res>
+abstract class _$$RoleValueDtoImplCopyWith<$Res>
     implements $RoleValueDtoCopyWith<$Res> {
-  factory _$$_RoleValueDtoCopyWith(
-          _$_RoleValueDto value, $Res Function(_$_RoleValueDto) then) =
-      __$$_RoleValueDtoCopyWithImpl<$Res>;
+  factory _$$RoleValueDtoImplCopyWith(
+          _$RoleValueDtoImpl value, $Res Function(_$RoleValueDtoImpl) then) =
+      __$$RoleValueDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int id, String name, RoleIcon? icon});
@@ -396,11 +397,11 @@ abstract class _$$_RoleValueDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_RoleValueDtoCopyWithImpl<$Res>
-    extends _$RoleValueDtoCopyWithImpl<$Res, _$_RoleValueDto>
-    implements _$$_RoleValueDtoCopyWith<$Res> {
-  __$$_RoleValueDtoCopyWithImpl(
-      _$_RoleValueDto _value, $Res Function(_$_RoleValueDto) _then)
+class __$$RoleValueDtoImplCopyWithImpl<$Res>
+    extends _$RoleValueDtoCopyWithImpl<$Res, _$RoleValueDtoImpl>
+    implements _$$RoleValueDtoImplCopyWith<$Res> {
+  __$$RoleValueDtoImplCopyWithImpl(
+      _$RoleValueDtoImpl _value, $Res Function(_$RoleValueDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -410,7 +411,7 @@ class __$$_RoleValueDtoCopyWithImpl<$Res>
     Object? name = null,
     Object? icon = freezed,
   }) {
-    return _then(_$_RoleValueDto(
+    return _then(_$RoleValueDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -429,11 +430,11 @@ class __$$_RoleValueDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_RoleValueDto implements _RoleValueDto {
-  const _$_RoleValueDto({required this.id, required this.name, this.icon});
+class _$RoleValueDtoImpl implements _RoleValueDto {
+  const _$RoleValueDtoImpl({required this.id, required this.name, this.icon});
 
-  factory _$_RoleValueDto.fromJson(Map<String, dynamic> json) =>
-      _$$_RoleValueDtoFromJson(json);
+  factory _$RoleValueDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$RoleValueDtoImplFromJson(json);
 
   @override
   final int id;
@@ -448,10 +449,10 @@ class _$_RoleValueDto implements _RoleValueDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_RoleValueDto &&
+            other is _$RoleValueDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.icon, icon) || other.icon == icon));
@@ -464,12 +465,12 @@ class _$_RoleValueDto implements _RoleValueDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_RoleValueDtoCopyWith<_$_RoleValueDto> get copyWith =>
-      __$$_RoleValueDtoCopyWithImpl<_$_RoleValueDto>(this, _$identity);
+  _$$RoleValueDtoImplCopyWith<_$RoleValueDtoImpl> get copyWith =>
+      __$$RoleValueDtoImplCopyWithImpl<_$RoleValueDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_RoleValueDtoToJson(
+    return _$$RoleValueDtoImplToJson(
       this,
     );
   }
@@ -479,10 +480,10 @@ abstract class _RoleValueDto implements RoleValueDto {
   const factory _RoleValueDto(
       {required final int id,
       required final String name,
-      final RoleIcon? icon}) = _$_RoleValueDto;
+      final RoleIcon? icon}) = _$RoleValueDtoImpl;
 
   factory _RoleValueDto.fromJson(Map<String, dynamic> json) =
-      _$_RoleValueDto.fromJson;
+      _$RoleValueDtoImpl.fromJson;
 
   @override
   int get id;
@@ -492,7 +493,7 @@ abstract class _RoleValueDto implements RoleValueDto {
   RoleIcon? get icon;
   @override
   @JsonKey(ignore: true)
-  _$$_RoleValueDtoCopyWith<_$_RoleValueDto> get copyWith =>
+  _$$RoleValueDtoImplCopyWith<_$RoleValueDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -550,21 +551,22 @@ class _$RoleIconCopyWithImpl<$Res, $Val extends RoleIcon>
 }
 
 /// @nodoc
-abstract class _$$_RoleIconCopyWith<$Res> implements $RoleIconCopyWith<$Res> {
-  factory _$$_RoleIconCopyWith(
-          _$_RoleIcon value, $Res Function(_$_RoleIcon) then) =
-      __$$_RoleIconCopyWithImpl<$Res>;
+abstract class _$$RoleIconImplCopyWith<$Res>
+    implements $RoleIconCopyWith<$Res> {
+  factory _$$RoleIconImplCopyWith(
+          _$RoleIconImpl value, $Res Function(_$RoleIconImpl) then) =
+      __$$RoleIconImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int id, @ImagePathConverter() String? url});
 }
 
 /// @nodoc
-class __$$_RoleIconCopyWithImpl<$Res>
-    extends _$RoleIconCopyWithImpl<$Res, _$_RoleIcon>
-    implements _$$_RoleIconCopyWith<$Res> {
-  __$$_RoleIconCopyWithImpl(
-      _$_RoleIcon _value, $Res Function(_$_RoleIcon) _then)
+class __$$RoleIconImplCopyWithImpl<$Res>
+    extends _$RoleIconCopyWithImpl<$Res, _$RoleIconImpl>
+    implements _$$RoleIconImplCopyWith<$Res> {
+  __$$RoleIconImplCopyWithImpl(
+      _$RoleIconImpl _value, $Res Function(_$RoleIconImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -573,7 +575,7 @@ class __$$_RoleIconCopyWithImpl<$Res>
     Object? id = null,
     Object? url = freezed,
   }) {
-    return _then(_$_RoleIcon(
+    return _then(_$RoleIconImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -588,11 +590,11 @@ class __$$_RoleIconCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_RoleIcon implements _RoleIcon {
-  const _$_RoleIcon({required this.id, @ImagePathConverter() this.url});
+class _$RoleIconImpl implements _RoleIcon {
+  const _$RoleIconImpl({required this.id, @ImagePathConverter() this.url});
 
-  factory _$_RoleIcon.fromJson(Map<String, dynamic> json) =>
-      _$$_RoleIconFromJson(json);
+  factory _$RoleIconImpl.fromJson(Map<String, dynamic> json) =>
+      _$$RoleIconImplFromJson(json);
 
   @override
   final int id;
@@ -606,10 +608,10 @@ class _$_RoleIcon implements _RoleIcon {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_RoleIcon &&
+            other is _$RoleIconImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.url, url) || other.url == url));
   }
@@ -621,12 +623,12 @@ class _$_RoleIcon implements _RoleIcon {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_RoleIconCopyWith<_$_RoleIcon> get copyWith =>
-      __$$_RoleIconCopyWithImpl<_$_RoleIcon>(this, _$identity);
+  _$$RoleIconImplCopyWith<_$RoleIconImpl> get copyWith =>
+      __$$RoleIconImplCopyWithImpl<_$RoleIconImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_RoleIconToJson(
+    return _$$RoleIconImplToJson(
       this,
     );
   }
@@ -635,9 +637,10 @@ class _$_RoleIcon implements _RoleIcon {
 abstract class _RoleIcon implements RoleIcon {
   const factory _RoleIcon(
       {required final int id,
-      @ImagePathConverter() final String? url}) = _$_RoleIcon;
+      @ImagePathConverter() final String? url}) = _$RoleIconImpl;
 
-  factory _RoleIcon.fromJson(Map<String, dynamic> json) = _$_RoleIcon.fromJson;
+  factory _RoleIcon.fromJson(Map<String, dynamic> json) =
+      _$RoleIconImpl.fromJson;
 
   @override
   int get id;
@@ -646,6 +649,6 @@ abstract class _RoleIcon implements RoleIcon {
   String? get url;
   @override
   @JsonKey(ignore: true)
-  _$$_RoleIconCopyWith<_$_RoleIcon> get copyWith =>
+  _$$RoleIconImplCopyWith<_$RoleIconImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

@@ -14,6 +14,8 @@ class LoginState with _$LoginState {
   /// Пользователь успешно прошел аутентификацию.
   const factory LoginState.success() = _LoginSuccess;
 
+  const factory LoginState.codeSent(String email,  String password) = _LoginCodeSent;
+
   /// Пользователь не прошел аутентификацию с причиной указанной в строке.
   const factory LoginState.fail({
     required String message,

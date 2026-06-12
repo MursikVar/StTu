@@ -6,10 +6,10 @@ part of 'company_list_item_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_CompanyListItemDto _$$_CompanyListItemDtoFromJson(
+_$CompanyListItemDtoImpl _$$CompanyListItemDtoImplFromJson(
         Map<String, dynamic> json) =>
-    _$_CompanyListItemDto(
-      id: json['id'] as int,
+    _$CompanyListItemDtoImpl(
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       hasAccreditation: json['hasAccreditation'] as bool? ?? false,
       logo: _$JsonConverterFromJson<String, String?>(
@@ -18,12 +18,12 @@ _$_CompanyListItemDto _$$_CompanyListItemDtoFromJson(
               ?.map((e) => ValueDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           const [],
-      openProjectCount: json['openProjectCount'] as int? ?? 0,
-      projectCount: json['projectCount'] as int? ?? 0,
+      openProjectCount: (json['openProjectCount'] as num?)?.toInt() ?? 0,
+      projectCount: (json['projectCount'] as num?)?.toInt() ?? 0,
     );
 
-Map<String, dynamic> _$$_CompanyListItemDtoToJson(
-        _$_CompanyListItemDto instance) =>
+Map<String, dynamic> _$$CompanyListItemDtoImplToJson(
+        _$CompanyListItemDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,

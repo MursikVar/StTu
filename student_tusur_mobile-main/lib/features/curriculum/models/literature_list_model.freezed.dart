@@ -12,7 +12,7 @@ part of 'literature_list_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$LiteratureListModel {
@@ -72,11 +72,11 @@ class _$LiteratureListModelCopyWithImpl<$Res, $Val extends LiteratureListModel>
 }
 
 /// @nodoc
-abstract class _$$_LiteratureListModelCopyWith<$Res>
+abstract class _$$LiteratureListModelImplCopyWith<$Res>
     implements $LiteratureListModelCopyWith<$Res> {
-  factory _$$_LiteratureListModelCopyWith(_$_LiteratureListModel value,
-          $Res Function(_$_LiteratureListModel) then) =
-      __$$_LiteratureListModelCopyWithImpl<$Res>;
+  factory _$$LiteratureListModelImplCopyWith(_$LiteratureListModelImpl value,
+          $Res Function(_$LiteratureListModelImpl) then) =
+      __$$LiteratureListModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -86,11 +86,11 @@ abstract class _$$_LiteratureListModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_LiteratureListModelCopyWithImpl<$Res>
-    extends _$LiteratureListModelCopyWithImpl<$Res, _$_LiteratureListModel>
-    implements _$$_LiteratureListModelCopyWith<$Res> {
-  __$$_LiteratureListModelCopyWithImpl(_$_LiteratureListModel _value,
-      $Res Function(_$_LiteratureListModel) _then)
+class __$$LiteratureListModelImplCopyWithImpl<$Res>
+    extends _$LiteratureListModelCopyWithImpl<$Res, _$LiteratureListModelImpl>
+    implements _$$LiteratureListModelImplCopyWith<$Res> {
+  __$$LiteratureListModelImplCopyWithImpl(_$LiteratureListModelImpl _value,
+      $Res Function(_$LiteratureListModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -100,7 +100,7 @@ class __$$_LiteratureListModelCopyWithImpl<$Res>
     Object? additional = null,
     Object? teachingAids = null,
   }) {
-    return _then(_$_LiteratureListModel(
+    return _then(_$LiteratureListModelImpl(
       primary: null == primary
           ? _value._primary
           : primary // ignore: cast_nullable_to_non_nullable
@@ -119,8 +119,8 @@ class __$$_LiteratureListModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_LiteratureListModel implements _LiteratureListModel {
-  const _$_LiteratureListModel(
+class _$LiteratureListModelImpl implements _LiteratureListModel {
+  const _$LiteratureListModelImpl(
       {required final List<LiteratureModel> primary,
       required final List<LiteratureModel> additional,
       required final List<LiteratureModel> teachingAids})
@@ -158,10 +158,10 @@ class _$_LiteratureListModel implements _LiteratureListModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_LiteratureListModel &&
+            other is _$LiteratureListModelImpl &&
             const DeepCollectionEquality().equals(other._primary, _primary) &&
             const DeepCollectionEquality()
                 .equals(other._additional, _additional) &&
@@ -179,8 +179,8 @@ class _$_LiteratureListModel implements _LiteratureListModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_LiteratureListModelCopyWith<_$_LiteratureListModel> get copyWith =>
-      __$$_LiteratureListModelCopyWithImpl<_$_LiteratureListModel>(
+  _$$LiteratureListModelImplCopyWith<_$LiteratureListModelImpl> get copyWith =>
+      __$$LiteratureListModelImplCopyWithImpl<_$LiteratureListModelImpl>(
           this, _$identity);
 }
 
@@ -189,7 +189,7 @@ abstract class _LiteratureListModel implements LiteratureListModel {
           {required final List<LiteratureModel> primary,
           required final List<LiteratureModel> additional,
           required final List<LiteratureModel> teachingAids}) =
-      _$_LiteratureListModel;
+      _$LiteratureListModelImpl;
 
   @override
   List<LiteratureModel> get primary;
@@ -199,6 +199,6 @@ abstract class _LiteratureListModel implements LiteratureListModel {
   List<LiteratureModel> get teachingAids;
   @override
   @JsonKey(ignore: true)
-  _$$_LiteratureListModelCopyWith<_$_LiteratureListModel> get copyWith =>
+  _$$LiteratureListModelImplCopyWith<_$LiteratureListModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

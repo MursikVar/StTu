@@ -12,7 +12,7 @@ part of 'download_progress.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$DownloadProgress {
@@ -95,11 +95,11 @@ class _$DownloadProgressCopyWithImpl<$Res, $Val extends DownloadProgress>
 }
 
 /// @nodoc
-abstract class _$$_DownloadProgressCopyWith<$Res>
+abstract class _$$DownloadProgressImplCopyWith<$Res>
     implements $DownloadProgressCopyWith<$Res> {
-  factory _$$_DownloadProgressCopyWith(
-          _$_DownloadProgress value, $Res Function(_$_DownloadProgress) then) =
-      __$$_DownloadProgressCopyWithImpl<$Res>;
+  factory _$$DownloadProgressImplCopyWith(_$DownloadProgressImpl value,
+          $Res Function(_$DownloadProgressImpl) then) =
+      __$$DownloadProgressImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -112,11 +112,11 @@ abstract class _$$_DownloadProgressCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_DownloadProgressCopyWithImpl<$Res>
-    extends _$DownloadProgressCopyWithImpl<$Res, _$_DownloadProgress>
-    implements _$$_DownloadProgressCopyWith<$Res> {
-  __$$_DownloadProgressCopyWithImpl(
-      _$_DownloadProgress _value, $Res Function(_$_DownloadProgress) _then)
+class __$$DownloadProgressImplCopyWithImpl<$Res>
+    extends _$DownloadProgressCopyWithImpl<$Res, _$DownloadProgressImpl>
+    implements _$$DownloadProgressImplCopyWith<$Res> {
+  __$$DownloadProgressImplCopyWithImpl(_$DownloadProgressImpl _value,
+      $Res Function(_$DownloadProgressImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -129,7 +129,7 @@ class __$$_DownloadProgressCopyWithImpl<$Res>
     Object? path = null,
     Object? lastAttempt = freezed,
   }) {
-    return _then(_$_DownloadProgress(
+    return _then(_$DownloadProgressImpl(
       taskId: null == taskId
           ? _value.taskId
           : taskId // ignore: cast_nullable_to_non_nullable
@@ -160,8 +160,8 @@ class __$$_DownloadProgressCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_DownloadProgress implements _DownloadProgress {
-  _$_DownloadProgress(
+class _$DownloadProgressImpl implements _DownloadProgress {
+  _$DownloadProgressImpl(
       {required this.taskId,
       required this.status,
       required this.progress,
@@ -192,10 +192,10 @@ class _$_DownloadProgress implements _DownloadProgress {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_DownloadProgress &&
+            other is _$DownloadProgressImpl &&
             (identical(other.taskId, taskId) || other.taskId == taskId) &&
             (identical(other.status, status) || other.status == status) &&
             (identical(other.progress, progress) ||
@@ -214,8 +214,9 @@ class _$_DownloadProgress implements _DownloadProgress {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_DownloadProgressCopyWith<_$_DownloadProgress> get copyWith =>
-      __$$_DownloadProgressCopyWithImpl<_$_DownloadProgress>(this, _$identity);
+  _$$DownloadProgressImplCopyWith<_$DownloadProgressImpl> get copyWith =>
+      __$$DownloadProgressImplCopyWithImpl<_$DownloadProgressImpl>(
+          this, _$identity);
 }
 
 abstract class _DownloadProgress implements DownloadProgress {
@@ -225,7 +226,7 @@ abstract class _DownloadProgress implements DownloadProgress {
       required final int progress,
       final String filename,
       final String path,
-      final DateTime? lastAttempt}) = _$_DownloadProgress;
+      final DateTime? lastAttempt}) = _$DownloadProgressImpl;
 
   @override
   String get taskId;
@@ -243,6 +244,6 @@ abstract class _DownloadProgress implements DownloadProgress {
   DateTime? get lastAttempt;
   @override
   @JsonKey(ignore: true)
-  _$$_DownloadProgressCopyWith<_$_DownloadProgress> get copyWith =>
+  _$$DownloadProgressImplCopyWith<_$DownloadProgressImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

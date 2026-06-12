@@ -12,7 +12,7 @@ part of 'edit_resume_cubit.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$EditResumeState {
@@ -66,22 +66,22 @@ class _$EditResumeStateCopyWithImpl<$Res, $Val extends EditResumeState>
 }
 
 /// @nodoc
-abstract class _$$_EditResumeStateCopyWith<$Res>
+abstract class _$$EditResumeStateImplCopyWith<$Res>
     implements $EditResumeStateCopyWith<$Res> {
-  factory _$$_EditResumeStateCopyWith(
-          _$_EditResumeState value, $Res Function(_$_EditResumeState) then) =
-      __$$_EditResumeStateCopyWithImpl<$Res>;
+  factory _$$EditResumeStateImplCopyWith(_$EditResumeStateImpl value,
+          $Res Function(_$EditResumeStateImpl) then) =
+      __$$EditResumeStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String resumeLink, bool isLoading, Object? error});
 }
 
 /// @nodoc
-class __$$_EditResumeStateCopyWithImpl<$Res>
-    extends _$EditResumeStateCopyWithImpl<$Res, _$_EditResumeState>
-    implements _$$_EditResumeStateCopyWith<$Res> {
-  __$$_EditResumeStateCopyWithImpl(
-      _$_EditResumeState _value, $Res Function(_$_EditResumeState) _then)
+class __$$EditResumeStateImplCopyWithImpl<$Res>
+    extends _$EditResumeStateCopyWithImpl<$Res, _$EditResumeStateImpl>
+    implements _$$EditResumeStateImplCopyWith<$Res> {
+  __$$EditResumeStateImplCopyWithImpl(
+      _$EditResumeStateImpl _value, $Res Function(_$EditResumeStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -91,7 +91,7 @@ class __$$_EditResumeStateCopyWithImpl<$Res>
     Object? isLoading = null,
     Object? error = freezed,
   }) {
-    return _then(_$_EditResumeState(
+    return _then(_$EditResumeStateImpl(
       resumeLink: null == resumeLink
           ? _value.resumeLink
           : resumeLink // ignore: cast_nullable_to_non_nullable
@@ -107,8 +107,8 @@ class __$$_EditResumeStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_EditResumeState implements _EditResumeState {
-  const _$_EditResumeState(
+class _$EditResumeStateImpl implements _EditResumeState {
+  const _$EditResumeStateImpl(
       {this.resumeLink = '', this.isLoading = false, this.error});
 
   @override
@@ -126,10 +126,10 @@ class _$_EditResumeState implements _EditResumeState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_EditResumeState &&
+            other is _$EditResumeStateImpl &&
             (identical(other.resumeLink, resumeLink) ||
                 other.resumeLink == resumeLink) &&
             (identical(other.isLoading, isLoading) ||
@@ -144,15 +144,16 @@ class _$_EditResumeState implements _EditResumeState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_EditResumeStateCopyWith<_$_EditResumeState> get copyWith =>
-      __$$_EditResumeStateCopyWithImpl<_$_EditResumeState>(this, _$identity);
+  _$$EditResumeStateImplCopyWith<_$EditResumeStateImpl> get copyWith =>
+      __$$EditResumeStateImplCopyWithImpl<_$EditResumeStateImpl>(
+          this, _$identity);
 }
 
 abstract class _EditResumeState implements EditResumeState {
   const factory _EditResumeState(
       {final String resumeLink,
       final bool isLoading,
-      final Object? error}) = _$_EditResumeState;
+      final Object? error}) = _$EditResumeStateImpl;
 
   @override
   String get resumeLink;
@@ -162,6 +163,6 @@ abstract class _EditResumeState implements EditResumeState {
   Object? get error;
   @override
   @JsonKey(ignore: true)
-  _$$_EditResumeStateCopyWith<_$_EditResumeState> get copyWith =>
+  _$$EditResumeStateImplCopyWith<_$EditResumeStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

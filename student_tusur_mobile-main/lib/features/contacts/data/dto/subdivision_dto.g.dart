@@ -8,7 +8,7 @@ part of 'subdivision_dto.dart';
 
 SubdivisionDto _$SubdivisionDtoFromJson(Map<String, dynamic> json) =>
     SubdivisionDto(
-      id: json['id'] as int,
+      id: (json['id'] as num).toInt(),
       title: json['title'] as String,
       employees: (json['employees'] as List<dynamic>?)
               ?.map((e) => SearchResultDto.fromJson(e as Map<String, dynamic>))
@@ -40,7 +40,7 @@ Map<String, dynamic> _$SubdivisionDtoToJson(SubdivisionDto instance) =>
 SubdivisionResponsibleDto _$SubdivisionResponsibleDtoFromJson(
         Map<String, dynamic> json) =>
     SubdivisionResponsibleDto(
-      id: json['id'] as int,
+      id: (json['id'] as num).toInt(),
       emails: (json['emails'] as List<dynamic>?)
               ?.map((e) => e as String)
               .toList() ??

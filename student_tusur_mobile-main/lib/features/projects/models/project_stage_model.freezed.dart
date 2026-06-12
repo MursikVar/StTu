@@ -12,7 +12,7 @@ part of 'project_stage_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ProjectStageModel {
@@ -69,22 +69,22 @@ class _$ProjectStageModelCopyWithImpl<$Res, $Val extends ProjectStageModel>
 }
 
 /// @nodoc
-abstract class _$$_ProjectStageModelCopyWith<$Res>
+abstract class _$$ProjectStageModelImplCopyWith<$Res>
     implements $ProjectStageModelCopyWith<$Res> {
-  factory _$$_ProjectStageModelCopyWith(_$_ProjectStageModel value,
-          $Res Function(_$_ProjectStageModel) then) =
-      __$$_ProjectStageModelCopyWithImpl<$Res>;
+  factory _$$ProjectStageModelImplCopyWith(_$ProjectStageModelImpl value,
+          $Res Function(_$ProjectStageModelImpl) then) =
+      __$$ProjectStageModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String title, DateTime startDate, DateTime endDate});
 }
 
 /// @nodoc
-class __$$_ProjectStageModelCopyWithImpl<$Res>
-    extends _$ProjectStageModelCopyWithImpl<$Res, _$_ProjectStageModel>
-    implements _$$_ProjectStageModelCopyWith<$Res> {
-  __$$_ProjectStageModelCopyWithImpl(
-      _$_ProjectStageModel _value, $Res Function(_$_ProjectStageModel) _then)
+class __$$ProjectStageModelImplCopyWithImpl<$Res>
+    extends _$ProjectStageModelCopyWithImpl<$Res, _$ProjectStageModelImpl>
+    implements _$$ProjectStageModelImplCopyWith<$Res> {
+  __$$ProjectStageModelImplCopyWithImpl(_$ProjectStageModelImpl _value,
+      $Res Function(_$ProjectStageModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -94,7 +94,7 @@ class __$$_ProjectStageModelCopyWithImpl<$Res>
     Object? startDate = null,
     Object? endDate = null,
   }) {
-    return _then(_$_ProjectStageModel(
+    return _then(_$ProjectStageModelImpl(
       title: null == title
           ? _value.title
           : title // ignore: cast_nullable_to_non_nullable
@@ -113,8 +113,8 @@ class __$$_ProjectStageModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ProjectStageModel implements _ProjectStageModel {
-  const _$_ProjectStageModel(
+class _$ProjectStageModelImpl implements _ProjectStageModel {
+  const _$ProjectStageModelImpl(
       {required this.title, required this.startDate, required this.endDate});
 
   @override
@@ -130,10 +130,10 @@ class _$_ProjectStageModel implements _ProjectStageModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProjectStageModel &&
+            other is _$ProjectStageModelImpl &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.startDate, startDate) ||
                 other.startDate == startDate) &&
@@ -146,8 +146,8 @@ class _$_ProjectStageModel implements _ProjectStageModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProjectStageModelCopyWith<_$_ProjectStageModel> get copyWith =>
-      __$$_ProjectStageModelCopyWithImpl<_$_ProjectStageModel>(
+  _$$ProjectStageModelImplCopyWith<_$ProjectStageModelImpl> get copyWith =>
+      __$$ProjectStageModelImplCopyWithImpl<_$ProjectStageModelImpl>(
           this, _$identity);
 }
 
@@ -155,7 +155,7 @@ abstract class _ProjectStageModel implements ProjectStageModel {
   const factory _ProjectStageModel(
       {required final String title,
       required final DateTime startDate,
-      required final DateTime endDate}) = _$_ProjectStageModel;
+      required final DateTime endDate}) = _$ProjectStageModelImpl;
 
   @override
   String get title;
@@ -165,6 +165,6 @@ abstract class _ProjectStageModel implements ProjectStageModel {
   DateTime get endDate;
   @override
   @JsonKey(ignore: true)
-  _$$_ProjectStageModelCopyWith<_$_ProjectStageModel> get copyWith =>
+  _$$ProjectStageModelImplCopyWith<_$ProjectStageModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

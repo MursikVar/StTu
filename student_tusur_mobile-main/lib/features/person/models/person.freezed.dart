@@ -12,7 +12,7 @@ part of 'person.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PersonModel {
@@ -156,11 +156,11 @@ class _$PersonModelCopyWithImpl<$Res, $Val extends PersonModel>
 }
 
 /// @nodoc
-abstract class _$$_PersonModelCopyWith<$Res>
+abstract class _$$PersonModelImplCopyWith<$Res>
     implements $PersonModelCopyWith<$Res> {
-  factory _$$_PersonModelCopyWith(
-          _$_PersonModel value, $Res Function(_$_PersonModel) then) =
-      __$$_PersonModelCopyWithImpl<$Res>;
+  factory _$$PersonModelImplCopyWith(
+          _$PersonModelImpl value, $Res Function(_$PersonModelImpl) then) =
+      __$$PersonModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -182,11 +182,11 @@ abstract class _$$_PersonModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_PersonModelCopyWithImpl<$Res>
-    extends _$PersonModelCopyWithImpl<$Res, _$_PersonModel>
-    implements _$$_PersonModelCopyWith<$Res> {
-  __$$_PersonModelCopyWithImpl(
-      _$_PersonModel _value, $Res Function(_$_PersonModel) _then)
+class __$$PersonModelImplCopyWithImpl<$Res>
+    extends _$PersonModelCopyWithImpl<$Res, _$PersonModelImpl>
+    implements _$$PersonModelImplCopyWith<$Res> {
+  __$$PersonModelImplCopyWithImpl(
+      _$PersonModelImpl _value, $Res Function(_$PersonModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -208,7 +208,7 @@ class __$$_PersonModelCopyWithImpl<$Res>
     Object? publications = null,
     Object? positions = null,
   }) {
-    return _then(_$_PersonModel(
+    return _then(_$PersonModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -275,8 +275,8 @@ class __$$_PersonModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PersonModel implements _PersonModel {
-  const _$_PersonModel(
+class _$PersonModelImpl implements _PersonModel {
+  const _$PersonModelImpl(
       {required this.id,
       required this.avatarUrl,
       required this.name,
@@ -364,10 +364,10 @@ class _$_PersonModel implements _PersonModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PersonModel &&
+            other is _$PersonModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.avatarUrl, avatarUrl) ||
                 other.avatarUrl == avatarUrl) &&
@@ -413,8 +413,8 @@ class _$_PersonModel implements _PersonModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PersonModelCopyWith<_$_PersonModel> get copyWith =>
-      __$$_PersonModelCopyWithImpl<_$_PersonModel>(this, _$identity);
+  _$$PersonModelImplCopyWith<_$PersonModelImpl> get copyWith =>
+      __$$PersonModelImplCopyWithImpl<_$PersonModelImpl>(this, _$identity);
 }
 
 abstract class _PersonModel implements PersonModel {
@@ -433,7 +433,7 @@ abstract class _PersonModel implements PersonModel {
       required final String innerPhoneCode,
       required final List<String> subjects,
       required final List<PublicationModel> publications,
-      required final List<PositionModel> positions}) = _$_PersonModel;
+      required final List<PositionModel> positions}) = _$PersonModelImpl;
 
   @override
   String get id;
@@ -467,6 +467,6 @@ abstract class _PersonModel implements PersonModel {
   List<PositionModel> get positions;
   @override
   @JsonKey(ignore: true)
-  _$$_PersonModelCopyWith<_$_PersonModel> get copyWith =>
+  _$$PersonModelImplCopyWith<_$PersonModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

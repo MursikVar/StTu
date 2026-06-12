@@ -6,10 +6,10 @@ part of 'project_report_period_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_ProjectReportPeriodDto _$$_ProjectReportPeriodDtoFromJson(
+_$ProjectReportPeriodDtoImpl _$$ProjectReportPeriodDtoImplFromJson(
         Map<String, dynamic> json) =>
-    _$_ProjectReportPeriodDto(
-      id: json['id'] as int,
+    _$ProjectReportPeriodDtoImpl(
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       startDate: DateTime.parse(json['startDate'] as String),
       finishDate: DateTime.parse(json['finishDate'] as String),
@@ -18,8 +18,8 @@ _$_ProjectReportPeriodDto _$$_ProjectReportPeriodDtoFromJson(
           : ProjectItemDto.fromJson(json['project'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$_ProjectReportPeriodDtoToJson(
-        _$_ProjectReportPeriodDto instance) =>
+Map<String, dynamic> _$$ProjectReportPeriodDtoImplToJson(
+        _$ProjectReportPeriodDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,

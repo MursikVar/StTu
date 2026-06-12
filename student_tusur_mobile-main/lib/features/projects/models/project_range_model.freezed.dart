@@ -12,7 +12,7 @@ part of 'project_range_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 ProjectRangeModel _$ProjectRangeModelFromJson(Map<String, dynamic> json) {
   return _ProjectRangeModel.fromJson(json);
@@ -68,22 +68,22 @@ class _$ProjectRangeModelCopyWithImpl<$Res, $Val extends ProjectRangeModel>
 }
 
 /// @nodoc
-abstract class _$$_ProjectRangeModelCopyWith<$Res>
+abstract class _$$ProjectRangeModelImplCopyWith<$Res>
     implements $ProjectRangeModelCopyWith<$Res> {
-  factory _$$_ProjectRangeModelCopyWith(_$_ProjectRangeModel value,
-          $Res Function(_$_ProjectRangeModel) then) =
-      __$$_ProjectRangeModelCopyWithImpl<$Res>;
+  factory _$$ProjectRangeModelImplCopyWith(_$ProjectRangeModelImpl value,
+          $Res Function(_$ProjectRangeModelImpl) then) =
+      __$$ProjectRangeModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int from, int to});
 }
 
 /// @nodoc
-class __$$_ProjectRangeModelCopyWithImpl<$Res>
-    extends _$ProjectRangeModelCopyWithImpl<$Res, _$_ProjectRangeModel>
-    implements _$$_ProjectRangeModelCopyWith<$Res> {
-  __$$_ProjectRangeModelCopyWithImpl(
-      _$_ProjectRangeModel _value, $Res Function(_$_ProjectRangeModel) _then)
+class __$$ProjectRangeModelImplCopyWithImpl<$Res>
+    extends _$ProjectRangeModelCopyWithImpl<$Res, _$ProjectRangeModelImpl>
+    implements _$$ProjectRangeModelImplCopyWith<$Res> {
+  __$$ProjectRangeModelImplCopyWithImpl(_$ProjectRangeModelImpl _value,
+      $Res Function(_$ProjectRangeModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -92,7 +92,7 @@ class __$$_ProjectRangeModelCopyWithImpl<$Res>
     Object? from = null,
     Object? to = null,
   }) {
-    return _then(_$_ProjectRangeModel(
+    return _then(_$ProjectRangeModelImpl(
       from: null == from
           ? _value.from
           : from // ignore: cast_nullable_to_non_nullable
@@ -107,11 +107,11 @@ class __$$_ProjectRangeModelCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_ProjectRangeModel implements _ProjectRangeModel {
-  const _$_ProjectRangeModel({this.from = 1, this.to = 24});
+class _$ProjectRangeModelImpl implements _ProjectRangeModel {
+  const _$ProjectRangeModelImpl({this.from = 1, this.to = 24});
 
-  factory _$_ProjectRangeModel.fromJson(Map<String, dynamic> json) =>
-      _$$_ProjectRangeModelFromJson(json);
+  factory _$ProjectRangeModelImpl.fromJson(Map<String, dynamic> json) =>
+      _$$ProjectRangeModelImplFromJson(json);
 
   @override
   @JsonKey()
@@ -126,10 +126,10 @@ class _$_ProjectRangeModel implements _ProjectRangeModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProjectRangeModel &&
+            other is _$ProjectRangeModelImpl &&
             (identical(other.from, from) || other.from == from) &&
             (identical(other.to, to) || other.to == to));
   }
@@ -141,13 +141,13 @@ class _$_ProjectRangeModel implements _ProjectRangeModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProjectRangeModelCopyWith<_$_ProjectRangeModel> get copyWith =>
-      __$$_ProjectRangeModelCopyWithImpl<_$_ProjectRangeModel>(
+  _$$ProjectRangeModelImplCopyWith<_$ProjectRangeModelImpl> get copyWith =>
+      __$$ProjectRangeModelImplCopyWithImpl<_$ProjectRangeModelImpl>(
           this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_ProjectRangeModelToJson(
+    return _$$ProjectRangeModelImplToJson(
       this,
     );
   }
@@ -155,10 +155,10 @@ class _$_ProjectRangeModel implements _ProjectRangeModel {
 
 abstract class _ProjectRangeModel implements ProjectRangeModel {
   const factory _ProjectRangeModel({final int from, final int to}) =
-      _$_ProjectRangeModel;
+      _$ProjectRangeModelImpl;
 
   factory _ProjectRangeModel.fromJson(Map<String, dynamic> json) =
-      _$_ProjectRangeModel.fromJson;
+      _$ProjectRangeModelImpl.fromJson;
 
   @override
   int get from;
@@ -166,6 +166,6 @@ abstract class _ProjectRangeModel implements ProjectRangeModel {
   int get to;
   @override
   @JsonKey(ignore: true)
-  _$$_ProjectRangeModelCopyWith<_$_ProjectRangeModel> get copyWith =>
+  _$$ProjectRangeModelImplCopyWith<_$ProjectRangeModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

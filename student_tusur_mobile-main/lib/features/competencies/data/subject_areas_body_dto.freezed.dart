@@ -12,7 +12,7 @@ part of 'subject_areas_body_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 SubjectAreasBodyDto _$SubjectAreasBodyDtoFromJson(Map<String, dynamic> json) {
   return _SubjectAreasBodyDto.fromJson(json);
@@ -62,22 +62,22 @@ class _$SubjectAreasBodyDtoCopyWithImpl<$Res, $Val extends SubjectAreasBodyDto>
 }
 
 /// @nodoc
-abstract class _$$_SubjectAreasBodyDtoCopyWith<$Res>
+abstract class _$$SubjectAreasBodyDtoImplCopyWith<$Res>
     implements $SubjectAreasBodyDtoCopyWith<$Res> {
-  factory _$$_SubjectAreasBodyDtoCopyWith(_$_SubjectAreasBodyDto value,
-          $Res Function(_$_SubjectAreasBodyDto) then) =
-      __$$_SubjectAreasBodyDtoCopyWithImpl<$Res>;
+  factory _$$SubjectAreasBodyDtoImplCopyWith(_$SubjectAreasBodyDtoImpl value,
+          $Res Function(_$SubjectAreasBodyDtoImpl) then) =
+      __$$SubjectAreasBodyDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<int> subjectAreas});
 }
 
 /// @nodoc
-class __$$_SubjectAreasBodyDtoCopyWithImpl<$Res>
-    extends _$SubjectAreasBodyDtoCopyWithImpl<$Res, _$_SubjectAreasBodyDto>
-    implements _$$_SubjectAreasBodyDtoCopyWith<$Res> {
-  __$$_SubjectAreasBodyDtoCopyWithImpl(_$_SubjectAreasBodyDto _value,
-      $Res Function(_$_SubjectAreasBodyDto) _then)
+class __$$SubjectAreasBodyDtoImplCopyWithImpl<$Res>
+    extends _$SubjectAreasBodyDtoCopyWithImpl<$Res, _$SubjectAreasBodyDtoImpl>
+    implements _$$SubjectAreasBodyDtoImplCopyWith<$Res> {
+  __$$SubjectAreasBodyDtoImplCopyWithImpl(_$SubjectAreasBodyDtoImpl _value,
+      $Res Function(_$SubjectAreasBodyDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -85,7 +85,7 @@ class __$$_SubjectAreasBodyDtoCopyWithImpl<$Res>
   $Res call({
     Object? subjectAreas = null,
   }) {
-    return _then(_$_SubjectAreasBodyDto(
+    return _then(_$SubjectAreasBodyDtoImpl(
       subjectAreas: null == subjectAreas
           ? _value._subjectAreas
           : subjectAreas // ignore: cast_nullable_to_non_nullable
@@ -97,12 +97,12 @@ class __$$_SubjectAreasBodyDtoCopyWithImpl<$Res>
 /// @nodoc
 
 @JsonSerializable(explicitToJson: true)
-class _$_SubjectAreasBodyDto implements _SubjectAreasBodyDto {
-  const _$_SubjectAreasBodyDto({required final List<int> subjectAreas})
+class _$SubjectAreasBodyDtoImpl implements _SubjectAreasBodyDto {
+  const _$SubjectAreasBodyDtoImpl({required final List<int> subjectAreas})
       : _subjectAreas = subjectAreas;
 
-  factory _$_SubjectAreasBodyDto.fromJson(Map<String, dynamic> json) =>
-      _$$_SubjectAreasBodyDtoFromJson(json);
+  factory _$SubjectAreasBodyDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$SubjectAreasBodyDtoImplFromJson(json);
 
   final List<int> _subjectAreas;
   @override
@@ -118,10 +118,10 @@ class _$_SubjectAreasBodyDto implements _SubjectAreasBodyDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SubjectAreasBodyDto &&
+            other is _$SubjectAreasBodyDtoImpl &&
             const DeepCollectionEquality()
                 .equals(other._subjectAreas, _subjectAreas));
   }
@@ -134,13 +134,13 @@ class _$_SubjectAreasBodyDto implements _SubjectAreasBodyDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SubjectAreasBodyDtoCopyWith<_$_SubjectAreasBodyDto> get copyWith =>
-      __$$_SubjectAreasBodyDtoCopyWithImpl<_$_SubjectAreasBodyDto>(
+  _$$SubjectAreasBodyDtoImplCopyWith<_$SubjectAreasBodyDtoImpl> get copyWith =>
+      __$$SubjectAreasBodyDtoImplCopyWithImpl<_$SubjectAreasBodyDtoImpl>(
           this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_SubjectAreasBodyDtoToJson(
+    return _$$SubjectAreasBodyDtoImplToJson(
       this,
     );
   }
@@ -148,15 +148,15 @@ class _$_SubjectAreasBodyDto implements _SubjectAreasBodyDto {
 
 abstract class _SubjectAreasBodyDto implements SubjectAreasBodyDto {
   const factory _SubjectAreasBodyDto({required final List<int> subjectAreas}) =
-      _$_SubjectAreasBodyDto;
+      _$SubjectAreasBodyDtoImpl;
 
   factory _SubjectAreasBodyDto.fromJson(Map<String, dynamic> json) =
-      _$_SubjectAreasBodyDto.fromJson;
+      _$SubjectAreasBodyDtoImpl.fromJson;
 
   @override
   List<int> get subjectAreas;
   @override
   @JsonKey(ignore: true)
-  _$$_SubjectAreasBodyDtoCopyWith<_$_SubjectAreasBodyDto> get copyWith =>
+  _$$SubjectAreasBodyDtoImplCopyWith<_$SubjectAreasBodyDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

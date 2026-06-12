@@ -12,7 +12,7 @@ part of 'profile_projects_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ProfileProjectsEvent {
@@ -96,22 +96,25 @@ class _$ProfileProjectsEventCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_ProfileProjectsFetchedCopyWith<$Res>
+abstract class _$$ProfileProjectsFetchedImplCopyWith<$Res>
     implements $ProfileProjectsEventCopyWith<$Res> {
-  factory _$$_ProfileProjectsFetchedCopyWith(_$_ProfileProjectsFetched value,
-          $Res Function(_$_ProfileProjectsFetched) then) =
-      __$$_ProfileProjectsFetchedCopyWithImpl<$Res>;
+  factory _$$ProfileProjectsFetchedImplCopyWith(
+          _$ProfileProjectsFetchedImpl value,
+          $Res Function(_$ProfileProjectsFetchedImpl) then) =
+      __$$ProfileProjectsFetchedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int id, ProjectCategory category});
 }
 
 /// @nodoc
-class __$$_ProfileProjectsFetchedCopyWithImpl<$Res>
-    extends _$ProfileProjectsEventCopyWithImpl<$Res, _$_ProfileProjectsFetched>
-    implements _$$_ProfileProjectsFetchedCopyWith<$Res> {
-  __$$_ProfileProjectsFetchedCopyWithImpl(_$_ProfileProjectsFetched _value,
-      $Res Function(_$_ProfileProjectsFetched) _then)
+class __$$ProfileProjectsFetchedImplCopyWithImpl<$Res>
+    extends _$ProfileProjectsEventCopyWithImpl<$Res,
+        _$ProfileProjectsFetchedImpl>
+    implements _$$ProfileProjectsFetchedImplCopyWith<$Res> {
+  __$$ProfileProjectsFetchedImplCopyWithImpl(
+      _$ProfileProjectsFetchedImpl _value,
+      $Res Function(_$ProfileProjectsFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -120,7 +123,7 @@ class __$$_ProfileProjectsFetchedCopyWithImpl<$Res>
     Object? id = null,
     Object? category = null,
   }) {
-    return _then(_$_ProfileProjectsFetched(
+    return _then(_$ProfileProjectsFetchedImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -135,8 +138,8 @@ class __$$_ProfileProjectsFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ProfileProjectsFetched implements _ProfileProjectsFetched {
-  const _$_ProfileProjectsFetched(
+class _$ProfileProjectsFetchedImpl implements _ProfileProjectsFetched {
+  const _$ProfileProjectsFetchedImpl(
       {required this.id, this.category = ProjectCategory.active});
 
   @override
@@ -151,10 +154,10 @@ class _$_ProfileProjectsFetched implements _ProfileProjectsFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProfileProjectsFetched &&
+            other is _$ProfileProjectsFetchedImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.category, category) ||
                 other.category == category));
@@ -166,9 +169,9 @@ class _$_ProfileProjectsFetched implements _ProfileProjectsFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProfileProjectsFetchedCopyWith<_$_ProfileProjectsFetched> get copyWith =>
-      __$$_ProfileProjectsFetchedCopyWithImpl<_$_ProfileProjectsFetched>(
-          this, _$identity);
+  _$$ProfileProjectsFetchedImplCopyWith<_$ProfileProjectsFetchedImpl>
+      get copyWith => __$$ProfileProjectsFetchedImplCopyWithImpl<
+          _$ProfileProjectsFetchedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -230,7 +233,7 @@ class _$_ProfileProjectsFetched implements _ProfileProjectsFetched {
 abstract class _ProfileProjectsFetched implements ProfileProjectsEvent {
   const factory _ProfileProjectsFetched(
       {required final int id,
-      final ProjectCategory category}) = _$_ProfileProjectsFetched;
+      final ProjectCategory category}) = _$ProfileProjectsFetchedImpl;
 
   @override
   int get id;
@@ -238,8 +241,8 @@ abstract class _ProfileProjectsFetched implements ProfileProjectsEvent {
   ProjectCategory get category;
   @override
   @JsonKey(ignore: true)
-  _$$_ProfileProjectsFetchedCopyWith<_$_ProfileProjectsFetched> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$ProfileProjectsFetchedImplCopyWith<_$ProfileProjectsFetchedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
@@ -315,11 +318,11 @@ class _$ProfileProjectsStateCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_ProfileProjectsCopyWith<$Res>
+abstract class _$$ProfileProjectsImplCopyWith<$Res>
     implements $ProfileProjectsStateCopyWith<$Res> {
-  factory _$$_ProfileProjectsCopyWith(
-          _$_ProfileProjects value, $Res Function(_$_ProfileProjects) then) =
-      __$$_ProfileProjectsCopyWithImpl<$Res>;
+  factory _$$ProfileProjectsImplCopyWith(_$ProfileProjectsImpl value,
+          $Res Function(_$ProfileProjectsImpl) then) =
+      __$$ProfileProjectsImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -331,11 +334,11 @@ abstract class _$$_ProfileProjectsCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ProfileProjectsCopyWithImpl<$Res>
-    extends _$ProfileProjectsStateCopyWithImpl<$Res, _$_ProfileProjects>
-    implements _$$_ProfileProjectsCopyWith<$Res> {
-  __$$_ProfileProjectsCopyWithImpl(
-      _$_ProfileProjects _value, $Res Function(_$_ProfileProjects) _then)
+class __$$ProfileProjectsImplCopyWithImpl<$Res>
+    extends _$ProfileProjectsStateCopyWithImpl<$Res, _$ProfileProjectsImpl>
+    implements _$$ProfileProjectsImplCopyWith<$Res> {
+  __$$ProfileProjectsImplCopyWithImpl(
+      _$ProfileProjectsImpl _value, $Res Function(_$ProfileProjectsImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -347,7 +350,7 @@ class __$$_ProfileProjectsCopyWithImpl<$Res>
     Object? category = null,
     Object? profileId = freezed,
   }) {
-    return _then(_$_ProfileProjects(
+    return _then(_$ProfileProjectsImpl(
       items: null == items
           ? _value._items
           : items // ignore: cast_nullable_to_non_nullable
@@ -374,8 +377,8 @@ class __$$_ProfileProjectsCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ProfileProjects extends _ProfileProjects {
-  const _$_ProfileProjects(
+class _$ProfileProjectsImpl extends _ProfileProjects {
+  const _$ProfileProjectsImpl(
       {required final List<ProjectModel> items,
       this.status = ListStatus.loading,
       this.hasReachedMax = false,
@@ -410,10 +413,10 @@ class _$_ProfileProjects extends _ProfileProjects {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProfileProjects &&
+            other is _$ProfileProjectsImpl &&
             const DeepCollectionEquality().equals(other._items, _items) &&
             (identical(other.status, status) || other.status == status) &&
             (identical(other.hasReachedMax, hasReachedMax) ||
@@ -436,8 +439,9 @@ class _$_ProfileProjects extends _ProfileProjects {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProfileProjectsCopyWith<_$_ProfileProjects> get copyWith =>
-      __$$_ProfileProjectsCopyWithImpl<_$_ProfileProjects>(this, _$identity);
+  _$$ProfileProjectsImplCopyWith<_$ProfileProjectsImpl> get copyWith =>
+      __$$ProfileProjectsImplCopyWithImpl<_$ProfileProjectsImpl>(
+          this, _$identity);
 }
 
 abstract class _ProfileProjects extends ProfileProjectsState {
@@ -446,7 +450,7 @@ abstract class _ProfileProjects extends ProfileProjectsState {
       final ListStatus status,
       final bool hasReachedMax,
       final ProjectCategory category,
-      final int? profileId}) = _$_ProfileProjects;
+      final int? profileId}) = _$ProfileProjectsImpl;
   const _ProfileProjects._() : super._();
 
   @override
@@ -461,6 +465,6 @@ abstract class _ProfileProjects extends ProfileProjectsState {
   int? get profileId;
   @override
   @JsonKey(ignore: true)
-  _$$_ProfileProjectsCopyWith<_$_ProfileProjects> get copyWith =>
+  _$$ProfileProjectsImplCopyWith<_$ProfileProjectsImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

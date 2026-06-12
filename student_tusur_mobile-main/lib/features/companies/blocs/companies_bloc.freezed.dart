@@ -12,7 +12,7 @@ part of 'companies_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$CompaniesEvent {
@@ -85,25 +85,27 @@ class _$CompaniesEventCopyWithImpl<$Res, $Val extends CompaniesEvent>
 }
 
 /// @nodoc
-abstract class _$$_CompaniesFetchedNewPageCopyWith<$Res> {
-  factory _$$_CompaniesFetchedNewPageCopyWith(_$_CompaniesFetchedNewPage value,
-          $Res Function(_$_CompaniesFetchedNewPage) then) =
-      __$$_CompaniesFetchedNewPageCopyWithImpl<$Res>;
+abstract class _$$CompaniesFetchedNewPageImplCopyWith<$Res> {
+  factory _$$CompaniesFetchedNewPageImplCopyWith(
+          _$CompaniesFetchedNewPageImpl value,
+          $Res Function(_$CompaniesFetchedNewPageImpl) then) =
+      __$$CompaniesFetchedNewPageImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_CompaniesFetchedNewPageCopyWithImpl<$Res>
-    extends _$CompaniesEventCopyWithImpl<$Res, _$_CompaniesFetchedNewPage>
-    implements _$$_CompaniesFetchedNewPageCopyWith<$Res> {
-  __$$_CompaniesFetchedNewPageCopyWithImpl(_$_CompaniesFetchedNewPage _value,
-      $Res Function(_$_CompaniesFetchedNewPage) _then)
+class __$$CompaniesFetchedNewPageImplCopyWithImpl<$Res>
+    extends _$CompaniesEventCopyWithImpl<$Res, _$CompaniesFetchedNewPageImpl>
+    implements _$$CompaniesFetchedNewPageImplCopyWith<$Res> {
+  __$$CompaniesFetchedNewPageImplCopyWithImpl(
+      _$CompaniesFetchedNewPageImpl _value,
+      $Res Function(_$CompaniesFetchedNewPageImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_CompaniesFetchedNewPage implements _CompaniesFetchedNewPage {
-  const _$_CompaniesFetchedNewPage();
+class _$CompaniesFetchedNewPageImpl implements _CompaniesFetchedNewPage {
+  const _$CompaniesFetchedNewPageImpl();
 
   @override
   String toString() {
@@ -111,10 +113,10 @@ class _$_CompaniesFetchedNewPage implements _CompaniesFetchedNewPage {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompaniesFetchedNewPage);
+            other is _$CompaniesFetchedNewPageImpl);
   }
 
   @override
@@ -194,14 +196,15 @@ class _$_CompaniesFetchedNewPage implements _CompaniesFetchedNewPage {
 }
 
 abstract class _CompaniesFetchedNewPage implements CompaniesEvent {
-  const factory _CompaniesFetchedNewPage() = _$_CompaniesFetchedNewPage;
+  const factory _CompaniesFetchedNewPage() = _$CompaniesFetchedNewPageImpl;
 }
 
 /// @nodoc
-abstract class _$$_CompaniesUpdatedFiltersCopyWith<$Res> {
-  factory _$$_CompaniesUpdatedFiltersCopyWith(_$_CompaniesUpdatedFilters value,
-          $Res Function(_$_CompaniesUpdatedFilters) then) =
-      __$$_CompaniesUpdatedFiltersCopyWithImpl<$Res>;
+abstract class _$$CompaniesUpdatedFiltersImplCopyWith<$Res> {
+  factory _$$CompaniesUpdatedFiltersImplCopyWith(
+          _$CompaniesUpdatedFiltersImpl value,
+          $Res Function(_$CompaniesUpdatedFiltersImpl) then) =
+      __$$CompaniesUpdatedFiltersImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String? query, CompanyFiltersModel? selectedFilters});
 
@@ -209,11 +212,12 @@ abstract class _$$_CompaniesUpdatedFiltersCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_CompaniesUpdatedFiltersCopyWithImpl<$Res>
-    extends _$CompaniesEventCopyWithImpl<$Res, _$_CompaniesUpdatedFilters>
-    implements _$$_CompaniesUpdatedFiltersCopyWith<$Res> {
-  __$$_CompaniesUpdatedFiltersCopyWithImpl(_$_CompaniesUpdatedFilters _value,
-      $Res Function(_$_CompaniesUpdatedFilters) _then)
+class __$$CompaniesUpdatedFiltersImplCopyWithImpl<$Res>
+    extends _$CompaniesEventCopyWithImpl<$Res, _$CompaniesUpdatedFiltersImpl>
+    implements _$$CompaniesUpdatedFiltersImplCopyWith<$Res> {
+  __$$CompaniesUpdatedFiltersImplCopyWithImpl(
+      _$CompaniesUpdatedFiltersImpl _value,
+      $Res Function(_$CompaniesUpdatedFiltersImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -222,7 +226,7 @@ class __$$_CompaniesUpdatedFiltersCopyWithImpl<$Res>
     Object? query = freezed,
     Object? selectedFilters = freezed,
   }) {
-    return _then(_$_CompaniesUpdatedFilters(
+    return _then(_$CompaniesUpdatedFiltersImpl(
       query: freezed == query
           ? _value.query
           : query // ignore: cast_nullable_to_non_nullable
@@ -249,8 +253,8 @@ class __$$_CompaniesUpdatedFiltersCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CompaniesUpdatedFilters implements _CompaniesUpdatedFilters {
-  const _$_CompaniesUpdatedFilters({this.query, this.selectedFilters});
+class _$CompaniesUpdatedFiltersImpl implements _CompaniesUpdatedFilters {
+  const _$CompaniesUpdatedFiltersImpl({this.query, this.selectedFilters});
 
   @override
   final String? query;
@@ -263,10 +267,10 @@ class _$_CompaniesUpdatedFilters implements _CompaniesUpdatedFilters {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompaniesUpdatedFilters &&
+            other is _$CompaniesUpdatedFiltersImpl &&
             (identical(other.query, query) || other.query == query) &&
             (identical(other.selectedFilters, selectedFilters) ||
                 other.selectedFilters == selectedFilters));
@@ -278,10 +282,9 @@ class _$_CompaniesUpdatedFilters implements _CompaniesUpdatedFilters {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompaniesUpdatedFiltersCopyWith<_$_CompaniesUpdatedFilters>
-      get copyWith =>
-          __$$_CompaniesUpdatedFiltersCopyWithImpl<_$_CompaniesUpdatedFilters>(
-              this, _$identity);
+  _$$CompaniesUpdatedFiltersImplCopyWith<_$CompaniesUpdatedFiltersImpl>
+      get copyWith => __$$CompaniesUpdatedFiltersImplCopyWithImpl<
+          _$CompaniesUpdatedFiltersImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -358,36 +361,36 @@ class _$_CompaniesUpdatedFilters implements _CompaniesUpdatedFilters {
 
 abstract class _CompaniesUpdatedFilters implements CompaniesEvent {
   const factory _CompaniesUpdatedFilters(
-      {final String? query,
-      final CompanyFiltersModel? selectedFilters}) = _$_CompaniesUpdatedFilters;
+          {final String? query, final CompanyFiltersModel? selectedFilters}) =
+      _$CompaniesUpdatedFiltersImpl;
 
   String? get query;
   CompanyFiltersModel? get selectedFilters;
   @JsonKey(ignore: true)
-  _$$_CompaniesUpdatedFiltersCopyWith<_$_CompaniesUpdatedFilters>
+  _$$CompaniesUpdatedFiltersImplCopyWith<_$CompaniesUpdatedFiltersImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_CompaniesResetCopyWith<$Res> {
-  factory _$$_CompaniesResetCopyWith(
-          _$_CompaniesReset value, $Res Function(_$_CompaniesReset) then) =
-      __$$_CompaniesResetCopyWithImpl<$Res>;
+abstract class _$$CompaniesResetImplCopyWith<$Res> {
+  factory _$$CompaniesResetImplCopyWith(_$CompaniesResetImpl value,
+          $Res Function(_$CompaniesResetImpl) then) =
+      __$$CompaniesResetImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_CompaniesResetCopyWithImpl<$Res>
-    extends _$CompaniesEventCopyWithImpl<$Res, _$_CompaniesReset>
-    implements _$$_CompaniesResetCopyWith<$Res> {
-  __$$_CompaniesResetCopyWithImpl(
-      _$_CompaniesReset _value, $Res Function(_$_CompaniesReset) _then)
+class __$$CompaniesResetImplCopyWithImpl<$Res>
+    extends _$CompaniesEventCopyWithImpl<$Res, _$CompaniesResetImpl>
+    implements _$$CompaniesResetImplCopyWith<$Res> {
+  __$$CompaniesResetImplCopyWithImpl(
+      _$CompaniesResetImpl _value, $Res Function(_$CompaniesResetImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_CompaniesReset implements _CompaniesReset {
-  const _$_CompaniesReset();
+class _$CompaniesResetImpl implements _CompaniesReset {
+  const _$CompaniesResetImpl();
 
   @override
   String toString() {
@@ -395,9 +398,9 @@ class _$_CompaniesReset implements _CompaniesReset {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_CompaniesReset);
+        (other.runtimeType == runtimeType && other is _$CompaniesResetImpl);
   }
 
   @override
@@ -477,7 +480,7 @@ class _$_CompaniesReset implements _CompaniesReset {
 }
 
 abstract class _CompaniesReset implements CompaniesEvent {
-  const factory _CompaniesReset() = _$_CompaniesReset;
+  const factory _CompaniesReset() = _$CompaniesResetImpl;
 }
 
 /// @nodoc
@@ -598,11 +601,11 @@ class _$CompaniesStateCopyWithImpl<$Res, $Val extends CompaniesState>
 }
 
 /// @nodoc
-abstract class _$$_CompaniesStateCopyWith<$Res>
+abstract class _$$CompaniesStateImplCopyWith<$Res>
     implements $CompaniesStateCopyWith<$Res> {
-  factory _$$_CompaniesStateCopyWith(
-          _$_CompaniesState value, $Res Function(_$_CompaniesState) then) =
-      __$$_CompaniesStateCopyWithImpl<$Res>;
+  factory _$$CompaniesStateImplCopyWith(_$CompaniesStateImpl value,
+          $Res Function(_$CompaniesStateImpl) then) =
+      __$$CompaniesStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -622,11 +625,11 @@ abstract class _$$_CompaniesStateCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CompaniesStateCopyWithImpl<$Res>
-    extends _$CompaniesStateCopyWithImpl<$Res, _$_CompaniesState>
-    implements _$$_CompaniesStateCopyWith<$Res> {
-  __$$_CompaniesStateCopyWithImpl(
-      _$_CompaniesState _value, $Res Function(_$_CompaniesState) _then)
+class __$$CompaniesStateImplCopyWithImpl<$Res>
+    extends _$CompaniesStateCopyWithImpl<$Res, _$CompaniesStateImpl>
+    implements _$$CompaniesStateImplCopyWith<$Res> {
+  __$$CompaniesStateImplCopyWithImpl(
+      _$CompaniesStateImpl _value, $Res Function(_$CompaniesStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -641,7 +644,7 @@ class __$$_CompaniesStateCopyWithImpl<$Res>
     Object? selectedFilters = null,
     Object? query = null,
   }) {
-    return _then(_$_CompaniesState(
+    return _then(_$CompaniesStateImpl(
       page: null == page
           ? _value.page
           : page // ignore: cast_nullable_to_non_nullable
@@ -680,8 +683,8 @@ class __$$_CompaniesStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CompaniesState extends _CompaniesState {
-  const _$_CompaniesState(
+class _$CompaniesStateImpl extends _CompaniesState {
+  const _$CompaniesStateImpl(
       {this.page = 1,
       this.totalCount = 0,
       required final List<CompanyModel> items,
@@ -728,10 +731,10 @@ class _$_CompaniesState extends _CompaniesState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompaniesState &&
+            other is _$CompaniesStateImpl &&
             (identical(other.page, page) || other.page == page) &&
             (identical(other.totalCount, totalCount) ||
                 other.totalCount == totalCount) &&
@@ -761,8 +764,9 @@ class _$_CompaniesState extends _CompaniesState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompaniesStateCopyWith<_$_CompaniesState> get copyWith =>
-      __$$_CompaniesStateCopyWithImpl<_$_CompaniesState>(this, _$identity);
+  _$$CompaniesStateImplCopyWith<_$CompaniesStateImpl> get copyWith =>
+      __$$CompaniesStateImplCopyWithImpl<_$CompaniesStateImpl>(
+          this, _$identity);
 }
 
 abstract class _CompaniesState extends CompaniesState {
@@ -774,7 +778,7 @@ abstract class _CompaniesState extends CompaniesState {
       final bool hasReachedMax,
       final CompanyFiltersModel? availableFilters,
       final CompanyFiltersModel selectedFilters,
-      final String query}) = _$_CompaniesState;
+      final String query}) = _$CompaniesStateImpl;
   const _CompaniesState._() : super._();
 
   @override
@@ -795,6 +799,6 @@ abstract class _CompaniesState extends CompaniesState {
   String get query;
   @override
   @JsonKey(ignore: true)
-  _$$_CompaniesStateCopyWith<_$_CompaniesState> get copyWith =>
+  _$$CompaniesStateImplCopyWith<_$CompaniesStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

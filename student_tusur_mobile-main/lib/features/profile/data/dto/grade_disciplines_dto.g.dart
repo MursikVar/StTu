@@ -23,7 +23,7 @@ Map<String, dynamic> _$GradeDisciplinesDtoToJson(
 
 GradeDisciplineDto _$GradeDisciplineDtoFromJson(Map<String, dynamic> json) =>
     GradeDisciplineDto(
-      id: json['id'] as int,
+      id: (json['id'] as num).toInt(),
       abbr: json['abbr'] as String? ?? '',
       semesters: (json['semesters'] as List<dynamic>?)
               ?.map((e) => GradeSemesterDto.fromJson(e as Map<String, dynamic>))

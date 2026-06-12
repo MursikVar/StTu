@@ -12,7 +12,7 @@ part of 'reports_result_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ReportsResultModel {
@@ -107,11 +107,11 @@ class _$ReportsResultModelCopyWithImpl<$Res, $Val extends ReportsResultModel>
 }
 
 /// @nodoc
-abstract class _$$_ReportsResultModelCopyWith<$Res>
+abstract class _$$ReportsResultModelImplCopyWith<$Res>
     implements $ReportsResultModelCopyWith<$Res> {
-  factory _$$_ReportsResultModelCopyWith(_$_ReportsResultModel value,
-          $Res Function(_$_ReportsResultModel) then) =
-      __$$_ReportsResultModelCopyWithImpl<$Res>;
+  factory _$$ReportsResultModelImplCopyWith(_$ReportsResultModelImpl value,
+          $Res Function(_$ReportsResultModelImpl) then) =
+      __$$ReportsResultModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -126,11 +126,11 @@ abstract class _$$_ReportsResultModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ReportsResultModelCopyWithImpl<$Res>
-    extends _$ReportsResultModelCopyWithImpl<$Res, _$_ReportsResultModel>
-    implements _$$_ReportsResultModelCopyWith<$Res> {
-  __$$_ReportsResultModelCopyWithImpl(
-      _$_ReportsResultModel _value, $Res Function(_$_ReportsResultModel) _then)
+class __$$ReportsResultModelImplCopyWithImpl<$Res>
+    extends _$ReportsResultModelCopyWithImpl<$Res, _$ReportsResultModelImpl>
+    implements _$$ReportsResultModelImplCopyWith<$Res> {
+  __$$ReportsResultModelImplCopyWithImpl(_$ReportsResultModelImpl _value,
+      $Res Function(_$ReportsResultModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -142,7 +142,7 @@ class __$$_ReportsResultModelCopyWithImpl<$Res>
     Object? deadlineProject = freezed,
     Object? canAddNewReports = null,
   }) {
-    return _then(_$_ReportsResultModel(
+    return _then(_$ReportsResultModelImpl(
       reports: null == reports
           ? _value._reports
           : reports // ignore: cast_nullable_to_non_nullable
@@ -169,8 +169,8 @@ class __$$_ReportsResultModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ReportsResultModel implements _ReportsResultModel {
-  const _$_ReportsResultModel(
+class _$ReportsResultModelImpl implements _ReportsResultModel {
+  const _$ReportsResultModelImpl(
       {required final List<ReportModel> reports,
       required final List<ReportProjectModel> projects,
       required final List<ReportProjectModel> availableToAddProjects,
@@ -224,10 +224,10 @@ class _$_ReportsResultModel implements _ReportsResultModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ReportsResultModel &&
+            other is _$ReportsResultModelImpl &&
             const DeepCollectionEquality().equals(other._reports, _reports) &&
             const DeepCollectionEquality().equals(other._projects, _projects) &&
             const DeepCollectionEquality().equals(
@@ -250,8 +250,8 @@ class _$_ReportsResultModel implements _ReportsResultModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ReportsResultModelCopyWith<_$_ReportsResultModel> get copyWith =>
-      __$$_ReportsResultModelCopyWithImpl<_$_ReportsResultModel>(
+  _$$ReportsResultModelImplCopyWith<_$ReportsResultModelImpl> get copyWith =>
+      __$$ReportsResultModelImplCopyWithImpl<_$ReportsResultModelImpl>(
           this, _$identity);
 }
 
@@ -261,7 +261,7 @@ abstract class _ReportsResultModel implements ReportsResultModel {
       required final List<ReportProjectModel> projects,
       required final List<ReportProjectModel> availableToAddProjects,
       final ReportProjectModel? deadlineProject,
-      final bool canAddNewReports}) = _$_ReportsResultModel;
+      final bool canAddNewReports}) = _$ReportsResultModelImpl;
 
   @override
   List<ReportModel> get reports;
@@ -281,6 +281,6 @@ abstract class _ReportsResultModel implements ReportsResultModel {
   bool get canAddNewReports;
   @override
   @JsonKey(ignore: true)
-  _$$_ReportsResultModelCopyWith<_$_ReportsResultModel> get copyWith =>
+  _$$ReportsResultModelImplCopyWith<_$ReportsResultModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

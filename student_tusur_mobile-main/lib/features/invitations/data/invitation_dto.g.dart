@@ -8,8 +8,8 @@ part of 'invitation_dto.dart';
 
 InvitationDto _$InvitationDtoFromJson(Map<String, dynamic> json) =>
     InvitationDto(
-      id: json['id'] as int,
-      projectId: json['projectId'] as int,
+      id: (json['id'] as num).toInt(),
+      projectId: (json['projectId'] as num).toInt(),
       projectName: json['projectName'] as String,
       projectDescription: json['projectDescription'] as String,
       roleName: json['roleName'] as String,

@@ -8,7 +8,7 @@ part of 'grade_statistics_dto.dart';
 
 GradeStatisticsDto _$GradeStatisticsDtoFromJson(Map<String, dynamic> json) =>
     GradeStatisticsDto(
-      id: json['id'] as int,
+      id: (json['id'] as num).toInt(),
       label: json['label'] as String,
       value: (json['value'] as num).toDouble(),
     );

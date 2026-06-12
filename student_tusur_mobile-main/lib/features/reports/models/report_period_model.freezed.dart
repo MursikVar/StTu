@@ -12,7 +12,7 @@ part of 'report_period_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ReportPeriodModel {
@@ -69,22 +69,22 @@ class _$ReportPeriodModelCopyWithImpl<$Res, $Val extends ReportPeriodModel>
 }
 
 /// @nodoc
-abstract class _$$_ReportPeriodModelCopyWith<$Res>
+abstract class _$$ReportPeriodModelImplCopyWith<$Res>
     implements $ReportPeriodModelCopyWith<$Res> {
-  factory _$$_ReportPeriodModelCopyWith(_$_ReportPeriodModel value,
-          $Res Function(_$_ReportPeriodModel) then) =
-      __$$_ReportPeriodModelCopyWithImpl<$Res>;
+  factory _$$ReportPeriodModelImplCopyWith(_$ReportPeriodModelImpl value,
+          $Res Function(_$ReportPeriodModelImpl) then) =
+      __$$ReportPeriodModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id, String title, DateTime finishDate});
 }
 
 /// @nodoc
-class __$$_ReportPeriodModelCopyWithImpl<$Res>
-    extends _$ReportPeriodModelCopyWithImpl<$Res, _$_ReportPeriodModel>
-    implements _$$_ReportPeriodModelCopyWith<$Res> {
-  __$$_ReportPeriodModelCopyWithImpl(
-      _$_ReportPeriodModel _value, $Res Function(_$_ReportPeriodModel) _then)
+class __$$ReportPeriodModelImplCopyWithImpl<$Res>
+    extends _$ReportPeriodModelCopyWithImpl<$Res, _$ReportPeriodModelImpl>
+    implements _$$ReportPeriodModelImplCopyWith<$Res> {
+  __$$ReportPeriodModelImplCopyWithImpl(_$ReportPeriodModelImpl _value,
+      $Res Function(_$ReportPeriodModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -94,7 +94,7 @@ class __$$_ReportPeriodModelCopyWithImpl<$Res>
     Object? title = null,
     Object? finishDate = null,
   }) {
-    return _then(_$_ReportPeriodModel(
+    return _then(_$ReportPeriodModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -113,8 +113,8 @@ class __$$_ReportPeriodModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ReportPeriodModel implements _ReportPeriodModel {
-  const _$_ReportPeriodModel(
+class _$ReportPeriodModelImpl implements _ReportPeriodModel {
+  const _$ReportPeriodModelImpl(
       {required this.id, required this.title, required this.finishDate});
 
   @override
@@ -130,10 +130,10 @@ class _$_ReportPeriodModel implements _ReportPeriodModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ReportPeriodModel &&
+            other is _$ReportPeriodModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.finishDate, finishDate) ||
@@ -146,8 +146,8 @@ class _$_ReportPeriodModel implements _ReportPeriodModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ReportPeriodModelCopyWith<_$_ReportPeriodModel> get copyWith =>
-      __$$_ReportPeriodModelCopyWithImpl<_$_ReportPeriodModel>(
+  _$$ReportPeriodModelImplCopyWith<_$ReportPeriodModelImpl> get copyWith =>
+      __$$ReportPeriodModelImplCopyWithImpl<_$ReportPeriodModelImpl>(
           this, _$identity);
 }
 
@@ -155,7 +155,7 @@ abstract class _ReportPeriodModel implements ReportPeriodModel {
   const factory _ReportPeriodModel(
       {required final String id,
       required final String title,
-      required final DateTime finishDate}) = _$_ReportPeriodModel;
+      required final DateTime finishDate}) = _$ReportPeriodModelImpl;
 
   @override
   String get id;
@@ -165,6 +165,6 @@ abstract class _ReportPeriodModel implements ReportPeriodModel {
   DateTime get finishDate;
   @override
   @JsonKey(ignore: true)
-  _$$_ReportPeriodModelCopyWith<_$_ReportPeriodModel> get copyWith =>
+  _$$ReportPeriodModelImplCopyWith<_$ReportPeriodModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

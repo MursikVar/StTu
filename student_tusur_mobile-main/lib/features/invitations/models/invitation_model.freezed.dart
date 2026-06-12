@@ -12,7 +12,7 @@ part of 'invitation_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$InvitationModel {
@@ -107,11 +107,11 @@ class _$InvitationModelCopyWithImpl<$Res, $Val extends InvitationModel>
 }
 
 /// @nodoc
-abstract class _$$_InvitationModelCopyWith<$Res>
+abstract class _$$InvitationModelImplCopyWith<$Res>
     implements $InvitationModelCopyWith<$Res> {
-  factory _$$_InvitationModelCopyWith(
-          _$_InvitationModel value, $Res Function(_$_InvitationModel) then) =
-      __$$_InvitationModelCopyWithImpl<$Res>;
+  factory _$$InvitationModelImplCopyWith(_$InvitationModelImpl value,
+          $Res Function(_$InvitationModelImpl) then) =
+      __$$InvitationModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -126,11 +126,11 @@ abstract class _$$_InvitationModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_InvitationModelCopyWithImpl<$Res>
-    extends _$InvitationModelCopyWithImpl<$Res, _$_InvitationModel>
-    implements _$$_InvitationModelCopyWith<$Res> {
-  __$$_InvitationModelCopyWithImpl(
-      _$_InvitationModel _value, $Res Function(_$_InvitationModel) _then)
+class __$$InvitationModelImplCopyWithImpl<$Res>
+    extends _$InvitationModelCopyWithImpl<$Res, _$InvitationModelImpl>
+    implements _$$InvitationModelImplCopyWith<$Res> {
+  __$$InvitationModelImplCopyWithImpl(
+      _$InvitationModelImpl _value, $Res Function(_$InvitationModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -145,7 +145,7 @@ class __$$_InvitationModelCopyWithImpl<$Res>
     Object? isArchived = null,
     Object? companyLogoUrl = null,
   }) {
-    return _then(_$_InvitationModel(
+    return _then(_$InvitationModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -184,8 +184,8 @@ class __$$_InvitationModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_InvitationModel implements _InvitationModel {
-  const _$_InvitationModel(
+class _$InvitationModelImpl implements _InvitationModel {
+  const _$InvitationModelImpl(
       {required this.id,
       required this.title,
       required this.description,
@@ -220,10 +220,10 @@ class _$_InvitationModel implements _InvitationModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_InvitationModel &&
+            other is _$InvitationModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.description, description) ||
@@ -245,8 +245,9 @@ class _$_InvitationModel implements _InvitationModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_InvitationModelCopyWith<_$_InvitationModel> get copyWith =>
-      __$$_InvitationModelCopyWithImpl<_$_InvitationModel>(this, _$identity);
+  _$$InvitationModelImplCopyWith<_$InvitationModelImpl> get copyWith =>
+      __$$InvitationModelImplCopyWithImpl<_$InvitationModelImpl>(
+          this, _$identity);
 }
 
 abstract class _InvitationModel implements InvitationModel {
@@ -258,7 +259,7 @@ abstract class _InvitationModel implements InvitationModel {
       required final InvitationStatus status,
       required final String companyTitle,
       final bool isArchived,
-      final String companyLogoUrl}) = _$_InvitationModel;
+      final String companyLogoUrl}) = _$InvitationModelImpl;
 
   @override
   String get id;
@@ -278,6 +279,6 @@ abstract class _InvitationModel implements InvitationModel {
   String get companyLogoUrl;
   @override
   @JsonKey(ignore: true)
-  _$$_InvitationModelCopyWith<_$_InvitationModel> get copyWith =>
+  _$$InvitationModelImplCopyWith<_$InvitationModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

@@ -13,6 +13,8 @@ import 'package:marketplace/shared/dto/account_body_dto.dart';
 import 'package:marketplace/shared/exceptions/exceptions.dart';
 import 'package:retrofit/dio.dart';
 
+import '../model/email_totp_model/email_totp.dart';
+
 const _kPairKey = 'session';
 const _kTokenLifetime = Duration(days: 365);
 
@@ -144,4 +146,24 @@ class AuthenticationRepository {
     _session = newSession;
     _controller.sink.add(newSession);
   }
+
+  /*==================================================================================== */
+
+  Future<String> sendCode(String email) async {
+    try {
+      final response = await _dataSource.sendCode(AccountBodyDto(
+        email: email,
+      ));
+      return response.data.code;
+    } on DioError catch (e) {
+      if (e.type == DioErrorType.badResponse) {
+        final statusCode = e.response?.statusCode;
+        if (statusCode == 400 || statusCode == 401 || statusCode == 403) {
+          throw InvalidCredentialsException();
+        }
+      }
+      throw UnexpectedException();
+    }
+  }
+
 }

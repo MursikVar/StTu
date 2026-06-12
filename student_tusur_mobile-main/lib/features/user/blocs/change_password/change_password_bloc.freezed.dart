@@ -12,7 +12,7 @@ part of 'change_password_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ChangePasswordEvent {
@@ -95,22 +95,23 @@ class _$ChangePasswordEventCopyWithImpl<$Res, $Val extends ChangePasswordEvent>
 }
 
 /// @nodoc
-abstract class _$$_ChangePasswordChangedCopyWith<$Res>
+abstract class _$$ChangePasswordChangedImplCopyWith<$Res>
     implements $ChangePasswordEventCopyWith<$Res> {
-  factory _$$_ChangePasswordChangedCopyWith(_$_ChangePasswordChanged value,
-          $Res Function(_$_ChangePasswordChanged) then) =
-      __$$_ChangePasswordChangedCopyWithImpl<$Res>;
+  factory _$$ChangePasswordChangedImplCopyWith(
+          _$ChangePasswordChangedImpl value,
+          $Res Function(_$ChangePasswordChangedImpl) then) =
+      __$$ChangePasswordChangedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String oldPassword, String newPassword});
 }
 
 /// @nodoc
-class __$$_ChangePasswordChangedCopyWithImpl<$Res>
-    extends _$ChangePasswordEventCopyWithImpl<$Res, _$_ChangePasswordChanged>
-    implements _$$_ChangePasswordChangedCopyWith<$Res> {
-  __$$_ChangePasswordChangedCopyWithImpl(_$_ChangePasswordChanged _value,
-      $Res Function(_$_ChangePasswordChanged) _then)
+class __$$ChangePasswordChangedImplCopyWithImpl<$Res>
+    extends _$ChangePasswordEventCopyWithImpl<$Res, _$ChangePasswordChangedImpl>
+    implements _$$ChangePasswordChangedImplCopyWith<$Res> {
+  __$$ChangePasswordChangedImplCopyWithImpl(_$ChangePasswordChangedImpl _value,
+      $Res Function(_$ChangePasswordChangedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -119,7 +120,7 @@ class __$$_ChangePasswordChangedCopyWithImpl<$Res>
     Object? oldPassword = null,
     Object? newPassword = null,
   }) {
-    return _then(_$_ChangePasswordChanged(
+    return _then(_$ChangePasswordChangedImpl(
       oldPassword: null == oldPassword
           ? _value.oldPassword
           : oldPassword // ignore: cast_nullable_to_non_nullable
@@ -134,8 +135,8 @@ class __$$_ChangePasswordChangedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ChangePasswordChanged implements _ChangePasswordChanged {
-  const _$_ChangePasswordChanged(
+class _$ChangePasswordChangedImpl implements _ChangePasswordChanged {
+  const _$ChangePasswordChangedImpl(
       {required this.oldPassword, required this.newPassword});
 
   @override
@@ -149,10 +150,10 @@ class _$_ChangePasswordChanged implements _ChangePasswordChanged {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ChangePasswordChanged &&
+            other is _$ChangePasswordChangedImpl &&
             (identical(other.oldPassword, oldPassword) ||
                 other.oldPassword == oldPassword) &&
             (identical(other.newPassword, newPassword) ||
@@ -165,9 +166,9 @@ class _$_ChangePasswordChanged implements _ChangePasswordChanged {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ChangePasswordChangedCopyWith<_$_ChangePasswordChanged> get copyWith =>
-      __$$_ChangePasswordChangedCopyWithImpl<_$_ChangePasswordChanged>(
-          this, _$identity);
+  _$$ChangePasswordChangedImplCopyWith<_$ChangePasswordChangedImpl>
+      get copyWith => __$$ChangePasswordChangedImplCopyWithImpl<
+          _$ChangePasswordChangedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -229,7 +230,7 @@ class _$_ChangePasswordChanged implements _ChangePasswordChanged {
 abstract class _ChangePasswordChanged implements ChangePasswordEvent {
   const factory _ChangePasswordChanged(
       {required final String oldPassword,
-      required final String newPassword}) = _$_ChangePasswordChanged;
+      required final String newPassword}) = _$ChangePasswordChangedImpl;
 
   @override
   String get oldPassword;
@@ -237,8 +238,8 @@ abstract class _ChangePasswordChanged implements ChangePasswordEvent {
   String get newPassword;
   @override
   @JsonKey(ignore: true)
-  _$$_ChangePasswordChangedCopyWith<_$_ChangePasswordChanged> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$ChangePasswordChangedImplCopyWith<_$ChangePasswordChangedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
@@ -314,25 +315,26 @@ class _$ChangePasswordStateCopyWithImpl<$Res, $Val extends ChangePasswordState>
 }
 
 /// @nodoc
-abstract class _$$_ChangePasswordInitialCopyWith<$Res> {
-  factory _$$_ChangePasswordInitialCopyWith(_$_ChangePasswordInitial value,
-          $Res Function(_$_ChangePasswordInitial) then) =
-      __$$_ChangePasswordInitialCopyWithImpl<$Res>;
+abstract class _$$ChangePasswordInitialImplCopyWith<$Res> {
+  factory _$$ChangePasswordInitialImplCopyWith(
+          _$ChangePasswordInitialImpl value,
+          $Res Function(_$ChangePasswordInitialImpl) then) =
+      __$$ChangePasswordInitialImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ChangePasswordInitialCopyWithImpl<$Res>
-    extends _$ChangePasswordStateCopyWithImpl<$Res, _$_ChangePasswordInitial>
-    implements _$$_ChangePasswordInitialCopyWith<$Res> {
-  __$$_ChangePasswordInitialCopyWithImpl(_$_ChangePasswordInitial _value,
-      $Res Function(_$_ChangePasswordInitial) _then)
+class __$$ChangePasswordInitialImplCopyWithImpl<$Res>
+    extends _$ChangePasswordStateCopyWithImpl<$Res, _$ChangePasswordInitialImpl>
+    implements _$$ChangePasswordInitialImplCopyWith<$Res> {
+  __$$ChangePasswordInitialImplCopyWithImpl(_$ChangePasswordInitialImpl _value,
+      $Res Function(_$ChangePasswordInitialImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ChangePasswordInitial implements _ChangePasswordInitial {
-  const _$_ChangePasswordInitial();
+class _$ChangePasswordInitialImpl implements _ChangePasswordInitial {
+  const _$ChangePasswordInitialImpl();
 
   @override
   String toString() {
@@ -340,9 +342,10 @@ class _$_ChangePasswordInitial implements _ChangePasswordInitial {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ChangePasswordInitial);
+        (other.runtimeType == runtimeType &&
+            other is _$ChangePasswordInitialImpl);
   }
 
   @override
@@ -424,29 +427,30 @@ class _$_ChangePasswordInitial implements _ChangePasswordInitial {
 }
 
 abstract class _ChangePasswordInitial implements ChangePasswordState {
-  const factory _ChangePasswordInitial() = _$_ChangePasswordInitial;
+  const factory _ChangePasswordInitial() = _$ChangePasswordInitialImpl;
 }
 
 /// @nodoc
-abstract class _$$_ChangePasswordLoadingCopyWith<$Res> {
-  factory _$$_ChangePasswordLoadingCopyWith(_$_ChangePasswordLoading value,
-          $Res Function(_$_ChangePasswordLoading) then) =
-      __$$_ChangePasswordLoadingCopyWithImpl<$Res>;
+abstract class _$$ChangePasswordLoadingImplCopyWith<$Res> {
+  factory _$$ChangePasswordLoadingImplCopyWith(
+          _$ChangePasswordLoadingImpl value,
+          $Res Function(_$ChangePasswordLoadingImpl) then) =
+      __$$ChangePasswordLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ChangePasswordLoadingCopyWithImpl<$Res>
-    extends _$ChangePasswordStateCopyWithImpl<$Res, _$_ChangePasswordLoading>
-    implements _$$_ChangePasswordLoadingCopyWith<$Res> {
-  __$$_ChangePasswordLoadingCopyWithImpl(_$_ChangePasswordLoading _value,
-      $Res Function(_$_ChangePasswordLoading) _then)
+class __$$ChangePasswordLoadingImplCopyWithImpl<$Res>
+    extends _$ChangePasswordStateCopyWithImpl<$Res, _$ChangePasswordLoadingImpl>
+    implements _$$ChangePasswordLoadingImplCopyWith<$Res> {
+  __$$ChangePasswordLoadingImplCopyWithImpl(_$ChangePasswordLoadingImpl _value,
+      $Res Function(_$ChangePasswordLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ChangePasswordLoading implements _ChangePasswordLoading {
-  const _$_ChangePasswordLoading();
+class _$ChangePasswordLoadingImpl implements _ChangePasswordLoading {
+  const _$ChangePasswordLoadingImpl();
 
   @override
   String toString() {
@@ -454,9 +458,10 @@ class _$_ChangePasswordLoading implements _ChangePasswordLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ChangePasswordLoading);
+        (other.runtimeType == runtimeType &&
+            other is _$ChangePasswordLoadingImpl);
   }
 
   @override
@@ -538,29 +543,30 @@ class _$_ChangePasswordLoading implements _ChangePasswordLoading {
 }
 
 abstract class _ChangePasswordLoading implements ChangePasswordState {
-  const factory _ChangePasswordLoading() = _$_ChangePasswordLoading;
+  const factory _ChangePasswordLoading() = _$ChangePasswordLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_ChangePasswordFailureCopyWith<$Res> {
-  factory _$$_ChangePasswordFailureCopyWith(_$_ChangePasswordFailure value,
-          $Res Function(_$_ChangePasswordFailure) then) =
-      __$$_ChangePasswordFailureCopyWithImpl<$Res>;
+abstract class _$$ChangePasswordFailureImplCopyWith<$Res> {
+  factory _$$ChangePasswordFailureImplCopyWith(
+          _$ChangePasswordFailureImpl value,
+          $Res Function(_$ChangePasswordFailureImpl) then) =
+      __$$ChangePasswordFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ChangePasswordFailureCopyWithImpl<$Res>
-    extends _$ChangePasswordStateCopyWithImpl<$Res, _$_ChangePasswordFailure>
-    implements _$$_ChangePasswordFailureCopyWith<$Res> {
-  __$$_ChangePasswordFailureCopyWithImpl(_$_ChangePasswordFailure _value,
-      $Res Function(_$_ChangePasswordFailure) _then)
+class __$$ChangePasswordFailureImplCopyWithImpl<$Res>
+    extends _$ChangePasswordStateCopyWithImpl<$Res, _$ChangePasswordFailureImpl>
+    implements _$$ChangePasswordFailureImplCopyWith<$Res> {
+  __$$ChangePasswordFailureImplCopyWithImpl(_$ChangePasswordFailureImpl _value,
+      $Res Function(_$ChangePasswordFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ChangePasswordFailure implements _ChangePasswordFailure {
-  const _$_ChangePasswordFailure();
+class _$ChangePasswordFailureImpl implements _ChangePasswordFailure {
+  const _$ChangePasswordFailureImpl();
 
   @override
   String toString() {
@@ -568,9 +574,10 @@ class _$_ChangePasswordFailure implements _ChangePasswordFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ChangePasswordFailure);
+        (other.runtimeType == runtimeType &&
+            other is _$ChangePasswordFailureImpl);
   }
 
   @override
@@ -652,29 +659,30 @@ class _$_ChangePasswordFailure implements _ChangePasswordFailure {
 }
 
 abstract class _ChangePasswordFailure implements ChangePasswordState {
-  const factory _ChangePasswordFailure() = _$_ChangePasswordFailure;
+  const factory _ChangePasswordFailure() = _$ChangePasswordFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$_ChangePasswordSuccessCopyWith<$Res> {
-  factory _$$_ChangePasswordSuccessCopyWith(_$_ChangePasswordSuccess value,
-          $Res Function(_$_ChangePasswordSuccess) then) =
-      __$$_ChangePasswordSuccessCopyWithImpl<$Res>;
+abstract class _$$ChangePasswordSuccessImplCopyWith<$Res> {
+  factory _$$ChangePasswordSuccessImplCopyWith(
+          _$ChangePasswordSuccessImpl value,
+          $Res Function(_$ChangePasswordSuccessImpl) then) =
+      __$$ChangePasswordSuccessImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ChangePasswordSuccessCopyWithImpl<$Res>
-    extends _$ChangePasswordStateCopyWithImpl<$Res, _$_ChangePasswordSuccess>
-    implements _$$_ChangePasswordSuccessCopyWith<$Res> {
-  __$$_ChangePasswordSuccessCopyWithImpl(_$_ChangePasswordSuccess _value,
-      $Res Function(_$_ChangePasswordSuccess) _then)
+class __$$ChangePasswordSuccessImplCopyWithImpl<$Res>
+    extends _$ChangePasswordStateCopyWithImpl<$Res, _$ChangePasswordSuccessImpl>
+    implements _$$ChangePasswordSuccessImplCopyWith<$Res> {
+  __$$ChangePasswordSuccessImplCopyWithImpl(_$ChangePasswordSuccessImpl _value,
+      $Res Function(_$ChangePasswordSuccessImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ChangePasswordSuccess implements _ChangePasswordSuccess {
-  const _$_ChangePasswordSuccess();
+class _$ChangePasswordSuccessImpl implements _ChangePasswordSuccess {
+  const _$ChangePasswordSuccessImpl();
 
   @override
   String toString() {
@@ -682,9 +690,10 @@ class _$_ChangePasswordSuccess implements _ChangePasswordSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ChangePasswordSuccess);
+        (other.runtimeType == runtimeType &&
+            other is _$ChangePasswordSuccessImpl);
   }
 
   @override
@@ -766,5 +775,5 @@ class _$_ChangePasswordSuccess implements _ChangePasswordSuccess {
 }
 
 abstract class _ChangePasswordSuccess implements ChangePasswordState {
-  const factory _ChangePasswordSuccess() = _$_ChangePasswordSuccess;
+  const factory _ChangePasswordSuccess() = _$ChangePasswordSuccessImpl;
 }

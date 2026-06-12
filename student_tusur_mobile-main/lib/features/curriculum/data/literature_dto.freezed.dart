@@ -12,7 +12,7 @@ part of 'literature_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 LiteratureDto _$LiteratureDtoFromJson(Map<String, dynamic> json) {
   return _LiteratureDto.fromJson(json);
@@ -140,11 +140,11 @@ class _$LiteratureDtoCopyWithImpl<$Res, $Val extends LiteratureDto>
 }
 
 /// @nodoc
-abstract class _$$_LiteratureDtoCopyWith<$Res>
+abstract class _$$LiteratureDtoImplCopyWith<$Res>
     implements $LiteratureDtoCopyWith<$Res> {
-  factory _$$_LiteratureDtoCopyWith(
-          _$_LiteratureDto value, $Res Function(_$_LiteratureDto) then) =
-      __$$_LiteratureDtoCopyWithImpl<$Res>;
+  factory _$$LiteratureDtoImplCopyWith(
+          _$LiteratureDtoImpl value, $Res Function(_$LiteratureDtoImpl) then) =
+      __$$LiteratureDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -163,11 +163,11 @@ abstract class _$$_LiteratureDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_LiteratureDtoCopyWithImpl<$Res>
-    extends _$LiteratureDtoCopyWithImpl<$Res, _$_LiteratureDto>
-    implements _$$_LiteratureDtoCopyWith<$Res> {
-  __$$_LiteratureDtoCopyWithImpl(
-      _$_LiteratureDto _value, $Res Function(_$_LiteratureDto) _then)
+class __$$LiteratureDtoImplCopyWithImpl<$Res>
+    extends _$LiteratureDtoCopyWithImpl<$Res, _$LiteratureDtoImpl>
+    implements _$$LiteratureDtoImplCopyWith<$Res> {
+  __$$LiteratureDtoImplCopyWithImpl(
+      _$LiteratureDtoImpl _value, $Res Function(_$LiteratureDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -186,7 +186,7 @@ class __$$_LiteratureDtoCopyWithImpl<$Res>
     Object? downloadLink = null,
     Object? authors = null,
   }) {
-    return _then(_$_LiteratureDto(
+    return _then(_$LiteratureDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -241,8 +241,8 @@ class __$$_LiteratureDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_LiteratureDto extends _LiteratureDto {
-  const _$_LiteratureDto(
+class _$LiteratureDtoImpl extends _LiteratureDto {
+  const _$LiteratureDtoImpl(
       {required this.id,
       required this.title,
       this.hasFullView = false,
@@ -258,8 +258,8 @@ class _$_LiteratureDto extends _LiteratureDto {
       : _authors = authors,
         super._();
 
-  factory _$_LiteratureDto.fromJson(Map<String, dynamic> json) =>
-      _$$_LiteratureDtoFromJson(json);
+  factory _$LiteratureDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$LiteratureDtoImplFromJson(json);
 
   @override
   final int id;
@@ -305,10 +305,10 @@ class _$_LiteratureDto extends _LiteratureDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_LiteratureDto &&
+            other is _$LiteratureDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.hasFullView, hasFullView) ||
@@ -347,12 +347,12 @@ class _$_LiteratureDto extends _LiteratureDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_LiteratureDtoCopyWith<_$_LiteratureDto> get copyWith =>
-      __$$_LiteratureDtoCopyWithImpl<_$_LiteratureDto>(this, _$identity);
+  _$$LiteratureDtoImplCopyWith<_$LiteratureDtoImpl> get copyWith =>
+      __$$LiteratureDtoImplCopyWithImpl<_$LiteratureDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_LiteratureDtoToJson(
+    return _$$LiteratureDtoImplToJson(
       this,
     );
   }
@@ -371,11 +371,11 @@ abstract class _LiteratureDto extends LiteratureDto {
       final String annotation,
       final String content,
       final String downloadLink,
-      final List<AuthorDto> authors}) = _$_LiteratureDto;
+      final List<AuthorDto> authors}) = _$LiteratureDtoImpl;
   const _LiteratureDto._() : super._();
 
   factory _LiteratureDto.fromJson(Map<String, dynamic> json) =
-      _$_LiteratureDto.fromJson;
+      _$LiteratureDtoImpl.fromJson;
 
   @override
   int get id;
@@ -403,6 +403,6 @@ abstract class _LiteratureDto extends LiteratureDto {
   List<AuthorDto> get authors;
   @override
   @JsonKey(ignore: true)
-  _$$_LiteratureDtoCopyWith<_$_LiteratureDto> get copyWith =>
+  _$$LiteratureDtoImplCopyWith<_$LiteratureDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

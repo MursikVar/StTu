@@ -6,9 +6,10 @@ part of 'subject_hours_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_SubjectHoursDto _$$_SubjectHoursDtoFromJson(Map<String, dynamic> json) =>
-    _$_SubjectHoursDto(
+_$SubjectHoursDtoImpl _$$SubjectHoursDtoImplFromJson(
+        Map<String, dynamic> json) =>
+    _$SubjectHoursDtoImpl(
       kind: json['kind'] as String,
       title: json['title'] as String,
-      hours: json['hours'] as int,
+      hours: (json['hours'] as num).toInt(),
     );

@@ -6,15 +6,15 @@ part of 'literature_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_LiteratureDto _$$_LiteratureDtoFromJson(Map<String, dynamic> json) =>
-    _$_LiteratureDto(
-      id: json['id'] as int,
+_$LiteratureDtoImpl _$$LiteratureDtoImplFromJson(Map<String, dynamic> json) =>
+    _$LiteratureDtoImpl(
+      id: (json['id'] as num).toInt(),
       title: json['title'] as String,
       hasFullView: json['hasFullView'] as bool? ?? false,
       url: json['url'] as String? ?? '',
       titleShort: json['titleShort'] as String? ?? '',
-      year: json['year'] as int?,
-      volume: json['volume'] as int?,
+      year: (json['year'] as num?)?.toInt(),
+      volume: (json['volume'] as num?)?.toInt(),
       kind: json['kind'] as String? ?? '',
       annotation: json['annotation'] as String? ?? '',
       content: json['content'] as String? ?? '',
@@ -25,7 +25,7 @@ _$_LiteratureDto _$$_LiteratureDtoFromJson(Map<String, dynamic> json) =>
           const [],
     );
 
-Map<String, dynamic> _$$_LiteratureDtoToJson(_$_LiteratureDto instance) =>
+Map<String, dynamic> _$$LiteratureDtoImplToJson(_$LiteratureDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'title': instance.title,

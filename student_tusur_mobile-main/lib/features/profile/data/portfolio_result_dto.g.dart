@@ -6,9 +6,9 @@ part of 'portfolio_result_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_PortfolioResultDto _$$_PortfolioResultDtoFromJson(
+_$PortfolioResultDtoImpl _$$PortfolioResultDtoImplFromJson(
         Map<String, dynamic> json) =>
-    _$_PortfolioResultDto(
+    _$PortfolioResultDtoImpl(
       courseWorkList: (json['courseWorkList'] as List<dynamic>?)
               ?.map((e) => PortfolioDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
@@ -35,8 +35,8 @@ _$_PortfolioResultDto _$$_PortfolioResultDtoFromJson(
           const [],
     );
 
-Map<String, dynamic> _$$_PortfolioResultDtoToJson(
-        _$_PortfolioResultDto instance) =>
+Map<String, dynamic> _$$PortfolioResultDtoImplToJson(
+        _$PortfolioResultDtoImpl instance) =>
     <String, dynamic>{
       'courseWorkList': instance.courseWorkList,
       'practiceList': instance.practiceList,

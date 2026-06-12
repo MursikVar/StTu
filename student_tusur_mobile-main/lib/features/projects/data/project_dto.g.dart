@@ -6,9 +6,9 @@ part of 'project_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_ProjectDto _$$_ProjectDtoFromJson(Map<String, dynamic> json) =>
-    _$_ProjectDto(
-      id: json['id'] as int,
+_$ProjectDtoImpl _$$ProjectDtoImplFromJson(Map<String, dynamic> json) =>
+    _$ProjectDtoImpl(
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       applicationDate: json['applicationDate'] == null
           ? null
@@ -19,7 +19,7 @@ _$_ProjectDto _$$_ProjectDtoFromJson(Map<String, dynamic> json) =>
       finishDate: json['finishDate'] == null
           ? null
           : DateTime.parse(json['finishDate'] as String),
-      duration: json['duration'] as int? ?? 0,
+      duration: (json['duration'] as num?)?.toInt() ?? 0,
       subjectAreas: (json['subjectAreas'] as List<dynamic>)
           .map((e) => ValueDto.fromJson(e as Map<String, dynamic>))
           .toList(),
@@ -31,7 +31,7 @@ _$_ProjectDto _$$_ProjectDtoFromJson(Map<String, dynamic> json) =>
           : CompanyDto.fromJson(json['company'] as Map<String, dynamic>),
     );
 
-Map<String, dynamic> _$$_ProjectDtoToJson(_$_ProjectDto instance) =>
+Map<String, dynamic> _$$ProjectDtoImplToJson(_$ProjectDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,

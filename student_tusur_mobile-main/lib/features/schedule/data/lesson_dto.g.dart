@@ -7,7 +7,7 @@ part of 'lesson_dto.dart';
 // **************************************************************************
 
 LessonDto _$LessonDtoFromJson(Map<String, dynamic> json) => LessonDto(
-      number: json['number'] as int,
+      number: (json['number'] as num).toInt(),
       name: json['name'] as String,
       abbr: json['abbr'] as String,
       kind: json['kind'] as String,

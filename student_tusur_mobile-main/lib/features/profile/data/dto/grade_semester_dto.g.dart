@@ -8,7 +8,7 @@ part of 'grade_semester_dto.dart';
 
 GradeSemesterDto _$GradeSemesterDtoFromJson(Map<String, dynamic> json) =>
     GradeSemesterDto(
-      number: json['number'] as int,
+      number: (json['number'] as num).toInt(),
       needToStudy: json['needToStudy'] as bool? ?? true,
       marks: (json['marks'] as List<dynamic>?)
               ?.map((e) => GradeDto.fromJson(e as Map<String, dynamic>))

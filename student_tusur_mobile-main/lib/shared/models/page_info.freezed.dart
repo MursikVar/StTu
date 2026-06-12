@@ -12,7 +12,7 @@ part of 'page_info.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PageInfo<T> {
@@ -95,11 +95,11 @@ class _$PageInfoCopyWithImpl<T, $Res, $Val extends PageInfo<T>>
 }
 
 /// @nodoc
-abstract class _$$_PageInfoCopyWith<T, $Res>
+abstract class _$$PageInfoImplCopyWith<T, $Res>
     implements $PageInfoCopyWith<T, $Res> {
-  factory _$$_PageInfoCopyWith(
-          _$_PageInfo<T> value, $Res Function(_$_PageInfo<T>) then) =
-      __$$_PageInfoCopyWithImpl<T, $Res>;
+  factory _$$PageInfoImplCopyWith(
+          _$PageInfoImpl<T> value, $Res Function(_$PageInfoImpl<T>) then) =
+      __$$PageInfoImplCopyWithImpl<T, $Res>;
   @override
   @useResult
   $Res call(
@@ -111,11 +111,11 @@ abstract class _$$_PageInfoCopyWith<T, $Res>
 }
 
 /// @nodoc
-class __$$_PageInfoCopyWithImpl<T, $Res>
-    extends _$PageInfoCopyWithImpl<T, $Res, _$_PageInfo<T>>
-    implements _$$_PageInfoCopyWith<T, $Res> {
-  __$$_PageInfoCopyWithImpl(
-      _$_PageInfo<T> _value, $Res Function(_$_PageInfo<T>) _then)
+class __$$PageInfoImplCopyWithImpl<T, $Res>
+    extends _$PageInfoCopyWithImpl<T, $Res, _$PageInfoImpl<T>>
+    implements _$$PageInfoImplCopyWith<T, $Res> {
+  __$$PageInfoImplCopyWithImpl(
+      _$PageInfoImpl<T> _value, $Res Function(_$PageInfoImpl<T>) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -127,7 +127,7 @@ class __$$_PageInfoCopyWithImpl<T, $Res>
     Object? currentPage = null,
     Object? items = null,
   }) {
-    return _then(_$_PageInfo<T>(
+    return _then(_$PageInfoImpl<T>(
       totalPages: null == totalPages
           ? _value.totalPages
           : totalPages // ignore: cast_nullable_to_non_nullable
@@ -154,8 +154,8 @@ class __$$_PageInfoCopyWithImpl<T, $Res>
 
 /// @nodoc
 
-class _$_PageInfo<T> extends _PageInfo<T> {
-  const _$_PageInfo(
+class _$PageInfoImpl<T> extends _PageInfo<T> {
+  const _$PageInfoImpl(
       {required this.totalPages,
       this.totalCount = 0,
       required this.itemsPerPage,
@@ -199,10 +199,10 @@ class _$_PageInfo<T> extends _PageInfo<T> {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PageInfo<T> &&
+            other is _$PageInfoImpl<T> &&
             (identical(other.totalPages, totalPages) ||
                 other.totalPages == totalPages) &&
             (identical(other.totalCount, totalCount) ||
@@ -221,8 +221,8 @@ class _$_PageInfo<T> extends _PageInfo<T> {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PageInfoCopyWith<T, _$_PageInfo<T>> get copyWith =>
-      __$$_PageInfoCopyWithImpl<T, _$_PageInfo<T>>(this, _$identity);
+  _$$PageInfoImplCopyWith<T, _$PageInfoImpl<T>> get copyWith =>
+      __$$PageInfoImplCopyWithImpl<T, _$PageInfoImpl<T>>(this, _$identity);
 }
 
 abstract class _PageInfo<T> extends PageInfo<T> {
@@ -231,7 +231,7 @@ abstract class _PageInfo<T> extends PageInfo<T> {
       final int totalCount,
       required final int itemsPerPage,
       required final int currentPage,
-      final List<T> items}) = _$_PageInfo<T>;
+      final List<T> items}) = _$PageInfoImpl<T>;
   const _PageInfo._() : super._();
 
   @override
@@ -256,6 +256,6 @@ abstract class _PageInfo<T> extends PageInfo<T> {
   List<T> get items;
   @override
   @JsonKey(ignore: true)
-  _$$_PageInfoCopyWith<T, _$_PageInfo<T>> get copyWith =>
+  _$$PageInfoImplCopyWith<T, _$PageInfoImpl<T>> get copyWith =>
       throw _privateConstructorUsedError;
 }

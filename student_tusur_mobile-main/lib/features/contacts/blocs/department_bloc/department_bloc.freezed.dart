@@ -12,7 +12,7 @@ part of 'department_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$DepartmentEvent {
@@ -75,25 +75,27 @@ class _$DepartmentEventCopyWithImpl<$Res, $Val extends DepartmentEvent>
 }
 
 /// @nodoc
-abstract class _$$_DepartmentRequestedListCopyWith<$Res> {
-  factory _$$_DepartmentRequestedListCopyWith(_$_DepartmentRequestedList value,
-          $Res Function(_$_DepartmentRequestedList) then) =
-      __$$_DepartmentRequestedListCopyWithImpl<$Res>;
+abstract class _$$DepartmentRequestedListImplCopyWith<$Res> {
+  factory _$$DepartmentRequestedListImplCopyWith(
+          _$DepartmentRequestedListImpl value,
+          $Res Function(_$DepartmentRequestedListImpl) then) =
+      __$$DepartmentRequestedListImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_DepartmentRequestedListCopyWithImpl<$Res>
-    extends _$DepartmentEventCopyWithImpl<$Res, _$_DepartmentRequestedList>
-    implements _$$_DepartmentRequestedListCopyWith<$Res> {
-  __$$_DepartmentRequestedListCopyWithImpl(_$_DepartmentRequestedList _value,
-      $Res Function(_$_DepartmentRequestedList) _then)
+class __$$DepartmentRequestedListImplCopyWithImpl<$Res>
+    extends _$DepartmentEventCopyWithImpl<$Res, _$DepartmentRequestedListImpl>
+    implements _$$DepartmentRequestedListImplCopyWith<$Res> {
+  __$$DepartmentRequestedListImplCopyWithImpl(
+      _$DepartmentRequestedListImpl _value,
+      $Res Function(_$DepartmentRequestedListImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_DepartmentRequestedList implements _DepartmentRequestedList {
-  const _$_DepartmentRequestedList();
+class _$DepartmentRequestedListImpl implements _DepartmentRequestedList {
+  const _$DepartmentRequestedListImpl();
 
   @override
   String toString() {
@@ -101,10 +103,10 @@ class _$_DepartmentRequestedList implements _DepartmentRequestedList {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_DepartmentRequestedList);
+            other is _$DepartmentRequestedListImpl);
   }
 
   @override
@@ -174,24 +176,26 @@ class _$_DepartmentRequestedList implements _DepartmentRequestedList {
 }
 
 abstract class _DepartmentRequestedList implements DepartmentEvent {
-  const factory _DepartmentRequestedList() = _$_DepartmentRequestedList;
+  const factory _DepartmentRequestedList() = _$DepartmentRequestedListImpl;
 }
 
 /// @nodoc
-abstract class _$$_DepartmentSetPreloadedCopyWith<$Res> {
-  factory _$$_DepartmentSetPreloadedCopyWith(_$_DepartmentSetPreloaded value,
-          $Res Function(_$_DepartmentSetPreloaded) then) =
-      __$$_DepartmentSetPreloadedCopyWithImpl<$Res>;
+abstract class _$$DepartmentSetPreloadedImplCopyWith<$Res> {
+  factory _$$DepartmentSetPreloadedImplCopyWith(
+          _$DepartmentSetPreloadedImpl value,
+          $Res Function(_$DepartmentSetPreloadedImpl) then) =
+      __$$DepartmentSetPreloadedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({List<DepartmentModel> preload});
 }
 
 /// @nodoc
-class __$$_DepartmentSetPreloadedCopyWithImpl<$Res>
-    extends _$DepartmentEventCopyWithImpl<$Res, _$_DepartmentSetPreloaded>
-    implements _$$_DepartmentSetPreloadedCopyWith<$Res> {
-  __$$_DepartmentSetPreloadedCopyWithImpl(_$_DepartmentSetPreloaded _value,
-      $Res Function(_$_DepartmentSetPreloaded) _then)
+class __$$DepartmentSetPreloadedImplCopyWithImpl<$Res>
+    extends _$DepartmentEventCopyWithImpl<$Res, _$DepartmentSetPreloadedImpl>
+    implements _$$DepartmentSetPreloadedImplCopyWith<$Res> {
+  __$$DepartmentSetPreloadedImplCopyWithImpl(
+      _$DepartmentSetPreloadedImpl _value,
+      $Res Function(_$DepartmentSetPreloadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -199,7 +203,7 @@ class __$$_DepartmentSetPreloadedCopyWithImpl<$Res>
   $Res call({
     Object? preload = null,
   }) {
-    return _then(_$_DepartmentSetPreloaded(
+    return _then(_$DepartmentSetPreloadedImpl(
       null == preload
           ? _value._preload
           : preload // ignore: cast_nullable_to_non_nullable
@@ -210,8 +214,8 @@ class __$$_DepartmentSetPreloadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_DepartmentSetPreloaded implements _DepartmentSetPreloaded {
-  const _$_DepartmentSetPreloaded(final List<DepartmentModel> preload)
+class _$DepartmentSetPreloadedImpl implements _DepartmentSetPreloaded {
+  const _$DepartmentSetPreloadedImpl(final List<DepartmentModel> preload)
       : _preload = preload;
 
   final List<DepartmentModel> _preload;
@@ -228,10 +232,10 @@ class _$_DepartmentSetPreloaded implements _DepartmentSetPreloaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_DepartmentSetPreloaded &&
+            other is _$DepartmentSetPreloadedImpl &&
             const DeepCollectionEquality().equals(other._preload, _preload));
   }
 
@@ -242,9 +246,9 @@ class _$_DepartmentSetPreloaded implements _DepartmentSetPreloaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_DepartmentSetPreloadedCopyWith<_$_DepartmentSetPreloaded> get copyWith =>
-      __$$_DepartmentSetPreloadedCopyWithImpl<_$_DepartmentSetPreloaded>(
-          this, _$identity);
+  _$$DepartmentSetPreloadedImplCopyWith<_$DepartmentSetPreloadedImpl>
+      get copyWith => __$$DepartmentSetPreloadedImplCopyWithImpl<
+          _$DepartmentSetPreloadedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -311,12 +315,12 @@ class _$_DepartmentSetPreloaded implements _DepartmentSetPreloaded {
 
 abstract class _DepartmentSetPreloaded implements DepartmentEvent {
   const factory _DepartmentSetPreloaded(final List<DepartmentModel> preload) =
-      _$_DepartmentSetPreloaded;
+      _$DepartmentSetPreloadedImpl;
 
   List<DepartmentModel> get preload;
   @JsonKey(ignore: true)
-  _$$_DepartmentSetPreloadedCopyWith<_$_DepartmentSetPreloaded> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$DepartmentSetPreloadedImplCopyWith<_$DepartmentSetPreloadedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
@@ -406,22 +410,22 @@ class _$DepartmentStateCopyWithImpl<$Res, $Val extends DepartmentState>
 }
 
 /// @nodoc
-abstract class _$$_DepartmentLoadingCopyWith<$Res>
+abstract class _$$DepartmentLoadingImplCopyWith<$Res>
     implements $DepartmentStateCopyWith<$Res> {
-  factory _$$_DepartmentLoadingCopyWith(_$_DepartmentLoading value,
-          $Res Function(_$_DepartmentLoading) then) =
-      __$$_DepartmentLoadingCopyWithImpl<$Res>;
+  factory _$$DepartmentLoadingImplCopyWith(_$DepartmentLoadingImpl value,
+          $Res Function(_$DepartmentLoadingImpl) then) =
+      __$$DepartmentLoadingImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<DepartmentModel> departments});
 }
 
 /// @nodoc
-class __$$_DepartmentLoadingCopyWithImpl<$Res>
-    extends _$DepartmentStateCopyWithImpl<$Res, _$_DepartmentLoading>
-    implements _$$_DepartmentLoadingCopyWith<$Res> {
-  __$$_DepartmentLoadingCopyWithImpl(
-      _$_DepartmentLoading _value, $Res Function(_$_DepartmentLoading) _then)
+class __$$DepartmentLoadingImplCopyWithImpl<$Res>
+    extends _$DepartmentStateCopyWithImpl<$Res, _$DepartmentLoadingImpl>
+    implements _$$DepartmentLoadingImplCopyWith<$Res> {
+  __$$DepartmentLoadingImplCopyWithImpl(_$DepartmentLoadingImpl _value,
+      $Res Function(_$DepartmentLoadingImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -429,7 +433,7 @@ class __$$_DepartmentLoadingCopyWithImpl<$Res>
   $Res call({
     Object? departments = null,
   }) {
-    return _then(_$_DepartmentLoading(
+    return _then(_$DepartmentLoadingImpl(
       null == departments
           ? _value._departments
           : departments // ignore: cast_nullable_to_non_nullable
@@ -440,8 +444,8 @@ class __$$_DepartmentLoadingCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_DepartmentLoading implements _DepartmentLoading {
-  const _$_DepartmentLoading(final List<DepartmentModel> departments)
+class _$DepartmentLoadingImpl implements _DepartmentLoading {
+  const _$DepartmentLoadingImpl(final List<DepartmentModel> departments)
       : _departments = departments;
 
   final List<DepartmentModel> _departments;
@@ -458,10 +462,10 @@ class _$_DepartmentLoading implements _DepartmentLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_DepartmentLoading &&
+            other is _$DepartmentLoadingImpl &&
             const DeepCollectionEquality()
                 .equals(other._departments, _departments));
   }
@@ -473,8 +477,8 @@ class _$_DepartmentLoading implements _DepartmentLoading {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_DepartmentLoadingCopyWith<_$_DepartmentLoading> get copyWith =>
-      __$$_DepartmentLoadingCopyWithImpl<_$_DepartmentLoading>(
+  _$$DepartmentLoadingImplCopyWith<_$DepartmentLoadingImpl> get copyWith =>
+      __$$DepartmentLoadingImplCopyWithImpl<_$DepartmentLoadingImpl>(
           this, _$identity);
 
   @override
@@ -548,33 +552,33 @@ class _$_DepartmentLoading implements _DepartmentLoading {
 
 abstract class _DepartmentLoading implements DepartmentState {
   const factory _DepartmentLoading(final List<DepartmentModel> departments) =
-      _$_DepartmentLoading;
+      _$DepartmentLoadingImpl;
 
   @override
   List<DepartmentModel> get departments;
   @override
   @JsonKey(ignore: true)
-  _$$_DepartmentLoadingCopyWith<_$_DepartmentLoading> get copyWith =>
+  _$$DepartmentLoadingImplCopyWith<_$DepartmentLoadingImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_DepartmentSuccessCopyWith<$Res>
+abstract class _$$DepartmentSuccessImplCopyWith<$Res>
     implements $DepartmentStateCopyWith<$Res> {
-  factory _$$_DepartmentSuccessCopyWith(_$_DepartmentSuccess value,
-          $Res Function(_$_DepartmentSuccess) then) =
-      __$$_DepartmentSuccessCopyWithImpl<$Res>;
+  factory _$$DepartmentSuccessImplCopyWith(_$DepartmentSuccessImpl value,
+          $Res Function(_$DepartmentSuccessImpl) then) =
+      __$$DepartmentSuccessImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<DepartmentModel> departments});
 }
 
 /// @nodoc
-class __$$_DepartmentSuccessCopyWithImpl<$Res>
-    extends _$DepartmentStateCopyWithImpl<$Res, _$_DepartmentSuccess>
-    implements _$$_DepartmentSuccessCopyWith<$Res> {
-  __$$_DepartmentSuccessCopyWithImpl(
-      _$_DepartmentSuccess _value, $Res Function(_$_DepartmentSuccess) _then)
+class __$$DepartmentSuccessImplCopyWithImpl<$Res>
+    extends _$DepartmentStateCopyWithImpl<$Res, _$DepartmentSuccessImpl>
+    implements _$$DepartmentSuccessImplCopyWith<$Res> {
+  __$$DepartmentSuccessImplCopyWithImpl(_$DepartmentSuccessImpl _value,
+      $Res Function(_$DepartmentSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -582,7 +586,7 @@ class __$$_DepartmentSuccessCopyWithImpl<$Res>
   $Res call({
     Object? departments = null,
   }) {
-    return _then(_$_DepartmentSuccess(
+    return _then(_$DepartmentSuccessImpl(
       null == departments
           ? _value._departments
           : departments // ignore: cast_nullable_to_non_nullable
@@ -593,8 +597,8 @@ class __$$_DepartmentSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_DepartmentSuccess implements _DepartmentSuccess {
-  const _$_DepartmentSuccess(final List<DepartmentModel> departments)
+class _$DepartmentSuccessImpl implements _DepartmentSuccess {
+  const _$DepartmentSuccessImpl(final List<DepartmentModel> departments)
       : _departments = departments;
 
   final List<DepartmentModel> _departments;
@@ -611,10 +615,10 @@ class _$_DepartmentSuccess implements _DepartmentSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_DepartmentSuccess &&
+            other is _$DepartmentSuccessImpl &&
             const DeepCollectionEquality()
                 .equals(other._departments, _departments));
   }
@@ -626,8 +630,8 @@ class _$_DepartmentSuccess implements _DepartmentSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_DepartmentSuccessCopyWith<_$_DepartmentSuccess> get copyWith =>
-      __$$_DepartmentSuccessCopyWithImpl<_$_DepartmentSuccess>(
+  _$$DepartmentSuccessImplCopyWith<_$DepartmentSuccessImpl> get copyWith =>
+      __$$DepartmentSuccessImplCopyWithImpl<_$DepartmentSuccessImpl>(
           this, _$identity);
 
   @override
@@ -701,33 +705,33 @@ class _$_DepartmentSuccess implements _DepartmentSuccess {
 
 abstract class _DepartmentSuccess implements DepartmentState {
   const factory _DepartmentSuccess(final List<DepartmentModel> departments) =
-      _$_DepartmentSuccess;
+      _$DepartmentSuccessImpl;
 
   @override
   List<DepartmentModel> get departments;
   @override
   @JsonKey(ignore: true)
-  _$$_DepartmentSuccessCopyWith<_$_DepartmentSuccess> get copyWith =>
+  _$$DepartmentSuccessImplCopyWith<_$DepartmentSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_DepartmentFailureCopyWith<$Res>
+abstract class _$$DepartmentFailureImplCopyWith<$Res>
     implements $DepartmentStateCopyWith<$Res> {
-  factory _$$_DepartmentFailureCopyWith(_$_DepartmentFailure value,
-          $Res Function(_$_DepartmentFailure) then) =
-      __$$_DepartmentFailureCopyWithImpl<$Res>;
+  factory _$$DepartmentFailureImplCopyWith(_$DepartmentFailureImpl value,
+          $Res Function(_$DepartmentFailureImpl) then) =
+      __$$DepartmentFailureImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<DepartmentModel> departments});
 }
 
 /// @nodoc
-class __$$_DepartmentFailureCopyWithImpl<$Res>
-    extends _$DepartmentStateCopyWithImpl<$Res, _$_DepartmentFailure>
-    implements _$$_DepartmentFailureCopyWith<$Res> {
-  __$$_DepartmentFailureCopyWithImpl(
-      _$_DepartmentFailure _value, $Res Function(_$_DepartmentFailure) _then)
+class __$$DepartmentFailureImplCopyWithImpl<$Res>
+    extends _$DepartmentStateCopyWithImpl<$Res, _$DepartmentFailureImpl>
+    implements _$$DepartmentFailureImplCopyWith<$Res> {
+  __$$DepartmentFailureImplCopyWithImpl(_$DepartmentFailureImpl _value,
+      $Res Function(_$DepartmentFailureImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -735,7 +739,7 @@ class __$$_DepartmentFailureCopyWithImpl<$Res>
   $Res call({
     Object? departments = null,
   }) {
-    return _then(_$_DepartmentFailure(
+    return _then(_$DepartmentFailureImpl(
       null == departments
           ? _value._departments
           : departments // ignore: cast_nullable_to_non_nullable
@@ -746,8 +750,8 @@ class __$$_DepartmentFailureCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_DepartmentFailure implements _DepartmentFailure {
-  const _$_DepartmentFailure(final List<DepartmentModel> departments)
+class _$DepartmentFailureImpl implements _DepartmentFailure {
+  const _$DepartmentFailureImpl(final List<DepartmentModel> departments)
       : _departments = departments;
 
   final List<DepartmentModel> _departments;
@@ -764,10 +768,10 @@ class _$_DepartmentFailure implements _DepartmentFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_DepartmentFailure &&
+            other is _$DepartmentFailureImpl &&
             const DeepCollectionEquality()
                 .equals(other._departments, _departments));
   }
@@ -779,8 +783,8 @@ class _$_DepartmentFailure implements _DepartmentFailure {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_DepartmentFailureCopyWith<_$_DepartmentFailure> get copyWith =>
-      __$$_DepartmentFailureCopyWithImpl<_$_DepartmentFailure>(
+  _$$DepartmentFailureImplCopyWith<_$DepartmentFailureImpl> get copyWith =>
+      __$$DepartmentFailureImplCopyWithImpl<_$DepartmentFailureImpl>(
           this, _$identity);
 
   @override
@@ -854,12 +858,12 @@ class _$_DepartmentFailure implements _DepartmentFailure {
 
 abstract class _DepartmentFailure implements DepartmentState {
   const factory _DepartmentFailure(final List<DepartmentModel> departments) =
-      _$_DepartmentFailure;
+      _$DepartmentFailureImpl;
 
   @override
   List<DepartmentModel> get departments;
   @override
   @JsonKey(ignore: true)
-  _$$_DepartmentFailureCopyWith<_$_DepartmentFailure> get copyWith =>
+  _$$DepartmentFailureImplCopyWith<_$DepartmentFailureImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

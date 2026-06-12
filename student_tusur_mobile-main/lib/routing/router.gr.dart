@@ -81,6 +81,17 @@ class _$AppRouter extends RootStackRouter {
         ),
       );
     },
+    EmailTotpRoute.name: (routeData) {
+      final args = routeData.argsAs<EmailTotpRouteArgs>();
+      return AdaptivePage<dynamic>(
+        routeData: routeData,
+        child: EmailTotpPage(
+          key: args.key,
+          email: args.email,
+          password: args.password,
+        ),
+      );
+    },
     AddCompetencesRoute.name: (routeData) {
       final args = routeData.argsAs<AddCompetencesRouteArgs>();
       return AdaptivePage<dynamic>(
@@ -1057,6 +1068,10 @@ class _$AppRouter extends RootStackRouter {
           path: '/recover/password/new',
         ),
         RouteConfig(
+          EmailTotpRoute.name,
+          path: '/auth/email-totp',
+        ),
+        RouteConfig(
           AddCompetencesRoute.name,
           path: 'competencies/add',
         ),
@@ -1236,6 +1251,45 @@ class NewPasswordRouteArgs {
   @override
   String toString() {
     return 'NewPasswordRouteArgs{key: $key, recoveryLink: $recoveryLink}';
+  }
+}
+
+/// generated route for
+/// [EmailTotpPage]
+class EmailTotpRoute extends PageRouteInfo<EmailTotpRouteArgs> {
+  EmailTotpRoute({
+    Key? key,
+    required String email,
+    required String password,
+  }) : super(
+          EmailTotpRoute.name,
+          path: '/auth/email-totp',
+          args: EmailTotpRouteArgs(
+            key: key,
+            email: email,
+            password: password,
+          ),
+        );
+
+  static const String name = 'EmailTotpRoute';
+}
+
+class EmailTotpRouteArgs {
+  const EmailTotpRouteArgs({
+    this.key,
+    required this.email,
+    required this.password,
+  });
+
+  final Key? key;
+
+  final String email;
+
+  final String password;
+
+  @override
+  String toString() {
+    return 'EmailTotpRouteArgs{key: $key, email: $email, password: $password}';
   }
 }
 

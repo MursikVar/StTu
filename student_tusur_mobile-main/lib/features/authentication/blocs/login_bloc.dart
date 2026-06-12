@@ -27,18 +27,15 @@ class LoginBloc extends Bloc<LoginEvent, LoginState> {
   ) async {
     emit(const LoginState.authenticating());
     try {
-    print("authorization");
-      dynamic a = await _authenticationRepository.signInWithCredentials(
-        event.email,
-        event.password,
-      );
-      emit(const LoginState.success());
+      print('🔵 Отправка кода на почту: ${event.email}');
+      await _authenticationRepository.sendCode(event.email);
+      emit(LoginState.codeSent(event.email, event.password));
     } on InvalidCredentialsException catch (_) {
       emit(LoginState.fail(message: $.invalidCredentials));
     } on ConnectivityException catch (_) {
       emit(LoginState.fail(message: $.connectivityProblems));
-    } catch (_) {
-
+    } catch (e) {
+      print('🔴 Ошибка в LoginBloc: $e');
       emit(LoginState.fail(message: $.unexpectedError));
     }
   }

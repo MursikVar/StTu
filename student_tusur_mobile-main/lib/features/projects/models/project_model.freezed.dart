@@ -12,7 +12,7 @@ part of 'project_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ProjectModel {
@@ -167,11 +167,11 @@ class _$ProjectModelCopyWithImpl<$Res, $Val extends ProjectModel>
 }
 
 /// @nodoc
-abstract class _$$_ProjectModelCopyWith<$Res>
+abstract class _$$ProjectModelImplCopyWith<$Res>
     implements $ProjectModelCopyWith<$Res> {
-  factory _$$_ProjectModelCopyWith(
-          _$_ProjectModel value, $Res Function(_$_ProjectModel) then) =
-      __$$_ProjectModelCopyWithImpl<$Res>;
+  factory _$$ProjectModelImplCopyWith(
+          _$ProjectModelImpl value, $Res Function(_$ProjectModelImpl) then) =
+      __$$ProjectModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -195,11 +195,11 @@ abstract class _$$_ProjectModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ProjectModelCopyWithImpl<$Res>
-    extends _$ProjectModelCopyWithImpl<$Res, _$_ProjectModel>
-    implements _$$_ProjectModelCopyWith<$Res> {
-  __$$_ProjectModelCopyWithImpl(
-      _$_ProjectModel _value, $Res Function(_$_ProjectModel) _then)
+class __$$ProjectModelImplCopyWithImpl<$Res>
+    extends _$ProjectModelCopyWithImpl<$Res, _$ProjectModelImpl>
+    implements _$$ProjectModelImplCopyWith<$Res> {
+  __$$ProjectModelImplCopyWithImpl(
+      _$ProjectModelImpl _value, $Res Function(_$ProjectModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -220,7 +220,7 @@ class __$$_ProjectModelCopyWithImpl<$Res>
     Object? addReportFinishDate = freezed,
     Object? reportPeriod = freezed,
   }) {
-    return _then(_$_ProjectModel(
+    return _then(_$ProjectModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -283,8 +283,8 @@ class __$$_ProjectModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ProjectModel implements _ProjectModel {
-  const _$_ProjectModel(
+class _$ProjectModelImpl implements _ProjectModel {
+  const _$ProjectModelImpl(
       {required this.id,
       required this.status,
       required this.title,
@@ -352,10 +352,10 @@ class _$_ProjectModel implements _ProjectModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProjectModel &&
+            other is _$ProjectModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.status, status) || other.status == status) &&
             (identical(other.title, title) || other.title == title) &&
@@ -399,8 +399,8 @@ class _$_ProjectModel implements _ProjectModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProjectModelCopyWith<_$_ProjectModel> get copyWith =>
-      __$$_ProjectModelCopyWithImpl<_$_ProjectModel>(this, _$identity);
+  _$$ProjectModelImplCopyWith<_$ProjectModelImpl> get copyWith =>
+      __$$ProjectModelImplCopyWithImpl<_$ProjectModelImpl>(this, _$identity);
 }
 
 abstract class _ProjectModel implements ProjectModel {
@@ -418,7 +418,7 @@ abstract class _ProjectModel implements ProjectModel {
       final List<String> tags,
       final String companyLogoUrl,
       final DateTime? addReportFinishDate,
-      final ReportPeriodModel? reportPeriod}) = _$_ProjectModel;
+      final ReportPeriodModel? reportPeriod}) = _$ProjectModelImpl;
 
   @override
   String get id;
@@ -454,6 +454,6 @@ abstract class _ProjectModel implements ProjectModel {
   ReportPeriodModel? get reportPeriod;
   @override
   @JsonKey(ignore: true)
-  _$$_ProjectModelCopyWith<_$_ProjectModel> get copyWith =>
+  _$$ProjectModelImplCopyWith<_$ProjectModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

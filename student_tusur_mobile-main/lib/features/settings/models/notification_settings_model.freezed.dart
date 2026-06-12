@@ -12,7 +12,7 @@ part of 'notification_settings_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 NotificationSettingsModel _$NotificationSettingsModelFromJson(
     Map<String, dynamic> json) {
@@ -70,25 +70,25 @@ class _$NotificationSettingsModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_NotificationSettingsModelCopyWith<$Res>
+abstract class _$$NotificationSettingsModelImplCopyWith<$Res>
     implements $NotificationSettingsModelCopyWith<$Res> {
-  factory _$$_NotificationSettingsModelCopyWith(
-          _$_NotificationSettingsModel value,
-          $Res Function(_$_NotificationSettingsModel) then) =
-      __$$_NotificationSettingsModelCopyWithImpl<$Res>;
+  factory _$$NotificationSettingsModelImplCopyWith(
+          _$NotificationSettingsModelImpl value,
+          $Res Function(_$NotificationSettingsModelImpl) then) =
+      __$$NotificationSettingsModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({bool enablePush, bool enableEmail});
 }
 
 /// @nodoc
-class __$$_NotificationSettingsModelCopyWithImpl<$Res>
+class __$$NotificationSettingsModelImplCopyWithImpl<$Res>
     extends _$NotificationSettingsModelCopyWithImpl<$Res,
-        _$_NotificationSettingsModel>
-    implements _$$_NotificationSettingsModelCopyWith<$Res> {
-  __$$_NotificationSettingsModelCopyWithImpl(
-      _$_NotificationSettingsModel _value,
-      $Res Function(_$_NotificationSettingsModel) _then)
+        _$NotificationSettingsModelImpl>
+    implements _$$NotificationSettingsModelImplCopyWith<$Res> {
+  __$$NotificationSettingsModelImplCopyWithImpl(
+      _$NotificationSettingsModelImpl _value,
+      $Res Function(_$NotificationSettingsModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -97,7 +97,7 @@ class __$$_NotificationSettingsModelCopyWithImpl<$Res>
     Object? enablePush = null,
     Object? enableEmail = null,
   }) {
-    return _then(_$_NotificationSettingsModel(
+    return _then(_$NotificationSettingsModelImpl(
       enablePush: null == enablePush
           ? _value.enablePush
           : enablePush // ignore: cast_nullable_to_non_nullable
@@ -112,13 +112,13 @@ class __$$_NotificationSettingsModelCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_NotificationSettingsModel extends _NotificationSettingsModel {
-  const _$_NotificationSettingsModel(
+class _$NotificationSettingsModelImpl extends _NotificationSettingsModel {
+  const _$NotificationSettingsModelImpl(
       {this.enablePush = true, this.enableEmail = true})
       : super._();
 
-  factory _$_NotificationSettingsModel.fromJson(Map<String, dynamic> json) =>
-      _$$_NotificationSettingsModelFromJson(json);
+  factory _$NotificationSettingsModelImpl.fromJson(Map<String, dynamic> json) =>
+      _$$NotificationSettingsModelImplFromJson(json);
 
   @override
   @JsonKey()
@@ -133,10 +133,10 @@ class _$_NotificationSettingsModel extends _NotificationSettingsModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_NotificationSettingsModel &&
+            other is _$NotificationSettingsModelImpl &&
             (identical(other.enablePush, enablePush) ||
                 other.enablePush == enablePush) &&
             (identical(other.enableEmail, enableEmail) ||
@@ -150,13 +150,13 @@ class _$_NotificationSettingsModel extends _NotificationSettingsModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_NotificationSettingsModelCopyWith<_$_NotificationSettingsModel>
-      get copyWith => __$$_NotificationSettingsModelCopyWithImpl<
-          _$_NotificationSettingsModel>(this, _$identity);
+  _$$NotificationSettingsModelImplCopyWith<_$NotificationSettingsModelImpl>
+      get copyWith => __$$NotificationSettingsModelImplCopyWithImpl<
+          _$NotificationSettingsModelImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_NotificationSettingsModelToJson(
+    return _$$NotificationSettingsModelImplToJson(
       this,
     );
   }
@@ -165,11 +165,11 @@ class _$_NotificationSettingsModel extends _NotificationSettingsModel {
 abstract class _NotificationSettingsModel extends NotificationSettingsModel {
   const factory _NotificationSettingsModel(
       {final bool enablePush,
-      final bool enableEmail}) = _$_NotificationSettingsModel;
+      final bool enableEmail}) = _$NotificationSettingsModelImpl;
   const _NotificationSettingsModel._() : super._();
 
   factory _NotificationSettingsModel.fromJson(Map<String, dynamic> json) =
-      _$_NotificationSettingsModel.fromJson;
+      _$NotificationSettingsModelImpl.fromJson;
 
   @override
   bool get enablePush;
@@ -177,6 +177,6 @@ abstract class _NotificationSettingsModel extends NotificationSettingsModel {
   bool get enableEmail;
   @override
   @JsonKey(ignore: true)
-  _$$_NotificationSettingsModelCopyWith<_$_NotificationSettingsModel>
+  _$$NotificationSettingsModelImplCopyWith<_$NotificationSettingsModelImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

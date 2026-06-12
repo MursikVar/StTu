@@ -12,7 +12,7 @@ part of 'average_grades_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$AverageGradesModel {
@@ -57,22 +57,22 @@ class _$AverageGradesModelCopyWithImpl<$Res, $Val extends AverageGradesModel>
 }
 
 /// @nodoc
-abstract class _$$_AveragesGradeModelCopyWith<$Res>
+abstract class _$$AveragesGradeModelImplCopyWith<$Res>
     implements $AverageGradesModelCopyWith<$Res> {
-  factory _$$_AveragesGradeModelCopyWith(_$_AveragesGradeModel value,
-          $Res Function(_$_AveragesGradeModel) then) =
-      __$$_AveragesGradeModelCopyWithImpl<$Res>;
+  factory _$$AveragesGradeModelImplCopyWith(_$AveragesGradeModelImpl value,
+          $Res Function(_$AveragesGradeModelImpl) then) =
+      __$$AveragesGradeModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<AverageGradeModel> grades});
 }
 
 /// @nodoc
-class __$$_AveragesGradeModelCopyWithImpl<$Res>
-    extends _$AverageGradesModelCopyWithImpl<$Res, _$_AveragesGradeModel>
-    implements _$$_AveragesGradeModelCopyWith<$Res> {
-  __$$_AveragesGradeModelCopyWithImpl(
-      _$_AveragesGradeModel _value, $Res Function(_$_AveragesGradeModel) _then)
+class __$$AveragesGradeModelImplCopyWithImpl<$Res>
+    extends _$AverageGradesModelCopyWithImpl<$Res, _$AveragesGradeModelImpl>
+    implements _$$AveragesGradeModelImplCopyWith<$Res> {
+  __$$AveragesGradeModelImplCopyWithImpl(_$AveragesGradeModelImpl _value,
+      $Res Function(_$AveragesGradeModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -80,7 +80,7 @@ class __$$_AveragesGradeModelCopyWithImpl<$Res>
   $Res call({
     Object? grades = null,
   }) {
-    return _then(_$_AveragesGradeModel(
+    return _then(_$AveragesGradeModelImpl(
       grades: null == grades
           ? _value._grades
           : grades // ignore: cast_nullable_to_non_nullable
@@ -91,8 +91,9 @@ class __$$_AveragesGradeModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AveragesGradeModel implements _AveragesGradeModel {
-  const _$_AveragesGradeModel({required final List<AverageGradeModel> grades})
+class _$AveragesGradeModelImpl implements _AveragesGradeModel {
+  const _$AveragesGradeModelImpl(
+      {required final List<AverageGradeModel> grades})
       : _grades = grades;
 
   final List<AverageGradeModel> _grades;
@@ -109,10 +110,10 @@ class _$_AveragesGradeModel implements _AveragesGradeModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AveragesGradeModel &&
+            other is _$AveragesGradeModelImpl &&
             const DeepCollectionEquality().equals(other._grades, _grades));
   }
 
@@ -123,19 +124,20 @@ class _$_AveragesGradeModel implements _AveragesGradeModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AveragesGradeModelCopyWith<_$_AveragesGradeModel> get copyWith =>
-      __$$_AveragesGradeModelCopyWithImpl<_$_AveragesGradeModel>(
+  _$$AveragesGradeModelImplCopyWith<_$AveragesGradeModelImpl> get copyWith =>
+      __$$AveragesGradeModelImplCopyWithImpl<_$AveragesGradeModelImpl>(
           this, _$identity);
 }
 
 abstract class _AveragesGradeModel implements AverageGradesModel {
   const factory _AveragesGradeModel(
-      {required final List<AverageGradeModel> grades}) = _$_AveragesGradeModel;
+          {required final List<AverageGradeModel> grades}) =
+      _$AveragesGradeModelImpl;
 
   @override
   List<AverageGradeModel> get grades;
   @override
   @JsonKey(ignore: true)
-  _$$_AveragesGradeModelCopyWith<_$_AveragesGradeModel> get copyWith =>
+  _$$AveragesGradeModelImplCopyWith<_$AveragesGradeModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

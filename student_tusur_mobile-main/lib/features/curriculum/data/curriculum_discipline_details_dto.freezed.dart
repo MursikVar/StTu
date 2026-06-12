@@ -12,7 +12,7 @@ part of 'curriculum_discipline_details_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CurriculumDisciplineDetailsDto _$CurriculumDisciplineDetailsDtoFromJson(
     Map<String, dynamic> json) {
@@ -141,12 +141,12 @@ class _$CurriculumDisciplineDetailsDtoCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_CurriculumDisciplineDetailsDtoCopyWith<$Res>
+abstract class _$$CurriculumDisciplineDetailsDtoImplCopyWith<$Res>
     implements $CurriculumDisciplineDetailsDtoCopyWith<$Res> {
-  factory _$$_CurriculumDisciplineDetailsDtoCopyWith(
-          _$_CurriculumDisciplineDetailsDto value,
-          $Res Function(_$_CurriculumDisciplineDetailsDto) then) =
-      __$$_CurriculumDisciplineDetailsDtoCopyWithImpl<$Res>;
+  factory _$$CurriculumDisciplineDetailsDtoImplCopyWith(
+          _$CurriculumDisciplineDetailsDtoImpl value,
+          $Res Function(_$CurriculumDisciplineDetailsDtoImpl) then) =
+      __$$CurriculumDisciplineDetailsDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -167,13 +167,13 @@ abstract class _$$_CurriculumDisciplineDetailsDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CurriculumDisciplineDetailsDtoCopyWithImpl<$Res>
+class __$$CurriculumDisciplineDetailsDtoImplCopyWithImpl<$Res>
     extends _$CurriculumDisciplineDetailsDtoCopyWithImpl<$Res,
-        _$_CurriculumDisciplineDetailsDto>
-    implements _$$_CurriculumDisciplineDetailsDtoCopyWith<$Res> {
-  __$$_CurriculumDisciplineDetailsDtoCopyWithImpl(
-      _$_CurriculumDisciplineDetailsDto _value,
-      $Res Function(_$_CurriculumDisciplineDetailsDto) _then)
+        _$CurriculumDisciplineDetailsDtoImpl>
+    implements _$$CurriculumDisciplineDetailsDtoImplCopyWith<$Res> {
+  __$$CurriculumDisciplineDetailsDtoImplCopyWithImpl(
+      _$CurriculumDisciplineDetailsDtoImpl _value,
+      $Res Function(_$CurriculumDisciplineDetailsDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -189,7 +189,7 @@ class __$$_CurriculumDisciplineDetailsDtoCopyWithImpl<$Res>
     Object? semesters = null,
     Object? title = null,
   }) {
-    return _then(_$_CurriculumDisciplineDetailsDto(
+    return _then(_$CurriculumDisciplineDetailsDtoImpl(
       checks: null == checks
           ? _value._checks
           : checks // ignore: cast_nullable_to_non_nullable
@@ -232,9 +232,9 @@ class __$$_CurriculumDisciplineDetailsDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable(createToJson: false)
-class _$_CurriculumDisciplineDetailsDto
+class _$CurriculumDisciplineDetailsDtoImpl
     extends _CurriculumDisciplineDetailsDto {
-  const _$_CurriculumDisciplineDetailsDto(
+  const _$CurriculumDisciplineDetailsDtoImpl(
       {final List<CurriculumCheckDto> checks = const [],
       final List<CompetencyDto> competencies = const [],
       required this.department,
@@ -249,9 +249,9 @@ class _$_CurriculumDisciplineDetailsDto
         _semesters = semesters,
         super._();
 
-  factory _$_CurriculumDisciplineDetailsDto.fromJson(
+  factory _$CurriculumDisciplineDetailsDtoImpl.fromJson(
           Map<String, dynamic> json) =>
-      _$$_CurriculumDisciplineDetailsDtoFromJson(json);
+      _$$CurriculumDisciplineDetailsDtoImplFromJson(json);
 
   final List<CurriculumCheckDto> _checks;
   @override
@@ -299,10 +299,10 @@ class _$_CurriculumDisciplineDetailsDto
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CurriculumDisciplineDetailsDto &&
+            other is _$CurriculumDisciplineDetailsDtoImpl &&
             const DeepCollectionEquality().equals(other._checks, _checks) &&
             const DeepCollectionEquality()
                 .equals(other._competencies, _competencies) &&
@@ -338,9 +338,10 @@ class _$_CurriculumDisciplineDetailsDto
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CurriculumDisciplineDetailsDtoCopyWith<_$_CurriculumDisciplineDetailsDto>
-      get copyWith => __$$_CurriculumDisciplineDetailsDtoCopyWithImpl<
-          _$_CurriculumDisciplineDetailsDto>(this, _$identity);
+  _$$CurriculumDisciplineDetailsDtoImplCopyWith<
+          _$CurriculumDisciplineDetailsDtoImpl>
+      get copyWith => __$$CurriculumDisciplineDetailsDtoImplCopyWithImpl<
+          _$CurriculumDisciplineDetailsDtoImpl>(this, _$identity);
 }
 
 abstract class _CurriculumDisciplineDetailsDto
@@ -354,11 +355,11 @@ abstract class _CurriculumDisciplineDetailsDto
       required final LoadingsDto loadings,
       required final LiteratureResultDto literature,
       final List<int> semesters,
-      required final String title}) = _$_CurriculumDisciplineDetailsDto;
+      required final String title}) = _$CurriculumDisciplineDetailsDtoImpl;
   const _CurriculumDisciplineDetailsDto._() : super._();
 
   factory _CurriculumDisciplineDetailsDto.fromJson(Map<String, dynamic> json) =
-      _$_CurriculumDisciplineDetailsDto.fromJson;
+      _$CurriculumDisciplineDetailsDtoImpl.fromJson;
 
   @override
   List<CurriculumCheckDto> get checks;
@@ -380,6 +381,7 @@ abstract class _CurriculumDisciplineDetailsDto
   String get title;
   @override
   @JsonKey(ignore: true)
-  _$$_CurriculumDisciplineDetailsDtoCopyWith<_$_CurriculumDisciplineDetailsDto>
+  _$$CurriculumDisciplineDetailsDtoImplCopyWith<
+          _$CurriculumDisciplineDetailsDtoImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

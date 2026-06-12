@@ -12,7 +12,7 @@ part of 'average_grade_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$AverageGradeModel {
@@ -63,22 +63,22 @@ class _$AverageGradeModelCopyWithImpl<$Res, $Val extends AverageGradeModel>
 }
 
 /// @nodoc
-abstract class _$$_AverageGradeModelCopyWith<$Res>
+abstract class _$$AverageGradeModelImplCopyWith<$Res>
     implements $AverageGradeModelCopyWith<$Res> {
-  factory _$$_AverageGradeModelCopyWith(_$_AverageGradeModel value,
-          $Res Function(_$_AverageGradeModel) then) =
-      __$$_AverageGradeModelCopyWithImpl<$Res>;
+  factory _$$AverageGradeModelImplCopyWith(_$AverageGradeModelImpl value,
+          $Res Function(_$AverageGradeModelImpl) then) =
+      __$$AverageGradeModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String description, double average});
 }
 
 /// @nodoc
-class __$$_AverageGradeModelCopyWithImpl<$Res>
-    extends _$AverageGradeModelCopyWithImpl<$Res, _$_AverageGradeModel>
-    implements _$$_AverageGradeModelCopyWith<$Res> {
-  __$$_AverageGradeModelCopyWithImpl(
-      _$_AverageGradeModel _value, $Res Function(_$_AverageGradeModel) _then)
+class __$$AverageGradeModelImplCopyWithImpl<$Res>
+    extends _$AverageGradeModelCopyWithImpl<$Res, _$AverageGradeModelImpl>
+    implements _$$AverageGradeModelImplCopyWith<$Res> {
+  __$$AverageGradeModelImplCopyWithImpl(_$AverageGradeModelImpl _value,
+      $Res Function(_$AverageGradeModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -87,7 +87,7 @@ class __$$_AverageGradeModelCopyWithImpl<$Res>
     Object? description = null,
     Object? average = null,
   }) {
-    return _then(_$_AverageGradeModel(
+    return _then(_$AverageGradeModelImpl(
       description: null == description
           ? _value.description
           : description // ignore: cast_nullable_to_non_nullable
@@ -102,8 +102,8 @@ class __$$_AverageGradeModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AverageGradeModel implements _AverageGradeModel {
-  const _$_AverageGradeModel(
+class _$AverageGradeModelImpl implements _AverageGradeModel {
+  const _$AverageGradeModelImpl(
       {required this.description, required this.average});
 
   @override
@@ -117,10 +117,10 @@ class _$_AverageGradeModel implements _AverageGradeModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AverageGradeModel &&
+            other is _$AverageGradeModelImpl &&
             (identical(other.description, description) ||
                 other.description == description) &&
             (identical(other.average, average) || other.average == average));
@@ -132,15 +132,15 @@ class _$_AverageGradeModel implements _AverageGradeModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AverageGradeModelCopyWith<_$_AverageGradeModel> get copyWith =>
-      __$$_AverageGradeModelCopyWithImpl<_$_AverageGradeModel>(
+  _$$AverageGradeModelImplCopyWith<_$AverageGradeModelImpl> get copyWith =>
+      __$$AverageGradeModelImplCopyWithImpl<_$AverageGradeModelImpl>(
           this, _$identity);
 }
 
 abstract class _AverageGradeModel implements AverageGradeModel {
   const factory _AverageGradeModel(
       {required final String description,
-      required final double average}) = _$_AverageGradeModel;
+      required final double average}) = _$AverageGradeModelImpl;
 
   @override
   String get description;
@@ -148,6 +148,6 @@ abstract class _AverageGradeModel implements AverageGradeModel {
   double get average;
   @override
   @JsonKey(ignore: true)
-  _$$_AverageGradeModelCopyWith<_$_AverageGradeModel> get copyWith =>
+  _$$AverageGradeModelImplCopyWith<_$AverageGradeModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

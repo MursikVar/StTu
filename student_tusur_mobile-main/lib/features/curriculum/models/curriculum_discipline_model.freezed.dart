@@ -12,7 +12,7 @@ part of 'curriculum_discipline_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$CurriculumDisciplineModel {
@@ -76,25 +76,25 @@ class _$CurriculumDisciplineModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_CurriculumDisciplineModelCopyWith<$Res>
+abstract class _$$CurriculumDisciplineModelImplCopyWith<$Res>
     implements $CurriculumDisciplineModelCopyWith<$Res> {
-  factory _$$_CurriculumDisciplineModelCopyWith(
-          _$_CurriculumDisciplineModel value,
-          $Res Function(_$_CurriculumDisciplineModel) then) =
-      __$$_CurriculumDisciplineModelCopyWithImpl<$Res>;
+  factory _$$CurriculumDisciplineModelImplCopyWith(
+          _$CurriculumDisciplineModelImpl value,
+          $Res Function(_$CurriculumDisciplineModelImpl) then) =
+      __$$CurriculumDisciplineModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id, String title, String assessmentType, bool isAdaptive});
 }
 
 /// @nodoc
-class __$$_CurriculumDisciplineModelCopyWithImpl<$Res>
+class __$$CurriculumDisciplineModelImplCopyWithImpl<$Res>
     extends _$CurriculumDisciplineModelCopyWithImpl<$Res,
-        _$_CurriculumDisciplineModel>
-    implements _$$_CurriculumDisciplineModelCopyWith<$Res> {
-  __$$_CurriculumDisciplineModelCopyWithImpl(
-      _$_CurriculumDisciplineModel _value,
-      $Res Function(_$_CurriculumDisciplineModel) _then)
+        _$CurriculumDisciplineModelImpl>
+    implements _$$CurriculumDisciplineModelImplCopyWith<$Res> {
+  __$$CurriculumDisciplineModelImplCopyWithImpl(
+      _$CurriculumDisciplineModelImpl _value,
+      $Res Function(_$CurriculumDisciplineModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -105,7 +105,7 @@ class __$$_CurriculumDisciplineModelCopyWithImpl<$Res>
     Object? assessmentType = null,
     Object? isAdaptive = null,
   }) {
-    return _then(_$_CurriculumDisciplineModel(
+    return _then(_$CurriculumDisciplineModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -128,8 +128,8 @@ class __$$_CurriculumDisciplineModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CurriculumDisciplineModel implements _CurriculumDisciplineModel {
-  const _$_CurriculumDisciplineModel(
+class _$CurriculumDisciplineModelImpl implements _CurriculumDisciplineModel {
+  const _$CurriculumDisciplineModelImpl(
       {required this.id,
       required this.title,
       required this.assessmentType,
@@ -150,10 +150,10 @@ class _$_CurriculumDisciplineModel implements _CurriculumDisciplineModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CurriculumDisciplineModel &&
+            other is _$CurriculumDisciplineModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.assessmentType, assessmentType) ||
@@ -169,9 +169,9 @@ class _$_CurriculumDisciplineModel implements _CurriculumDisciplineModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CurriculumDisciplineModelCopyWith<_$_CurriculumDisciplineModel>
-      get copyWith => __$$_CurriculumDisciplineModelCopyWithImpl<
-          _$_CurriculumDisciplineModel>(this, _$identity);
+  _$$CurriculumDisciplineModelImplCopyWith<_$CurriculumDisciplineModelImpl>
+      get copyWith => __$$CurriculumDisciplineModelImplCopyWithImpl<
+          _$CurriculumDisciplineModelImpl>(this, _$identity);
 }
 
 abstract class _CurriculumDisciplineModel implements CurriculumDisciplineModel {
@@ -179,7 +179,7 @@ abstract class _CurriculumDisciplineModel implements CurriculumDisciplineModel {
       {required final String id,
       required final String title,
       required final String assessmentType,
-      required final bool isAdaptive}) = _$_CurriculumDisciplineModel;
+      required final bool isAdaptive}) = _$CurriculumDisciplineModelImpl;
 
   @override
   String get id;
@@ -191,6 +191,6 @@ abstract class _CurriculumDisciplineModel implements CurriculumDisciplineModel {
   bool get isAdaptive;
   @override
   @JsonKey(ignore: true)
-  _$$_CurriculumDisciplineModelCopyWith<_$_CurriculumDisciplineModel>
+  _$$CurriculumDisciplineModelImplCopyWith<_$CurriculumDisciplineModelImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

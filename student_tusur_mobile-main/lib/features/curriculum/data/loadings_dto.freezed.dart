@@ -12,7 +12,7 @@ part of 'loadings_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 LoadingsDto _$LoadingsDtoFromJson(Map<String, dynamic> json) {
   return _LoadingsDto.fromJson(json);
@@ -77,11 +77,11 @@ class _$LoadingsDtoCopyWithImpl<$Res, $Val extends LoadingsDto>
 }
 
 /// @nodoc
-abstract class _$$_LoadingsDtoCopyWith<$Res>
+abstract class _$$LoadingsDtoImplCopyWith<$Res>
     implements $LoadingsDtoCopyWith<$Res> {
-  factory _$$_LoadingsDtoCopyWith(
-          _$_LoadingsDto value, $Res Function(_$_LoadingsDto) then) =
-      __$$_LoadingsDtoCopyWithImpl<$Res>;
+  factory _$$LoadingsDtoImplCopyWith(
+          _$LoadingsDtoImpl value, $Res Function(_$LoadingsDtoImpl) then) =
+      __$$LoadingsDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({List<LoadingsSemesterDto> semesters, LoadingsSemesterDto total});
@@ -91,11 +91,11 @@ abstract class _$$_LoadingsDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_LoadingsDtoCopyWithImpl<$Res>
-    extends _$LoadingsDtoCopyWithImpl<$Res, _$_LoadingsDto>
-    implements _$$_LoadingsDtoCopyWith<$Res> {
-  __$$_LoadingsDtoCopyWithImpl(
-      _$_LoadingsDto _value, $Res Function(_$_LoadingsDto) _then)
+class __$$LoadingsDtoImplCopyWithImpl<$Res>
+    extends _$LoadingsDtoCopyWithImpl<$Res, _$LoadingsDtoImpl>
+    implements _$$LoadingsDtoImplCopyWith<$Res> {
+  __$$LoadingsDtoImplCopyWithImpl(
+      _$LoadingsDtoImpl _value, $Res Function(_$LoadingsDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -104,7 +104,7 @@ class __$$_LoadingsDtoCopyWithImpl<$Res>
     Object? semesters = null,
     Object? total = null,
   }) {
-    return _then(_$_LoadingsDto(
+    return _then(_$LoadingsDtoImpl(
       semesters: null == semesters
           ? _value._semesters
           : semesters // ignore: cast_nullable_to_non_nullable
@@ -119,14 +119,14 @@ class __$$_LoadingsDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable(createToJson: false)
-class _$_LoadingsDto implements _LoadingsDto {
-  const _$_LoadingsDto(
+class _$LoadingsDtoImpl implements _LoadingsDto {
+  const _$LoadingsDtoImpl(
       {final List<LoadingsSemesterDto> semesters = const [],
       required this.total})
       : _semesters = semesters;
 
-  factory _$_LoadingsDto.fromJson(Map<String, dynamic> json) =>
-      _$$_LoadingsDtoFromJson(json);
+  factory _$LoadingsDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$LoadingsDtoImplFromJson(json);
 
   final List<LoadingsSemesterDto> _semesters;
   @override
@@ -146,10 +146,10 @@ class _$_LoadingsDto implements _LoadingsDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_LoadingsDto &&
+            other is _$LoadingsDtoImpl &&
             const DeepCollectionEquality()
                 .equals(other._semesters, _semesters) &&
             (identical(other.total, total) || other.total == total));
@@ -163,17 +163,17 @@ class _$_LoadingsDto implements _LoadingsDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_LoadingsDtoCopyWith<_$_LoadingsDto> get copyWith =>
-      __$$_LoadingsDtoCopyWithImpl<_$_LoadingsDto>(this, _$identity);
+  _$$LoadingsDtoImplCopyWith<_$LoadingsDtoImpl> get copyWith =>
+      __$$LoadingsDtoImplCopyWithImpl<_$LoadingsDtoImpl>(this, _$identity);
 }
 
 abstract class _LoadingsDto implements LoadingsDto {
   const factory _LoadingsDto(
       {final List<LoadingsSemesterDto> semesters,
-      required final LoadingsSemesterDto total}) = _$_LoadingsDto;
+      required final LoadingsSemesterDto total}) = _$LoadingsDtoImpl;
 
   factory _LoadingsDto.fromJson(Map<String, dynamic> json) =
-      _$_LoadingsDto.fromJson;
+      _$LoadingsDtoImpl.fromJson;
 
   @override
   List<LoadingsSemesterDto> get semesters;
@@ -181,6 +181,6 @@ abstract class _LoadingsDto implements LoadingsDto {
   LoadingsSemesterDto get total;
   @override
   @JsonKey(ignore: true)
-  _$$_LoadingsDtoCopyWith<_$_LoadingsDto> get copyWith =>
+  _$$LoadingsDtoImplCopyWith<_$LoadingsDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

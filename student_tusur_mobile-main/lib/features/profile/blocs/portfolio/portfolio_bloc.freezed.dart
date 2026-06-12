@@ -12,7 +12,7 @@ part of 'portfolio_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PortfolioEvent {
@@ -89,22 +89,22 @@ class _$PortfolioEventCopyWithImpl<$Res, $Val extends PortfolioEvent>
 }
 
 /// @nodoc
-abstract class _$$_PortfolioFetchedCopyWith<$Res>
+abstract class _$$PortfolioFetchedImplCopyWith<$Res>
     implements $PortfolioEventCopyWith<$Res> {
-  factory _$$_PortfolioFetchedCopyWith(
-          _$_PortfolioFetched value, $Res Function(_$_PortfolioFetched) then) =
-      __$$_PortfolioFetchedCopyWithImpl<$Res>;
+  factory _$$PortfolioFetchedImplCopyWith(_$PortfolioFetchedImpl value,
+          $Res Function(_$PortfolioFetchedImpl) then) =
+      __$$PortfolioFetchedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int profileId});
 }
 
 /// @nodoc
-class __$$_PortfolioFetchedCopyWithImpl<$Res>
-    extends _$PortfolioEventCopyWithImpl<$Res, _$_PortfolioFetched>
-    implements _$$_PortfolioFetchedCopyWith<$Res> {
-  __$$_PortfolioFetchedCopyWithImpl(
-      _$_PortfolioFetched _value, $Res Function(_$_PortfolioFetched) _then)
+class __$$PortfolioFetchedImplCopyWithImpl<$Res>
+    extends _$PortfolioEventCopyWithImpl<$Res, _$PortfolioFetchedImpl>
+    implements _$$PortfolioFetchedImplCopyWith<$Res> {
+  __$$PortfolioFetchedImplCopyWithImpl(_$PortfolioFetchedImpl _value,
+      $Res Function(_$PortfolioFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -112,7 +112,7 @@ class __$$_PortfolioFetchedCopyWithImpl<$Res>
   $Res call({
     Object? profileId = null,
   }) {
-    return _then(_$_PortfolioFetched(
+    return _then(_$PortfolioFetchedImpl(
       null == profileId
           ? _value.profileId
           : profileId // ignore: cast_nullable_to_non_nullable
@@ -123,8 +123,8 @@ class __$$_PortfolioFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PortfolioFetched implements _PortfolioFetched {
-  const _$_PortfolioFetched(this.profileId);
+class _$PortfolioFetchedImpl implements _PortfolioFetched {
+  const _$PortfolioFetchedImpl(this.profileId);
 
   @override
   final int profileId;
@@ -135,10 +135,10 @@ class _$_PortfolioFetched implements _PortfolioFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PortfolioFetched &&
+            other is _$PortfolioFetchedImpl &&
             (identical(other.profileId, profileId) ||
                 other.profileId == profileId));
   }
@@ -149,8 +149,9 @@ class _$_PortfolioFetched implements _PortfolioFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PortfolioFetchedCopyWith<_$_PortfolioFetched> get copyWith =>
-      __$$_PortfolioFetchedCopyWithImpl<_$_PortfolioFetched>(this, _$identity);
+  _$$PortfolioFetchedImplCopyWith<_$PortfolioFetchedImpl> get copyWith =>
+      __$$PortfolioFetchedImplCopyWithImpl<_$PortfolioFetchedImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -210,13 +211,13 @@ class _$_PortfolioFetched implements _PortfolioFetched {
 }
 
 abstract class _PortfolioFetched implements PortfolioEvent {
-  const factory _PortfolioFetched(final int profileId) = _$_PortfolioFetched;
+  const factory _PortfolioFetched(final int profileId) = _$PortfolioFetchedImpl;
 
   @override
   int get profileId;
   @override
   @JsonKey(ignore: true)
-  _$$_PortfolioFetchedCopyWith<_$_PortfolioFetched> get copyWith =>
+  _$$PortfolioFetchedImplCopyWith<_$PortfolioFetchedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -293,25 +294,25 @@ class _$PortfolioStateCopyWithImpl<$Res, $Val extends PortfolioState>
 }
 
 /// @nodoc
-abstract class _$$_PortfolioLoadingCopyWith<$Res> {
-  factory _$$_PortfolioLoadingCopyWith(
-          _$_PortfolioLoading value, $Res Function(_$_PortfolioLoading) then) =
-      __$$_PortfolioLoadingCopyWithImpl<$Res>;
+abstract class _$$PortfolioLoadingImplCopyWith<$Res> {
+  factory _$$PortfolioLoadingImplCopyWith(_$PortfolioLoadingImpl value,
+          $Res Function(_$PortfolioLoadingImpl) then) =
+      __$$PortfolioLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PortfolioLoadingCopyWithImpl<$Res>
-    extends _$PortfolioStateCopyWithImpl<$Res, _$_PortfolioLoading>
-    implements _$$_PortfolioLoadingCopyWith<$Res> {
-  __$$_PortfolioLoadingCopyWithImpl(
-      _$_PortfolioLoading _value, $Res Function(_$_PortfolioLoading) _then)
+class __$$PortfolioLoadingImplCopyWithImpl<$Res>
+    extends _$PortfolioStateCopyWithImpl<$Res, _$PortfolioLoadingImpl>
+    implements _$$PortfolioLoadingImplCopyWith<$Res> {
+  __$$PortfolioLoadingImplCopyWithImpl(_$PortfolioLoadingImpl _value,
+      $Res Function(_$PortfolioLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PortfolioLoading implements _PortfolioLoading {
-  const _$_PortfolioLoading();
+class _$PortfolioLoadingImpl implements _PortfolioLoading {
+  const _$PortfolioLoadingImpl();
 
   @override
   String toString() {
@@ -319,9 +320,9 @@ class _$_PortfolioLoading implements _PortfolioLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_PortfolioLoading);
+        (other.runtimeType == runtimeType && other is _$PortfolioLoadingImpl);
   }
 
   @override
@@ -403,29 +404,29 @@ class _$_PortfolioLoading implements _PortfolioLoading {
 }
 
 abstract class _PortfolioLoading implements PortfolioState {
-  const factory _PortfolioLoading() = _$_PortfolioLoading;
+  const factory _PortfolioLoading() = _$PortfolioLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_PortfolioFailureCopyWith<$Res> {
-  factory _$$_PortfolioFailureCopyWith(
-          _$_PortfolioFailure value, $Res Function(_$_PortfolioFailure) then) =
-      __$$_PortfolioFailureCopyWithImpl<$Res>;
+abstract class _$$PortfolioFailureImplCopyWith<$Res> {
+  factory _$$PortfolioFailureImplCopyWith(_$PortfolioFailureImpl value,
+          $Res Function(_$PortfolioFailureImpl) then) =
+      __$$PortfolioFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PortfolioFailureCopyWithImpl<$Res>
-    extends _$PortfolioStateCopyWithImpl<$Res, _$_PortfolioFailure>
-    implements _$$_PortfolioFailureCopyWith<$Res> {
-  __$$_PortfolioFailureCopyWithImpl(
-      _$_PortfolioFailure _value, $Res Function(_$_PortfolioFailure) _then)
+class __$$PortfolioFailureImplCopyWithImpl<$Res>
+    extends _$PortfolioStateCopyWithImpl<$Res, _$PortfolioFailureImpl>
+    implements _$$PortfolioFailureImplCopyWith<$Res> {
+  __$$PortfolioFailureImplCopyWithImpl(_$PortfolioFailureImpl _value,
+      $Res Function(_$PortfolioFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PortfolioFailure implements _PortfolioFailure {
-  const _$_PortfolioFailure();
+class _$PortfolioFailureImpl implements _PortfolioFailure {
+  const _$PortfolioFailureImpl();
 
   @override
   String toString() {
@@ -433,9 +434,9 @@ class _$_PortfolioFailure implements _PortfolioFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_PortfolioFailure);
+        (other.runtimeType == runtimeType && other is _$PortfolioFailureImpl);
   }
 
   @override
@@ -517,14 +518,14 @@ class _$_PortfolioFailure implements _PortfolioFailure {
 }
 
 abstract class _PortfolioFailure implements PortfolioState {
-  const factory _PortfolioFailure() = _$_PortfolioFailure;
+  const factory _PortfolioFailure() = _$PortfolioFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$_PortfolioLoadedCopyWith<$Res> {
-  factory _$$_PortfolioLoadedCopyWith(
-          _$_PortfolioLoaded value, $Res Function(_$_PortfolioLoaded) then) =
-      __$$_PortfolioLoadedCopyWithImpl<$Res>;
+abstract class _$$PortfolioLoadedImplCopyWith<$Res> {
+  factory _$$PortfolioLoadedImplCopyWith(_$PortfolioLoadedImpl value,
+          $Res Function(_$PortfolioLoadedImpl) then) =
+      __$$PortfolioLoadedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({PortfolioResultModel result});
 
@@ -532,11 +533,11 @@ abstract class _$$_PortfolioLoadedCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_PortfolioLoadedCopyWithImpl<$Res>
-    extends _$PortfolioStateCopyWithImpl<$Res, _$_PortfolioLoaded>
-    implements _$$_PortfolioLoadedCopyWith<$Res> {
-  __$$_PortfolioLoadedCopyWithImpl(
-      _$_PortfolioLoaded _value, $Res Function(_$_PortfolioLoaded) _then)
+class __$$PortfolioLoadedImplCopyWithImpl<$Res>
+    extends _$PortfolioStateCopyWithImpl<$Res, _$PortfolioLoadedImpl>
+    implements _$$PortfolioLoadedImplCopyWith<$Res> {
+  __$$PortfolioLoadedImplCopyWithImpl(
+      _$PortfolioLoadedImpl _value, $Res Function(_$PortfolioLoadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -544,7 +545,7 @@ class __$$_PortfolioLoadedCopyWithImpl<$Res>
   $Res call({
     Object? result = null,
   }) {
-    return _then(_$_PortfolioLoaded(
+    return _then(_$PortfolioLoadedImpl(
       null == result
           ? _value.result
           : result // ignore: cast_nullable_to_non_nullable
@@ -563,8 +564,8 @@ class __$$_PortfolioLoadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PortfolioLoaded implements _PortfolioLoaded {
-  const _$_PortfolioLoaded(this.result);
+class _$PortfolioLoadedImpl implements _PortfolioLoaded {
+  const _$PortfolioLoadedImpl(this.result);
 
   @override
   final PortfolioResultModel result;
@@ -575,10 +576,10 @@ class _$_PortfolioLoaded implements _PortfolioLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PortfolioLoaded &&
+            other is _$PortfolioLoadedImpl &&
             (identical(other.result, result) || other.result == result));
   }
 
@@ -588,8 +589,9 @@ class _$_PortfolioLoaded implements _PortfolioLoaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PortfolioLoadedCopyWith<_$_PortfolioLoaded> get copyWith =>
-      __$$_PortfolioLoadedCopyWithImpl<_$_PortfolioLoaded>(this, _$identity);
+  _$$PortfolioLoadedImplCopyWith<_$PortfolioLoadedImpl> get copyWith =>
+      __$$PortfolioLoadedImplCopyWithImpl<_$PortfolioLoadedImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -668,34 +670,34 @@ class _$_PortfolioLoaded implements _PortfolioLoaded {
 
 abstract class _PortfolioLoaded implements PortfolioState {
   const factory _PortfolioLoaded(final PortfolioResultModel result) =
-      _$_PortfolioLoaded;
+      _$PortfolioLoadedImpl;
 
   PortfolioResultModel get result;
   @JsonKey(ignore: true)
-  _$$_PortfolioLoadedCopyWith<_$_PortfolioLoaded> get copyWith =>
+  _$$PortfolioLoadedImplCopyWith<_$PortfolioLoadedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_PortfolioEmptyCopyWith<$Res> {
-  factory _$$_PortfolioEmptyCopyWith(
-          _$_PortfolioEmpty value, $Res Function(_$_PortfolioEmpty) then) =
-      __$$_PortfolioEmptyCopyWithImpl<$Res>;
+abstract class _$$PortfolioEmptyImplCopyWith<$Res> {
+  factory _$$PortfolioEmptyImplCopyWith(_$PortfolioEmptyImpl value,
+          $Res Function(_$PortfolioEmptyImpl) then) =
+      __$$PortfolioEmptyImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_PortfolioEmptyCopyWithImpl<$Res>
-    extends _$PortfolioStateCopyWithImpl<$Res, _$_PortfolioEmpty>
-    implements _$$_PortfolioEmptyCopyWith<$Res> {
-  __$$_PortfolioEmptyCopyWithImpl(
-      _$_PortfolioEmpty _value, $Res Function(_$_PortfolioEmpty) _then)
+class __$$PortfolioEmptyImplCopyWithImpl<$Res>
+    extends _$PortfolioStateCopyWithImpl<$Res, _$PortfolioEmptyImpl>
+    implements _$$PortfolioEmptyImplCopyWith<$Res> {
+  __$$PortfolioEmptyImplCopyWithImpl(
+      _$PortfolioEmptyImpl _value, $Res Function(_$PortfolioEmptyImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_PortfolioEmpty implements _PortfolioEmpty {
-  const _$_PortfolioEmpty();
+class _$PortfolioEmptyImpl implements _PortfolioEmpty {
+  const _$PortfolioEmptyImpl();
 
   @override
   String toString() {
@@ -703,9 +705,9 @@ class _$_PortfolioEmpty implements _PortfolioEmpty {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_PortfolioEmpty);
+        (other.runtimeType == runtimeType && other is _$PortfolioEmptyImpl);
   }
 
   @override
@@ -787,5 +789,5 @@ class _$_PortfolioEmpty implements _PortfolioEmpty {
 }
 
 abstract class _PortfolioEmpty implements PortfolioState {
-  const factory _PortfolioEmpty() = _$_PortfolioEmpty;
+  const factory _PortfolioEmpty() = _$PortfolioEmptyImpl;
 }

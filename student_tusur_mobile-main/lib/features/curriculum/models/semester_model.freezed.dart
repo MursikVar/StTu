@@ -12,7 +12,7 @@ part of 'semester_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$SemesterCourseModel {
@@ -63,22 +63,22 @@ class _$SemesterCourseModelCopyWithImpl<$Res, $Val extends SemesterCourseModel>
 }
 
 /// @nodoc
-abstract class _$$_SemesterCourseModelCopyWith<$Res>
+abstract class _$$SemesterCourseModelImplCopyWith<$Res>
     implements $SemesterCourseModelCopyWith<$Res> {
-  factory _$$_SemesterCourseModelCopyWith(_$_SemesterCourseModel value,
-          $Res Function(_$_SemesterCourseModel) then) =
-      __$$_SemesterCourseModelCopyWithImpl<$Res>;
+  factory _$$SemesterCourseModelImplCopyWith(_$SemesterCourseModelImpl value,
+          $Res Function(_$SemesterCourseModelImpl) then) =
+      __$$SemesterCourseModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int courseNumber, SemesterType type});
 }
 
 /// @nodoc
-class __$$_SemesterCourseModelCopyWithImpl<$Res>
-    extends _$SemesterCourseModelCopyWithImpl<$Res, _$_SemesterCourseModel>
-    implements _$$_SemesterCourseModelCopyWith<$Res> {
-  __$$_SemesterCourseModelCopyWithImpl(_$_SemesterCourseModel _value,
-      $Res Function(_$_SemesterCourseModel) _then)
+class __$$SemesterCourseModelImplCopyWithImpl<$Res>
+    extends _$SemesterCourseModelCopyWithImpl<$Res, _$SemesterCourseModelImpl>
+    implements _$$SemesterCourseModelImplCopyWith<$Res> {
+  __$$SemesterCourseModelImplCopyWithImpl(_$SemesterCourseModelImpl _value,
+      $Res Function(_$SemesterCourseModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -87,7 +87,7 @@ class __$$_SemesterCourseModelCopyWithImpl<$Res>
     Object? courseNumber = null,
     Object? type = null,
   }) {
-    return _then(_$_SemesterCourseModel(
+    return _then(_$SemesterCourseModelImpl(
       courseNumber: null == courseNumber
           ? _value.courseNumber
           : courseNumber // ignore: cast_nullable_to_non_nullable
@@ -102,8 +102,8 @@ class __$$_SemesterCourseModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SemesterCourseModel implements _SemesterCourseModel {
-  const _$_SemesterCourseModel(
+class _$SemesterCourseModelImpl implements _SemesterCourseModel {
+  const _$SemesterCourseModelImpl(
       {required this.courseNumber, required this.type});
 
   @override
@@ -117,10 +117,10 @@ class _$_SemesterCourseModel implements _SemesterCourseModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SemesterCourseModel &&
+            other is _$SemesterCourseModelImpl &&
             (identical(other.courseNumber, courseNumber) ||
                 other.courseNumber == courseNumber) &&
             (identical(other.type, type) || other.type == type));
@@ -132,15 +132,15 @@ class _$_SemesterCourseModel implements _SemesterCourseModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SemesterCourseModelCopyWith<_$_SemesterCourseModel> get copyWith =>
-      __$$_SemesterCourseModelCopyWithImpl<_$_SemesterCourseModel>(
+  _$$SemesterCourseModelImplCopyWith<_$SemesterCourseModelImpl> get copyWith =>
+      __$$SemesterCourseModelImplCopyWithImpl<_$SemesterCourseModelImpl>(
           this, _$identity);
 }
 
 abstract class _SemesterCourseModel implements SemesterCourseModel {
   const factory _SemesterCourseModel(
       {required final int courseNumber,
-      required final SemesterType type}) = _$_SemesterCourseModel;
+      required final SemesterType type}) = _$SemesterCourseModelImpl;
 
   @override
   int get courseNumber;
@@ -148,7 +148,7 @@ abstract class _SemesterCourseModel implements SemesterCourseModel {
   SemesterType get type;
   @override
   @JsonKey(ignore: true)
-  _$$_SemesterCourseModelCopyWith<_$_SemesterCourseModel> get copyWith =>
+  _$$SemesterCourseModelImplCopyWith<_$SemesterCourseModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -201,22 +201,22 @@ class _$SemesterYearModelCopyWithImpl<$Res, $Val extends SemesterYearModel>
 }
 
 /// @nodoc
-abstract class _$$_SemesterYearModelCopyWith<$Res>
+abstract class _$$SemesterYearModelImplCopyWith<$Res>
     implements $SemesterYearModelCopyWith<$Res> {
-  factory _$$_SemesterYearModelCopyWith(_$_SemesterYearModel value,
-          $Res Function(_$_SemesterYearModel) then) =
-      __$$_SemesterYearModelCopyWithImpl<$Res>;
+  factory _$$SemesterYearModelImplCopyWith(_$SemesterYearModelImpl value,
+          $Res Function(_$SemesterYearModelImpl) then) =
+      __$$SemesterYearModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int year, SemesterType type});
 }
 
 /// @nodoc
-class __$$_SemesterYearModelCopyWithImpl<$Res>
-    extends _$SemesterYearModelCopyWithImpl<$Res, _$_SemesterYearModel>
-    implements _$$_SemesterYearModelCopyWith<$Res> {
-  __$$_SemesterYearModelCopyWithImpl(
-      _$_SemesterYearModel _value, $Res Function(_$_SemesterYearModel) _then)
+class __$$SemesterYearModelImplCopyWithImpl<$Res>
+    extends _$SemesterYearModelCopyWithImpl<$Res, _$SemesterYearModelImpl>
+    implements _$$SemesterYearModelImplCopyWith<$Res> {
+  __$$SemesterYearModelImplCopyWithImpl(_$SemesterYearModelImpl _value,
+      $Res Function(_$SemesterYearModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -225,7 +225,7 @@ class __$$_SemesterYearModelCopyWithImpl<$Res>
     Object? year = null,
     Object? type = null,
   }) {
-    return _then(_$_SemesterYearModel(
+    return _then(_$SemesterYearModelImpl(
       year: null == year
           ? _value.year
           : year // ignore: cast_nullable_to_non_nullable
@@ -240,8 +240,8 @@ class __$$_SemesterYearModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SemesterYearModel implements _SemesterYearModel {
-  const _$_SemesterYearModel({required this.year, required this.type});
+class _$SemesterYearModelImpl implements _SemesterYearModel {
+  const _$SemesterYearModelImpl({required this.year, required this.type});
 
   @override
   final int year;
@@ -254,10 +254,10 @@ class _$_SemesterYearModel implements _SemesterYearModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SemesterYearModel &&
+            other is _$SemesterYearModelImpl &&
             (identical(other.year, year) || other.year == year) &&
             (identical(other.type, type) || other.type == type));
   }
@@ -268,15 +268,15 @@ class _$_SemesterYearModel implements _SemesterYearModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SemesterYearModelCopyWith<_$_SemesterYearModel> get copyWith =>
-      __$$_SemesterYearModelCopyWithImpl<_$_SemesterYearModel>(
+  _$$SemesterYearModelImplCopyWith<_$SemesterYearModelImpl> get copyWith =>
+      __$$SemesterYearModelImplCopyWithImpl<_$SemesterYearModelImpl>(
           this, _$identity);
 }
 
 abstract class _SemesterYearModel implements SemesterYearModel {
   const factory _SemesterYearModel(
       {required final int year,
-      required final SemesterType type}) = _$_SemesterYearModel;
+      required final SemesterType type}) = _$SemesterYearModelImpl;
 
   @override
   int get year;
@@ -284,6 +284,6 @@ abstract class _SemesterYearModel implements SemesterYearModel {
   SemesterType get type;
   @override
   @JsonKey(ignore: true)
-  _$$_SemesterYearModelCopyWith<_$_SemesterYearModel> get copyWith =>
+  _$$SemesterYearModelImplCopyWith<_$SemesterYearModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

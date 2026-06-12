@@ -12,7 +12,7 @@ part of 'media_details_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$MediaDetailsEvent {
@@ -95,22 +95,22 @@ class _$MediaDetailsEventCopyWithImpl<$Res, $Val extends MediaDetailsEvent>
 }
 
 /// @nodoc
-abstract class _$$_MediaDetailsLoadedCopyWith<$Res>
+abstract class _$$MediaDetailsLoadedImplCopyWith<$Res>
     implements $MediaDetailsEventCopyWith<$Res> {
-  factory _$$_MediaDetailsLoadedCopyWith(_$_MediaDetailsLoaded value,
-          $Res Function(_$_MediaDetailsLoaded) then) =
-      __$$_MediaDetailsLoadedCopyWithImpl<$Res>;
+  factory _$$MediaDetailsLoadedImplCopyWith(_$MediaDetailsLoadedImpl value,
+          $Res Function(_$MediaDetailsLoadedImpl) then) =
+      __$$MediaDetailsLoadedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id, MediaCategory category});
 }
 
 /// @nodoc
-class __$$_MediaDetailsLoadedCopyWithImpl<$Res>
-    extends _$MediaDetailsEventCopyWithImpl<$Res, _$_MediaDetailsLoaded>
-    implements _$$_MediaDetailsLoadedCopyWith<$Res> {
-  __$$_MediaDetailsLoadedCopyWithImpl(
-      _$_MediaDetailsLoaded _value, $Res Function(_$_MediaDetailsLoaded) _then)
+class __$$MediaDetailsLoadedImplCopyWithImpl<$Res>
+    extends _$MediaDetailsEventCopyWithImpl<$Res, _$MediaDetailsLoadedImpl>
+    implements _$$MediaDetailsLoadedImplCopyWith<$Res> {
+  __$$MediaDetailsLoadedImplCopyWithImpl(_$MediaDetailsLoadedImpl _value,
+      $Res Function(_$MediaDetailsLoadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -119,7 +119,7 @@ class __$$_MediaDetailsLoadedCopyWithImpl<$Res>
     Object? id = null,
     Object? category = null,
   }) {
-    return _then(_$_MediaDetailsLoaded(
+    return _then(_$MediaDetailsLoadedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -134,8 +134,8 @@ class __$$_MediaDetailsLoadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_MediaDetailsLoaded implements _MediaDetailsLoaded {
-  const _$_MediaDetailsLoaded(this.id, this.category);
+class _$MediaDetailsLoadedImpl implements _MediaDetailsLoaded {
+  const _$MediaDetailsLoadedImpl(this.id, this.category);
 
   @override
   final String id;
@@ -148,10 +148,10 @@ class _$_MediaDetailsLoaded implements _MediaDetailsLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_MediaDetailsLoaded &&
+            other is _$MediaDetailsLoadedImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.category, category) ||
                 other.category == category));
@@ -163,8 +163,8 @@ class _$_MediaDetailsLoaded implements _MediaDetailsLoaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_MediaDetailsLoadedCopyWith<_$_MediaDetailsLoaded> get copyWith =>
-      __$$_MediaDetailsLoadedCopyWithImpl<_$_MediaDetailsLoaded>(
+  _$$MediaDetailsLoadedImplCopyWith<_$MediaDetailsLoadedImpl> get copyWith =>
+      __$$MediaDetailsLoadedImplCopyWithImpl<_$MediaDetailsLoadedImpl>(
           this, _$identity);
 
   @override
@@ -226,7 +226,7 @@ class _$_MediaDetailsLoaded implements _MediaDetailsLoaded {
 
 abstract class _MediaDetailsLoaded implements MediaDetailsEvent {
   const factory _MediaDetailsLoaded(
-      final String id, final MediaCategory category) = _$_MediaDetailsLoaded;
+      final String id, final MediaCategory category) = _$MediaDetailsLoadedImpl;
 
   @override
   String get id;
@@ -234,7 +234,7 @@ abstract class _MediaDetailsLoaded implements MediaDetailsEvent {
   MediaCategory get category;
   @override
   @JsonKey(ignore: true)
-  _$$_MediaDetailsLoadedCopyWith<_$_MediaDetailsLoaded> get copyWith =>
+  _$$MediaDetailsLoadedImplCopyWith<_$MediaDetailsLoadedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -305,25 +305,25 @@ class _$MediaDetailsStateCopyWithImpl<$Res, $Val extends MediaDetailsState>
 }
 
 /// @nodoc
-abstract class _$$_MediaDetailsLoadingCopyWith<$Res> {
-  factory _$$_MediaDetailsLoadingCopyWith(_$_MediaDetailsLoading value,
-          $Res Function(_$_MediaDetailsLoading) then) =
-      __$$_MediaDetailsLoadingCopyWithImpl<$Res>;
+abstract class _$$MediaDetailsLoadingImplCopyWith<$Res> {
+  factory _$$MediaDetailsLoadingImplCopyWith(_$MediaDetailsLoadingImpl value,
+          $Res Function(_$MediaDetailsLoadingImpl) then) =
+      __$$MediaDetailsLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_MediaDetailsLoadingCopyWithImpl<$Res>
-    extends _$MediaDetailsStateCopyWithImpl<$Res, _$_MediaDetailsLoading>
-    implements _$$_MediaDetailsLoadingCopyWith<$Res> {
-  __$$_MediaDetailsLoadingCopyWithImpl(_$_MediaDetailsLoading _value,
-      $Res Function(_$_MediaDetailsLoading) _then)
+class __$$MediaDetailsLoadingImplCopyWithImpl<$Res>
+    extends _$MediaDetailsStateCopyWithImpl<$Res, _$MediaDetailsLoadingImpl>
+    implements _$$MediaDetailsLoadingImplCopyWith<$Res> {
+  __$$MediaDetailsLoadingImplCopyWithImpl(_$MediaDetailsLoadingImpl _value,
+      $Res Function(_$MediaDetailsLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_MediaDetailsLoading implements _MediaDetailsLoading {
-  const _$_MediaDetailsLoading();
+class _$MediaDetailsLoadingImpl implements _MediaDetailsLoading {
+  const _$MediaDetailsLoadingImpl();
 
   @override
   String toString() {
@@ -331,9 +331,10 @@ class _$_MediaDetailsLoading implements _MediaDetailsLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_MediaDetailsLoading);
+        (other.runtimeType == runtimeType &&
+            other is _$MediaDetailsLoadingImpl);
   }
 
   @override
@@ -409,29 +410,29 @@ class _$_MediaDetailsLoading implements _MediaDetailsLoading {
 }
 
 abstract class _MediaDetailsLoading implements MediaDetailsState {
-  const factory _MediaDetailsLoading() = _$_MediaDetailsLoading;
+  const factory _MediaDetailsLoading() = _$MediaDetailsLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_MediaDetailsErrorCopyWith<$Res> {
-  factory _$$_MediaDetailsErrorCopyWith(_$_MediaDetailsError value,
-          $Res Function(_$_MediaDetailsError) then) =
-      __$$_MediaDetailsErrorCopyWithImpl<$Res>;
+abstract class _$$MediaDetailsErrorImplCopyWith<$Res> {
+  factory _$$MediaDetailsErrorImplCopyWith(_$MediaDetailsErrorImpl value,
+          $Res Function(_$MediaDetailsErrorImpl) then) =
+      __$$MediaDetailsErrorImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_MediaDetailsErrorCopyWithImpl<$Res>
-    extends _$MediaDetailsStateCopyWithImpl<$Res, _$_MediaDetailsError>
-    implements _$$_MediaDetailsErrorCopyWith<$Res> {
-  __$$_MediaDetailsErrorCopyWithImpl(
-      _$_MediaDetailsError _value, $Res Function(_$_MediaDetailsError) _then)
+class __$$MediaDetailsErrorImplCopyWithImpl<$Res>
+    extends _$MediaDetailsStateCopyWithImpl<$Res, _$MediaDetailsErrorImpl>
+    implements _$$MediaDetailsErrorImplCopyWith<$Res> {
+  __$$MediaDetailsErrorImplCopyWithImpl(_$MediaDetailsErrorImpl _value,
+      $Res Function(_$MediaDetailsErrorImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_MediaDetailsError implements _MediaDetailsError {
-  const _$_MediaDetailsError();
+class _$MediaDetailsErrorImpl implements _MediaDetailsError {
+  const _$MediaDetailsErrorImpl();
 
   @override
   String toString() {
@@ -439,9 +440,9 @@ class _$_MediaDetailsError implements _MediaDetailsError {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_MediaDetailsError);
+        (other.runtimeType == runtimeType && other is _$MediaDetailsErrorImpl);
   }
 
   @override
@@ -517,14 +518,14 @@ class _$_MediaDetailsError implements _MediaDetailsError {
 }
 
 abstract class _MediaDetailsError implements MediaDetailsState {
-  const factory _MediaDetailsError() = _$_MediaDetailsError;
+  const factory _MediaDetailsError() = _$MediaDetailsErrorImpl;
 }
 
 /// @nodoc
-abstract class _$$MediaDetailsSuccessCopyWith<$Res> {
-  factory _$$MediaDetailsSuccessCopyWith(_$MediaDetailsSuccess value,
-          $Res Function(_$MediaDetailsSuccess) then) =
-      __$$MediaDetailsSuccessCopyWithImpl<$Res>;
+abstract class _$$MediaDetailsSuccessImplCopyWith<$Res> {
+  factory _$$MediaDetailsSuccessImplCopyWith(_$MediaDetailsSuccessImpl value,
+          $Res Function(_$MediaDetailsSuccessImpl) then) =
+      __$$MediaDetailsSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({MediaModel data});
 
@@ -532,11 +533,11 @@ abstract class _$$MediaDetailsSuccessCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$MediaDetailsSuccessCopyWithImpl<$Res>
-    extends _$MediaDetailsStateCopyWithImpl<$Res, _$MediaDetailsSuccess>
-    implements _$$MediaDetailsSuccessCopyWith<$Res> {
-  __$$MediaDetailsSuccessCopyWithImpl(
-      _$MediaDetailsSuccess _value, $Res Function(_$MediaDetailsSuccess) _then)
+class __$$MediaDetailsSuccessImplCopyWithImpl<$Res>
+    extends _$MediaDetailsStateCopyWithImpl<$Res, _$MediaDetailsSuccessImpl>
+    implements _$$MediaDetailsSuccessImplCopyWith<$Res> {
+  __$$MediaDetailsSuccessImplCopyWithImpl(_$MediaDetailsSuccessImpl _value,
+      $Res Function(_$MediaDetailsSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -544,7 +545,7 @@ class __$$MediaDetailsSuccessCopyWithImpl<$Res>
   $Res call({
     Object? data = null,
   }) {
-    return _then(_$MediaDetailsSuccess(
+    return _then(_$MediaDetailsSuccessImpl(
       null == data
           ? _value.data
           : data // ignore: cast_nullable_to_non_nullable
@@ -563,8 +564,8 @@ class __$$MediaDetailsSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$MediaDetailsSuccess implements MediaDetailsSuccess {
-  const _$MediaDetailsSuccess(this.data);
+class _$MediaDetailsSuccessImpl implements MediaDetailsSuccess {
+  const _$MediaDetailsSuccessImpl(this.data);
 
   @override
   final MediaModel data;
@@ -575,10 +576,10 @@ class _$MediaDetailsSuccess implements MediaDetailsSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$MediaDetailsSuccess &&
+            other is _$MediaDetailsSuccessImpl &&
             (identical(other.data, data) || other.data == data));
   }
 
@@ -588,8 +589,8 @@ class _$MediaDetailsSuccess implements MediaDetailsSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$MediaDetailsSuccessCopyWith<_$MediaDetailsSuccess> get copyWith =>
-      __$$MediaDetailsSuccessCopyWithImpl<_$MediaDetailsSuccess>(
+  _$$MediaDetailsSuccessImplCopyWith<_$MediaDetailsSuccessImpl> get copyWith =>
+      __$$MediaDetailsSuccessImplCopyWithImpl<_$MediaDetailsSuccessImpl>(
           this, _$identity);
 
   @override
@@ -663,10 +664,10 @@ class _$MediaDetailsSuccess implements MediaDetailsSuccess {
 
 abstract class MediaDetailsSuccess implements MediaDetailsState {
   const factory MediaDetailsSuccess(final MediaModel data) =
-      _$MediaDetailsSuccess;
+      _$MediaDetailsSuccessImpl;
 
   MediaModel get data;
   @JsonKey(ignore: true)
-  _$$MediaDetailsSuccessCopyWith<_$MediaDetailsSuccess> get copyWith =>
+  _$$MediaDetailsSuccessImplCopyWith<_$MediaDetailsSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

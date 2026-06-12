@@ -12,7 +12,7 @@ part of 'curriculum_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CurriculumDto _$CurriculumDtoFromJson(Map<String, dynamic> json) {
   return _CurriculumDto.fromJson(json);
@@ -69,22 +69,22 @@ class _$CurriculumDtoCopyWithImpl<$Res, $Val extends CurriculumDto>
 }
 
 /// @nodoc
-abstract class _$$_CurriculumDtoCopyWith<$Res>
+abstract class _$$CurriculumDtoImplCopyWith<$Res>
     implements $CurriculumDtoCopyWith<$Res> {
-  factory _$$_CurriculumDtoCopyWith(
-          _$_CurriculumDto value, $Res Function(_$_CurriculumDto) then) =
-      __$$_CurriculumDtoCopyWithImpl<$Res>;
+  factory _$$CurriculumDtoImplCopyWith(
+          _$CurriculumDtoImpl value, $Res Function(_$CurriculumDtoImpl) then) =
+      __$$CurriculumDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String url, List<CurriculumDisciplineDto> disciplines});
 }
 
 /// @nodoc
-class __$$_CurriculumDtoCopyWithImpl<$Res>
-    extends _$CurriculumDtoCopyWithImpl<$Res, _$_CurriculumDto>
-    implements _$$_CurriculumDtoCopyWith<$Res> {
-  __$$_CurriculumDtoCopyWithImpl(
-      _$_CurriculumDto _value, $Res Function(_$_CurriculumDto) _then)
+class __$$CurriculumDtoImplCopyWithImpl<$Res>
+    extends _$CurriculumDtoCopyWithImpl<$Res, _$CurriculumDtoImpl>
+    implements _$$CurriculumDtoImplCopyWith<$Res> {
+  __$$CurriculumDtoImplCopyWithImpl(
+      _$CurriculumDtoImpl _value, $Res Function(_$CurriculumDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -93,7 +93,7 @@ class __$$_CurriculumDtoCopyWithImpl<$Res>
     Object? url = null,
     Object? disciplines = null,
   }) {
-    return _then(_$_CurriculumDto(
+    return _then(_$CurriculumDtoImpl(
       url: null == url
           ? _value.url
           : url // ignore: cast_nullable_to_non_nullable
@@ -108,14 +108,14 @@ class __$$_CurriculumDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CurriculumDto implements _CurriculumDto {
-  const _$_CurriculumDto(
+class _$CurriculumDtoImpl implements _CurriculumDto {
+  const _$CurriculumDtoImpl(
       {this.url = '',
       final List<CurriculumDisciplineDto> disciplines = const []})
       : _disciplines = disciplines;
 
-  factory _$_CurriculumDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CurriculumDtoFromJson(json);
+  factory _$CurriculumDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CurriculumDtoImplFromJson(json);
 
   @override
   @JsonKey()
@@ -135,10 +135,10 @@ class _$_CurriculumDto implements _CurriculumDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CurriculumDto &&
+            other is _$CurriculumDtoImpl &&
             (identical(other.url, url) || other.url == url) &&
             const DeepCollectionEquality()
                 .equals(other._disciplines, _disciplines));
@@ -152,12 +152,12 @@ class _$_CurriculumDto implements _CurriculumDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CurriculumDtoCopyWith<_$_CurriculumDto> get copyWith =>
-      __$$_CurriculumDtoCopyWithImpl<_$_CurriculumDto>(this, _$identity);
+  _$$CurriculumDtoImplCopyWith<_$CurriculumDtoImpl> get copyWith =>
+      __$$CurriculumDtoImplCopyWithImpl<_$CurriculumDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CurriculumDtoToJson(
+    return _$$CurriculumDtoImplToJson(
       this,
     );
   }
@@ -166,10 +166,10 @@ class _$_CurriculumDto implements _CurriculumDto {
 abstract class _CurriculumDto implements CurriculumDto {
   const factory _CurriculumDto(
       {final String url,
-      final List<CurriculumDisciplineDto> disciplines}) = _$_CurriculumDto;
+      final List<CurriculumDisciplineDto> disciplines}) = _$CurriculumDtoImpl;
 
   factory _CurriculumDto.fromJson(Map<String, dynamic> json) =
-      _$_CurriculumDto.fromJson;
+      _$CurriculumDtoImpl.fromJson;
 
   @override
   String get url;
@@ -177,6 +177,6 @@ abstract class _CurriculumDto implements CurriculumDto {
   List<CurriculumDisciplineDto> get disciplines;
   @override
   @JsonKey(ignore: true)
-  _$$_CurriculumDtoCopyWith<_$_CurriculumDto> get copyWith =>
+  _$$CurriculumDtoImplCopyWith<_$CurriculumDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

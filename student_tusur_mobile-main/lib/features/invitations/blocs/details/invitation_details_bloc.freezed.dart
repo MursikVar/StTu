@@ -12,7 +12,7 @@ part of 'invitation_details_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$InvitationDetailsState {
@@ -67,23 +67,25 @@ class _$InvitationDetailsStateCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_InvitationDetailsStateCopyWith<$Res>
+abstract class _$$InvitationDetailsStateImplCopyWith<$Res>
     implements $InvitationDetailsStateCopyWith<$Res> {
-  factory _$$_InvitationDetailsStateCopyWith(_$_InvitationDetailsState value,
-          $Res Function(_$_InvitationDetailsState) then) =
-      __$$_InvitationDetailsStateCopyWithImpl<$Res>;
+  factory _$$InvitationDetailsStateImplCopyWith(
+          _$InvitationDetailsStateImpl value,
+          $Res Function(_$InvitationDetailsStateImpl) then) =
+      __$$InvitationDetailsStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({InvitationDetailsModel? details, bool isLoading, Object? error});
 }
 
 /// @nodoc
-class __$$_InvitationDetailsStateCopyWithImpl<$Res>
+class __$$InvitationDetailsStateImplCopyWithImpl<$Res>
     extends _$InvitationDetailsStateCopyWithImpl<$Res,
-        _$_InvitationDetailsState>
-    implements _$$_InvitationDetailsStateCopyWith<$Res> {
-  __$$_InvitationDetailsStateCopyWithImpl(_$_InvitationDetailsState _value,
-      $Res Function(_$_InvitationDetailsState) _then)
+        _$InvitationDetailsStateImpl>
+    implements _$$InvitationDetailsStateImplCopyWith<$Res> {
+  __$$InvitationDetailsStateImplCopyWithImpl(
+      _$InvitationDetailsStateImpl _value,
+      $Res Function(_$InvitationDetailsStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -93,7 +95,7 @@ class __$$_InvitationDetailsStateCopyWithImpl<$Res>
     Object? isLoading = null,
     Object? error = freezed,
   }) {
-    return _then(_$_InvitationDetailsState(
+    return _then(_$InvitationDetailsStateImpl(
       details: freezed == details
           ? _value.details
           : details // ignore: cast_nullable_to_non_nullable
@@ -109,8 +111,8 @@ class __$$_InvitationDetailsStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_InvitationDetailsState implements _InvitationDetailsState {
-  const _$_InvitationDetailsState(
+class _$InvitationDetailsStateImpl implements _InvitationDetailsState {
+  const _$InvitationDetailsStateImpl(
       {this.details, this.isLoading = true, this.error});
 
   @override
@@ -127,10 +129,10 @@ class _$_InvitationDetailsState implements _InvitationDetailsState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_InvitationDetailsState &&
+            other is _$InvitationDetailsStateImpl &&
             (identical(other.details, details) || other.details == details) &&
             (identical(other.isLoading, isLoading) ||
                 other.isLoading == isLoading) &&
@@ -144,16 +146,16 @@ class _$_InvitationDetailsState implements _InvitationDetailsState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_InvitationDetailsStateCopyWith<_$_InvitationDetailsState> get copyWith =>
-      __$$_InvitationDetailsStateCopyWithImpl<_$_InvitationDetailsState>(
-          this, _$identity);
+  _$$InvitationDetailsStateImplCopyWith<_$InvitationDetailsStateImpl>
+      get copyWith => __$$InvitationDetailsStateImplCopyWithImpl<
+          _$InvitationDetailsStateImpl>(this, _$identity);
 }
 
 abstract class _InvitationDetailsState implements InvitationDetailsState {
   const factory _InvitationDetailsState(
       {final InvitationDetailsModel? details,
       final bool isLoading,
-      final Object? error}) = _$_InvitationDetailsState;
+      final Object? error}) = _$InvitationDetailsStateImpl;
 
   @override
   InvitationDetailsModel? get details;
@@ -163,6 +165,6 @@ abstract class _InvitationDetailsState implements InvitationDetailsState {
   Object? get error;
   @override
   @JsonKey(ignore: true)
-  _$$_InvitationDetailsStateCopyWith<_$_InvitationDetailsState> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$InvitationDetailsStateImplCopyWith<_$InvitationDetailsStateImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }

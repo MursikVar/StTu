@@ -12,7 +12,7 @@ part of 'event_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$EventModel {
@@ -122,11 +122,11 @@ class _$EventModelCopyWithImpl<$Res, $Val extends EventModel>
 }
 
 /// @nodoc
-abstract class _$$_EventModelCopyWith<$Res>
+abstract class _$$EventModelImplCopyWith<$Res>
     implements $EventModelCopyWith<$Res> {
-  factory _$$_EventModelCopyWith(
-          _$_EventModel value, $Res Function(_$_EventModel) then) =
-      __$$_EventModelCopyWithImpl<$Res>;
+  factory _$$EventModelImplCopyWith(
+          _$EventModelImpl value, $Res Function(_$EventModelImpl) then) =
+      __$$EventModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -141,11 +141,11 @@ abstract class _$$_EventModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_EventModelCopyWithImpl<$Res>
-    extends _$EventModelCopyWithImpl<$Res, _$_EventModel>
-    implements _$$_EventModelCopyWith<$Res> {
-  __$$_EventModelCopyWithImpl(
-      _$_EventModel _value, $Res Function(_$_EventModel) _then)
+class __$$EventModelImplCopyWithImpl<$Res>
+    extends _$EventModelCopyWithImpl<$Res, _$EventModelImpl>
+    implements _$$EventModelImplCopyWith<$Res> {
+  __$$EventModelImplCopyWithImpl(
+      _$EventModelImpl _value, $Res Function(_$EventModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -160,7 +160,7 @@ class __$$_EventModelCopyWithImpl<$Res>
     Object? url = null,
     Object? location = freezed,
   }) {
-    return _then(_$_EventModel(
+    return _then(_$EventModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -199,8 +199,8 @@ class __$$_EventModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_EventModel implements _EventModel {
-  const _$_EventModel(
+class _$EventModelImpl implements _EventModel {
+  const _$EventModelImpl(
       {required this.id,
       required this.name,
       required this.startDate,
@@ -248,10 +248,10 @@ class _$_EventModel implements _EventModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_EventModel &&
+            other is _$EventModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.startDate, startDate) ||
@@ -273,8 +273,8 @@ class _$_EventModel implements _EventModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_EventModelCopyWith<_$_EventModel> get copyWith =>
-      __$$_EventModelCopyWithImpl<_$_EventModel>(this, _$identity);
+  _$$EventModelImplCopyWith<_$EventModelImpl> get copyWith =>
+      __$$EventModelImplCopyWithImpl<_$EventModelImpl>(this, _$identity);
 }
 
 abstract class _EventModel implements EventModel {
@@ -286,7 +286,7 @@ abstract class _EventModel implements EventModel {
       required final String annotation,
       required final String description,
       required final String url,
-      final String? location}) = _$_EventModel;
+      final String? location}) = _$EventModelImpl;
 
   @override
 
@@ -322,6 +322,6 @@ abstract class _EventModel implements EventModel {
   String? get location;
   @override
   @JsonKey(ignore: true)
-  _$$_EventModelCopyWith<_$_EventModel> get copyWith =>
+  _$$EventModelImplCopyWith<_$EventModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

@@ -12,7 +12,7 @@ part of 'company_details_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CompanyDetailsDto _$CompanyDetailsDtoFromJson(Map<String, dynamic> json) {
   return _CompanyDetailsDto.fromJson(json);
@@ -120,11 +120,11 @@ class _$CompanyDetailsDtoCopyWithImpl<$Res, $Val extends CompanyDetailsDto>
 }
 
 /// @nodoc
-abstract class _$$_CompanyDetailsDtoCopyWith<$Res>
+abstract class _$$CompanyDetailsDtoImplCopyWith<$Res>
     implements $CompanyDetailsDtoCopyWith<$Res> {
-  factory _$$_CompanyDetailsDtoCopyWith(_$_CompanyDetailsDto value,
-          $Res Function(_$_CompanyDetailsDto) then) =
-      __$$_CompanyDetailsDtoCopyWithImpl<$Res>;
+  factory _$$CompanyDetailsDtoImplCopyWith(_$CompanyDetailsDtoImpl value,
+          $Res Function(_$CompanyDetailsDtoImpl) then) =
+      __$$CompanyDetailsDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -140,11 +140,11 @@ abstract class _$$_CompanyDetailsDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CompanyDetailsDtoCopyWithImpl<$Res>
-    extends _$CompanyDetailsDtoCopyWithImpl<$Res, _$_CompanyDetailsDto>
-    implements _$$_CompanyDetailsDtoCopyWith<$Res> {
-  __$$_CompanyDetailsDtoCopyWithImpl(
-      _$_CompanyDetailsDto _value, $Res Function(_$_CompanyDetailsDto) _then)
+class __$$CompanyDetailsDtoImplCopyWithImpl<$Res>
+    extends _$CompanyDetailsDtoCopyWithImpl<$Res, _$CompanyDetailsDtoImpl>
+    implements _$$CompanyDetailsDtoImplCopyWith<$Res> {
+  __$$CompanyDetailsDtoImplCopyWithImpl(_$CompanyDetailsDtoImpl _value,
+      $Res Function(_$CompanyDetailsDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -160,7 +160,7 @@ class __$$_CompanyDetailsDtoCopyWithImpl<$Res>
     Object? openProjectCount = null,
     Object? projectCount = null,
   }) {
-    return _then(_$_CompanyDetailsDto(
+    return _then(_$CompanyDetailsDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -203,8 +203,8 @@ class __$$_CompanyDetailsDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CompanyDetailsDto extends _CompanyDetailsDto {
-  const _$_CompanyDetailsDto(
+class _$CompanyDetailsDtoImpl extends _CompanyDetailsDto {
+  const _$CompanyDetailsDtoImpl(
       {required this.id,
       required this.name,
       this.hasAccreditation = false,
@@ -217,8 +217,8 @@ class _$_CompanyDetailsDto extends _CompanyDetailsDto {
       : _typeActivities = typeActivities,
         super._();
 
-  factory _$_CompanyDetailsDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CompanyDetailsDtoFromJson(json);
+  factory _$CompanyDetailsDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CompanyDetailsDtoImplFromJson(json);
 
   @override
   final int id;
@@ -258,10 +258,10 @@ class _$_CompanyDetailsDto extends _CompanyDetailsDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompanyDetailsDto &&
+            other is _$CompanyDetailsDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.hasAccreditation, hasAccreditation) ||
@@ -295,13 +295,13 @@ class _$_CompanyDetailsDto extends _CompanyDetailsDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompanyDetailsDtoCopyWith<_$_CompanyDetailsDto> get copyWith =>
-      __$$_CompanyDetailsDtoCopyWithImpl<_$_CompanyDetailsDto>(
+  _$$CompanyDetailsDtoImplCopyWith<_$CompanyDetailsDtoImpl> get copyWith =>
+      __$$CompanyDetailsDtoImplCopyWithImpl<_$CompanyDetailsDtoImpl>(
           this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CompanyDetailsDtoToJson(
+    return _$$CompanyDetailsDtoImplToJson(
       this,
     );
   }
@@ -317,11 +317,11 @@ abstract class _CompanyDetailsDto extends CompanyDetailsDto {
       final String description,
       @ImagePathConverter() final String? logo,
       final int openProjectCount,
-      final int projectCount}) = _$_CompanyDetailsDto;
+      final int projectCount}) = _$CompanyDetailsDtoImpl;
   const _CompanyDetailsDto._() : super._();
 
   factory _CompanyDetailsDto.fromJson(Map<String, dynamic> json) =
-      _$_CompanyDetailsDto.fromJson;
+      _$CompanyDetailsDtoImpl.fromJson;
 
   @override
   int get id;
@@ -344,7 +344,7 @@ abstract class _CompanyDetailsDto extends CompanyDetailsDto {
   int get projectCount;
   @override
   @JsonKey(ignore: true)
-  _$$_CompanyDetailsDtoCopyWith<_$_CompanyDetailsDto> get copyWith =>
+  _$$CompanyDetailsDtoImplCopyWith<_$CompanyDetailsDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -398,23 +398,25 @@ class _$CompanyProjectsCountDtoCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_CompanyProjectsCountDtoCopyWith<$Res>
+abstract class _$$CompanyProjectsCountDtoImplCopyWith<$Res>
     implements $CompanyProjectsCountDtoCopyWith<$Res> {
-  factory _$$_CompanyProjectsCountDtoCopyWith(_$_CompanyProjectsCountDto value,
-          $Res Function(_$_CompanyProjectsCountDto) then) =
-      __$$_CompanyProjectsCountDtoCopyWithImpl<$Res>;
+  factory _$$CompanyProjectsCountDtoImplCopyWith(
+          _$CompanyProjectsCountDtoImpl value,
+          $Res Function(_$CompanyProjectsCountDtoImpl) then) =
+      __$$CompanyProjectsCountDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int count});
 }
 
 /// @nodoc
-class __$$_CompanyProjectsCountDtoCopyWithImpl<$Res>
+class __$$CompanyProjectsCountDtoImplCopyWithImpl<$Res>
     extends _$CompanyProjectsCountDtoCopyWithImpl<$Res,
-        _$_CompanyProjectsCountDto>
-    implements _$$_CompanyProjectsCountDtoCopyWith<$Res> {
-  __$$_CompanyProjectsCountDtoCopyWithImpl(_$_CompanyProjectsCountDto _value,
-      $Res Function(_$_CompanyProjectsCountDto) _then)
+        _$CompanyProjectsCountDtoImpl>
+    implements _$$CompanyProjectsCountDtoImplCopyWith<$Res> {
+  __$$CompanyProjectsCountDtoImplCopyWithImpl(
+      _$CompanyProjectsCountDtoImpl _value,
+      $Res Function(_$CompanyProjectsCountDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -422,7 +424,7 @@ class __$$_CompanyProjectsCountDtoCopyWithImpl<$Res>
   $Res call({
     Object? count = null,
   }) {
-    return _then(_$_CompanyProjectsCountDto(
+    return _then(_$CompanyProjectsCountDtoImpl(
       count: null == count
           ? _value.count
           : count // ignore: cast_nullable_to_non_nullable
@@ -433,11 +435,11 @@ class __$$_CompanyProjectsCountDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CompanyProjectsCountDto implements _CompanyProjectsCountDto {
-  const _$_CompanyProjectsCountDto({required this.count});
+class _$CompanyProjectsCountDtoImpl implements _CompanyProjectsCountDto {
+  const _$CompanyProjectsCountDtoImpl({required this.count});
 
-  factory _$_CompanyProjectsCountDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CompanyProjectsCountDtoFromJson(json);
+  factory _$CompanyProjectsCountDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CompanyProjectsCountDtoImplFromJson(json);
 
   @override
   final int count;
@@ -448,10 +450,10 @@ class _$_CompanyProjectsCountDto implements _CompanyProjectsCountDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompanyProjectsCountDto &&
+            other is _$CompanyProjectsCountDtoImpl &&
             (identical(other.count, count) || other.count == count));
   }
 
@@ -462,14 +464,13 @@ class _$_CompanyProjectsCountDto implements _CompanyProjectsCountDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompanyProjectsCountDtoCopyWith<_$_CompanyProjectsCountDto>
-      get copyWith =>
-          __$$_CompanyProjectsCountDtoCopyWithImpl<_$_CompanyProjectsCountDto>(
-              this, _$identity);
+  _$$CompanyProjectsCountDtoImplCopyWith<_$CompanyProjectsCountDtoImpl>
+      get copyWith => __$$CompanyProjectsCountDtoImplCopyWithImpl<
+          _$CompanyProjectsCountDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CompanyProjectsCountDtoToJson(
+    return _$$CompanyProjectsCountDtoImplToJson(
       this,
     );
   }
@@ -477,15 +478,15 @@ class _$_CompanyProjectsCountDto implements _CompanyProjectsCountDto {
 
 abstract class _CompanyProjectsCountDto implements CompanyProjectsCountDto {
   const factory _CompanyProjectsCountDto({required final int count}) =
-      _$_CompanyProjectsCountDto;
+      _$CompanyProjectsCountDtoImpl;
 
   factory _CompanyProjectsCountDto.fromJson(Map<String, dynamic> json) =
-      _$_CompanyProjectsCountDto.fromJson;
+      _$CompanyProjectsCountDtoImpl.fromJson;
 
   @override
   int get count;
   @override
   @JsonKey(ignore: true)
-  _$$_CompanyProjectsCountDtoCopyWith<_$_CompanyProjectsCountDto>
+  _$$CompanyProjectsCountDtoImplCopyWith<_$CompanyProjectsCountDtoImpl>
       get copyWith => throw _privateConstructorUsedError;
 }

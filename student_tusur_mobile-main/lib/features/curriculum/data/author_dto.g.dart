@@ -6,14 +6,15 @@ part of 'author_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_AuthorDto _$$_AuthorDtoFromJson(Map<String, dynamic> json) => _$_AuthorDto(
-      id: json['id'] as int,
+_$AuthorDtoImpl _$$AuthorDtoImplFromJson(Map<String, dynamic> json) =>
+    _$AuthorDtoImpl(
+      id: (json['id'] as num).toInt(),
       firstName: json['firstName'] as String? ?? '',
       secondName: json['secondName'] as String? ?? '',
       lastName: json['lastName'] as String? ?? '',
     );
 
-Map<String, dynamic> _$$_AuthorDtoToJson(_$_AuthorDto instance) =>
+Map<String, dynamic> _$$AuthorDtoImplToJson(_$AuthorDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'firstName': instance.firstName,

@@ -18,6 +18,8 @@ part 'news_details_state.dart';
 /// Путь до шаблона страницы в папке assets.
 const _kTemplatePath = 'assets/templates/news.html';
 
+
+
 @injectable
 class NewsDetailsBloc extends Bloc<NewsDetailsEvent, NewsDetailsState> {
   final NewsRepository _newsRepository;

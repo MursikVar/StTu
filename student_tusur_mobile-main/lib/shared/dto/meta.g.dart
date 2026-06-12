@@ -7,10 +7,10 @@ part of 'meta.dart';
 // **************************************************************************
 
 Meta _$MetaFromJson(Map<String, dynamic> json) => Meta(
-      total: json['total'] as int,
-      perPage: json['perPage'] as int,
-      currentPage: json['currentPage'] as int,
-      lastPage: json['lastPage'] as int,
+      total: (json['total'] as num).toInt(),
+      perPage: (json['perPage'] as num).toInt(),
+      currentPage: (json['currentPage'] as num).toInt(),
+      lastPage: (json['lastPage'] as num).toInt(),
     );
 
 Map<String, dynamic> _$MetaToJson(Meta instance) => <String, dynamic>{

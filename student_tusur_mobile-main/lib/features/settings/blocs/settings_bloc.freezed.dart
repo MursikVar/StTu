@@ -12,15 +12,14 @@ part of 'settings_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$SettingsEvent {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function() fetched,
-    required TResult Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)
+    required TResult Function(NotificationSettingsType type, bool? enablePush)
         changedNotification,
     required TResult Function(bool value) changedReview,
   }) =>
@@ -28,8 +27,7 @@ mixin _$SettingsEvent {
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? fetched,
-    TResult? Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)?
+    TResult? Function(NotificationSettingsType type, bool? enablePush)?
         changedNotification,
     TResult? Function(bool value)? changedReview,
   }) =>
@@ -37,8 +35,7 @@ mixin _$SettingsEvent {
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? fetched,
-    TResult Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)?
+    TResult Function(NotificationSettingsType type, bool? enablePush)?
         changedNotification,
     TResult Function(bool value)? changedReview,
     required TResult orElse(),
@@ -88,25 +85,25 @@ class _$SettingsEventCopyWithImpl<$Res, $Val extends SettingsEvent>
 }
 
 /// @nodoc
-abstract class _$$_SettingsFetchedCopyWith<$Res> {
-  factory _$$_SettingsFetchedCopyWith(
-          _$_SettingsFetched value, $Res Function(_$_SettingsFetched) then) =
-      __$$_SettingsFetchedCopyWithImpl<$Res>;
+abstract class _$$SettingsFetchedImplCopyWith<$Res> {
+  factory _$$SettingsFetchedImplCopyWith(_$SettingsFetchedImpl value,
+          $Res Function(_$SettingsFetchedImpl) then) =
+      __$$SettingsFetchedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_SettingsFetchedCopyWithImpl<$Res>
-    extends _$SettingsEventCopyWithImpl<$Res, _$_SettingsFetched>
-    implements _$$_SettingsFetchedCopyWith<$Res> {
-  __$$_SettingsFetchedCopyWithImpl(
-      _$_SettingsFetched _value, $Res Function(_$_SettingsFetched) _then)
+class __$$SettingsFetchedImplCopyWithImpl<$Res>
+    extends _$SettingsEventCopyWithImpl<$Res, _$SettingsFetchedImpl>
+    implements _$$SettingsFetchedImplCopyWith<$Res> {
+  __$$SettingsFetchedImplCopyWithImpl(
+      _$SettingsFetchedImpl _value, $Res Function(_$SettingsFetchedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_SettingsFetched implements _SettingsFetched {
-  const _$_SettingsFetched();
+class _$SettingsFetchedImpl implements _SettingsFetched {
+  const _$SettingsFetchedImpl();
 
   @override
   String toString() {
@@ -114,9 +111,9 @@ class _$_SettingsFetched implements _SettingsFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_SettingsFetched);
+        (other.runtimeType == runtimeType && other is _$SettingsFetchedImpl);
   }
 
   @override
@@ -126,8 +123,7 @@ class _$_SettingsFetched implements _SettingsFetched {
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function() fetched,
-    required TResult Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)
+    required TResult Function(NotificationSettingsType type, bool? enablePush)
         changedNotification,
     required TResult Function(bool value) changedReview,
   }) {
@@ -138,8 +134,7 @@ class _$_SettingsFetched implements _SettingsFetched {
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? fetched,
-    TResult? Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)?
+    TResult? Function(NotificationSettingsType type, bool? enablePush)?
         changedNotification,
     TResult? Function(bool value)? changedReview,
   }) {
@@ -150,8 +145,7 @@ class _$_SettingsFetched implements _SettingsFetched {
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? fetched,
-    TResult Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)?
+    TResult Function(NotificationSettingsType type, bool? enablePush)?
         changedNotification,
     TResult Function(bool value)? changedReview,
     required TResult orElse(),
@@ -199,27 +193,26 @@ class _$_SettingsFetched implements _SettingsFetched {
 }
 
 abstract class _SettingsFetched implements SettingsEvent {
-  const factory _SettingsFetched() = _$_SettingsFetched;
+  const factory _SettingsFetched() = _$SettingsFetchedImpl;
 }
 
 /// @nodoc
-abstract class _$$_SettingsChangedNotificationCopyWith<$Res> {
-  factory _$$_SettingsChangedNotificationCopyWith(
-          _$_SettingsChangedNotification value,
-          $Res Function(_$_SettingsChangedNotification) then) =
-      __$$_SettingsChangedNotificationCopyWithImpl<$Res>;
+abstract class _$$SettingsChangedNotificationImplCopyWith<$Res> {
+  factory _$$SettingsChangedNotificationImplCopyWith(
+          _$SettingsChangedNotificationImpl value,
+          $Res Function(_$SettingsChangedNotificationImpl) then) =
+      __$$SettingsChangedNotificationImplCopyWithImpl<$Res>;
   @useResult
-  $Res call(
-      {NotificationSettingsType type, bool? enablePush, bool? enableEmail});
+  $Res call({NotificationSettingsType type, bool? enablePush});
 }
 
 /// @nodoc
-class __$$_SettingsChangedNotificationCopyWithImpl<$Res>
-    extends _$SettingsEventCopyWithImpl<$Res, _$_SettingsChangedNotification>
-    implements _$$_SettingsChangedNotificationCopyWith<$Res> {
-  __$$_SettingsChangedNotificationCopyWithImpl(
-      _$_SettingsChangedNotification _value,
-      $Res Function(_$_SettingsChangedNotification) _then)
+class __$$SettingsChangedNotificationImplCopyWithImpl<$Res>
+    extends _$SettingsEventCopyWithImpl<$Res, _$SettingsChangedNotificationImpl>
+    implements _$$SettingsChangedNotificationImplCopyWith<$Res> {
+  __$$SettingsChangedNotificationImplCopyWithImpl(
+      _$SettingsChangedNotificationImpl _value,
+      $Res Function(_$SettingsChangedNotificationImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -227,9 +220,8 @@ class __$$_SettingsChangedNotificationCopyWithImpl<$Res>
   $Res call({
     Object? type = null,
     Object? enablePush = freezed,
-    Object? enableEmail = freezed,
   }) {
-    return _then(_$_SettingsChangedNotification(
+    return _then(_$SettingsChangedNotificationImpl(
       type: null == type
           ? _value.type
           : type // ignore: cast_nullable_to_non_nullable
@@ -238,90 +230,80 @@ class __$$_SettingsChangedNotificationCopyWithImpl<$Res>
           ? _value.enablePush
           : enablePush // ignore: cast_nullable_to_non_nullable
               as bool?,
-      enableEmail: freezed == enableEmail
-          ? _value.enableEmail
-          : enableEmail // ignore: cast_nullable_to_non_nullable
-              as bool?,
     ));
   }
 }
 
 /// @nodoc
 
-class _$_SettingsChangedNotification implements _SettingsChangedNotification {
-  const _$_SettingsChangedNotification(
-      {required this.type, this.enablePush, this.enableEmail});
+class _$SettingsChangedNotificationImpl
+    implements _SettingsChangedNotification {
+  const _$SettingsChangedNotificationImpl(
+      {required this.type, this.enablePush});
 
   @override
   final NotificationSettingsType type;
   @override
   final bool? enablePush;
-  @override
-  final bool? enableEmail;
 
   @override
   String toString() {
-    return 'SettingsEvent.changedNotification(type: $type, enablePush: $enablePush, enableEmail: $enableEmail)';
+    return 'SettingsEvent.changedNotification(type: $type, enablePush: $enablePush)';
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SettingsChangedNotification &&
+            other is _$SettingsChangedNotificationImpl &&
             (identical(other.type, type) || other.type == type) &&
             (identical(other.enablePush, enablePush) ||
-                other.enablePush == enablePush) &&
-            (identical(other.enableEmail, enableEmail) ||
-                other.enableEmail == enableEmail));
+                other.enablePush == enablePush));
   }
 
   @override
-  int get hashCode => Object.hash(runtimeType, type, enablePush, enableEmail);
+  int get hashCode => Object.hash(runtimeType, type, enablePush);
 
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SettingsChangedNotificationCopyWith<_$_SettingsChangedNotification>
-      get copyWith => __$$_SettingsChangedNotificationCopyWithImpl<
-          _$_SettingsChangedNotification>(this, _$identity);
+  _$$SettingsChangedNotificationImplCopyWith<_$SettingsChangedNotificationImpl>
+      get copyWith => __$$SettingsChangedNotificationImplCopyWithImpl<
+          _$SettingsChangedNotificationImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function() fetched,
-    required TResult Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)
+    required TResult Function(NotificationSettingsType type, bool? enablePush)
         changedNotification,
     required TResult Function(bool value) changedReview,
   }) {
-    return changedNotification(type, enablePush, enableEmail);
+    return changedNotification(type, enablePush);
   }
 
   @override
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? fetched,
-    TResult? Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)?
+    TResult? Function(NotificationSettingsType type, bool? enablePush)?
         changedNotification,
     TResult? Function(bool value)? changedReview,
   }) {
-    return changedNotification?.call(type, enablePush, enableEmail);
+    return changedNotification?.call(type, enablePush);
   }
 
   @override
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? fetched,
-    TResult Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)?
+    TResult Function(NotificationSettingsType type, bool? enablePush)?
         changedNotification,
     TResult Function(bool value)? changedReview,
     required TResult orElse(),
   }) {
     if (changedNotification != null) {
-      return changedNotification(type, enablePush, enableEmail);
+      return changedNotification(type, enablePush);
     }
     return orElse();
   }
@@ -365,32 +347,31 @@ class _$_SettingsChangedNotification implements _SettingsChangedNotification {
 abstract class _SettingsChangedNotification implements SettingsEvent {
   const factory _SettingsChangedNotification(
       {required final NotificationSettingsType type,
-      final bool? enablePush,
-      final bool? enableEmail}) = _$_SettingsChangedNotification;
+      final bool? enablePush}) = _$SettingsChangedNotificationImpl;
 
   NotificationSettingsType get type;
   bool? get enablePush;
-  bool? get enableEmail;
   @JsonKey(ignore: true)
-  _$$_SettingsChangedNotificationCopyWith<_$_SettingsChangedNotification>
+  _$$SettingsChangedNotificationImplCopyWith<_$SettingsChangedNotificationImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_SettingsChangedReviewCopyWith<$Res> {
-  factory _$$_SettingsChangedReviewCopyWith(_$_SettingsChangedReview value,
-          $Res Function(_$_SettingsChangedReview) then) =
-      __$$_SettingsChangedReviewCopyWithImpl<$Res>;
+abstract class _$$SettingsChangedReviewImplCopyWith<$Res> {
+  factory _$$SettingsChangedReviewImplCopyWith(
+          _$SettingsChangedReviewImpl value,
+          $Res Function(_$SettingsChangedReviewImpl) then) =
+      __$$SettingsChangedReviewImplCopyWithImpl<$Res>;
   @useResult
   $Res call({bool value});
 }
 
 /// @nodoc
-class __$$_SettingsChangedReviewCopyWithImpl<$Res>
-    extends _$SettingsEventCopyWithImpl<$Res, _$_SettingsChangedReview>
-    implements _$$_SettingsChangedReviewCopyWith<$Res> {
-  __$$_SettingsChangedReviewCopyWithImpl(_$_SettingsChangedReview _value,
-      $Res Function(_$_SettingsChangedReview) _then)
+class __$$SettingsChangedReviewImplCopyWithImpl<$Res>
+    extends _$SettingsEventCopyWithImpl<$Res, _$SettingsChangedReviewImpl>
+    implements _$$SettingsChangedReviewImplCopyWith<$Res> {
+  __$$SettingsChangedReviewImplCopyWithImpl(_$SettingsChangedReviewImpl _value,
+      $Res Function(_$SettingsChangedReviewImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -398,7 +379,7 @@ class __$$_SettingsChangedReviewCopyWithImpl<$Res>
   $Res call({
     Object? value = null,
   }) {
-    return _then(_$_SettingsChangedReview(
+    return _then(_$SettingsChangedReviewImpl(
       null == value
           ? _value.value
           : value // ignore: cast_nullable_to_non_nullable
@@ -409,8 +390,8 @@ class __$$_SettingsChangedReviewCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SettingsChangedReview implements _SettingsChangedReview {
-  const _$_SettingsChangedReview(this.value);
+class _$SettingsChangedReviewImpl implements _SettingsChangedReview {
+  const _$SettingsChangedReviewImpl(this.value);
 
   @override
   final bool value;
@@ -421,10 +402,10 @@ class _$_SettingsChangedReview implements _SettingsChangedReview {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SettingsChangedReview &&
+            other is _$SettingsChangedReviewImpl &&
             (identical(other.value, value) || other.value == value));
   }
 
@@ -434,16 +415,15 @@ class _$_SettingsChangedReview implements _SettingsChangedReview {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SettingsChangedReviewCopyWith<_$_SettingsChangedReview> get copyWith =>
-      __$$_SettingsChangedReviewCopyWithImpl<_$_SettingsChangedReview>(
-          this, _$identity);
+  _$$SettingsChangedReviewImplCopyWith<_$SettingsChangedReviewImpl>
+      get copyWith => __$$SettingsChangedReviewImplCopyWithImpl<
+          _$SettingsChangedReviewImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
   TResult when<TResult extends Object?>({
     required TResult Function() fetched,
-    required TResult Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)
+    required TResult Function(NotificationSettingsType type, bool? enablePush)
         changedNotification,
     required TResult Function(bool value) changedReview,
   }) {
@@ -454,8 +434,7 @@ class _$_SettingsChangedReview implements _SettingsChangedReview {
   @optionalTypeArgs
   TResult? whenOrNull<TResult extends Object?>({
     TResult? Function()? fetched,
-    TResult? Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)?
+    TResult? Function(NotificationSettingsType type, bool? enablePush)?
         changedNotification,
     TResult? Function(bool value)? changedReview,
   }) {
@@ -466,8 +445,7 @@ class _$_SettingsChangedReview implements _SettingsChangedReview {
   @optionalTypeArgs
   TResult maybeWhen<TResult extends Object?>({
     TResult Function()? fetched,
-    TResult Function(
-            NotificationSettingsType type, bool? enablePush, bool? enableEmail)?
+    TResult Function(NotificationSettingsType type, bool? enablePush)?
         changedNotification,
     TResult Function(bool value)? changedReview,
     required TResult orElse(),
@@ -516,12 +494,12 @@ class _$_SettingsChangedReview implements _SettingsChangedReview {
 
 abstract class _SettingsChangedReview implements SettingsEvent {
   const factory _SettingsChangedReview(final bool value) =
-      _$_SettingsChangedReview;
+      _$SettingsChangedReviewImpl;
 
   bool get value;
   @JsonKey(ignore: true)
-  _$$_SettingsChangedReviewCopyWith<_$_SettingsChangedReview> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$SettingsChangedReviewImplCopyWith<_$SettingsChangedReviewImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
@@ -588,11 +566,11 @@ class _$SettingsStateCopyWithImpl<$Res, $Val extends SettingsState>
 }
 
 /// @nodoc
-abstract class _$$_SettingsStateCopyWith<$Res>
+abstract class _$$SettingsStateImplCopyWith<$Res>
     implements $SettingsStateCopyWith<$Res> {
-  factory _$$_SettingsStateCopyWith(
-          _$_SettingsState value, $Res Function(_$_SettingsState) then) =
-      __$$_SettingsStateCopyWithImpl<$Res>;
+  factory _$$SettingsStateImplCopyWith(
+          _$SettingsStateImpl value, $Res Function(_$SettingsStateImpl) then) =
+      __$$SettingsStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -604,11 +582,11 @@ abstract class _$$_SettingsStateCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_SettingsStateCopyWithImpl<$Res>
-    extends _$SettingsStateCopyWithImpl<$Res, _$_SettingsState>
-    implements _$$_SettingsStateCopyWith<$Res> {
-  __$$_SettingsStateCopyWithImpl(
-      _$_SettingsState _value, $Res Function(_$_SettingsState) _then)
+class __$$SettingsStateImplCopyWithImpl<$Res>
+    extends _$SettingsStateCopyWithImpl<$Res, _$SettingsStateImpl>
+    implements _$$SettingsStateImplCopyWith<$Res> {
+  __$$SettingsStateImplCopyWithImpl(
+      _$SettingsStateImpl _value, $Res Function(_$SettingsStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -619,7 +597,7 @@ class __$$_SettingsStateCopyWithImpl<$Res>
     Object? showFullReview = freezed,
     Object? error = freezed,
   }) {
-    return _then(_$_SettingsState(
+    return _then(_$SettingsStateImpl(
       isLoading: null == isLoading
           ? _value.isLoading
           : isLoading // ignore: cast_nullable_to_non_nullable
@@ -639,8 +617,8 @@ class __$$_SettingsStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SettingsState implements _SettingsState {
-  const _$_SettingsState(
+class _$SettingsStateImpl implements _SettingsState {
+  const _$SettingsStateImpl(
       {this.isLoading = true,
       final Map<NotificationSettingsType, NotificationSettingsModel>
           notificationsSettings = const {},
@@ -674,10 +652,10 @@ class _$_SettingsState implements _SettingsState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SettingsState &&
+            other is _$SettingsStateImpl &&
             (identical(other.isLoading, isLoading) ||
                 other.isLoading == isLoading) &&
             const DeepCollectionEquality()
@@ -698,8 +676,8 @@ class _$_SettingsState implements _SettingsState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SettingsStateCopyWith<_$_SettingsState> get copyWith =>
-      __$$_SettingsStateCopyWithImpl<_$_SettingsState>(this, _$identity);
+  _$$SettingsStateImplCopyWith<_$SettingsStateImpl> get copyWith =>
+      __$$SettingsStateImplCopyWithImpl<_$SettingsStateImpl>(this, _$identity);
 }
 
 abstract class _SettingsState implements SettingsState {
@@ -708,7 +686,7 @@ abstract class _SettingsState implements SettingsState {
       final Map<NotificationSettingsType, NotificationSettingsModel>
           notificationsSettings,
       final bool? showFullReview,
-      final Object? error}) = _$_SettingsState;
+      final Object? error}) = _$SettingsStateImpl;
 
   @override
   bool get isLoading;
@@ -721,6 +699,6 @@ abstract class _SettingsState implements SettingsState {
   Object? get error;
   @override
   @JsonKey(ignore: true)
-  _$$_SettingsStateCopyWith<_$_SettingsState> get copyWith =>
+  _$$SettingsStateImplCopyWith<_$SettingsStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

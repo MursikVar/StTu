@@ -12,7 +12,7 @@ part of 'competency_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$CompetencyModel {
@@ -69,22 +69,22 @@ class _$CompetencyModelCopyWithImpl<$Res, $Val extends CompetencyModel>
 }
 
 /// @nodoc
-abstract class _$$_CompetencyModelCopyWith<$Res>
+abstract class _$$CompetencyModelImplCopyWith<$Res>
     implements $CompetencyModelCopyWith<$Res> {
-  factory _$$_CompetencyModelCopyWith(
-          _$_CompetencyModel value, $Res Function(_$_CompetencyModel) then) =
-      __$$_CompetencyModelCopyWithImpl<$Res>;
+  factory _$$CompetencyModelImplCopyWith(_$CompetencyModelImpl value,
+          $Res Function(_$CompetencyModelImpl) then) =
+      __$$CompetencyModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int? id, String code, String description});
 }
 
 /// @nodoc
-class __$$_CompetencyModelCopyWithImpl<$Res>
-    extends _$CompetencyModelCopyWithImpl<$Res, _$_CompetencyModel>
-    implements _$$_CompetencyModelCopyWith<$Res> {
-  __$$_CompetencyModelCopyWithImpl(
-      _$_CompetencyModel _value, $Res Function(_$_CompetencyModel) _then)
+class __$$CompetencyModelImplCopyWithImpl<$Res>
+    extends _$CompetencyModelCopyWithImpl<$Res, _$CompetencyModelImpl>
+    implements _$$CompetencyModelImplCopyWith<$Res> {
+  __$$CompetencyModelImplCopyWithImpl(
+      _$CompetencyModelImpl _value, $Res Function(_$CompetencyModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -94,7 +94,7 @@ class __$$_CompetencyModelCopyWithImpl<$Res>
     Object? code = null,
     Object? description = null,
   }) {
-    return _then(_$_CompetencyModel(
+    return _then(_$CompetencyModelImpl(
       id: freezed == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -113,8 +113,8 @@ class __$$_CompetencyModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CompetencyModel implements _CompetencyModel {
-  const _$_CompetencyModel(
+class _$CompetencyModelImpl implements _CompetencyModel {
+  const _$CompetencyModelImpl(
       {this.id, this.code = '', required this.description});
 
   @override
@@ -131,10 +131,10 @@ class _$_CompetencyModel implements _CompetencyModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompetencyModel &&
+            other is _$CompetencyModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.code, code) || other.code == code) &&
             (identical(other.description, description) ||
@@ -147,15 +147,16 @@ class _$_CompetencyModel implements _CompetencyModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompetencyModelCopyWith<_$_CompetencyModel> get copyWith =>
-      __$$_CompetencyModelCopyWithImpl<_$_CompetencyModel>(this, _$identity);
+  _$$CompetencyModelImplCopyWith<_$CompetencyModelImpl> get copyWith =>
+      __$$CompetencyModelImplCopyWithImpl<_$CompetencyModelImpl>(
+          this, _$identity);
 }
 
 abstract class _CompetencyModel implements CompetencyModel {
   const factory _CompetencyModel(
       {final int? id,
       final String code,
-      required final String description}) = _$_CompetencyModel;
+      required final String description}) = _$CompetencyModelImpl;
 
   @override
   int? get id;
@@ -165,6 +166,6 @@ abstract class _CompetencyModel implements CompetencyModel {
   String get description;
   @override
   @JsonKey(ignore: true)
-  _$$_CompetencyModelCopyWith<_$_CompetencyModel> get copyWith =>
+  _$$CompetencyModelImplCopyWith<_$CompetencyModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

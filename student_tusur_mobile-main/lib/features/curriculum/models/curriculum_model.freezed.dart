@@ -12,7 +12,7 @@ part of 'curriculum_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$CurriculumModel {
@@ -73,11 +73,11 @@ class _$CurriculumModelCopyWithImpl<$Res, $Val extends CurriculumModel>
 }
 
 /// @nodoc
-abstract class _$$_CurriculumModelCopyWith<$Res>
+abstract class _$$CurriculumModelImplCopyWith<$Res>
     implements $CurriculumModelCopyWith<$Res> {
-  factory _$$_CurriculumModelCopyWith(
-          _$_CurriculumModel value, $Res Function(_$_CurriculumModel) then) =
-      __$$_CurriculumModelCopyWithImpl<$Res>;
+  factory _$$CurriculumModelImplCopyWith(_$CurriculumModelImpl value,
+          $Res Function(_$CurriculumModelImpl) then) =
+      __$$CurriculumModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -87,11 +87,11 @@ abstract class _$$_CurriculumModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CurriculumModelCopyWithImpl<$Res>
-    extends _$CurriculumModelCopyWithImpl<$Res, _$_CurriculumModel>
-    implements _$$_CurriculumModelCopyWith<$Res> {
-  __$$_CurriculumModelCopyWithImpl(
-      _$_CurriculumModel _value, $Res Function(_$_CurriculumModel) _then)
+class __$$CurriculumModelImplCopyWithImpl<$Res>
+    extends _$CurriculumModelCopyWithImpl<$Res, _$CurriculumModelImpl>
+    implements _$$CurriculumModelImplCopyWith<$Res> {
+  __$$CurriculumModelImplCopyWithImpl(
+      _$CurriculumModelImpl _value, $Res Function(_$CurriculumModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -101,7 +101,7 @@ class __$$_CurriculumModelCopyWithImpl<$Res>
     Object? curriculumUrl = null,
     Object? disciplines = null,
   }) {
-    return _then(_$_CurriculumModel(
+    return _then(_$CurriculumModelImpl(
       semesters: null == semesters
           ? _value._semesters
           : semesters // ignore: cast_nullable_to_non_nullable
@@ -120,8 +120,8 @@ class __$$_CurriculumModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CurriculumModel implements _CurriculumModel {
-  const _$_CurriculumModel(
+class _$CurriculumModelImpl implements _CurriculumModel {
+  const _$CurriculumModelImpl(
       {required final List<SemesterCourseModel> semesters,
       required this.curriculumUrl,
       required final List<CurriculumDisciplineModel> disciplines})
@@ -152,10 +152,10 @@ class _$_CurriculumModel implements _CurriculumModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CurriculumModel &&
+            other is _$CurriculumModelImpl &&
             const DeepCollectionEquality()
                 .equals(other._semesters, _semesters) &&
             (identical(other.curriculumUrl, curriculumUrl) ||
@@ -174,8 +174,9 @@ class _$_CurriculumModel implements _CurriculumModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CurriculumModelCopyWith<_$_CurriculumModel> get copyWith =>
-      __$$_CurriculumModelCopyWithImpl<_$_CurriculumModel>(this, _$identity);
+  _$$CurriculumModelImplCopyWith<_$CurriculumModelImpl> get copyWith =>
+      __$$CurriculumModelImplCopyWithImpl<_$CurriculumModelImpl>(
+          this, _$identity);
 }
 
 abstract class _CurriculumModel implements CurriculumModel {
@@ -183,7 +184,7 @@ abstract class _CurriculumModel implements CurriculumModel {
           {required final List<SemesterCourseModel> semesters,
           required final String curriculumUrl,
           required final List<CurriculumDisciplineModel> disciplines}) =
-      _$_CurriculumModel;
+      _$CurriculumModelImpl;
 
   @override
   List<SemesterCourseModel> get semesters;
@@ -193,6 +194,6 @@ abstract class _CurriculumModel implements CurriculumModel {
   List<CurriculumDisciplineModel> get disciplines;
   @override
   @JsonKey(ignore: true)
-  _$$_CurriculumModelCopyWith<_$_CurriculumModel> get copyWith =>
+  _$$CurriculumModelImplCopyWith<_$CurriculumModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

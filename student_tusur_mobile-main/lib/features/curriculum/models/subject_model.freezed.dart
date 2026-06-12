@@ -12,7 +12,7 @@ part of 'subject_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$SubjectModel {
@@ -125,11 +125,11 @@ class _$SubjectModelCopyWithImpl<$Res, $Val extends SubjectModel>
 }
 
 /// @nodoc
-abstract class _$$_SubjectModelCopyWith<$Res>
+abstract class _$$SubjectModelImplCopyWith<$Res>
     implements $SubjectModelCopyWith<$Res> {
-  factory _$$_SubjectModelCopyWith(
-          _$_SubjectModel value, $Res Function(_$_SubjectModel) then) =
-      __$$_SubjectModelCopyWithImpl<$Res>;
+  factory _$$SubjectModelImplCopyWith(
+          _$SubjectModelImpl value, $Res Function(_$SubjectModelImpl) then) =
+      __$$SubjectModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -148,11 +148,11 @@ abstract class _$$_SubjectModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_SubjectModelCopyWithImpl<$Res>
-    extends _$SubjectModelCopyWithImpl<$Res, _$_SubjectModel>
-    implements _$$_SubjectModelCopyWith<$Res> {
-  __$$_SubjectModelCopyWithImpl(
-      _$_SubjectModel _value, $Res Function(_$_SubjectModel) _then)
+class __$$SubjectModelImplCopyWithImpl<$Res>
+    extends _$SubjectModelCopyWithImpl<$Res, _$SubjectModelImpl>
+    implements _$$SubjectModelImplCopyWith<$Res> {
+  __$$SubjectModelImplCopyWithImpl(
+      _$SubjectModelImpl _value, $Res Function(_$SubjectModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -168,7 +168,7 @@ class __$$_SubjectModelCopyWithImpl<$Res>
     Object? rangeOfWork = null,
     Object? competencies = null,
   }) {
-    return _then(_$_SubjectModel(
+    return _then(_$SubjectModelImpl(
       title: null == title
           ? _value.title
           : title // ignore: cast_nullable_to_non_nullable
@@ -211,8 +211,8 @@ class __$$_SubjectModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_SubjectModel implements _SubjectModel {
-  const _$_SubjectModel(
+class _$SubjectModelImpl implements _SubjectModel {
+  const _$SubjectModelImpl(
       {required this.title,
       required this.planLink,
       required this.formOfEducation,
@@ -268,10 +268,10 @@ class _$_SubjectModel implements _SubjectModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_SubjectModel &&
+            other is _$SubjectModelImpl &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.planLink, planLink) ||
                 other.planLink == planLink) &&
@@ -306,8 +306,8 @@ class _$_SubjectModel implements _SubjectModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_SubjectModelCopyWith<_$_SubjectModel> get copyWith =>
-      __$$_SubjectModelCopyWithImpl<_$_SubjectModel>(this, _$identity);
+  _$$SubjectModelImplCopyWith<_$SubjectModelImpl> get copyWith =>
+      __$$SubjectModelImplCopyWithImpl<_$SubjectModelImpl>(this, _$identity);
 }
 
 abstract class _SubjectModel implements SubjectModel {
@@ -320,7 +320,7 @@ abstract class _SubjectModel implements SubjectModel {
       required final LiteratureListModel literature,
       required final List<SubjectGradeModel> grades,
       required final List<SubjectRangeOfWorkModel> rangeOfWork,
-      required final List<CompetencyModel> competencies}) = _$_SubjectModel;
+      required final List<CompetencyModel> competencies}) = _$SubjectModelImpl;
 
   @override
   String get title;
@@ -342,6 +342,6 @@ abstract class _SubjectModel implements SubjectModel {
   List<CompetencyModel> get competencies;
   @override
   @JsonKey(ignore: true)
-  _$$_SubjectModelCopyWith<_$_SubjectModel> get copyWith =>
+  _$$SubjectModelImplCopyWith<_$SubjectModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

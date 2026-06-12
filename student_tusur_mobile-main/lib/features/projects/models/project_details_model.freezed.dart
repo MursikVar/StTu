@@ -12,7 +12,7 @@ part of 'project_details_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ProjectDetailsModel {
@@ -275,11 +275,11 @@ class _$ProjectDetailsModelCopyWithImpl<$Res, $Val extends ProjectDetailsModel>
 }
 
 /// @nodoc
-abstract class _$$_ProjectDetailsModelCopyWith<$Res>
+abstract class _$$ProjectDetailsModelImplCopyWith<$Res>
     implements $ProjectDetailsModelCopyWith<$Res> {
-  factory _$$_ProjectDetailsModelCopyWith(_$_ProjectDetailsModel value,
-          $Res Function(_$_ProjectDetailsModel) then) =
-      __$$_ProjectDetailsModelCopyWithImpl<$Res>;
+  factory _$$ProjectDetailsModelImplCopyWith(_$ProjectDetailsModelImpl value,
+          $Res Function(_$ProjectDetailsModelImpl) then) =
+      __$$ProjectDetailsModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -316,11 +316,11 @@ abstract class _$$_ProjectDetailsModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ProjectDetailsModelCopyWithImpl<$Res>
-    extends _$ProjectDetailsModelCopyWithImpl<$Res, _$_ProjectDetailsModel>
-    implements _$$_ProjectDetailsModelCopyWith<$Res> {
-  __$$_ProjectDetailsModelCopyWithImpl(_$_ProjectDetailsModel _value,
-      $Res Function(_$_ProjectDetailsModel) _then)
+class __$$ProjectDetailsModelImplCopyWithImpl<$Res>
+    extends _$ProjectDetailsModelCopyWithImpl<$Res, _$ProjectDetailsModelImpl>
+    implements _$$ProjectDetailsModelImplCopyWith<$Res> {
+  __$$ProjectDetailsModelImplCopyWithImpl(_$ProjectDetailsModelImpl _value,
+      $Res Function(_$ProjectDetailsModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -357,7 +357,7 @@ class __$$_ProjectDetailsModelCopyWithImpl<$Res>
     Object? members = null,
     Object? link = null,
   }) {
-    return _then(_$_ProjectDetailsModel(
+    return _then(_$ProjectDetailsModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -484,8 +484,8 @@ class __$$_ProjectDetailsModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ProjectDetailsModel extends _ProjectDetailsModel {
-  const _$_ProjectDetailsModel(
+class _$ProjectDetailsModelImpl extends _ProjectDetailsModel {
+  const _$ProjectDetailsModelImpl(
       {required this.id,
       required this.status,
       required this.title,
@@ -662,10 +662,10 @@ class _$_ProjectDetailsModel extends _ProjectDetailsModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProjectDetailsModel &&
+            other is _$ProjectDetailsModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.status, status) || other.status == status) &&
             (identical(other.title, title) || other.title == title) &&
@@ -750,8 +750,8 @@ class _$_ProjectDetailsModel extends _ProjectDetailsModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProjectDetailsModelCopyWith<_$_ProjectDetailsModel> get copyWith =>
-      __$$_ProjectDetailsModelCopyWithImpl<_$_ProjectDetailsModel>(
+  _$$ProjectDetailsModelImplCopyWith<_$ProjectDetailsModelImpl> get copyWith =>
+      __$$ProjectDetailsModelImplCopyWithImpl<_$ProjectDetailsModelImpl>(
           this, _$identity);
 }
 
@@ -786,7 +786,7 @@ abstract class _ProjectDetailsModel extends ProjectDetailsModel {
       final List<ProjectStageModel> stages,
       final List<ProjectCompanyModel> companies,
       final List<ProjectMemberModel> members,
-      final String link}) = _$_ProjectDetailsModel;
+      final String link}) = _$ProjectDetailsModelImpl;
   const _ProjectDetailsModel._() : super._();
 
   @override
@@ -865,6 +865,6 @@ abstract class _ProjectDetailsModel extends ProjectDetailsModel {
   String get link;
   @override
   @JsonKey(ignore: true)
-  _$$_ProjectDetailsModelCopyWith<_$_ProjectDetailsModel> get copyWith =>
+  _$$ProjectDetailsModelImplCopyWith<_$ProjectDetailsModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

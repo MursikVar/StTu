@@ -12,7 +12,7 @@ part of 'position.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PositionModel {
@@ -107,11 +107,11 @@ class _$PositionModelCopyWithImpl<$Res, $Val extends PositionModel>
 }
 
 /// @nodoc
-abstract class _$$_PositionModelCopyWith<$Res>
+abstract class _$$PositionModelImplCopyWith<$Res>
     implements $PositionModelCopyWith<$Res> {
-  factory _$$_PositionModelCopyWith(
-          _$_PositionModel value, $Res Function(_$_PositionModel) then) =
-      __$$_PositionModelCopyWithImpl<$Res>;
+  factory _$$PositionModelImplCopyWith(
+          _$PositionModelImpl value, $Res Function(_$PositionModelImpl) then) =
+      __$$PositionModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -126,11 +126,11 @@ abstract class _$$_PositionModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_PositionModelCopyWithImpl<$Res>
-    extends _$PositionModelCopyWithImpl<$Res, _$_PositionModel>
-    implements _$$_PositionModelCopyWith<$Res> {
-  __$$_PositionModelCopyWithImpl(
-      _$_PositionModel _value, $Res Function(_$_PositionModel) _then)
+class __$$PositionModelImplCopyWithImpl<$Res>
+    extends _$PositionModelCopyWithImpl<$Res, _$PositionModelImpl>
+    implements _$$PositionModelImplCopyWith<$Res> {
+  __$$PositionModelImplCopyWithImpl(
+      _$PositionModelImpl _value, $Res Function(_$PositionModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -145,7 +145,7 @@ class __$$_PositionModelCopyWithImpl<$Res>
     Object? inner = null,
     Object? emails = null,
   }) {
-    return _then(_$_PositionModel(
+    return _then(_$PositionModelImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -184,8 +184,8 @@ class __$$_PositionModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PositionModel implements _PositionModel {
-  const _$_PositionModel(
+class _$PositionModelImpl implements _PositionModel {
+  const _$PositionModelImpl(
       {required this.id,
       required this.departmentName,
       required this.positionName,
@@ -236,10 +236,10 @@ class _$_PositionModel implements _PositionModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PositionModel &&
+            other is _$PositionModelImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.departmentName, departmentName) ||
                 other.departmentName == departmentName) &&
@@ -268,8 +268,8 @@ class _$_PositionModel implements _PositionModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PositionModelCopyWith<_$_PositionModel> get copyWith =>
-      __$$_PositionModelCopyWithImpl<_$_PositionModel>(this, _$identity);
+  _$$PositionModelImplCopyWith<_$PositionModelImpl> get copyWith =>
+      __$$PositionModelImplCopyWithImpl<_$PositionModelImpl>(this, _$identity);
 }
 
 abstract class _PositionModel implements PositionModel {
@@ -281,7 +281,7 @@ abstract class _PositionModel implements PositionModel {
       final String address,
       final List<String> phones,
       final String inner,
-      final List<String> emails}) = _$_PositionModel;
+      final List<String> emails}) = _$PositionModelImpl;
 
   @override
   String get id;
@@ -301,6 +301,6 @@ abstract class _PositionModel implements PositionModel {
   List<String> get emails;
   @override
   @JsonKey(ignore: true)
-  _$$_PositionModelCopyWith<_$_PositionModel> get copyWith =>
+  _$$PositionModelImplCopyWith<_$PositionModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

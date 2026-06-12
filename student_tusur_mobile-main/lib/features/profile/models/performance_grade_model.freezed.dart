@@ -12,7 +12,7 @@ part of 'performance_grade_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$PerformanceGradeModel {
@@ -70,22 +70,24 @@ class _$PerformanceGradeModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_PerformanceGradeModelCopyWith<$Res>
+abstract class _$$PerformanceGradeModelImplCopyWith<$Res>
     implements $PerformanceGradeModelCopyWith<$Res> {
-  factory _$$_PerformanceGradeModelCopyWith(_$_PerformanceGradeModel value,
-          $Res Function(_$_PerformanceGradeModel) then) =
-      __$$_PerformanceGradeModelCopyWithImpl<$Res>;
+  factory _$$PerformanceGradeModelImplCopyWith(
+          _$PerformanceGradeModelImpl value,
+          $Res Function(_$PerformanceGradeModelImpl) then) =
+      __$$PerformanceGradeModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({GradeStatus status, String assessment, String type});
 }
 
 /// @nodoc
-class __$$_PerformanceGradeModelCopyWithImpl<$Res>
-    extends _$PerformanceGradeModelCopyWithImpl<$Res, _$_PerformanceGradeModel>
-    implements _$$_PerformanceGradeModelCopyWith<$Res> {
-  __$$_PerformanceGradeModelCopyWithImpl(_$_PerformanceGradeModel _value,
-      $Res Function(_$_PerformanceGradeModel) _then)
+class __$$PerformanceGradeModelImplCopyWithImpl<$Res>
+    extends _$PerformanceGradeModelCopyWithImpl<$Res,
+        _$PerformanceGradeModelImpl>
+    implements _$$PerformanceGradeModelImplCopyWith<$Res> {
+  __$$PerformanceGradeModelImplCopyWithImpl(_$PerformanceGradeModelImpl _value,
+      $Res Function(_$PerformanceGradeModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -95,7 +97,7 @@ class __$$_PerformanceGradeModelCopyWithImpl<$Res>
     Object? assessment = null,
     Object? type = null,
   }) {
-    return _then(_$_PerformanceGradeModel(
+    return _then(_$PerformanceGradeModelImpl(
       status: null == status
           ? _value.status
           : status // ignore: cast_nullable_to_non_nullable
@@ -114,8 +116,8 @@ class __$$_PerformanceGradeModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_PerformanceGradeModel implements _PerformanceGradeModel {
-  const _$_PerformanceGradeModel(
+class _$PerformanceGradeModelImpl implements _PerformanceGradeModel {
+  const _$PerformanceGradeModelImpl(
       {required this.status, required this.assessment, required this.type});
 
   @override
@@ -131,10 +133,10 @@ class _$_PerformanceGradeModel implements _PerformanceGradeModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_PerformanceGradeModel &&
+            other is _$PerformanceGradeModelImpl &&
             (identical(other.status, status) || other.status == status) &&
             (identical(other.assessment, assessment) ||
                 other.assessment == assessment) &&
@@ -147,16 +149,16 @@ class _$_PerformanceGradeModel implements _PerformanceGradeModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_PerformanceGradeModelCopyWith<_$_PerformanceGradeModel> get copyWith =>
-      __$$_PerformanceGradeModelCopyWithImpl<_$_PerformanceGradeModel>(
-          this, _$identity);
+  _$$PerformanceGradeModelImplCopyWith<_$PerformanceGradeModelImpl>
+      get copyWith => __$$PerformanceGradeModelImplCopyWithImpl<
+          _$PerformanceGradeModelImpl>(this, _$identity);
 }
 
 abstract class _PerformanceGradeModel implements PerformanceGradeModel {
   const factory _PerformanceGradeModel(
       {required final GradeStatus status,
       required final String assessment,
-      required final String type}) = _$_PerformanceGradeModel;
+      required final String type}) = _$PerformanceGradeModelImpl;
 
   @override
   GradeStatus get status;
@@ -166,6 +168,6 @@ abstract class _PerformanceGradeModel implements PerformanceGradeModel {
   String get type;
   @override
   @JsonKey(ignore: true)
-  _$$_PerformanceGradeModelCopyWith<_$_PerformanceGradeModel> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$PerformanceGradeModelImplCopyWith<_$PerformanceGradeModelImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }

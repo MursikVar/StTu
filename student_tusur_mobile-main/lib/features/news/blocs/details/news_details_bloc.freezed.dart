@@ -12,7 +12,7 @@ part of 'news_details_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$NewsDetailsEvent {
@@ -89,22 +89,22 @@ class _$NewsDetailsEventCopyWithImpl<$Res, $Val extends NewsDetailsEvent>
 }
 
 /// @nodoc
-abstract class _$$_NewsDetailsLoadedCopyWith<$Res>
+abstract class _$$NewsDetailsLoadedImplCopyWith<$Res>
     implements $NewsDetailsEventCopyWith<$Res> {
-  factory _$$_NewsDetailsLoadedCopyWith(_$_NewsDetailsLoaded value,
-          $Res Function(_$_NewsDetailsLoaded) then) =
-      __$$_NewsDetailsLoadedCopyWithImpl<$Res>;
+  factory _$$NewsDetailsLoadedImplCopyWith(_$NewsDetailsLoadedImpl value,
+          $Res Function(_$NewsDetailsLoadedImpl) then) =
+      __$$NewsDetailsLoadedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id});
 }
 
 /// @nodoc
-class __$$_NewsDetailsLoadedCopyWithImpl<$Res>
-    extends _$NewsDetailsEventCopyWithImpl<$Res, _$_NewsDetailsLoaded>
-    implements _$$_NewsDetailsLoadedCopyWith<$Res> {
-  __$$_NewsDetailsLoadedCopyWithImpl(
-      _$_NewsDetailsLoaded _value, $Res Function(_$_NewsDetailsLoaded) _then)
+class __$$NewsDetailsLoadedImplCopyWithImpl<$Res>
+    extends _$NewsDetailsEventCopyWithImpl<$Res, _$NewsDetailsLoadedImpl>
+    implements _$$NewsDetailsLoadedImplCopyWith<$Res> {
+  __$$NewsDetailsLoadedImplCopyWithImpl(_$NewsDetailsLoadedImpl _value,
+      $Res Function(_$NewsDetailsLoadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -112,7 +112,7 @@ class __$$_NewsDetailsLoadedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_NewsDetailsLoaded(
+    return _then(_$NewsDetailsLoadedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -123,8 +123,8 @@ class __$$_NewsDetailsLoadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_NewsDetailsLoaded implements _NewsDetailsLoaded {
-  const _$_NewsDetailsLoaded(this.id);
+class _$NewsDetailsLoadedImpl implements _NewsDetailsLoaded {
+  const _$NewsDetailsLoadedImpl(this.id);
 
   @override
   final String id;
@@ -135,10 +135,10 @@ class _$_NewsDetailsLoaded implements _NewsDetailsLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_NewsDetailsLoaded &&
+            other is _$NewsDetailsLoadedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -148,8 +148,8 @@ class _$_NewsDetailsLoaded implements _NewsDetailsLoaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_NewsDetailsLoadedCopyWith<_$_NewsDetailsLoaded> get copyWith =>
-      __$$_NewsDetailsLoadedCopyWithImpl<_$_NewsDetailsLoaded>(
+  _$$NewsDetailsLoadedImplCopyWith<_$NewsDetailsLoadedImpl> get copyWith =>
+      __$$NewsDetailsLoadedImplCopyWithImpl<_$NewsDetailsLoadedImpl>(
           this, _$identity);
 
   @override
@@ -210,13 +210,13 @@ class _$_NewsDetailsLoaded implements _NewsDetailsLoaded {
 }
 
 abstract class _NewsDetailsLoaded implements NewsDetailsEvent {
-  const factory _NewsDetailsLoaded(final String id) = _$_NewsDetailsLoaded;
+  const factory _NewsDetailsLoaded(final String id) = _$NewsDetailsLoadedImpl;
 
   @override
   String get id;
   @override
   @JsonKey(ignore: true)
-  _$$_NewsDetailsLoadedCopyWith<_$_NewsDetailsLoaded> get copyWith =>
+  _$$NewsDetailsLoadedImplCopyWith<_$NewsDetailsLoadedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -287,25 +287,25 @@ class _$NewsDetailsStateCopyWithImpl<$Res, $Val extends NewsDetailsState>
 }
 
 /// @nodoc
-abstract class _$$_NewsDetailsLoadingCopyWith<$Res> {
-  factory _$$_NewsDetailsLoadingCopyWith(_$_NewsDetailsLoading value,
-          $Res Function(_$_NewsDetailsLoading) then) =
-      __$$_NewsDetailsLoadingCopyWithImpl<$Res>;
+abstract class _$$NewsDetailsLoadingImplCopyWith<$Res> {
+  factory _$$NewsDetailsLoadingImplCopyWith(_$NewsDetailsLoadingImpl value,
+          $Res Function(_$NewsDetailsLoadingImpl) then) =
+      __$$NewsDetailsLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_NewsDetailsLoadingCopyWithImpl<$Res>
-    extends _$NewsDetailsStateCopyWithImpl<$Res, _$_NewsDetailsLoading>
-    implements _$$_NewsDetailsLoadingCopyWith<$Res> {
-  __$$_NewsDetailsLoadingCopyWithImpl(
-      _$_NewsDetailsLoading _value, $Res Function(_$_NewsDetailsLoading) _then)
+class __$$NewsDetailsLoadingImplCopyWithImpl<$Res>
+    extends _$NewsDetailsStateCopyWithImpl<$Res, _$NewsDetailsLoadingImpl>
+    implements _$$NewsDetailsLoadingImplCopyWith<$Res> {
+  __$$NewsDetailsLoadingImplCopyWithImpl(_$NewsDetailsLoadingImpl _value,
+      $Res Function(_$NewsDetailsLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_NewsDetailsLoading implements _NewsDetailsLoading {
-  const _$_NewsDetailsLoading();
+class _$NewsDetailsLoadingImpl implements _NewsDetailsLoading {
+  const _$NewsDetailsLoadingImpl();
 
   @override
   String toString() {
@@ -313,9 +313,9 @@ class _$_NewsDetailsLoading implements _NewsDetailsLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_NewsDetailsLoading);
+        (other.runtimeType == runtimeType && other is _$NewsDetailsLoadingImpl);
   }
 
   @override
@@ -391,14 +391,14 @@ class _$_NewsDetailsLoading implements _NewsDetailsLoading {
 }
 
 abstract class _NewsDetailsLoading implements NewsDetailsState {
-  const factory _NewsDetailsLoading() = _$_NewsDetailsLoading;
+  const factory _NewsDetailsLoading() = _$NewsDetailsLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$NewsDetailsSuccessCopyWith<$Res> {
-  factory _$$NewsDetailsSuccessCopyWith(_$NewsDetailsSuccess value,
-          $Res Function(_$NewsDetailsSuccess) then) =
-      __$$NewsDetailsSuccessCopyWithImpl<$Res>;
+abstract class _$$NewsDetailsSuccessImplCopyWith<$Res> {
+  factory _$$NewsDetailsSuccessImplCopyWith(_$NewsDetailsSuccessImpl value,
+          $Res Function(_$NewsDetailsSuccessImpl) then) =
+      __$$NewsDetailsSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({NewsModel model});
 
@@ -406,11 +406,11 @@ abstract class _$$NewsDetailsSuccessCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$NewsDetailsSuccessCopyWithImpl<$Res>
-    extends _$NewsDetailsStateCopyWithImpl<$Res, _$NewsDetailsSuccess>
-    implements _$$NewsDetailsSuccessCopyWith<$Res> {
-  __$$NewsDetailsSuccessCopyWithImpl(
-      _$NewsDetailsSuccess _value, $Res Function(_$NewsDetailsSuccess) _then)
+class __$$NewsDetailsSuccessImplCopyWithImpl<$Res>
+    extends _$NewsDetailsStateCopyWithImpl<$Res, _$NewsDetailsSuccessImpl>
+    implements _$$NewsDetailsSuccessImplCopyWith<$Res> {
+  __$$NewsDetailsSuccessImplCopyWithImpl(_$NewsDetailsSuccessImpl _value,
+      $Res Function(_$NewsDetailsSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -418,7 +418,7 @@ class __$$NewsDetailsSuccessCopyWithImpl<$Res>
   $Res call({
     Object? model = null,
   }) {
-    return _then(_$NewsDetailsSuccess(
+    return _then(_$NewsDetailsSuccessImpl(
       null == model
           ? _value.model
           : model // ignore: cast_nullable_to_non_nullable
@@ -437,8 +437,8 @@ class __$$NewsDetailsSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$NewsDetailsSuccess implements NewsDetailsSuccess {
-  const _$NewsDetailsSuccess(this.model);
+class _$NewsDetailsSuccessImpl implements NewsDetailsSuccess {
+  const _$NewsDetailsSuccessImpl(this.model);
 
   @override
   final NewsModel model;
@@ -449,10 +449,10 @@ class _$NewsDetailsSuccess implements NewsDetailsSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$NewsDetailsSuccess &&
+            other is _$NewsDetailsSuccessImpl &&
             (identical(other.model, model) || other.model == model));
   }
 
@@ -462,8 +462,8 @@ class _$NewsDetailsSuccess implements NewsDetailsSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$NewsDetailsSuccessCopyWith<_$NewsDetailsSuccess> get copyWith =>
-      __$$NewsDetailsSuccessCopyWithImpl<_$NewsDetailsSuccess>(
+  _$$NewsDetailsSuccessImplCopyWith<_$NewsDetailsSuccessImpl> get copyWith =>
+      __$$NewsDetailsSuccessImplCopyWithImpl<_$NewsDetailsSuccessImpl>(
           this, _$identity);
 
   @override
@@ -537,34 +537,34 @@ class _$NewsDetailsSuccess implements NewsDetailsSuccess {
 
 abstract class NewsDetailsSuccess implements NewsDetailsState {
   const factory NewsDetailsSuccess(final NewsModel model) =
-      _$NewsDetailsSuccess;
+      _$NewsDetailsSuccessImpl;
 
   NewsModel get model;
   @JsonKey(ignore: true)
-  _$$NewsDetailsSuccessCopyWith<_$NewsDetailsSuccess> get copyWith =>
+  _$$NewsDetailsSuccessImplCopyWith<_$NewsDetailsSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_NewsDetailsErrorCopyWith<$Res> {
-  factory _$$_NewsDetailsErrorCopyWith(
-          _$_NewsDetailsError value, $Res Function(_$_NewsDetailsError) then) =
-      __$$_NewsDetailsErrorCopyWithImpl<$Res>;
+abstract class _$$NewsDetailsErrorImplCopyWith<$Res> {
+  factory _$$NewsDetailsErrorImplCopyWith(_$NewsDetailsErrorImpl value,
+          $Res Function(_$NewsDetailsErrorImpl) then) =
+      __$$NewsDetailsErrorImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_NewsDetailsErrorCopyWithImpl<$Res>
-    extends _$NewsDetailsStateCopyWithImpl<$Res, _$_NewsDetailsError>
-    implements _$$_NewsDetailsErrorCopyWith<$Res> {
-  __$$_NewsDetailsErrorCopyWithImpl(
-      _$_NewsDetailsError _value, $Res Function(_$_NewsDetailsError) _then)
+class __$$NewsDetailsErrorImplCopyWithImpl<$Res>
+    extends _$NewsDetailsStateCopyWithImpl<$Res, _$NewsDetailsErrorImpl>
+    implements _$$NewsDetailsErrorImplCopyWith<$Res> {
+  __$$NewsDetailsErrorImplCopyWithImpl(_$NewsDetailsErrorImpl _value,
+      $Res Function(_$NewsDetailsErrorImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_NewsDetailsError implements _NewsDetailsError {
-  const _$_NewsDetailsError();
+class _$NewsDetailsErrorImpl implements _NewsDetailsError {
+  const _$NewsDetailsErrorImpl();
 
   @override
   String toString() {
@@ -572,9 +572,9 @@ class _$_NewsDetailsError implements _NewsDetailsError {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_NewsDetailsError);
+        (other.runtimeType == runtimeType && other is _$NewsDetailsErrorImpl);
   }
 
   @override
@@ -650,5 +650,5 @@ class _$_NewsDetailsError implements _NewsDetailsError {
 }
 
 abstract class _NewsDetailsError implements NewsDetailsState {
-  const factory _NewsDetailsError() = _$_NewsDetailsError;
+  const factory _NewsDetailsError() = _$NewsDetailsErrorImpl;
 }

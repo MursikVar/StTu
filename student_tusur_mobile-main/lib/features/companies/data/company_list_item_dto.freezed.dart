@@ -12,7 +12,7 @@ part of 'company_list_item_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CompanyListItemDto _$CompanyListItemDtoFromJson(Map<String, dynamic> json) {
   return _CompanyListItemDto.fromJson(json);
@@ -106,11 +106,11 @@ class _$CompanyListItemDtoCopyWithImpl<$Res, $Val extends CompanyListItemDto>
 }
 
 /// @nodoc
-abstract class _$$_CompanyListItemDtoCopyWith<$Res>
+abstract class _$$CompanyListItemDtoImplCopyWith<$Res>
     implements $CompanyListItemDtoCopyWith<$Res> {
-  factory _$$_CompanyListItemDtoCopyWith(_$_CompanyListItemDto value,
-          $Res Function(_$_CompanyListItemDto) then) =
-      __$$_CompanyListItemDtoCopyWithImpl<$Res>;
+  factory _$$CompanyListItemDtoImplCopyWith(_$CompanyListItemDtoImpl value,
+          $Res Function(_$CompanyListItemDtoImpl) then) =
+      __$$CompanyListItemDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -124,11 +124,11 @@ abstract class _$$_CompanyListItemDtoCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CompanyListItemDtoCopyWithImpl<$Res>
-    extends _$CompanyListItemDtoCopyWithImpl<$Res, _$_CompanyListItemDto>
-    implements _$$_CompanyListItemDtoCopyWith<$Res> {
-  __$$_CompanyListItemDtoCopyWithImpl(
-      _$_CompanyListItemDto _value, $Res Function(_$_CompanyListItemDto) _then)
+class __$$CompanyListItemDtoImplCopyWithImpl<$Res>
+    extends _$CompanyListItemDtoCopyWithImpl<$Res, _$CompanyListItemDtoImpl>
+    implements _$$CompanyListItemDtoImplCopyWith<$Res> {
+  __$$CompanyListItemDtoImplCopyWithImpl(_$CompanyListItemDtoImpl _value,
+      $Res Function(_$CompanyListItemDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -142,7 +142,7 @@ class __$$_CompanyListItemDtoCopyWithImpl<$Res>
     Object? openProjectCount = null,
     Object? projectCount = null,
   }) {
-    return _then(_$_CompanyListItemDto(
+    return _then(_$CompanyListItemDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -177,8 +177,8 @@ class __$$_CompanyListItemDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CompanyListItemDto extends _CompanyListItemDto {
-  const _$_CompanyListItemDto(
+class _$CompanyListItemDtoImpl extends _CompanyListItemDto {
+  const _$CompanyListItemDtoImpl(
       {required this.id,
       required this.name,
       this.hasAccreditation = false,
@@ -189,8 +189,8 @@ class _$_CompanyListItemDto extends _CompanyListItemDto {
       : _typeActivities = typeActivities,
         super._();
 
-  factory _$_CompanyListItemDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CompanyListItemDtoFromJson(json);
+  factory _$CompanyListItemDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CompanyListItemDtoImplFromJson(json);
 
   @override
   final int id;
@@ -224,10 +224,10 @@ class _$_CompanyListItemDto extends _CompanyListItemDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompanyListItemDto &&
+            other is _$CompanyListItemDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.hasAccreditation, hasAccreditation) ||
@@ -256,13 +256,13 @@ class _$_CompanyListItemDto extends _CompanyListItemDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompanyListItemDtoCopyWith<_$_CompanyListItemDto> get copyWith =>
-      __$$_CompanyListItemDtoCopyWithImpl<_$_CompanyListItemDto>(
+  _$$CompanyListItemDtoImplCopyWith<_$CompanyListItemDtoImpl> get copyWith =>
+      __$$CompanyListItemDtoImplCopyWithImpl<_$CompanyListItemDtoImpl>(
           this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CompanyListItemDtoToJson(
+    return _$$CompanyListItemDtoImplToJson(
       this,
     );
   }
@@ -276,11 +276,11 @@ abstract class _CompanyListItemDto extends CompanyListItemDto {
       @ImagePathConverter() final String? logo,
       final List<ValueDto> typeActivities,
       final int openProjectCount,
-      final int projectCount}) = _$_CompanyListItemDto;
+      final int projectCount}) = _$CompanyListItemDtoImpl;
   const _CompanyListItemDto._() : super._();
 
   factory _CompanyListItemDto.fromJson(Map<String, dynamic> json) =
-      _$_CompanyListItemDto.fromJson;
+      _$CompanyListItemDtoImpl.fromJson;
 
   @override
   int get id;
@@ -299,6 +299,6 @@ abstract class _CompanyListItemDto extends CompanyListItemDto {
   int get projectCount;
   @override
   @JsonKey(ignore: true)
-  _$$_CompanyListItemDtoCopyWith<_$_CompanyListItemDto> get copyWith =>
+  _$$CompanyListItemDtoImplCopyWith<_$CompanyListItemDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

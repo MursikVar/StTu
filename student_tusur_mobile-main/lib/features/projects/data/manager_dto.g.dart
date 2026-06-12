@@ -6,8 +6,8 @@ part of 'manager_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_ManagerDto _$$_ManagerDtoFromJson(Map<String, dynamic> json) =>
-    _$_ManagerDto(
+_$ManagerDtoImpl _$$ManagerDtoImplFromJson(Map<String, dynamic> json) =>
+    _$ManagerDtoImpl(
       fio: json['fio'] as String,
       position: json['position'] as String,
       participant: json['participant'] as String? ?? '',
@@ -18,7 +18,7 @@ _$_ManagerDto _$$_ManagerDtoFromJson(Map<String, dynamic> json) =>
           _$CommunicationTypeEnumMap, json['communicationType']),
     );
 
-Map<String, dynamic> _$$_ManagerDtoToJson(_$_ManagerDto instance) =>
+Map<String, dynamic> _$$ManagerDtoImplToJson(_$ManagerDtoImpl instance) =>
     <String, dynamic>{
       'fio': instance.fio,
       'position': instance.position,

@@ -6,12 +6,13 @@ part of 'value_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_ValueDto _$$_ValueDtoFromJson(Map<String, dynamic> json) => _$_ValueDto(
-      id: json['id'] as int,
+_$ValueDtoImpl _$$ValueDtoImplFromJson(Map<String, dynamic> json) =>
+    _$ValueDtoImpl(
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
     );
 
-Map<String, dynamic> _$$_ValueDtoToJson(_$_ValueDto instance) =>
+Map<String, dynamic> _$$ValueDtoImplToJson(_$ValueDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,

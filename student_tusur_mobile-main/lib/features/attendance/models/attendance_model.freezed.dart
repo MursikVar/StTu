@@ -12,7 +12,7 @@ part of 'attendance_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$AttendanceModel {
@@ -80,11 +80,11 @@ class _$AttendanceModelCopyWithImpl<$Res, $Val extends AttendanceModel>
 }
 
 /// @nodoc
-abstract class _$$_AttendanceModelCopyWith<$Res>
+abstract class _$$AttendanceModelImplCopyWith<$Res>
     implements $AttendanceModelCopyWith<$Res> {
-  factory _$$_AttendanceModelCopyWith(
-          _$_AttendanceModel value, $Res Function(_$_AttendanceModel) then) =
-      __$$_AttendanceModelCopyWithImpl<$Res>;
+  factory _$$AttendanceModelImplCopyWith(_$AttendanceModelImpl value,
+          $Res Function(_$AttendanceModelImpl) then) =
+      __$$AttendanceModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -95,11 +95,11 @@ abstract class _$$_AttendanceModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_AttendanceModelCopyWithImpl<$Res>
-    extends _$AttendanceModelCopyWithImpl<$Res, _$_AttendanceModel>
-    implements _$$_AttendanceModelCopyWith<$Res> {
-  __$$_AttendanceModelCopyWithImpl(
-      _$_AttendanceModel _value, $Res Function(_$_AttendanceModel) _then)
+class __$$AttendanceModelImplCopyWithImpl<$Res>
+    extends _$AttendanceModelCopyWithImpl<$Res, _$AttendanceModelImpl>
+    implements _$$AttendanceModelImplCopyWith<$Res> {
+  __$$AttendanceModelImplCopyWithImpl(
+      _$AttendanceModelImpl _value, $Res Function(_$AttendanceModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -110,7 +110,7 @@ class __$$_AttendanceModelCopyWithImpl<$Res>
     Object? disciplines = null,
     Object? missedClasses = null,
   }) {
-    return _then(_$_AttendanceModel(
+    return _then(_$AttendanceModelImpl(
       semesters: null == semesters
           ? _value._semesters
           : semesters // ignore: cast_nullable_to_non_nullable
@@ -133,8 +133,8 @@ class __$$_AttendanceModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AttendanceModel implements _AttendanceModel {
-  const _$_AttendanceModel(
+class _$AttendanceModelImpl implements _AttendanceModel {
+  const _$AttendanceModelImpl(
       {required final List<SemesterYearModel> semesters,
       required final List<DayAttendanceModel> days,
       required final List<DisciplineModel> disciplines,
@@ -182,10 +182,10 @@ class _$_AttendanceModel implements _AttendanceModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AttendanceModel &&
+            other is _$AttendanceModelImpl &&
             const DeepCollectionEquality()
                 .equals(other._semesters, _semesters) &&
             const DeepCollectionEquality().equals(other._days, _days) &&
@@ -206,8 +206,9 @@ class _$_AttendanceModel implements _AttendanceModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AttendanceModelCopyWith<_$_AttendanceModel> get copyWith =>
-      __$$_AttendanceModelCopyWithImpl<_$_AttendanceModel>(this, _$identity);
+  _$$AttendanceModelImplCopyWith<_$AttendanceModelImpl> get copyWith =>
+      __$$AttendanceModelImplCopyWithImpl<_$AttendanceModelImpl>(
+          this, _$identity);
 }
 
 abstract class _AttendanceModel implements AttendanceModel {
@@ -216,7 +217,7 @@ abstract class _AttendanceModel implements AttendanceModel {
           required final List<DayAttendanceModel> days,
           required final List<DisciplineModel> disciplines,
           required final List<MissedClassModel> missedClasses}) =
-      _$_AttendanceModel;
+      _$AttendanceModelImpl;
 
   @override
   List<SemesterYearModel> get semesters;
@@ -228,6 +229,6 @@ abstract class _AttendanceModel implements AttendanceModel {
   List<MissedClassModel> get missedClasses;
   @override
   @JsonKey(ignore: true)
-  _$$_AttendanceModelCopyWith<_$_AttendanceModel> get copyWith =>
+  _$$AttendanceModelImplCopyWith<_$AttendanceModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

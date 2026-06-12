@@ -13,7 +13,7 @@ SearchContactDto _$SearchContactDtoFromJson(Map<String, dynamic> json) =>
               ?.map((e) => e as String)
               .toList() ??
           [],
-      innerCode: json['innerCode'] as int?,
+      innerCode: (json['innerCode'] as num?)?.toInt(),
       phones: (json['phones'] as List<dynamic>?)
               ?.map((e) => e as String)
               .toList() ??

@@ -12,7 +12,7 @@ part of 'application_form_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ApplicationFormEvent {
@@ -118,11 +118,11 @@ class _$ApplicationFormEventCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_ApplicationFormSentCopyWith<$Res>
+abstract class _$$ApplicationFormSentImplCopyWith<$Res>
     implements $ApplicationFormEventCopyWith<$Res> {
-  factory _$$_ApplicationFormSentCopyWith(_$_ApplicationFormSent value,
-          $Res Function(_$_ApplicationFormSent) then) =
-      __$$_ApplicationFormSentCopyWithImpl<$Res>;
+  factory _$$ApplicationFormSentImplCopyWith(_$ApplicationFormSentImpl value,
+          $Res Function(_$ApplicationFormSentImpl) then) =
+      __$$ApplicationFormSentImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -133,11 +133,11 @@ abstract class _$$_ApplicationFormSentCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ApplicationFormSentCopyWithImpl<$Res>
-    extends _$ApplicationFormEventCopyWithImpl<$Res, _$_ApplicationFormSent>
-    implements _$$_ApplicationFormSentCopyWith<$Res> {
-  __$$_ApplicationFormSentCopyWithImpl(_$_ApplicationFormSent _value,
-      $Res Function(_$_ApplicationFormSent) _then)
+class __$$ApplicationFormSentImplCopyWithImpl<$Res>
+    extends _$ApplicationFormEventCopyWithImpl<$Res, _$ApplicationFormSentImpl>
+    implements _$$ApplicationFormSentImplCopyWith<$Res> {
+  __$$ApplicationFormSentImplCopyWithImpl(_$ApplicationFormSentImpl _value,
+      $Res Function(_$ApplicationFormSentImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -148,7 +148,7 @@ class __$$_ApplicationFormSentCopyWithImpl<$Res>
     Object? personalQualities = null,
     Object? experience = null,
   }) {
-    return _then(_$_ApplicationFormSent(
+    return _then(_$ApplicationFormSentImpl(
       projectRoleId: null == projectRoleId
           ? _value.projectRoleId
           : projectRoleId // ignore: cast_nullable_to_non_nullable
@@ -171,8 +171,8 @@ class __$$_ApplicationFormSentCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ApplicationFormSent implements _ApplicationFormSent {
-  const _$_ApplicationFormSent(
+class _$ApplicationFormSentImpl implements _ApplicationFormSent {
+  const _$ApplicationFormSentImpl(
       {required this.projectRoleId,
       required this.about,
       required this.personalQualities,
@@ -193,10 +193,10 @@ class _$_ApplicationFormSent implements _ApplicationFormSent {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationFormSent &&
+            other is _$ApplicationFormSentImpl &&
             (identical(other.projectRoleId, projectRoleId) ||
                 other.projectRoleId == projectRoleId) &&
             (identical(other.about, about) || other.about == about) &&
@@ -213,8 +213,8 @@ class _$_ApplicationFormSent implements _ApplicationFormSent {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ApplicationFormSentCopyWith<_$_ApplicationFormSent> get copyWith =>
-      __$$_ApplicationFormSentCopyWithImpl<_$_ApplicationFormSent>(
+  _$$ApplicationFormSentImplCopyWith<_$ApplicationFormSentImpl> get copyWith =>
+      __$$ApplicationFormSentImplCopyWithImpl<_$ApplicationFormSentImpl>(
           this, _$identity);
 
   @override
@@ -285,7 +285,7 @@ abstract class _ApplicationFormSent implements ApplicationFormEvent {
       {required final int projectRoleId,
       required final String about,
       required final String personalQualities,
-      required final String experience}) = _$_ApplicationFormSent;
+      required final String experience}) = _$ApplicationFormSentImpl;
 
   @override
   int get projectRoleId;
@@ -297,7 +297,7 @@ abstract class _ApplicationFormSent implements ApplicationFormEvent {
   String get experience;
   @override
   @JsonKey(ignore: true)
-  _$$_ApplicationFormSentCopyWith<_$_ApplicationFormSent> get copyWith =>
+  _$$ApplicationFormSentImplCopyWith<_$ApplicationFormSentImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -375,25 +375,28 @@ class _$ApplicationFormStateCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_ApplicationFormInitialCopyWith<$Res> {
-  factory _$$_ApplicationFormInitialCopyWith(_$_ApplicationFormInitial value,
-          $Res Function(_$_ApplicationFormInitial) then) =
-      __$$_ApplicationFormInitialCopyWithImpl<$Res>;
+abstract class _$$ApplicationFormInitialImplCopyWith<$Res> {
+  factory _$$ApplicationFormInitialImplCopyWith(
+          _$ApplicationFormInitialImpl value,
+          $Res Function(_$ApplicationFormInitialImpl) then) =
+      __$$ApplicationFormInitialImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ApplicationFormInitialCopyWithImpl<$Res>
-    extends _$ApplicationFormStateCopyWithImpl<$Res, _$_ApplicationFormInitial>
-    implements _$$_ApplicationFormInitialCopyWith<$Res> {
-  __$$_ApplicationFormInitialCopyWithImpl(_$_ApplicationFormInitial _value,
-      $Res Function(_$_ApplicationFormInitial) _then)
+class __$$ApplicationFormInitialImplCopyWithImpl<$Res>
+    extends _$ApplicationFormStateCopyWithImpl<$Res,
+        _$ApplicationFormInitialImpl>
+    implements _$$ApplicationFormInitialImplCopyWith<$Res> {
+  __$$ApplicationFormInitialImplCopyWithImpl(
+      _$ApplicationFormInitialImpl _value,
+      $Res Function(_$ApplicationFormInitialImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ApplicationFormInitial implements _ApplicationFormInitial {
-  const _$_ApplicationFormInitial();
+class _$ApplicationFormInitialImpl implements _ApplicationFormInitial {
+  const _$ApplicationFormInitialImpl();
 
   @override
   String toString() {
@@ -401,10 +404,10 @@ class _$_ApplicationFormInitial implements _ApplicationFormInitial {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationFormInitial);
+            other is _$ApplicationFormInitialImpl);
   }
 
   @override
@@ -486,29 +489,32 @@ class _$_ApplicationFormInitial implements _ApplicationFormInitial {
 }
 
 abstract class _ApplicationFormInitial implements ApplicationFormState {
-  const factory _ApplicationFormInitial() = _$_ApplicationFormInitial;
+  const factory _ApplicationFormInitial() = _$ApplicationFormInitialImpl;
 }
 
 /// @nodoc
-abstract class _$$_ApplicationFormLoadingCopyWith<$Res> {
-  factory _$$_ApplicationFormLoadingCopyWith(_$_ApplicationFormLoading value,
-          $Res Function(_$_ApplicationFormLoading) then) =
-      __$$_ApplicationFormLoadingCopyWithImpl<$Res>;
+abstract class _$$ApplicationFormLoadingImplCopyWith<$Res> {
+  factory _$$ApplicationFormLoadingImplCopyWith(
+          _$ApplicationFormLoadingImpl value,
+          $Res Function(_$ApplicationFormLoadingImpl) then) =
+      __$$ApplicationFormLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ApplicationFormLoadingCopyWithImpl<$Res>
-    extends _$ApplicationFormStateCopyWithImpl<$Res, _$_ApplicationFormLoading>
-    implements _$$_ApplicationFormLoadingCopyWith<$Res> {
-  __$$_ApplicationFormLoadingCopyWithImpl(_$_ApplicationFormLoading _value,
-      $Res Function(_$_ApplicationFormLoading) _then)
+class __$$ApplicationFormLoadingImplCopyWithImpl<$Res>
+    extends _$ApplicationFormStateCopyWithImpl<$Res,
+        _$ApplicationFormLoadingImpl>
+    implements _$$ApplicationFormLoadingImplCopyWith<$Res> {
+  __$$ApplicationFormLoadingImplCopyWithImpl(
+      _$ApplicationFormLoadingImpl _value,
+      $Res Function(_$ApplicationFormLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ApplicationFormLoading implements _ApplicationFormLoading {
-  const _$_ApplicationFormLoading();
+class _$ApplicationFormLoadingImpl implements _ApplicationFormLoading {
+  const _$ApplicationFormLoadingImpl();
 
   @override
   String toString() {
@@ -516,10 +522,10 @@ class _$_ApplicationFormLoading implements _ApplicationFormLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationFormLoading);
+            other is _$ApplicationFormLoadingImpl);
   }
 
   @override
@@ -601,29 +607,32 @@ class _$_ApplicationFormLoading implements _ApplicationFormLoading {
 }
 
 abstract class _ApplicationFormLoading implements ApplicationFormState {
-  const factory _ApplicationFormLoading() = _$_ApplicationFormLoading;
+  const factory _ApplicationFormLoading() = _$ApplicationFormLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_ApplicationFormSuccessCopyWith<$Res> {
-  factory _$$_ApplicationFormSuccessCopyWith(_$_ApplicationFormSuccess value,
-          $Res Function(_$_ApplicationFormSuccess) then) =
-      __$$_ApplicationFormSuccessCopyWithImpl<$Res>;
+abstract class _$$ApplicationFormSuccessImplCopyWith<$Res> {
+  factory _$$ApplicationFormSuccessImplCopyWith(
+          _$ApplicationFormSuccessImpl value,
+          $Res Function(_$ApplicationFormSuccessImpl) then) =
+      __$$ApplicationFormSuccessImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ApplicationFormSuccessCopyWithImpl<$Res>
-    extends _$ApplicationFormStateCopyWithImpl<$Res, _$_ApplicationFormSuccess>
-    implements _$$_ApplicationFormSuccessCopyWith<$Res> {
-  __$$_ApplicationFormSuccessCopyWithImpl(_$_ApplicationFormSuccess _value,
-      $Res Function(_$_ApplicationFormSuccess) _then)
+class __$$ApplicationFormSuccessImplCopyWithImpl<$Res>
+    extends _$ApplicationFormStateCopyWithImpl<$Res,
+        _$ApplicationFormSuccessImpl>
+    implements _$$ApplicationFormSuccessImplCopyWith<$Res> {
+  __$$ApplicationFormSuccessImplCopyWithImpl(
+      _$ApplicationFormSuccessImpl _value,
+      $Res Function(_$ApplicationFormSuccessImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ApplicationFormSuccess implements _ApplicationFormSuccess {
-  const _$_ApplicationFormSuccess();
+class _$ApplicationFormSuccessImpl implements _ApplicationFormSuccess {
+  const _$ApplicationFormSuccessImpl();
 
   @override
   String toString() {
@@ -631,10 +640,10 @@ class _$_ApplicationFormSuccess implements _ApplicationFormSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationFormSuccess);
+            other is _$ApplicationFormSuccessImpl);
   }
 
   @override
@@ -716,29 +725,32 @@ class _$_ApplicationFormSuccess implements _ApplicationFormSuccess {
 }
 
 abstract class _ApplicationFormSuccess implements ApplicationFormState {
-  const factory _ApplicationFormSuccess() = _$_ApplicationFormSuccess;
+  const factory _ApplicationFormSuccess() = _$ApplicationFormSuccessImpl;
 }
 
 /// @nodoc
-abstract class _$$_ApplicationFormFailureCopyWith<$Res> {
-  factory _$$_ApplicationFormFailureCopyWith(_$_ApplicationFormFailure value,
-          $Res Function(_$_ApplicationFormFailure) then) =
-      __$$_ApplicationFormFailureCopyWithImpl<$Res>;
+abstract class _$$ApplicationFormFailureImplCopyWith<$Res> {
+  factory _$$ApplicationFormFailureImplCopyWith(
+          _$ApplicationFormFailureImpl value,
+          $Res Function(_$ApplicationFormFailureImpl) then) =
+      __$$ApplicationFormFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ApplicationFormFailureCopyWithImpl<$Res>
-    extends _$ApplicationFormStateCopyWithImpl<$Res, _$_ApplicationFormFailure>
-    implements _$$_ApplicationFormFailureCopyWith<$Res> {
-  __$$_ApplicationFormFailureCopyWithImpl(_$_ApplicationFormFailure _value,
-      $Res Function(_$_ApplicationFormFailure) _then)
+class __$$ApplicationFormFailureImplCopyWithImpl<$Res>
+    extends _$ApplicationFormStateCopyWithImpl<$Res,
+        _$ApplicationFormFailureImpl>
+    implements _$$ApplicationFormFailureImplCopyWith<$Res> {
+  __$$ApplicationFormFailureImplCopyWithImpl(
+      _$ApplicationFormFailureImpl _value,
+      $Res Function(_$ApplicationFormFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ApplicationFormFailure implements _ApplicationFormFailure {
-  const _$_ApplicationFormFailure();
+class _$ApplicationFormFailureImpl implements _ApplicationFormFailure {
+  const _$ApplicationFormFailureImpl();
 
   @override
   String toString() {
@@ -746,10 +758,10 @@ class _$_ApplicationFormFailure implements _ApplicationFormFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationFormFailure);
+            other is _$ApplicationFormFailureImpl);
   }
 
   @override
@@ -831,5 +843,5 @@ class _$_ApplicationFormFailure implements _ApplicationFormFailure {
 }
 
 abstract class _ApplicationFormFailure implements ApplicationFormState {
-  const factory _ApplicationFormFailure() = _$_ApplicationFormFailure;
+  const factory _ApplicationFormFailure() = _$ApplicationFormFailureImpl;
 }

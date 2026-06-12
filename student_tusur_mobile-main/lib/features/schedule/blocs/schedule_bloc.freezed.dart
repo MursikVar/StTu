@@ -12,7 +12,7 @@ part of 'schedule_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ScheduleEvent {
@@ -69,25 +69,25 @@ class _$ScheduleEventCopyWithImpl<$Res, $Val extends ScheduleEvent>
 }
 
 /// @nodoc
-abstract class _$$ScheduleLoadedCopyWith<$Res> {
-  factory _$$ScheduleLoadedCopyWith(
-          _$ScheduleLoaded value, $Res Function(_$ScheduleLoaded) then) =
-      __$$ScheduleLoadedCopyWithImpl<$Res>;
+abstract class _$$ScheduleLoadedImplCopyWith<$Res> {
+  factory _$$ScheduleLoadedImplCopyWith(_$ScheduleLoadedImpl value,
+          $Res Function(_$ScheduleLoadedImpl) then) =
+      __$$ScheduleLoadedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$ScheduleLoadedCopyWithImpl<$Res>
-    extends _$ScheduleEventCopyWithImpl<$Res, _$ScheduleLoaded>
-    implements _$$ScheduleLoadedCopyWith<$Res> {
-  __$$ScheduleLoadedCopyWithImpl(
-      _$ScheduleLoaded _value, $Res Function(_$ScheduleLoaded) _then)
+class __$$ScheduleLoadedImplCopyWithImpl<$Res>
+    extends _$ScheduleEventCopyWithImpl<$Res, _$ScheduleLoadedImpl>
+    implements _$$ScheduleLoadedImplCopyWith<$Res> {
+  __$$ScheduleLoadedImplCopyWithImpl(
+      _$ScheduleLoadedImpl _value, $Res Function(_$ScheduleLoadedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$ScheduleLoaded implements ScheduleLoaded {
-  const _$ScheduleLoaded();
+class _$ScheduleLoadedImpl implements ScheduleLoaded {
+  const _$ScheduleLoadedImpl();
 
   @override
   String toString() {
@@ -95,9 +95,9 @@ class _$ScheduleLoaded implements ScheduleLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$ScheduleLoaded);
+        (other.runtimeType == runtimeType && other is _$ScheduleLoadedImpl);
   }
 
   @override
@@ -161,7 +161,7 @@ class _$ScheduleLoaded implements ScheduleLoaded {
 }
 
 abstract class ScheduleLoaded implements ScheduleEvent {
-  const factory ScheduleLoaded() = _$ScheduleLoaded;
+  const factory ScheduleLoaded() = _$ScheduleLoadedImpl;
 }
 
 /// @nodoc
@@ -229,11 +229,11 @@ class _$ScheduleStateCopyWithImpl<$Res, $Val extends ScheduleState>
 }
 
 /// @nodoc
-abstract class _$$_ScheduleStateCopyWith<$Res>
+abstract class _$$ScheduleStateImplCopyWith<$Res>
     implements $ScheduleStateCopyWith<$Res> {
-  factory _$$_ScheduleStateCopyWith(
-          _$_ScheduleState value, $Res Function(_$_ScheduleState) then) =
-      __$$_ScheduleStateCopyWithImpl<$Res>;
+  factory _$$ScheduleStateImplCopyWith(
+          _$ScheduleStateImpl value, $Res Function(_$ScheduleStateImpl) then) =
+      __$$ScheduleStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -244,11 +244,11 @@ abstract class _$$_ScheduleStateCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ScheduleStateCopyWithImpl<$Res>
-    extends _$ScheduleStateCopyWithImpl<$Res, _$_ScheduleState>
-    implements _$$_ScheduleStateCopyWith<$Res> {
-  __$$_ScheduleStateCopyWithImpl(
-      _$_ScheduleState _value, $Res Function(_$_ScheduleState) _then)
+class __$$ScheduleStateImplCopyWithImpl<$Res>
+    extends _$ScheduleStateCopyWithImpl<$Res, _$ScheduleStateImpl>
+    implements _$$ScheduleStateImplCopyWith<$Res> {
+  __$$ScheduleStateImplCopyWithImpl(
+      _$ScheduleStateImpl _value, $Res Function(_$ScheduleStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -259,7 +259,7 @@ class __$$_ScheduleStateCopyWithImpl<$Res>
     Object? status = null,
     Object? weeks = null,
   }) {
-    return _then(_$_ScheduleState(
+    return _then(_$ScheduleStateImpl(
       lecturer: freezed == lecturer
           ? _value.lecturer
           : lecturer // ignore: cast_nullable_to_non_nullable
@@ -282,8 +282,8 @@ class __$$_ScheduleStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ScheduleState extends _ScheduleState {
-  const _$_ScheduleState(
+class _$ScheduleStateImpl extends _ScheduleState {
+  const _$ScheduleStateImpl(
       {this.lecturer,
       required this.group,
       required this.status,
@@ -312,10 +312,10 @@ class _$_ScheduleState extends _ScheduleState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ScheduleState &&
+            other is _$ScheduleStateImpl &&
             (identical(other.lecturer, lecturer) ||
                 other.lecturer == lecturer) &&
             (identical(other.group, group) || other.group == group) &&
@@ -330,8 +330,8 @@ class _$_ScheduleState extends _ScheduleState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ScheduleStateCopyWith<_$_ScheduleState> get copyWith =>
-      __$$_ScheduleStateCopyWithImpl<_$_ScheduleState>(this, _$identity);
+  _$$ScheduleStateImplCopyWith<_$ScheduleStateImpl> get copyWith =>
+      __$$ScheduleStateImplCopyWithImpl<_$ScheduleStateImpl>(this, _$identity);
 }
 
 abstract class _ScheduleState extends ScheduleState {
@@ -339,7 +339,7 @@ abstract class _ScheduleState extends ScheduleState {
       {final String? lecturer,
       required final String group,
       required final ScheduleStatus status,
-      final List<SchoolWeek> weeks}) = _$_ScheduleState;
+      final List<SchoolWeek> weeks}) = _$ScheduleStateImpl;
   const _ScheduleState._() : super._();
 
   @override
@@ -352,6 +352,6 @@ abstract class _ScheduleState extends ScheduleState {
   List<SchoolWeek> get weeks;
   @override
   @JsonKey(ignore: true)
-  _$$_ScheduleStateCopyWith<_$_ScheduleState> get copyWith =>
+  _$$ScheduleStateImplCopyWith<_$ScheduleStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

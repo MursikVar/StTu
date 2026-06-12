@@ -6,15 +6,16 @@ part of 'subject_areas_body_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_SubjectAreasBodyDto _$$_SubjectAreasBodyDtoFromJson(
+_$SubjectAreasBodyDtoImpl _$$SubjectAreasBodyDtoImplFromJson(
         Map<String, dynamic> json) =>
-    _$_SubjectAreasBodyDto(
-      subjectAreas:
-          (json['subjectAreas'] as List<dynamic>).map((e) => e as int).toList(),
+    _$SubjectAreasBodyDtoImpl(
+      subjectAreas: (json['subjectAreas'] as List<dynamic>)
+          .map((e) => (e as num).toInt())
+          .toList(),
     );
 
-Map<String, dynamic> _$$_SubjectAreasBodyDtoToJson(
-        _$_SubjectAreasBodyDto instance) =>
+Map<String, dynamic> _$$SubjectAreasBodyDtoImplToJson(
+        _$SubjectAreasBodyDtoImpl instance) =>
     <String, dynamic>{
       'subjectAreas': instance.subjectAreas,
     };

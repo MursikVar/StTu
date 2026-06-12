@@ -16,7 +16,9 @@ class _LoginFormState extends State<LoginForm> {
   Widget build(BuildContext context) {
     return BlocConsumer<LoginBloc, LoginState>(
       listener: (context, state) {
-        state.whenOrNull(success: _onSuccess);
+        state.whenOrNull(
+          codeSent: (email, password) => _navigateToTotp(email, password),
+        );
       },
       builder: (_, state) {
         return IgnorePointer(
@@ -101,4 +103,8 @@ class _LoginFormState extends State<LoginForm> {
   void _onSuccess() {
     context.replaceRoute(const RootRoute());
   }
+
+  void _navigateToTotp(String email, String password) {
+  context.pushRoute(EmailTotpRoute(email: email, password: password));
+}
 }

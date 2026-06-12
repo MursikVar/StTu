@@ -12,7 +12,7 @@ part of 'user_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$UserEvent {
@@ -86,25 +86,25 @@ class _$UserEventCopyWithImpl<$Res, $Val extends UserEvent>
 }
 
 /// @nodoc
-abstract class _$$_UserChangedEmailCopyWith<$Res> {
-  factory _$$_UserChangedEmailCopyWith(
-          _$_UserChangedEmail value, $Res Function(_$_UserChangedEmail) then) =
-      __$$_UserChangedEmailCopyWithImpl<$Res>;
+abstract class _$$UserChangedEmailImplCopyWith<$Res> {
+  factory _$$UserChangedEmailImplCopyWith(_$UserChangedEmailImpl value,
+          $Res Function(_$UserChangedEmailImpl) then) =
+      __$$UserChangedEmailImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_UserChangedEmailCopyWithImpl<$Res>
-    extends _$UserEventCopyWithImpl<$Res, _$_UserChangedEmail>
-    implements _$$_UserChangedEmailCopyWith<$Res> {
-  __$$_UserChangedEmailCopyWithImpl(
-      _$_UserChangedEmail _value, $Res Function(_$_UserChangedEmail) _then)
+class __$$UserChangedEmailImplCopyWithImpl<$Res>
+    extends _$UserEventCopyWithImpl<$Res, _$UserChangedEmailImpl>
+    implements _$$UserChangedEmailImplCopyWith<$Res> {
+  __$$UserChangedEmailImplCopyWithImpl(_$UserChangedEmailImpl _value,
+      $Res Function(_$UserChangedEmailImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_UserChangedEmail implements _UserChangedEmail {
-  const _$_UserChangedEmail();
+class _$UserChangedEmailImpl implements _UserChangedEmail {
+  const _$UserChangedEmailImpl();
 
   @override
   String toString() {
@@ -112,9 +112,9 @@ class _$_UserChangedEmail implements _UserChangedEmail {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_UserChangedEmail);
+        (other.runtimeType == runtimeType && other is _$UserChangedEmailImpl);
   }
 
   @override
@@ -196,29 +196,31 @@ class _$_UserChangedEmail implements _UserChangedEmail {
 }
 
 abstract class _UserChangedEmail implements UserEvent {
-  const factory _UserChangedEmail() = _$_UserChangedEmail;
+  const factory _UserChangedEmail() = _$UserChangedEmailImpl;
 }
 
 /// @nodoc
-abstract class _$$UserEventLogoutRequestedCopyWith<$Res> {
-  factory _$$UserEventLogoutRequestedCopyWith(_$UserEventLogoutRequested value,
-          $Res Function(_$UserEventLogoutRequested) then) =
-      __$$UserEventLogoutRequestedCopyWithImpl<$Res>;
+abstract class _$$UserEventLogoutRequestedImplCopyWith<$Res> {
+  factory _$$UserEventLogoutRequestedImplCopyWith(
+          _$UserEventLogoutRequestedImpl value,
+          $Res Function(_$UserEventLogoutRequestedImpl) then) =
+      __$$UserEventLogoutRequestedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$UserEventLogoutRequestedCopyWithImpl<$Res>
-    extends _$UserEventCopyWithImpl<$Res, _$UserEventLogoutRequested>
-    implements _$$UserEventLogoutRequestedCopyWith<$Res> {
-  __$$UserEventLogoutRequestedCopyWithImpl(_$UserEventLogoutRequested _value,
-      $Res Function(_$UserEventLogoutRequested) _then)
+class __$$UserEventLogoutRequestedImplCopyWithImpl<$Res>
+    extends _$UserEventCopyWithImpl<$Res, _$UserEventLogoutRequestedImpl>
+    implements _$$UserEventLogoutRequestedImplCopyWith<$Res> {
+  __$$UserEventLogoutRequestedImplCopyWithImpl(
+      _$UserEventLogoutRequestedImpl _value,
+      $Res Function(_$UserEventLogoutRequestedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$UserEventLogoutRequested implements UserEventLogoutRequested {
-  const _$UserEventLogoutRequested();
+class _$UserEventLogoutRequestedImpl implements UserEventLogoutRequested {
+  const _$UserEventLogoutRequestedImpl();
 
   @override
   String toString() {
@@ -226,10 +228,10 @@ class _$UserEventLogoutRequested implements UserEventLogoutRequested {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$UserEventLogoutRequested);
+            other is _$UserEventLogoutRequestedImpl);
   }
 
   @override
@@ -311,29 +313,31 @@ class _$UserEventLogoutRequested implements UserEventLogoutRequested {
 }
 
 abstract class UserEventLogoutRequested implements UserEvent {
-  const factory UserEventLogoutRequested() = _$UserEventLogoutRequested;
+  const factory UserEventLogoutRequested() = _$UserEventLogoutRequestedImpl;
 }
 
 /// @nodoc
-abstract class _$$UserEventDeleteRequestedCopyWith<$Res> {
-  factory _$$UserEventDeleteRequestedCopyWith(_$UserEventDeleteRequested value,
-          $Res Function(_$UserEventDeleteRequested) then) =
-      __$$UserEventDeleteRequestedCopyWithImpl<$Res>;
+abstract class _$$UserEventDeleteRequestedImplCopyWith<$Res> {
+  factory _$$UserEventDeleteRequestedImplCopyWith(
+          _$UserEventDeleteRequestedImpl value,
+          $Res Function(_$UserEventDeleteRequestedImpl) then) =
+      __$$UserEventDeleteRequestedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$UserEventDeleteRequestedCopyWithImpl<$Res>
-    extends _$UserEventCopyWithImpl<$Res, _$UserEventDeleteRequested>
-    implements _$$UserEventDeleteRequestedCopyWith<$Res> {
-  __$$UserEventDeleteRequestedCopyWithImpl(_$UserEventDeleteRequested _value,
-      $Res Function(_$UserEventDeleteRequested) _then)
+class __$$UserEventDeleteRequestedImplCopyWithImpl<$Res>
+    extends _$UserEventCopyWithImpl<$Res, _$UserEventDeleteRequestedImpl>
+    implements _$$UserEventDeleteRequestedImplCopyWith<$Res> {
+  __$$UserEventDeleteRequestedImplCopyWithImpl(
+      _$UserEventDeleteRequestedImpl _value,
+      $Res Function(_$UserEventDeleteRequestedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$UserEventDeleteRequested implements UserEventDeleteRequested {
-  const _$UserEventDeleteRequested();
+class _$UserEventDeleteRequestedImpl implements UserEventDeleteRequested {
+  const _$UserEventDeleteRequestedImpl();
 
   @override
   String toString() {
@@ -341,10 +345,10 @@ class _$UserEventDeleteRequested implements UserEventDeleteRequested {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$UserEventDeleteRequested);
+            other is _$UserEventDeleteRequestedImpl);
   }
 
   @override
@@ -426,29 +430,31 @@ class _$UserEventDeleteRequested implements UserEventDeleteRequested {
 }
 
 abstract class UserEventDeleteRequested implements UserEvent {
-  const factory UserEventDeleteRequested() = _$UserEventDeleteRequested;
+  const factory UserEventDeleteRequested() = _$UserEventDeleteRequestedImpl;
 }
 
 /// @nodoc
-abstract class _$$_UserEventSessionChangedCopyWith<$Res> {
-  factory _$$_UserEventSessionChangedCopyWith(_$_UserEventSessionChanged value,
-          $Res Function(_$_UserEventSessionChanged) then) =
-      __$$_UserEventSessionChangedCopyWithImpl<$Res>;
+abstract class _$$UserEventSessionChangedImplCopyWith<$Res> {
+  factory _$$UserEventSessionChangedImplCopyWith(
+          _$UserEventSessionChangedImpl value,
+          $Res Function(_$UserEventSessionChangedImpl) then) =
+      __$$UserEventSessionChangedImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_UserEventSessionChangedCopyWithImpl<$Res>
-    extends _$UserEventCopyWithImpl<$Res, _$_UserEventSessionChanged>
-    implements _$$_UserEventSessionChangedCopyWith<$Res> {
-  __$$_UserEventSessionChangedCopyWithImpl(_$_UserEventSessionChanged _value,
-      $Res Function(_$_UserEventSessionChanged) _then)
+class __$$UserEventSessionChangedImplCopyWithImpl<$Res>
+    extends _$UserEventCopyWithImpl<$Res, _$UserEventSessionChangedImpl>
+    implements _$$UserEventSessionChangedImplCopyWith<$Res> {
+  __$$UserEventSessionChangedImplCopyWithImpl(
+      _$UserEventSessionChangedImpl _value,
+      $Res Function(_$UserEventSessionChangedImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_UserEventSessionChanged implements _UserEventSessionChanged {
-  const _$_UserEventSessionChanged();
+class _$UserEventSessionChangedImpl implements _UserEventSessionChanged {
+  const _$UserEventSessionChangedImpl();
 
   @override
   String toString() {
@@ -456,10 +462,10 @@ class _$_UserEventSessionChanged implements _UserEventSessionChanged {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_UserEventSessionChanged);
+            other is _$UserEventSessionChangedImpl);
   }
 
   @override
@@ -541,7 +547,7 @@ class _$_UserEventSessionChanged implements _UserEventSessionChanged {
 }
 
 abstract class _UserEventSessionChanged implements UserEvent {
-  const factory _UserEventSessionChanged() = _$_UserEventSessionChanged;
+  const factory _UserEventSessionChanged() = _$UserEventSessionChangedImpl;
 }
 
 /// @nodoc
@@ -619,10 +625,11 @@ class _$UserStateCopyWithImpl<$Res, $Val extends UserState>
 }
 
 /// @nodoc
-abstract class _$$_UserStateCopyWith<$Res> implements $UserStateCopyWith<$Res> {
-  factory _$$_UserStateCopyWith(
-          _$_UserState value, $Res Function(_$_UserState) then) =
-      __$$_UserStateCopyWithImpl<$Res>;
+abstract class _$$UserStateImplCopyWith<$Res>
+    implements $UserStateCopyWith<$Res> {
+  factory _$$UserStateImplCopyWith(
+          _$UserStateImpl value, $Res Function(_$UserStateImpl) then) =
+      __$$UserStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -633,11 +640,11 @@ abstract class _$$_UserStateCopyWith<$Res> implements $UserStateCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_UserStateCopyWithImpl<$Res>
-    extends _$UserStateCopyWithImpl<$Res, _$_UserState>
-    implements _$$_UserStateCopyWith<$Res> {
-  __$$_UserStateCopyWithImpl(
-      _$_UserState _value, $Res Function(_$_UserState) _then)
+class __$$UserStateImplCopyWithImpl<$Res>
+    extends _$UserStateCopyWithImpl<$Res, _$UserStateImpl>
+    implements _$$UserStateImplCopyWith<$Res> {
+  __$$UserStateImplCopyWithImpl(
+      _$UserStateImpl _value, $Res Function(_$UserStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -648,7 +655,7 @@ class __$$_UserStateCopyWithImpl<$Res>
     Object? status = null,
     Object? isDeleting = null,
   }) {
-    return _then(_$_UserState(
+    return _then(_$UserStateImpl(
       user: freezed == user
           ? _value.user
           : user // ignore: cast_nullable_to_non_nullable
@@ -671,8 +678,8 @@ class __$$_UserStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_UserState implements _UserState {
-  const _$_UserState(
+class _$UserStateImpl implements _UserState {
+  const _$UserStateImpl(
       {this.user,
       this.error = '',
       this.status = UserStatus.unknown,
@@ -696,10 +703,10 @@ class _$_UserState implements _UserState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_UserState &&
+            other is _$UserStateImpl &&
             (identical(other.user, user) || other.user == user) &&
             (identical(other.error, error) || other.error == error) &&
             (identical(other.status, status) || other.status == status) &&
@@ -713,8 +720,8 @@ class _$_UserState implements _UserState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_UserStateCopyWith<_$_UserState> get copyWith =>
-      __$$_UserStateCopyWithImpl<_$_UserState>(this, _$identity);
+  _$$UserStateImplCopyWith<_$UserStateImpl> get copyWith =>
+      __$$UserStateImplCopyWithImpl<_$UserStateImpl>(this, _$identity);
 }
 
 abstract class _UserState implements UserState {
@@ -722,7 +729,7 @@ abstract class _UserState implements UserState {
       {final UserModel? user,
       final String error,
       final UserStatus status,
-      final bool isDeleting}) = _$_UserState;
+      final bool isDeleting}) = _$UserStateImpl;
 
   @override
   UserModel? get user;
@@ -734,6 +741,6 @@ abstract class _UserState implements UserState {
   bool get isDeleting;
   @override
   @JsonKey(ignore: true)
-  _$$_UserStateCopyWith<_$_UserState> get copyWith =>
+  _$$UserStateImplCopyWith<_$UserStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

@@ -6,9 +6,10 @@ part of 'project_details_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$_ProjectDetailsDto _$$_ProjectDetailsDtoFromJson(Map<String, dynamic> json) =>
-    _$_ProjectDetailsDto(
-      id: json['id'] as int,
+_$ProjectDetailsDtoImpl _$$ProjectDetailsDtoImplFromJson(
+        Map<String, dynamic> json) =>
+    _$ProjectDetailsDtoImpl(
+      id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       applicationDate: DateTime.parse(json['applicationDate'] as String),
       startDate: json['startDate'] == null
@@ -64,8 +65,8 @@ _$_ProjectDetailsDto _$$_ProjectDetailsDtoFromJson(Map<String, dynamic> json) =>
           const [],
     );
 
-Map<String, dynamic> _$$_ProjectDetailsDtoToJson(
-        _$_ProjectDetailsDto instance) =>
+Map<String, dynamic> _$$ProjectDetailsDtoImplToJson(
+        _$ProjectDetailsDtoImpl instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,

@@ -12,7 +12,7 @@ part of 'event_details_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$EventDetailsEvent {
@@ -89,22 +89,22 @@ class _$EventDetailsEventCopyWithImpl<$Res, $Val extends EventDetailsEvent>
 }
 
 /// @nodoc
-abstract class _$$_EventDetailsLoadedCopyWith<$Res>
+abstract class _$$EventDetailsLoadedImplCopyWith<$Res>
     implements $EventDetailsEventCopyWith<$Res> {
-  factory _$$_EventDetailsLoadedCopyWith(_$_EventDetailsLoaded value,
-          $Res Function(_$_EventDetailsLoaded) then) =
-      __$$_EventDetailsLoadedCopyWithImpl<$Res>;
+  factory _$$EventDetailsLoadedImplCopyWith(_$EventDetailsLoadedImpl value,
+          $Res Function(_$EventDetailsLoadedImpl) then) =
+      __$$EventDetailsLoadedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id});
 }
 
 /// @nodoc
-class __$$_EventDetailsLoadedCopyWithImpl<$Res>
-    extends _$EventDetailsEventCopyWithImpl<$Res, _$_EventDetailsLoaded>
-    implements _$$_EventDetailsLoadedCopyWith<$Res> {
-  __$$_EventDetailsLoadedCopyWithImpl(
-      _$_EventDetailsLoaded _value, $Res Function(_$_EventDetailsLoaded) _then)
+class __$$EventDetailsLoadedImplCopyWithImpl<$Res>
+    extends _$EventDetailsEventCopyWithImpl<$Res, _$EventDetailsLoadedImpl>
+    implements _$$EventDetailsLoadedImplCopyWith<$Res> {
+  __$$EventDetailsLoadedImplCopyWithImpl(_$EventDetailsLoadedImpl _value,
+      $Res Function(_$EventDetailsLoadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -112,7 +112,7 @@ class __$$_EventDetailsLoadedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_EventDetailsLoaded(
+    return _then(_$EventDetailsLoadedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -123,8 +123,8 @@ class __$$_EventDetailsLoadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_EventDetailsLoaded implements _EventDetailsLoaded {
-  const _$_EventDetailsLoaded(this.id);
+class _$EventDetailsLoadedImpl implements _EventDetailsLoaded {
+  const _$EventDetailsLoadedImpl(this.id);
 
   @override
   final String id;
@@ -135,10 +135,10 @@ class _$_EventDetailsLoaded implements _EventDetailsLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_EventDetailsLoaded &&
+            other is _$EventDetailsLoadedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -148,8 +148,8 @@ class _$_EventDetailsLoaded implements _EventDetailsLoaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_EventDetailsLoadedCopyWith<_$_EventDetailsLoaded> get copyWith =>
-      __$$_EventDetailsLoadedCopyWithImpl<_$_EventDetailsLoaded>(
+  _$$EventDetailsLoadedImplCopyWith<_$EventDetailsLoadedImpl> get copyWith =>
+      __$$EventDetailsLoadedImplCopyWithImpl<_$EventDetailsLoadedImpl>(
           this, _$identity);
 
   @override
@@ -210,13 +210,13 @@ class _$_EventDetailsLoaded implements _EventDetailsLoaded {
 }
 
 abstract class _EventDetailsLoaded implements EventDetailsEvent {
-  const factory _EventDetailsLoaded(final String id) = _$_EventDetailsLoaded;
+  const factory _EventDetailsLoaded(final String id) = _$EventDetailsLoadedImpl;
 
   @override
   String get id;
   @override
   @JsonKey(ignore: true)
-  _$$_EventDetailsLoadedCopyWith<_$_EventDetailsLoaded> get copyWith =>
+  _$$EventDetailsLoadedImplCopyWith<_$EventDetailsLoadedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -293,25 +293,25 @@ class _$EventDetailsStateCopyWithImpl<$Res, $Val extends EventDetailsState>
 }
 
 /// @nodoc
-abstract class _$$_EventDetailsInitialCopyWith<$Res> {
-  factory _$$_EventDetailsInitialCopyWith(_$_EventDetailsInitial value,
-          $Res Function(_$_EventDetailsInitial) then) =
-      __$$_EventDetailsInitialCopyWithImpl<$Res>;
+abstract class _$$EventDetailsInitialImplCopyWith<$Res> {
+  factory _$$EventDetailsInitialImplCopyWith(_$EventDetailsInitialImpl value,
+          $Res Function(_$EventDetailsInitialImpl) then) =
+      __$$EventDetailsInitialImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_EventDetailsInitialCopyWithImpl<$Res>
-    extends _$EventDetailsStateCopyWithImpl<$Res, _$_EventDetailsInitial>
-    implements _$$_EventDetailsInitialCopyWith<$Res> {
-  __$$_EventDetailsInitialCopyWithImpl(_$_EventDetailsInitial _value,
-      $Res Function(_$_EventDetailsInitial) _then)
+class __$$EventDetailsInitialImplCopyWithImpl<$Res>
+    extends _$EventDetailsStateCopyWithImpl<$Res, _$EventDetailsInitialImpl>
+    implements _$$EventDetailsInitialImplCopyWith<$Res> {
+  __$$EventDetailsInitialImplCopyWithImpl(_$EventDetailsInitialImpl _value,
+      $Res Function(_$EventDetailsInitialImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_EventDetailsInitial implements _EventDetailsInitial {
-  const _$_EventDetailsInitial();
+class _$EventDetailsInitialImpl implements _EventDetailsInitial {
+  const _$EventDetailsInitialImpl();
 
   @override
   String toString() {
@@ -319,9 +319,10 @@ class _$_EventDetailsInitial implements _EventDetailsInitial {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_EventDetailsInitial);
+        (other.runtimeType == runtimeType &&
+            other is _$EventDetailsInitialImpl);
   }
 
   @override
@@ -403,29 +404,29 @@ class _$_EventDetailsInitial implements _EventDetailsInitial {
 }
 
 abstract class _EventDetailsInitial implements EventDetailsState {
-  const factory _EventDetailsInitial() = _$_EventDetailsInitial;
+  const factory _EventDetailsInitial() = _$EventDetailsInitialImpl;
 }
 
 /// @nodoc
-abstract class _$$_EventDetailsLoadingCopyWith<$Res> {
-  factory _$$_EventDetailsLoadingCopyWith(_$_EventDetailsLoading value,
-          $Res Function(_$_EventDetailsLoading) then) =
-      __$$_EventDetailsLoadingCopyWithImpl<$Res>;
+abstract class _$$EventDetailsLoadingImplCopyWith<$Res> {
+  factory _$$EventDetailsLoadingImplCopyWith(_$EventDetailsLoadingImpl value,
+          $Res Function(_$EventDetailsLoadingImpl) then) =
+      __$$EventDetailsLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_EventDetailsLoadingCopyWithImpl<$Res>
-    extends _$EventDetailsStateCopyWithImpl<$Res, _$_EventDetailsLoading>
-    implements _$$_EventDetailsLoadingCopyWith<$Res> {
-  __$$_EventDetailsLoadingCopyWithImpl(_$_EventDetailsLoading _value,
-      $Res Function(_$_EventDetailsLoading) _then)
+class __$$EventDetailsLoadingImplCopyWithImpl<$Res>
+    extends _$EventDetailsStateCopyWithImpl<$Res, _$EventDetailsLoadingImpl>
+    implements _$$EventDetailsLoadingImplCopyWith<$Res> {
+  __$$EventDetailsLoadingImplCopyWithImpl(_$EventDetailsLoadingImpl _value,
+      $Res Function(_$EventDetailsLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_EventDetailsLoading implements _EventDetailsLoading {
-  const _$_EventDetailsLoading();
+class _$EventDetailsLoadingImpl implements _EventDetailsLoading {
+  const _$EventDetailsLoadingImpl();
 
   @override
   String toString() {
@@ -433,9 +434,10 @@ class _$_EventDetailsLoading implements _EventDetailsLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_EventDetailsLoading);
+        (other.runtimeType == runtimeType &&
+            other is _$EventDetailsLoadingImpl);
   }
 
   @override
@@ -517,29 +519,29 @@ class _$_EventDetailsLoading implements _EventDetailsLoading {
 }
 
 abstract class _EventDetailsLoading implements EventDetailsState {
-  const factory _EventDetailsLoading() = _$_EventDetailsLoading;
+  const factory _EventDetailsLoading() = _$EventDetailsLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_EventDetailsErrorCopyWith<$Res> {
-  factory _$$_EventDetailsErrorCopyWith(_$_EventDetailsError value,
-          $Res Function(_$_EventDetailsError) then) =
-      __$$_EventDetailsErrorCopyWithImpl<$Res>;
+abstract class _$$EventDetailsErrorImplCopyWith<$Res> {
+  factory _$$EventDetailsErrorImplCopyWith(_$EventDetailsErrorImpl value,
+          $Res Function(_$EventDetailsErrorImpl) then) =
+      __$$EventDetailsErrorImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_EventDetailsErrorCopyWithImpl<$Res>
-    extends _$EventDetailsStateCopyWithImpl<$Res, _$_EventDetailsError>
-    implements _$$_EventDetailsErrorCopyWith<$Res> {
-  __$$_EventDetailsErrorCopyWithImpl(
-      _$_EventDetailsError _value, $Res Function(_$_EventDetailsError) _then)
+class __$$EventDetailsErrorImplCopyWithImpl<$Res>
+    extends _$EventDetailsStateCopyWithImpl<$Res, _$EventDetailsErrorImpl>
+    implements _$$EventDetailsErrorImplCopyWith<$Res> {
+  __$$EventDetailsErrorImplCopyWithImpl(_$EventDetailsErrorImpl _value,
+      $Res Function(_$EventDetailsErrorImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_EventDetailsError implements _EventDetailsError {
-  const _$_EventDetailsError();
+class _$EventDetailsErrorImpl implements _EventDetailsError {
+  const _$EventDetailsErrorImpl();
 
   @override
   String toString() {
@@ -547,9 +549,9 @@ class _$_EventDetailsError implements _EventDetailsError {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_EventDetailsError);
+        (other.runtimeType == runtimeType && other is _$EventDetailsErrorImpl);
   }
 
   @override
@@ -631,14 +633,14 @@ class _$_EventDetailsError implements _EventDetailsError {
 }
 
 abstract class _EventDetailsError implements EventDetailsState {
-  const factory _EventDetailsError() = _$_EventDetailsError;
+  const factory _EventDetailsError() = _$EventDetailsErrorImpl;
 }
 
 /// @nodoc
-abstract class _$$_EventDetailsSuccessCopyWith<$Res> {
-  factory _$$_EventDetailsSuccessCopyWith(_$_EventDetailsSuccess value,
-          $Res Function(_$_EventDetailsSuccess) then) =
-      __$$_EventDetailsSuccessCopyWithImpl<$Res>;
+abstract class _$$EventDetailsSuccessImplCopyWith<$Res> {
+  factory _$$EventDetailsSuccessImplCopyWith(_$EventDetailsSuccessImpl value,
+          $Res Function(_$EventDetailsSuccessImpl) then) =
+      __$$EventDetailsSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call({EventModel event});
 
@@ -646,11 +648,11 @@ abstract class _$$_EventDetailsSuccessCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_EventDetailsSuccessCopyWithImpl<$Res>
-    extends _$EventDetailsStateCopyWithImpl<$Res, _$_EventDetailsSuccess>
-    implements _$$_EventDetailsSuccessCopyWith<$Res> {
-  __$$_EventDetailsSuccessCopyWithImpl(_$_EventDetailsSuccess _value,
-      $Res Function(_$_EventDetailsSuccess) _then)
+class __$$EventDetailsSuccessImplCopyWithImpl<$Res>
+    extends _$EventDetailsStateCopyWithImpl<$Res, _$EventDetailsSuccessImpl>
+    implements _$$EventDetailsSuccessImplCopyWith<$Res> {
+  __$$EventDetailsSuccessImplCopyWithImpl(_$EventDetailsSuccessImpl _value,
+      $Res Function(_$EventDetailsSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -658,7 +660,7 @@ class __$$_EventDetailsSuccessCopyWithImpl<$Res>
   $Res call({
     Object? event = null,
   }) {
-    return _then(_$_EventDetailsSuccess(
+    return _then(_$EventDetailsSuccessImpl(
       null == event
           ? _value.event
           : event // ignore: cast_nullable_to_non_nullable
@@ -677,8 +679,8 @@ class __$$_EventDetailsSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_EventDetailsSuccess implements _EventDetailsSuccess {
-  const _$_EventDetailsSuccess(this.event);
+class _$EventDetailsSuccessImpl implements _EventDetailsSuccess {
+  const _$EventDetailsSuccessImpl(this.event);
 
   @override
   final EventModel event;
@@ -689,10 +691,10 @@ class _$_EventDetailsSuccess implements _EventDetailsSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_EventDetailsSuccess &&
+            other is _$EventDetailsSuccessImpl &&
             (identical(other.event, event) || other.event == event));
   }
 
@@ -702,8 +704,8 @@ class _$_EventDetailsSuccess implements _EventDetailsSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_EventDetailsSuccessCopyWith<_$_EventDetailsSuccess> get copyWith =>
-      __$$_EventDetailsSuccessCopyWithImpl<_$_EventDetailsSuccess>(
+  _$$EventDetailsSuccessImplCopyWith<_$EventDetailsSuccessImpl> get copyWith =>
+      __$$EventDetailsSuccessImplCopyWithImpl<_$EventDetailsSuccessImpl>(
           this, _$identity);
 
   @override
@@ -783,10 +785,10 @@ class _$_EventDetailsSuccess implements _EventDetailsSuccess {
 
 abstract class _EventDetailsSuccess implements EventDetailsState {
   const factory _EventDetailsSuccess(final EventModel event) =
-      _$_EventDetailsSuccess;
+      _$EventDetailsSuccessImpl;
 
   EventModel get event;
   @JsonKey(ignore: true)
-  _$$_EventDetailsSuccessCopyWith<_$_EventDetailsSuccess> get copyWith =>
+  _$$EventDetailsSuccessImplCopyWith<_$EventDetailsSuccessImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

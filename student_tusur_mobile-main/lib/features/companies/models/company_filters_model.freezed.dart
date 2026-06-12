@@ -12,7 +12,7 @@ part of 'company_filters_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$CompanyFiltersModel {
@@ -72,11 +72,11 @@ class _$CompanyFiltersModelCopyWithImpl<$Res, $Val extends CompanyFiltersModel>
 }
 
 /// @nodoc
-abstract class _$$_CompanyFiltersModelCopyWith<$Res>
+abstract class _$$CompanyFiltersModelImplCopyWith<$Res>
     implements $CompanyFiltersModelCopyWith<$Res> {
-  factory _$$_CompanyFiltersModelCopyWith(_$_CompanyFiltersModel value,
-          $Res Function(_$_CompanyFiltersModel) then) =
-      __$$_CompanyFiltersModelCopyWithImpl<$Res>;
+  factory _$$CompanyFiltersModelImplCopyWith(_$CompanyFiltersModelImpl value,
+          $Res Function(_$CompanyFiltersModelImpl) then) =
+      __$$CompanyFiltersModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -86,11 +86,11 @@ abstract class _$$_CompanyFiltersModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CompanyFiltersModelCopyWithImpl<$Res>
-    extends _$CompanyFiltersModelCopyWithImpl<$Res, _$_CompanyFiltersModel>
-    implements _$$_CompanyFiltersModelCopyWith<$Res> {
-  __$$_CompanyFiltersModelCopyWithImpl(_$_CompanyFiltersModel _value,
-      $Res Function(_$_CompanyFiltersModel) _then)
+class __$$CompanyFiltersModelImplCopyWithImpl<$Res>
+    extends _$CompanyFiltersModelCopyWithImpl<$Res, _$CompanyFiltersModelImpl>
+    implements _$$CompanyFiltersModelImplCopyWith<$Res> {
+  __$$CompanyFiltersModelImplCopyWithImpl(_$CompanyFiltersModelImpl _value,
+      $Res Function(_$CompanyFiltersModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -100,7 +100,7 @@ class __$$_CompanyFiltersModelCopyWithImpl<$Res>
     Object? underRecruitment = null,
     Object? hasAccreditation = null,
   }) {
-    return _then(_$_CompanyFiltersModel(
+    return _then(_$CompanyFiltersModelImpl(
       activityTypes: null == activityTypes
           ? _value._activityTypes
           : activityTypes // ignore: cast_nullable_to_non_nullable
@@ -119,8 +119,8 @@ class __$$_CompanyFiltersModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CompanyFiltersModel extends _CompanyFiltersModel {
-  const _$_CompanyFiltersModel(
+class _$CompanyFiltersModelImpl extends _CompanyFiltersModel {
+  const _$CompanyFiltersModelImpl(
       {final List<FilterItemModel> activityTypes = const [],
       this.underRecruitment = false,
       this.hasAccreditation = false})
@@ -149,10 +149,10 @@ class _$_CompanyFiltersModel extends _CompanyFiltersModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompanyFiltersModel &&
+            other is _$CompanyFiltersModelImpl &&
             const DeepCollectionEquality()
                 .equals(other._activityTypes, _activityTypes) &&
             (identical(other.underRecruitment, underRecruitment) ||
@@ -171,8 +171,8 @@ class _$_CompanyFiltersModel extends _CompanyFiltersModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompanyFiltersModelCopyWith<_$_CompanyFiltersModel> get copyWith =>
-      __$$_CompanyFiltersModelCopyWithImpl<_$_CompanyFiltersModel>(
+  _$$CompanyFiltersModelImplCopyWith<_$CompanyFiltersModelImpl> get copyWith =>
+      __$$CompanyFiltersModelImplCopyWithImpl<_$CompanyFiltersModelImpl>(
           this, _$identity);
 }
 
@@ -180,7 +180,7 @@ abstract class _CompanyFiltersModel extends CompanyFiltersModel {
   const factory _CompanyFiltersModel(
       {final List<FilterItemModel> activityTypes,
       final bool underRecruitment,
-      final bool hasAccreditation}) = _$_CompanyFiltersModel;
+      final bool hasAccreditation}) = _$CompanyFiltersModelImpl;
   const _CompanyFiltersModel._() : super._();
 
   @override
@@ -191,6 +191,6 @@ abstract class _CompanyFiltersModel extends CompanyFiltersModel {
   bool get hasAccreditation;
   @override
   @JsonKey(ignore: true)
-  _$$_CompanyFiltersModelCopyWith<_$_CompanyFiltersModel> get copyWith =>
+  _$$CompanyFiltersModelImplCopyWith<_$CompanyFiltersModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

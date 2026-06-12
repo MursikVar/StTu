@@ -12,7 +12,7 @@ part of 'curriculum_check_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 CurriculumCheckDto _$CurriculumCheckDtoFromJson(Map<String, dynamic> json) {
   return _CurriculumCheckDto.fromJson(json);
@@ -68,22 +68,22 @@ class _$CurriculumCheckDtoCopyWithImpl<$Res, $Val extends CurriculumCheckDto>
 }
 
 /// @nodoc
-abstract class _$$_CurriculumCheckDtoCopyWith<$Res>
+abstract class _$$CurriculumCheckDtoImplCopyWith<$Res>
     implements $CurriculumCheckDtoCopyWith<$Res> {
-  factory _$$_CurriculumCheckDtoCopyWith(_$_CurriculumCheckDto value,
-          $Res Function(_$_CurriculumCheckDto) then) =
-      __$$_CurriculumCheckDtoCopyWithImpl<$Res>;
+  factory _$$CurriculumCheckDtoImplCopyWith(_$CurriculumCheckDtoImpl value,
+          $Res Function(_$CurriculumCheckDtoImpl) then) =
+      __$$CurriculumCheckDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String content, int semesterNumber});
 }
 
 /// @nodoc
-class __$$_CurriculumCheckDtoCopyWithImpl<$Res>
-    extends _$CurriculumCheckDtoCopyWithImpl<$Res, _$_CurriculumCheckDto>
-    implements _$$_CurriculumCheckDtoCopyWith<$Res> {
-  __$$_CurriculumCheckDtoCopyWithImpl(
-      _$_CurriculumCheckDto _value, $Res Function(_$_CurriculumCheckDto) _then)
+class __$$CurriculumCheckDtoImplCopyWithImpl<$Res>
+    extends _$CurriculumCheckDtoCopyWithImpl<$Res, _$CurriculumCheckDtoImpl>
+    implements _$$CurriculumCheckDtoImplCopyWith<$Res> {
+  __$$CurriculumCheckDtoImplCopyWithImpl(_$CurriculumCheckDtoImpl _value,
+      $Res Function(_$CurriculumCheckDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -92,7 +92,7 @@ class __$$_CurriculumCheckDtoCopyWithImpl<$Res>
     Object? content = null,
     Object? semesterNumber = null,
   }) {
-    return _then(_$_CurriculumCheckDto(
+    return _then(_$CurriculumCheckDtoImpl(
       content: null == content
           ? _value.content
           : content // ignore: cast_nullable_to_non_nullable
@@ -107,13 +107,13 @@ class __$$_CurriculumCheckDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_CurriculumCheckDto extends _CurriculumCheckDto {
-  const _$_CurriculumCheckDto(
+class _$CurriculumCheckDtoImpl extends _CurriculumCheckDto {
+  const _$CurriculumCheckDtoImpl(
       {required this.content, required this.semesterNumber})
       : super._();
 
-  factory _$_CurriculumCheckDto.fromJson(Map<String, dynamic> json) =>
-      _$$_CurriculumCheckDtoFromJson(json);
+  factory _$CurriculumCheckDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$CurriculumCheckDtoImplFromJson(json);
 
   @override
   final String content;
@@ -126,10 +126,10 @@ class _$_CurriculumCheckDto extends _CurriculumCheckDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CurriculumCheckDto &&
+            other is _$CurriculumCheckDtoImpl &&
             (identical(other.content, content) || other.content == content) &&
             (identical(other.semesterNumber, semesterNumber) ||
                 other.semesterNumber == semesterNumber));
@@ -142,13 +142,13 @@ class _$_CurriculumCheckDto extends _CurriculumCheckDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CurriculumCheckDtoCopyWith<_$_CurriculumCheckDto> get copyWith =>
-      __$$_CurriculumCheckDtoCopyWithImpl<_$_CurriculumCheckDto>(
+  _$$CurriculumCheckDtoImplCopyWith<_$CurriculumCheckDtoImpl> get copyWith =>
+      __$$CurriculumCheckDtoImplCopyWithImpl<_$CurriculumCheckDtoImpl>(
           this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_CurriculumCheckDtoToJson(
+    return _$$CurriculumCheckDtoImplToJson(
       this,
     );
   }
@@ -157,11 +157,11 @@ class _$_CurriculumCheckDto extends _CurriculumCheckDto {
 abstract class _CurriculumCheckDto extends CurriculumCheckDto {
   const factory _CurriculumCheckDto(
       {required final String content,
-      required final int semesterNumber}) = _$_CurriculumCheckDto;
+      required final int semesterNumber}) = _$CurriculumCheckDtoImpl;
   const _CurriculumCheckDto._() : super._();
 
   factory _CurriculumCheckDto.fromJson(Map<String, dynamic> json) =
-      _$_CurriculumCheckDto.fromJson;
+      _$CurriculumCheckDtoImpl.fromJson;
 
   @override
   String get content;
@@ -169,6 +169,6 @@ abstract class _CurriculumCheckDto extends CurriculumCheckDto {
   int get semesterNumber;
   @override
   @JsonKey(ignore: true)
-  _$$_CurriculumCheckDtoCopyWith<_$_CurriculumCheckDto> get copyWith =>
+  _$$CurriculumCheckDtoImplCopyWith<_$CurriculumCheckDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

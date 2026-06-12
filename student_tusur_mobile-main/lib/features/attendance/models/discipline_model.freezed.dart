@@ -12,7 +12,7 @@ part of 'discipline_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$DisciplineModel {
@@ -69,22 +69,22 @@ class _$DisciplineModelCopyWithImpl<$Res, $Val extends DisciplineModel>
 }
 
 /// @nodoc
-abstract class _$$_DisciplineModelCopyWith<$Res>
+abstract class _$$DisciplineModelImplCopyWith<$Res>
     implements $DisciplineModelCopyWith<$Res> {
-  factory _$$_DisciplineModelCopyWith(
-          _$_DisciplineModel value, $Res Function(_$_DisciplineModel) then) =
-      __$$_DisciplineModelCopyWithImpl<$Res>;
+  factory _$$DisciplineModelImplCopyWith(_$DisciplineModelImpl value,
+          $Res Function(_$DisciplineModelImpl) then) =
+      __$$DisciplineModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String title, String description, double percent});
 }
 
 /// @nodoc
-class __$$_DisciplineModelCopyWithImpl<$Res>
-    extends _$DisciplineModelCopyWithImpl<$Res, _$_DisciplineModel>
-    implements _$$_DisciplineModelCopyWith<$Res> {
-  __$$_DisciplineModelCopyWithImpl(
-      _$_DisciplineModel _value, $Res Function(_$_DisciplineModel) _then)
+class __$$DisciplineModelImplCopyWithImpl<$Res>
+    extends _$DisciplineModelCopyWithImpl<$Res, _$DisciplineModelImpl>
+    implements _$$DisciplineModelImplCopyWith<$Res> {
+  __$$DisciplineModelImplCopyWithImpl(
+      _$DisciplineModelImpl _value, $Res Function(_$DisciplineModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -94,7 +94,7 @@ class __$$_DisciplineModelCopyWithImpl<$Res>
     Object? description = null,
     Object? percent = null,
   }) {
-    return _then(_$_DisciplineModel(
+    return _then(_$DisciplineModelImpl(
       title: null == title
           ? _value.title
           : title // ignore: cast_nullable_to_non_nullable
@@ -113,8 +113,8 @@ class __$$_DisciplineModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_DisciplineModel implements _DisciplineModel {
-  const _$_DisciplineModel(
+class _$DisciplineModelImpl implements _DisciplineModel {
+  const _$DisciplineModelImpl(
       {required this.title, this.description = '', required this.percent});
 
   @override
@@ -131,10 +131,10 @@ class _$_DisciplineModel implements _DisciplineModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_DisciplineModel &&
+            other is _$DisciplineModelImpl &&
             (identical(other.title, title) || other.title == title) &&
             (identical(other.description, description) ||
                 other.description == description) &&
@@ -147,15 +147,16 @@ class _$_DisciplineModel implements _DisciplineModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_DisciplineModelCopyWith<_$_DisciplineModel> get copyWith =>
-      __$$_DisciplineModelCopyWithImpl<_$_DisciplineModel>(this, _$identity);
+  _$$DisciplineModelImplCopyWith<_$DisciplineModelImpl> get copyWith =>
+      __$$DisciplineModelImplCopyWithImpl<_$DisciplineModelImpl>(
+          this, _$identity);
 }
 
 abstract class _DisciplineModel implements DisciplineModel {
   const factory _DisciplineModel(
       {required final String title,
       final String description,
-      required final double percent}) = _$_DisciplineModel;
+      required final double percent}) = _$DisciplineModelImpl;
 
   @override
   String get title;
@@ -165,6 +166,6 @@ abstract class _DisciplineModel implements DisciplineModel {
   double get percent;
   @override
   @JsonKey(ignore: true)
-  _$$_DisciplineModelCopyWith<_$_DisciplineModel> get copyWith =>
+  _$$DisciplineModelImplCopyWith<_$DisciplineModelImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

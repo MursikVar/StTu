@@ -12,7 +12,7 @@ part of 'academic_performance_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$AcademicPerformanceEvent {
@@ -80,23 +80,23 @@ class _$AcademicPerformanceEventCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_AcademicPerformanceLoadedCopyWith<$Res> {
-  factory _$$_AcademicPerformanceLoadedCopyWith(
-          _$_AcademicPerformanceLoaded value,
-          $Res Function(_$_AcademicPerformanceLoaded) then) =
-      __$$_AcademicPerformanceLoadedCopyWithImpl<$Res>;
+abstract class _$$AcademicPerformanceLoadedImplCopyWith<$Res> {
+  factory _$$AcademicPerformanceLoadedImplCopyWith(
+          _$AcademicPerformanceLoadedImpl value,
+          $Res Function(_$AcademicPerformanceLoadedImpl) then) =
+      __$$AcademicPerformanceLoadedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String id});
 }
 
 /// @nodoc
-class __$$_AcademicPerformanceLoadedCopyWithImpl<$Res>
+class __$$AcademicPerformanceLoadedImplCopyWithImpl<$Res>
     extends _$AcademicPerformanceEventCopyWithImpl<$Res,
-        _$_AcademicPerformanceLoaded>
-    implements _$$_AcademicPerformanceLoadedCopyWith<$Res> {
-  __$$_AcademicPerformanceLoadedCopyWithImpl(
-      _$_AcademicPerformanceLoaded _value,
-      $Res Function(_$_AcademicPerformanceLoaded) _then)
+        _$AcademicPerformanceLoadedImpl>
+    implements _$$AcademicPerformanceLoadedImplCopyWith<$Res> {
+  __$$AcademicPerformanceLoadedImplCopyWithImpl(
+      _$AcademicPerformanceLoadedImpl _value,
+      $Res Function(_$AcademicPerformanceLoadedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -104,7 +104,7 @@ class __$$_AcademicPerformanceLoadedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_AcademicPerformanceLoaded(
+    return _then(_$AcademicPerformanceLoadedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -115,8 +115,8 @@ class __$$_AcademicPerformanceLoadedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AcademicPerformanceLoaded implements _AcademicPerformanceLoaded {
-  const _$_AcademicPerformanceLoaded(this.id);
+class _$AcademicPerformanceLoadedImpl implements _AcademicPerformanceLoaded {
+  const _$AcademicPerformanceLoadedImpl(this.id);
 
   @override
   final String id;
@@ -127,10 +127,10 @@ class _$_AcademicPerformanceLoaded implements _AcademicPerformanceLoaded {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AcademicPerformanceLoaded &&
+            other is _$AcademicPerformanceLoadedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -140,9 +140,9 @@ class _$_AcademicPerformanceLoaded implements _AcademicPerformanceLoaded {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AcademicPerformanceLoadedCopyWith<_$_AcademicPerformanceLoaded>
-      get copyWith => __$$_AcademicPerformanceLoadedCopyWithImpl<
-          _$_AcademicPerformanceLoaded>(this, _$identity);
+  _$$AcademicPerformanceLoadedImplCopyWith<_$AcademicPerformanceLoadedImpl>
+      get copyWith => __$$AcademicPerformanceLoadedImplCopyWithImpl<
+          _$AcademicPerformanceLoadedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -213,20 +213,20 @@ class _$_AcademicPerformanceLoaded implements _AcademicPerformanceLoaded {
 
 abstract class _AcademicPerformanceLoaded implements AcademicPerformanceEvent {
   const factory _AcademicPerformanceLoaded(final String id) =
-      _$_AcademicPerformanceLoaded;
+      _$AcademicPerformanceLoadedImpl;
 
   String get id;
   @JsonKey(ignore: true)
-  _$$_AcademicPerformanceLoadedCopyWith<_$_AcademicPerformanceLoaded>
+  _$$AcademicPerformanceLoadedImplCopyWith<_$AcademicPerformanceLoadedImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_AcademicPerformanceSwitchedSemesterCopyWith<$Res> {
-  factory _$$_AcademicPerformanceSwitchedSemesterCopyWith(
-          _$_AcademicPerformanceSwitchedSemester value,
-          $Res Function(_$_AcademicPerformanceSwitchedSemester) then) =
-      __$$_AcademicPerformanceSwitchedSemesterCopyWithImpl<$Res>;
+abstract class _$$AcademicPerformanceSwitchedSemesterImplCopyWith<$Res> {
+  factory _$$AcademicPerformanceSwitchedSemesterImplCopyWith(
+          _$AcademicPerformanceSwitchedSemesterImpl value,
+          $Res Function(_$AcademicPerformanceSwitchedSemesterImpl) then) =
+      __$$AcademicPerformanceSwitchedSemesterImplCopyWithImpl<$Res>;
   @useResult
   $Res call({PerformanceSemesterModel newSemester});
 
@@ -234,13 +234,13 @@ abstract class _$$_AcademicPerformanceSwitchedSemesterCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_AcademicPerformanceSwitchedSemesterCopyWithImpl<$Res>
+class __$$AcademicPerformanceSwitchedSemesterImplCopyWithImpl<$Res>
     extends _$AcademicPerformanceEventCopyWithImpl<$Res,
-        _$_AcademicPerformanceSwitchedSemester>
-    implements _$$_AcademicPerformanceSwitchedSemesterCopyWith<$Res> {
-  __$$_AcademicPerformanceSwitchedSemesterCopyWithImpl(
-      _$_AcademicPerformanceSwitchedSemester _value,
-      $Res Function(_$_AcademicPerformanceSwitchedSemester) _then)
+        _$AcademicPerformanceSwitchedSemesterImpl>
+    implements _$$AcademicPerformanceSwitchedSemesterImplCopyWith<$Res> {
+  __$$AcademicPerformanceSwitchedSemesterImplCopyWithImpl(
+      _$AcademicPerformanceSwitchedSemesterImpl _value,
+      $Res Function(_$AcademicPerformanceSwitchedSemesterImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -248,7 +248,7 @@ class __$$_AcademicPerformanceSwitchedSemesterCopyWithImpl<$Res>
   $Res call({
     Object? newSemester = null,
   }) {
-    return _then(_$_AcademicPerformanceSwitchedSemester(
+    return _then(_$AcademicPerformanceSwitchedSemesterImpl(
       null == newSemester
           ? _value.newSemester
           : newSemester // ignore: cast_nullable_to_non_nullable
@@ -267,9 +267,9 @@ class __$$_AcademicPerformanceSwitchedSemesterCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AcademicPerformanceSwitchedSemester
+class _$AcademicPerformanceSwitchedSemesterImpl
     implements _AcademicPerformanceSwitchedSemester {
-  const _$_AcademicPerformanceSwitchedSemester(this.newSemester);
+  const _$AcademicPerformanceSwitchedSemesterImpl(this.newSemester);
 
   @override
   final PerformanceSemesterModel newSemester;
@@ -280,10 +280,10 @@ class _$_AcademicPerformanceSwitchedSemester
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AcademicPerformanceSwitchedSemester &&
+            other is _$AcademicPerformanceSwitchedSemesterImpl &&
             (identical(other.newSemester, newSemester) ||
                 other.newSemester == newSemester));
   }
@@ -294,10 +294,10 @@ class _$_AcademicPerformanceSwitchedSemester
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AcademicPerformanceSwitchedSemesterCopyWith<
-          _$_AcademicPerformanceSwitchedSemester>
-      get copyWith => __$$_AcademicPerformanceSwitchedSemesterCopyWithImpl<
-          _$_AcademicPerformanceSwitchedSemester>(this, _$identity);
+  _$$AcademicPerformanceSwitchedSemesterImplCopyWith<
+          _$AcademicPerformanceSwitchedSemesterImpl>
+      get copyWith => __$$AcademicPerformanceSwitchedSemesterImplCopyWithImpl<
+          _$AcademicPerformanceSwitchedSemesterImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -370,12 +370,12 @@ abstract class _AcademicPerformanceSwitchedSemester
     implements AcademicPerformanceEvent {
   const factory _AcademicPerformanceSwitchedSemester(
           final PerformanceSemesterModel newSemester) =
-      _$_AcademicPerformanceSwitchedSemester;
+      _$AcademicPerformanceSwitchedSemesterImpl;
 
   PerformanceSemesterModel get newSemester;
   @JsonKey(ignore: true)
-  _$$_AcademicPerformanceSwitchedSemesterCopyWith<
-          _$_AcademicPerformanceSwitchedSemester>
+  _$$AcademicPerformanceSwitchedSemesterImplCopyWith<
+          _$AcademicPerformanceSwitchedSemesterImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -453,28 +453,28 @@ class _$AcademicPerformanceStateCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_AcademicPerformanceLoadingCopyWith<$Res> {
-  factory _$$_AcademicPerformanceLoadingCopyWith(
-          _$_AcademicPerformanceLoading value,
-          $Res Function(_$_AcademicPerformanceLoading) then) =
-      __$$_AcademicPerformanceLoadingCopyWithImpl<$Res>;
+abstract class _$$AcademicPerformanceLoadingImplCopyWith<$Res> {
+  factory _$$AcademicPerformanceLoadingImplCopyWith(
+          _$AcademicPerformanceLoadingImpl value,
+          $Res Function(_$AcademicPerformanceLoadingImpl) then) =
+      __$$AcademicPerformanceLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_AcademicPerformanceLoadingCopyWithImpl<$Res>
+class __$$AcademicPerformanceLoadingImplCopyWithImpl<$Res>
     extends _$AcademicPerformanceStateCopyWithImpl<$Res,
-        _$_AcademicPerformanceLoading>
-    implements _$$_AcademicPerformanceLoadingCopyWith<$Res> {
-  __$$_AcademicPerformanceLoadingCopyWithImpl(
-      _$_AcademicPerformanceLoading _value,
-      $Res Function(_$_AcademicPerformanceLoading) _then)
+        _$AcademicPerformanceLoadingImpl>
+    implements _$$AcademicPerformanceLoadingImplCopyWith<$Res> {
+  __$$AcademicPerformanceLoadingImplCopyWithImpl(
+      _$AcademicPerformanceLoadingImpl _value,
+      $Res Function(_$AcademicPerformanceLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_AcademicPerformanceLoading implements _AcademicPerformanceLoading {
-  const _$_AcademicPerformanceLoading();
+class _$AcademicPerformanceLoadingImpl implements _AcademicPerformanceLoading {
+  const _$AcademicPerformanceLoadingImpl();
 
   @override
   String toString() {
@@ -482,10 +482,10 @@ class _$_AcademicPerformanceLoading implements _AcademicPerformanceLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AcademicPerformanceLoading);
+            other is _$AcademicPerformanceLoadingImpl);
   }
 
   @override
@@ -567,15 +567,16 @@ class _$_AcademicPerformanceLoading implements _AcademicPerformanceLoading {
 }
 
 abstract class _AcademicPerformanceLoading implements AcademicPerformanceState {
-  const factory _AcademicPerformanceLoading() = _$_AcademicPerformanceLoading;
+  const factory _AcademicPerformanceLoading() =
+      _$AcademicPerformanceLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_AcademicPerformanceSuccessCopyWith<$Res> {
-  factory _$$_AcademicPerformanceSuccessCopyWith(
-          _$_AcademicPerformanceSuccess value,
-          $Res Function(_$_AcademicPerformanceSuccess) then) =
-      __$$_AcademicPerformanceSuccessCopyWithImpl<$Res>;
+abstract class _$$AcademicPerformanceSuccessImplCopyWith<$Res> {
+  factory _$$AcademicPerformanceSuccessImplCopyWith(
+          _$AcademicPerformanceSuccessImpl value,
+          $Res Function(_$AcademicPerformanceSuccessImpl) then) =
+      __$$AcademicPerformanceSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call(
       {List<PerformanceSemesterModel> semesters,
@@ -586,13 +587,13 @@ abstract class _$$_AcademicPerformanceSuccessCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_AcademicPerformanceSuccessCopyWithImpl<$Res>
+class __$$AcademicPerformanceSuccessImplCopyWithImpl<$Res>
     extends _$AcademicPerformanceStateCopyWithImpl<$Res,
-        _$_AcademicPerformanceSuccess>
-    implements _$$_AcademicPerformanceSuccessCopyWith<$Res> {
-  __$$_AcademicPerformanceSuccessCopyWithImpl(
-      _$_AcademicPerformanceSuccess _value,
-      $Res Function(_$_AcademicPerformanceSuccess) _then)
+        _$AcademicPerformanceSuccessImpl>
+    implements _$$AcademicPerformanceSuccessImplCopyWith<$Res> {
+  __$$AcademicPerformanceSuccessImplCopyWithImpl(
+      _$AcademicPerformanceSuccessImpl _value,
+      $Res Function(_$AcademicPerformanceSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -602,7 +603,7 @@ class __$$_AcademicPerformanceSuccessCopyWithImpl<$Res>
     Object? selectedSemester = null,
     Object? average = null,
   }) {
-    return _then(_$_AcademicPerformanceSuccess(
+    return _then(_$AcademicPerformanceSuccessImpl(
       semesters: null == semesters
           ? _value._semesters
           : semesters // ignore: cast_nullable_to_non_nullable
@@ -630,8 +631,8 @@ class __$$_AcademicPerformanceSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_AcademicPerformanceSuccess implements _AcademicPerformanceSuccess {
-  const _$_AcademicPerformanceSuccess(
+class _$AcademicPerformanceSuccessImpl implements _AcademicPerformanceSuccess {
+  const _$AcademicPerformanceSuccessImpl(
       {required final List<PerformanceSemesterModel> semesters,
       required this.selectedSemester,
       required this.average})
@@ -656,10 +657,10 @@ class _$_AcademicPerformanceSuccess implements _AcademicPerformanceSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AcademicPerformanceSuccess &&
+            other is _$AcademicPerformanceSuccessImpl &&
             const DeepCollectionEquality()
                 .equals(other._semesters, _semesters) &&
             (identical(other.selectedSemester, selectedSemester) ||
@@ -677,9 +678,9 @@ class _$_AcademicPerformanceSuccess implements _AcademicPerformanceSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_AcademicPerformanceSuccessCopyWith<_$_AcademicPerformanceSuccess>
-      get copyWith => __$$_AcademicPerformanceSuccessCopyWithImpl<
-          _$_AcademicPerformanceSuccess>(this, _$identity);
+  _$$AcademicPerformanceSuccessImplCopyWith<_$AcademicPerformanceSuccessImpl>
+      get copyWith => __$$AcademicPerformanceSuccessImplCopyWithImpl<
+          _$AcademicPerformanceSuccessImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -760,38 +761,39 @@ abstract class _AcademicPerformanceSuccess implements AcademicPerformanceState {
   const factory _AcademicPerformanceSuccess(
       {required final List<PerformanceSemesterModel> semesters,
       required final PerformanceSemesterModel selectedSemester,
-      required final double average}) = _$_AcademicPerformanceSuccess;
+      required final double average}) = _$AcademicPerformanceSuccessImpl;
 
   List<PerformanceSemesterModel> get semesters;
   PerformanceSemesterModel get selectedSemester;
   double get average;
   @JsonKey(ignore: true)
-  _$$_AcademicPerformanceSuccessCopyWith<_$_AcademicPerformanceSuccess>
+  _$$AcademicPerformanceSuccessImplCopyWith<_$AcademicPerformanceSuccessImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_AcademicPerformanceErrorCopyWith<$Res> {
-  factory _$$_AcademicPerformanceErrorCopyWith(
-          _$_AcademicPerformanceError value,
-          $Res Function(_$_AcademicPerformanceError) then) =
-      __$$_AcademicPerformanceErrorCopyWithImpl<$Res>;
+abstract class _$$AcademicPerformanceErrorImplCopyWith<$Res> {
+  factory _$$AcademicPerformanceErrorImplCopyWith(
+          _$AcademicPerformanceErrorImpl value,
+          $Res Function(_$AcademicPerformanceErrorImpl) then) =
+      __$$AcademicPerformanceErrorImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_AcademicPerformanceErrorCopyWithImpl<$Res>
+class __$$AcademicPerformanceErrorImplCopyWithImpl<$Res>
     extends _$AcademicPerformanceStateCopyWithImpl<$Res,
-        _$_AcademicPerformanceError>
-    implements _$$_AcademicPerformanceErrorCopyWith<$Res> {
-  __$$_AcademicPerformanceErrorCopyWithImpl(_$_AcademicPerformanceError _value,
-      $Res Function(_$_AcademicPerformanceError) _then)
+        _$AcademicPerformanceErrorImpl>
+    implements _$$AcademicPerformanceErrorImplCopyWith<$Res> {
+  __$$AcademicPerformanceErrorImplCopyWithImpl(
+      _$AcademicPerformanceErrorImpl _value,
+      $Res Function(_$AcademicPerformanceErrorImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_AcademicPerformanceError implements _AcademicPerformanceError {
-  const _$_AcademicPerformanceError();
+class _$AcademicPerformanceErrorImpl implements _AcademicPerformanceError {
+  const _$AcademicPerformanceErrorImpl();
 
   @override
   String toString() {
@@ -799,10 +801,10 @@ class _$_AcademicPerformanceError implements _AcademicPerformanceError {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_AcademicPerformanceError);
+            other is _$AcademicPerformanceErrorImpl);
   }
 
   @override
@@ -884,5 +886,5 @@ class _$_AcademicPerformanceError implements _AcademicPerformanceError {
 }
 
 abstract class _AcademicPerformanceError implements AcademicPerformanceState {
-  const factory _AcademicPerformanceError() = _$_AcademicPerformanceError;
+  const factory _AcademicPerformanceError() = _$AcademicPerformanceErrorImpl;
 }

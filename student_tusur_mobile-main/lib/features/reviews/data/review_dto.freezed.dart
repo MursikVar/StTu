@@ -12,7 +12,7 @@ part of 'review_dto.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 ReviewDto _$ReviewDtoFromJson(Map<String, dynamic> json) {
   return _ReviewDto.fromJson(json);
@@ -151,10 +151,11 @@ class _$ReviewDtoCopyWithImpl<$Res, $Val extends ReviewDto>
 }
 
 /// @nodoc
-abstract class _$$_ReviewDtoCopyWith<$Res> implements $ReviewDtoCopyWith<$Res> {
-  factory _$$_ReviewDtoCopyWith(
-          _$_ReviewDto value, $Res Function(_$_ReviewDto) then) =
-      __$$_ReviewDtoCopyWithImpl<$Res>;
+abstract class _$$ReviewDtoImplCopyWith<$Res>
+    implements $ReviewDtoCopyWith<$Res> {
+  factory _$$ReviewDtoImplCopyWith(
+          _$ReviewDtoImpl value, $Res Function(_$ReviewDtoImpl) then) =
+      __$$ReviewDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -177,11 +178,11 @@ abstract class _$$_ReviewDtoCopyWith<$Res> implements $ReviewDtoCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_ReviewDtoCopyWithImpl<$Res>
-    extends _$ReviewDtoCopyWithImpl<$Res, _$_ReviewDto>
-    implements _$$_ReviewDtoCopyWith<$Res> {
-  __$$_ReviewDtoCopyWithImpl(
-      _$_ReviewDto _value, $Res Function(_$_ReviewDto) _then)
+class __$$ReviewDtoImplCopyWithImpl<$Res>
+    extends _$ReviewDtoCopyWithImpl<$Res, _$ReviewDtoImpl>
+    implements _$$ReviewDtoImplCopyWith<$Res> {
+  __$$ReviewDtoImplCopyWithImpl(
+      _$ReviewDtoImpl _value, $Res Function(_$ReviewDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -199,7 +200,7 @@ class __$$_ReviewDtoCopyWithImpl<$Res>
     Object? competencies = null,
     Object? text = null,
   }) {
-    return _then(_$_ReviewDto(
+    return _then(_$ReviewDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -250,8 +251,8 @@ class __$$_ReviewDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_ReviewDto extends _ReviewDto {
-  const _$_ReviewDto(
+class _$ReviewDtoImpl extends _ReviewDto {
+  const _$ReviewDtoImpl(
       {required this.id,
       this.roleName = '',
       required this.startDate,
@@ -266,8 +267,8 @@ class _$_ReviewDto extends _ReviewDto {
       : _competencies = competencies,
         super._();
 
-  factory _$_ReviewDto.fromJson(Map<String, dynamic> json) =>
-      _$$_ReviewDtoFromJson(json);
+  factory _$ReviewDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$ReviewDtoImplFromJson(json);
 
   @override
   final int id;
@@ -307,10 +308,10 @@ class _$_ReviewDto extends _ReviewDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ReviewDto &&
+            other is _$ReviewDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.roleName, roleName) ||
                 other.roleName == roleName) &&
@@ -348,12 +349,12 @@ class _$_ReviewDto extends _ReviewDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ReviewDtoCopyWith<_$_ReviewDto> get copyWith =>
-      __$$_ReviewDtoCopyWithImpl<_$_ReviewDto>(this, _$identity);
+  _$$ReviewDtoImplCopyWith<_$ReviewDtoImpl> get copyWith =>
+      __$$ReviewDtoImplCopyWithImpl<_$ReviewDtoImpl>(this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_ReviewDtoToJson(
+    return _$$ReviewDtoImplToJson(
       this,
     );
   }
@@ -371,11 +372,11 @@ abstract class _ReviewDto extends ReviewDto {
       required final CompanyDto company,
       required final ProjectItemDto project,
       final List<ValueDto> competencies,
-      final String text}) = _$_ReviewDto;
+      final String text}) = _$ReviewDtoImpl;
   const _ReviewDto._() : super._();
 
   factory _ReviewDto.fromJson(Map<String, dynamic> json) =
-      _$_ReviewDto.fromJson;
+      _$ReviewDtoImpl.fromJson;
 
   @override
   int get id;
@@ -401,7 +402,7 @@ abstract class _ReviewDto extends ReviewDto {
   String get text;
   @override
   @JsonKey(ignore: true)
-  _$$_ReviewDtoCopyWith<_$_ReviewDto> get copyWith =>
+  _$$ReviewDtoImplCopyWith<_$ReviewDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -465,22 +466,22 @@ class _$ProjectItemDtoCopyWithImpl<$Res, $Val extends ProjectItemDto>
 }
 
 /// @nodoc
-abstract class _$$_ProjectItemDtoCopyWith<$Res>
+abstract class _$$ProjectItemDtoImplCopyWith<$Res>
     implements $ProjectItemDtoCopyWith<$Res> {
-  factory _$$_ProjectItemDtoCopyWith(
-          _$_ProjectItemDto value, $Res Function(_$_ProjectItemDto) then) =
-      __$$_ProjectItemDtoCopyWithImpl<$Res>;
+  factory _$$ProjectItemDtoImplCopyWith(_$ProjectItemDtoImpl value,
+          $Res Function(_$ProjectItemDtoImpl) then) =
+      __$$ProjectItemDtoImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({int id, String name, bool isVisible});
 }
 
 /// @nodoc
-class __$$_ProjectItemDtoCopyWithImpl<$Res>
-    extends _$ProjectItemDtoCopyWithImpl<$Res, _$_ProjectItemDto>
-    implements _$$_ProjectItemDtoCopyWith<$Res> {
-  __$$_ProjectItemDtoCopyWithImpl(
-      _$_ProjectItemDto _value, $Res Function(_$_ProjectItemDto) _then)
+class __$$ProjectItemDtoImplCopyWithImpl<$Res>
+    extends _$ProjectItemDtoCopyWithImpl<$Res, _$ProjectItemDtoImpl>
+    implements _$$ProjectItemDtoImplCopyWith<$Res> {
+  __$$ProjectItemDtoImplCopyWithImpl(
+      _$ProjectItemDtoImpl _value, $Res Function(_$ProjectItemDtoImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -490,7 +491,7 @@ class __$$_ProjectItemDtoCopyWithImpl<$Res>
     Object? name = null,
     Object? isVisible = null,
   }) {
-    return _then(_$_ProjectItemDto(
+    return _then(_$ProjectItemDtoImpl(
       id: null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -509,12 +510,12 @@ class __$$_ProjectItemDtoCopyWithImpl<$Res>
 
 /// @nodoc
 @JsonSerializable()
-class _$_ProjectItemDto implements _ProjectItemDto {
-  const _$_ProjectItemDto(
+class _$ProjectItemDtoImpl implements _ProjectItemDto {
+  const _$ProjectItemDtoImpl(
       {required this.id, required this.name, required this.isVisible});
 
-  factory _$_ProjectItemDto.fromJson(Map<String, dynamic> json) =>
-      _$$_ProjectItemDtoFromJson(json);
+  factory _$ProjectItemDtoImpl.fromJson(Map<String, dynamic> json) =>
+      _$$ProjectItemDtoImplFromJson(json);
 
   @override
   final int id;
@@ -529,10 +530,10 @@ class _$_ProjectItemDto implements _ProjectItemDto {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProjectItemDto &&
+            other is _$ProjectItemDtoImpl &&
             (identical(other.id, id) || other.id == id) &&
             (identical(other.name, name) || other.name == name) &&
             (identical(other.isVisible, isVisible) ||
@@ -546,12 +547,13 @@ class _$_ProjectItemDto implements _ProjectItemDto {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProjectItemDtoCopyWith<_$_ProjectItemDto> get copyWith =>
-      __$$_ProjectItemDtoCopyWithImpl<_$_ProjectItemDto>(this, _$identity);
+  _$$ProjectItemDtoImplCopyWith<_$ProjectItemDtoImpl> get copyWith =>
+      __$$ProjectItemDtoImplCopyWithImpl<_$ProjectItemDtoImpl>(
+          this, _$identity);
 
   @override
   Map<String, dynamic> toJson() {
-    return _$$_ProjectItemDtoToJson(
+    return _$$ProjectItemDtoImplToJson(
       this,
     );
   }
@@ -561,10 +563,10 @@ abstract class _ProjectItemDto implements ProjectItemDto {
   const factory _ProjectItemDto(
       {required final int id,
       required final String name,
-      required final bool isVisible}) = _$_ProjectItemDto;
+      required final bool isVisible}) = _$ProjectItemDtoImpl;
 
   factory _ProjectItemDto.fromJson(Map<String, dynamic> json) =
-      _$_ProjectItemDto.fromJson;
+      _$ProjectItemDtoImpl.fromJson;
 
   @override
   int get id;
@@ -574,6 +576,6 @@ abstract class _ProjectItemDto implements ProjectItemDto {
   bool get isVisible;
   @override
   @JsonKey(ignore: true)
-  _$$_ProjectItemDtoCopyWith<_$_ProjectItemDto> get copyWith =>
+  _$$ProjectItemDtoImplCopyWith<_$ProjectItemDtoImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

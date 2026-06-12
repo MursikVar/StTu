@@ -12,7 +12,7 @@ part of 'media_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$MediaEvent {
@@ -95,22 +95,22 @@ class _$MediaEventCopyWithImpl<$Res, $Val extends MediaEvent>
 }
 
 /// @nodoc
-abstract class _$$_MediaFetchedCopyWith<$Res>
+abstract class _$$MediaFetchedImplCopyWith<$Res>
     implements $MediaEventCopyWith<$Res> {
-  factory _$$_MediaFetchedCopyWith(
-          _$_MediaFetched value, $Res Function(_$_MediaFetched) then) =
-      __$$_MediaFetchedCopyWithImpl<$Res>;
+  factory _$$MediaFetchedImplCopyWith(
+          _$MediaFetchedImpl value, $Res Function(_$MediaFetchedImpl) then) =
+      __$$MediaFetchedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({MediaCategory category});
 }
 
 /// @nodoc
-class __$$_MediaFetchedCopyWithImpl<$Res>
-    extends _$MediaEventCopyWithImpl<$Res, _$_MediaFetched>
-    implements _$$_MediaFetchedCopyWith<$Res> {
-  __$$_MediaFetchedCopyWithImpl(
-      _$_MediaFetched _value, $Res Function(_$_MediaFetched) _then)
+class __$$MediaFetchedImplCopyWithImpl<$Res>
+    extends _$MediaEventCopyWithImpl<$Res, _$MediaFetchedImpl>
+    implements _$$MediaFetchedImplCopyWith<$Res> {
+  __$$MediaFetchedImplCopyWithImpl(
+      _$MediaFetchedImpl _value, $Res Function(_$MediaFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -118,7 +118,7 @@ class __$$_MediaFetchedCopyWithImpl<$Res>
   $Res call({
     Object? category = null,
   }) {
-    return _then(_$_MediaFetched(
+    return _then(_$MediaFetchedImpl(
       null == category
           ? _value.category
           : category // ignore: cast_nullable_to_non_nullable
@@ -129,8 +129,8 @@ class __$$_MediaFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_MediaFetched implements _MediaFetched {
-  const _$_MediaFetched([this.category = MediaCategory.photo]);
+class _$MediaFetchedImpl implements _MediaFetched {
+  const _$MediaFetchedImpl([this.category = MediaCategory.photo]);
 
   @override
   @JsonKey()
@@ -142,10 +142,10 @@ class _$_MediaFetched implements _MediaFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_MediaFetched &&
+            other is _$MediaFetchedImpl &&
             (identical(other.category, category) ||
                 other.category == category));
   }
@@ -156,8 +156,8 @@ class _$_MediaFetched implements _MediaFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_MediaFetchedCopyWith<_$_MediaFetched> get copyWith =>
-      __$$_MediaFetchedCopyWithImpl<_$_MediaFetched>(this, _$identity);
+  _$$MediaFetchedImplCopyWith<_$MediaFetchedImpl> get copyWith =>
+      __$$MediaFetchedImplCopyWithImpl<_$MediaFetchedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -223,33 +223,34 @@ class _$_MediaFetched implements _MediaFetched {
 }
 
 abstract class _MediaFetched implements MediaEvent, InfiniteListFetched {
-  const factory _MediaFetched([final MediaCategory category]) = _$_MediaFetched;
+  const factory _MediaFetched([final MediaCategory category]) =
+      _$MediaFetchedImpl;
 
   @override
   MediaCategory get category;
   @override
   @JsonKey(ignore: true)
-  _$$_MediaFetchedCopyWith<_$_MediaFetched> get copyWith =>
+  _$$MediaFetchedImplCopyWith<_$MediaFetchedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_MediaRefreshedCopyWith<$Res>
+abstract class _$$MediaRefreshedImplCopyWith<$Res>
     implements $MediaEventCopyWith<$Res> {
-  factory _$$_MediaRefreshedCopyWith(
-          _$_MediaRefreshed value, $Res Function(_$_MediaRefreshed) then) =
-      __$$_MediaRefreshedCopyWithImpl<$Res>;
+  factory _$$MediaRefreshedImplCopyWith(_$MediaRefreshedImpl value,
+          $Res Function(_$MediaRefreshedImpl) then) =
+      __$$MediaRefreshedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({MediaCategory category});
 }
 
 /// @nodoc
-class __$$_MediaRefreshedCopyWithImpl<$Res>
-    extends _$MediaEventCopyWithImpl<$Res, _$_MediaRefreshed>
-    implements _$$_MediaRefreshedCopyWith<$Res> {
-  __$$_MediaRefreshedCopyWithImpl(
-      _$_MediaRefreshed _value, $Res Function(_$_MediaRefreshed) _then)
+class __$$MediaRefreshedImplCopyWithImpl<$Res>
+    extends _$MediaEventCopyWithImpl<$Res, _$MediaRefreshedImpl>
+    implements _$$MediaRefreshedImplCopyWith<$Res> {
+  __$$MediaRefreshedImplCopyWithImpl(
+      _$MediaRefreshedImpl _value, $Res Function(_$MediaRefreshedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -257,7 +258,7 @@ class __$$_MediaRefreshedCopyWithImpl<$Res>
   $Res call({
     Object? category = null,
   }) {
-    return _then(_$_MediaRefreshed(
+    return _then(_$MediaRefreshedImpl(
       null == category
           ? _value.category
           : category // ignore: cast_nullable_to_non_nullable
@@ -268,8 +269,8 @@ class __$$_MediaRefreshedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_MediaRefreshed implements _MediaRefreshed {
-  const _$_MediaRefreshed([this.category = MediaCategory.photo]);
+class _$MediaRefreshedImpl implements _MediaRefreshed {
+  const _$MediaRefreshedImpl([this.category = MediaCategory.photo]);
 
   @override
   @JsonKey()
@@ -281,10 +282,10 @@ class _$_MediaRefreshed implements _MediaRefreshed {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_MediaRefreshed &&
+            other is _$MediaRefreshedImpl &&
             (identical(other.category, category) ||
                 other.category == category));
   }
@@ -295,8 +296,9 @@ class _$_MediaRefreshed implements _MediaRefreshed {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_MediaRefreshedCopyWith<_$_MediaRefreshed> get copyWith =>
-      __$$_MediaRefreshedCopyWithImpl<_$_MediaRefreshed>(this, _$identity);
+  _$$MediaRefreshedImplCopyWith<_$MediaRefreshedImpl> get copyWith =>
+      __$$MediaRefreshedImplCopyWithImpl<_$MediaRefreshedImpl>(
+          this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -363,13 +365,13 @@ class _$_MediaRefreshed implements _MediaRefreshed {
 
 abstract class _MediaRefreshed implements MediaEvent {
   const factory _MediaRefreshed([final MediaCategory category]) =
-      _$_MediaRefreshed;
+      _$MediaRefreshedImpl;
 
   @override
   MediaCategory get category;
   @override
   @JsonKey(ignore: true)
-  _$$_MediaRefreshedCopyWith<_$_MediaRefreshed> get copyWith =>
+  _$$MediaRefreshedImplCopyWith<_$MediaRefreshedImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }
 
@@ -452,11 +454,11 @@ class _$MediaStateCopyWithImpl<$Res, $Val extends MediaState>
 }
 
 /// @nodoc
-abstract class _$$_MediaStateCopyWith<$Res>
+abstract class _$$MediaStateImplCopyWith<$Res>
     implements $MediaStateCopyWith<$Res> {
-  factory _$$_MediaStateCopyWith(
-          _$_MediaState value, $Res Function(_$_MediaState) then) =
-      __$$_MediaStateCopyWithImpl<$Res>;
+  factory _$$MediaStateImplCopyWith(
+          _$MediaStateImpl value, $Res Function(_$MediaStateImpl) then) =
+      __$$MediaStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -469,11 +471,11 @@ abstract class _$$_MediaStateCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_MediaStateCopyWithImpl<$Res>
-    extends _$MediaStateCopyWithImpl<$Res, _$_MediaState>
-    implements _$$_MediaStateCopyWith<$Res> {
-  __$$_MediaStateCopyWithImpl(
-      _$_MediaState _value, $Res Function(_$_MediaState) _then)
+class __$$MediaStateImplCopyWithImpl<$Res>
+    extends _$MediaStateCopyWithImpl<$Res, _$MediaStateImpl>
+    implements _$$MediaStateImplCopyWith<$Res> {
+  __$$MediaStateImplCopyWithImpl(
+      _$MediaStateImpl _value, $Res Function(_$MediaStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -486,7 +488,7 @@ class __$$_MediaStateCopyWithImpl<$Res>
     Object? category = null,
     Object? cancelToken = null,
   }) {
-    return _then(_$_MediaState(
+    return _then(_$MediaStateImpl(
       page: null == page
           ? _value.page
           : page // ignore: cast_nullable_to_non_nullable
@@ -517,8 +519,8 @@ class __$$_MediaStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_MediaState extends _MediaState {
-  const _$_MediaState(
+class _$MediaStateImpl extends _MediaState {
+  const _$MediaStateImpl(
       {this.page = 0,
       required this.items,
       this.status = ListStatus.loading,
@@ -550,10 +552,10 @@ class _$_MediaState extends _MediaState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_MediaState &&
+            other is _$MediaStateImpl &&
             (identical(other.page, page) || other.page == page) &&
             const DeepCollectionEquality().equals(other.items, items) &&
             (identical(other.status, status) || other.status == status) &&
@@ -578,8 +580,8 @@ class _$_MediaState extends _MediaState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_MediaStateCopyWith<_$_MediaState> get copyWith =>
-      __$$_MediaStateCopyWithImpl<_$_MediaState>(this, _$identity);
+  _$$MediaStateImplCopyWith<_$MediaStateImpl> get copyWith =>
+      __$$MediaStateImplCopyWithImpl<_$MediaStateImpl>(this, _$identity);
 }
 
 abstract class _MediaState extends MediaState {
@@ -589,7 +591,7 @@ abstract class _MediaState extends MediaState {
       final ListStatus status,
       final bool hasReachedMax,
       final MediaCategory category,
-      required final CancelToken cancelToken}) = _$_MediaState;
+      required final CancelToken cancelToken}) = _$MediaStateImpl;
   const _MediaState._() : super._();
 
   @override
@@ -606,6 +608,6 @@ abstract class _MediaState extends MediaState {
   CancelToken get cancelToken;
   @override
   @JsonKey(ignore: true)
-  _$$_MediaStateCopyWith<_$_MediaState> get copyWith =>
+  _$$MediaStateImplCopyWith<_$MediaStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

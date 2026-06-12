@@ -12,7 +12,7 @@ part of 'company_details_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$CompanyDetailsEvent {
@@ -95,22 +95,23 @@ class _$CompanyDetailsEventCopyWithImpl<$Res, $Val extends CompanyDetailsEvent>
 }
 
 /// @nodoc
-abstract class _$$_CompanyDetailsFetchedCopyWith<$Res>
+abstract class _$$CompanyDetailsFetchedImplCopyWith<$Res>
     implements $CompanyDetailsEventCopyWith<$Res> {
-  factory _$$_CompanyDetailsFetchedCopyWith(_$_CompanyDetailsFetched value,
-          $Res Function(_$_CompanyDetailsFetched) then) =
-      __$$_CompanyDetailsFetchedCopyWithImpl<$Res>;
+  factory _$$CompanyDetailsFetchedImplCopyWith(
+          _$CompanyDetailsFetchedImpl value,
+          $Res Function(_$CompanyDetailsFetchedImpl) then) =
+      __$$CompanyDetailsFetchedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id});
 }
 
 /// @nodoc
-class __$$_CompanyDetailsFetchedCopyWithImpl<$Res>
-    extends _$CompanyDetailsEventCopyWithImpl<$Res, _$_CompanyDetailsFetched>
-    implements _$$_CompanyDetailsFetchedCopyWith<$Res> {
-  __$$_CompanyDetailsFetchedCopyWithImpl(_$_CompanyDetailsFetched _value,
-      $Res Function(_$_CompanyDetailsFetched) _then)
+class __$$CompanyDetailsFetchedImplCopyWithImpl<$Res>
+    extends _$CompanyDetailsEventCopyWithImpl<$Res, _$CompanyDetailsFetchedImpl>
+    implements _$$CompanyDetailsFetchedImplCopyWith<$Res> {
+  __$$CompanyDetailsFetchedImplCopyWithImpl(_$CompanyDetailsFetchedImpl _value,
+      $Res Function(_$CompanyDetailsFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -118,7 +119,7 @@ class __$$_CompanyDetailsFetchedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_CompanyDetailsFetched(
+    return _then(_$CompanyDetailsFetchedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -129,8 +130,8 @@ class __$$_CompanyDetailsFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CompanyDetailsFetched implements _CompanyDetailsFetched {
-  const _$_CompanyDetailsFetched(this.id);
+class _$CompanyDetailsFetchedImpl implements _CompanyDetailsFetched {
+  const _$CompanyDetailsFetchedImpl(this.id);
 
   @override
   final String id;
@@ -141,10 +142,10 @@ class _$_CompanyDetailsFetched implements _CompanyDetailsFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompanyDetailsFetched &&
+            other is _$CompanyDetailsFetchedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -154,9 +155,9 @@ class _$_CompanyDetailsFetched implements _CompanyDetailsFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompanyDetailsFetchedCopyWith<_$_CompanyDetailsFetched> get copyWith =>
-      __$$_CompanyDetailsFetchedCopyWithImpl<_$_CompanyDetailsFetched>(
-          this, _$identity);
+  _$$CompanyDetailsFetchedImplCopyWith<_$CompanyDetailsFetchedImpl>
+      get copyWith => __$$CompanyDetailsFetchedImplCopyWithImpl<
+          _$CompanyDetailsFetchedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -223,34 +224,36 @@ class _$_CompanyDetailsFetched implements _CompanyDetailsFetched {
 
 abstract class _CompanyDetailsFetched implements CompanyDetailsEvent {
   const factory _CompanyDetailsFetched(final String id) =
-      _$_CompanyDetailsFetched;
+      _$CompanyDetailsFetchedImpl;
 
   @override
   String get id;
   @override
   @JsonKey(ignore: true)
-  _$$_CompanyDetailsFetchedCopyWith<_$_CompanyDetailsFetched> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$CompanyDetailsFetchedImplCopyWith<_$CompanyDetailsFetchedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_CompanyDetailsSubscribedCopyWith<$Res>
+abstract class _$$CompanyDetailsSubscribedImplCopyWith<$Res>
     implements $CompanyDetailsEventCopyWith<$Res> {
-  factory _$$_CompanyDetailsSubscribedCopyWith(
-          _$_CompanyDetailsSubscribed value,
-          $Res Function(_$_CompanyDetailsSubscribed) then) =
-      __$$_CompanyDetailsSubscribedCopyWithImpl<$Res>;
+  factory _$$CompanyDetailsSubscribedImplCopyWith(
+          _$CompanyDetailsSubscribedImpl value,
+          $Res Function(_$CompanyDetailsSubscribedImpl) then) =
+      __$$CompanyDetailsSubscribedImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call({String id});
 }
 
 /// @nodoc
-class __$$_CompanyDetailsSubscribedCopyWithImpl<$Res>
-    extends _$CompanyDetailsEventCopyWithImpl<$Res, _$_CompanyDetailsSubscribed>
-    implements _$$_CompanyDetailsSubscribedCopyWith<$Res> {
-  __$$_CompanyDetailsSubscribedCopyWithImpl(_$_CompanyDetailsSubscribed _value,
-      $Res Function(_$_CompanyDetailsSubscribed) _then)
+class __$$CompanyDetailsSubscribedImplCopyWithImpl<$Res>
+    extends _$CompanyDetailsEventCopyWithImpl<$Res,
+        _$CompanyDetailsSubscribedImpl>
+    implements _$$CompanyDetailsSubscribedImplCopyWith<$Res> {
+  __$$CompanyDetailsSubscribedImplCopyWithImpl(
+      _$CompanyDetailsSubscribedImpl _value,
+      $Res Function(_$CompanyDetailsSubscribedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -258,7 +261,7 @@ class __$$_CompanyDetailsSubscribedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_CompanyDetailsSubscribed(
+    return _then(_$CompanyDetailsSubscribedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -269,8 +272,8 @@ class __$$_CompanyDetailsSubscribedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CompanyDetailsSubscribed implements _CompanyDetailsSubscribed {
-  const _$_CompanyDetailsSubscribed(this.id);
+class _$CompanyDetailsSubscribedImpl implements _CompanyDetailsSubscribed {
+  const _$CompanyDetailsSubscribedImpl(this.id);
 
   @override
   final String id;
@@ -281,10 +284,10 @@ class _$_CompanyDetailsSubscribed implements _CompanyDetailsSubscribed {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompanyDetailsSubscribed &&
+            other is _$CompanyDetailsSubscribedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -294,9 +297,9 @@ class _$_CompanyDetailsSubscribed implements _CompanyDetailsSubscribed {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompanyDetailsSubscribedCopyWith<_$_CompanyDetailsSubscribed>
-      get copyWith => __$$_CompanyDetailsSubscribedCopyWithImpl<
-          _$_CompanyDetailsSubscribed>(this, _$identity);
+  _$$CompanyDetailsSubscribedImplCopyWith<_$CompanyDetailsSubscribedImpl>
+      get copyWith => __$$CompanyDetailsSubscribedImplCopyWithImpl<
+          _$CompanyDetailsSubscribedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -363,13 +366,13 @@ class _$_CompanyDetailsSubscribed implements _CompanyDetailsSubscribed {
 
 abstract class _CompanyDetailsSubscribed implements CompanyDetailsEvent {
   const factory _CompanyDetailsSubscribed(final String id) =
-      _$_CompanyDetailsSubscribed;
+      _$CompanyDetailsSubscribedImpl;
 
   @override
   String get id;
   @override
   @JsonKey(ignore: true)
-  _$$_CompanyDetailsSubscribedCopyWith<_$_CompanyDetailsSubscribed>
+  _$$CompanyDetailsSubscribedImplCopyWith<_$CompanyDetailsSubscribedImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
@@ -449,11 +452,11 @@ class _$CompanyDetailsStateCopyWithImpl<$Res, $Val extends CompanyDetailsState>
 }
 
 /// @nodoc
-abstract class _$$_CompanyDetailsStateCopyWith<$Res>
+abstract class _$$CompanyDetailsStateImplCopyWith<$Res>
     implements $CompanyDetailsStateCopyWith<$Res> {
-  factory _$$_CompanyDetailsStateCopyWith(_$_CompanyDetailsState value,
-          $Res Function(_$_CompanyDetailsState) then) =
-      __$$_CompanyDetailsStateCopyWithImpl<$Res>;
+  factory _$$CompanyDetailsStateImplCopyWith(_$CompanyDetailsStateImpl value,
+          $Res Function(_$CompanyDetailsStateImpl) then) =
+      __$$CompanyDetailsStateImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -467,11 +470,11 @@ abstract class _$$_CompanyDetailsStateCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_CompanyDetailsStateCopyWithImpl<$Res>
-    extends _$CompanyDetailsStateCopyWithImpl<$Res, _$_CompanyDetailsState>
-    implements _$$_CompanyDetailsStateCopyWith<$Res> {
-  __$$_CompanyDetailsStateCopyWithImpl(_$_CompanyDetailsState _value,
-      $Res Function(_$_CompanyDetailsState) _then)
+class __$$CompanyDetailsStateImplCopyWithImpl<$Res>
+    extends _$CompanyDetailsStateCopyWithImpl<$Res, _$CompanyDetailsStateImpl>
+    implements _$$CompanyDetailsStateImplCopyWith<$Res> {
+  __$$CompanyDetailsStateImplCopyWithImpl(_$CompanyDetailsStateImpl _value,
+      $Res Function(_$CompanyDetailsStateImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -482,7 +485,7 @@ class __$$_CompanyDetailsStateCopyWithImpl<$Res>
     Object? company = freezed,
     Object? isSubscribed = null,
   }) {
-    return _then(_$_CompanyDetailsState(
+    return _then(_$CompanyDetailsStateImpl(
       isLoading: null == isLoading
           ? _value.isLoading
           : isLoading // ignore: cast_nullable_to_non_nullable
@@ -502,8 +505,8 @@ class __$$_CompanyDetailsStateCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_CompanyDetailsState implements _CompanyDetailsState {
-  const _$_CompanyDetailsState(
+class _$CompanyDetailsStateImpl implements _CompanyDetailsState {
+  const _$CompanyDetailsStateImpl(
       {this.isLoading = true,
       this.error,
       this.company,
@@ -526,10 +529,10 @@ class _$_CompanyDetailsState implements _CompanyDetailsState {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_CompanyDetailsState &&
+            other is _$CompanyDetailsStateImpl &&
             (identical(other.isLoading, isLoading) ||
                 other.isLoading == isLoading) &&
             const DeepCollectionEquality().equals(other.error, error) &&
@@ -545,8 +548,8 @@ class _$_CompanyDetailsState implements _CompanyDetailsState {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_CompanyDetailsStateCopyWith<_$_CompanyDetailsState> get copyWith =>
-      __$$_CompanyDetailsStateCopyWithImpl<_$_CompanyDetailsState>(
+  _$$CompanyDetailsStateImplCopyWith<_$CompanyDetailsStateImpl> get copyWith =>
+      __$$CompanyDetailsStateImplCopyWithImpl<_$CompanyDetailsStateImpl>(
           this, _$identity);
 }
 
@@ -555,7 +558,7 @@ abstract class _CompanyDetailsState implements CompanyDetailsState {
       {final bool isLoading,
       final Object? error,
       final CompanyDetailsModel? company,
-      final bool isSubscribed}) = _$_CompanyDetailsState;
+      final bool isSubscribed}) = _$CompanyDetailsStateImpl;
 
   @override
   bool get isLoading;
@@ -567,6 +570,6 @@ abstract class _CompanyDetailsState implements CompanyDetailsState {
   bool get isSubscribed;
   @override
   @JsonKey(ignore: true)
-  _$$_CompanyDetailsStateCopyWith<_$_CompanyDetailsState> get copyWith =>
+  _$$CompanyDetailsStateImplCopyWith<_$CompanyDetailsStateImpl> get copyWith =>
       throw _privateConstructorUsedError;
 }

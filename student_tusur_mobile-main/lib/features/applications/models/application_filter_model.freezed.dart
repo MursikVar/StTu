@@ -12,7 +12,7 @@ part of 'application_filter_model.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ApplicationFilterModel {
@@ -73,11 +73,12 @@ class _$ApplicationFilterModelCopyWithImpl<$Res,
 }
 
 /// @nodoc
-abstract class _$$_ApplicationFilterModelCopyWith<$Res>
+abstract class _$$ApplicationFilterModelImplCopyWith<$Res>
     implements $ApplicationFilterModelCopyWith<$Res> {
-  factory _$$_ApplicationFilterModelCopyWith(_$_ApplicationFilterModel value,
-          $Res Function(_$_ApplicationFilterModel) then) =
-      __$$_ApplicationFilterModelCopyWithImpl<$Res>;
+  factory _$$ApplicationFilterModelImplCopyWith(
+          _$ApplicationFilterModelImpl value,
+          $Res Function(_$ApplicationFilterModelImpl) then) =
+      __$$ApplicationFilterModelImplCopyWithImpl<$Res>;
   @override
   @useResult
   $Res call(
@@ -87,12 +88,13 @@ abstract class _$$_ApplicationFilterModelCopyWith<$Res>
 }
 
 /// @nodoc
-class __$$_ApplicationFilterModelCopyWithImpl<$Res>
+class __$$ApplicationFilterModelImplCopyWithImpl<$Res>
     extends _$ApplicationFilterModelCopyWithImpl<$Res,
-        _$_ApplicationFilterModel>
-    implements _$$_ApplicationFilterModelCopyWith<$Res> {
-  __$$_ApplicationFilterModelCopyWithImpl(_$_ApplicationFilterModel _value,
-      $Res Function(_$_ApplicationFilterModel) _then)
+        _$ApplicationFilterModelImpl>
+    implements _$$ApplicationFilterModelImplCopyWith<$Res> {
+  __$$ApplicationFilterModelImplCopyWithImpl(
+      _$ApplicationFilterModelImpl _value,
+      $Res Function(_$ApplicationFilterModelImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -102,7 +104,7 @@ class __$$_ApplicationFilterModelCopyWithImpl<$Res>
     Object? companies = null,
     Object? roles = null,
   }) {
-    return _then(_$_ApplicationFilterModel(
+    return _then(_$ApplicationFilterModelImpl(
       statuses: null == statuses
           ? _value._statuses
           : statuses // ignore: cast_nullable_to_non_nullable
@@ -121,8 +123,8 @@ class __$$_ApplicationFilterModelCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ApplicationFilterModel extends _ApplicationFilterModel {
-  const _$_ApplicationFilterModel(
+class _$ApplicationFilterModelImpl extends _ApplicationFilterModel {
+  const _$ApplicationFilterModelImpl(
       {final List<FilterItemModel> statuses = const [],
       final List<FilterItemModel> companies = const [],
       final List<FilterItemModel> roles = const []})
@@ -164,10 +166,10 @@ class _$_ApplicationFilterModel extends _ApplicationFilterModel {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ApplicationFilterModel &&
+            other is _$ApplicationFilterModelImpl &&
             const DeepCollectionEquality().equals(other._statuses, _statuses) &&
             const DeepCollectionEquality()
                 .equals(other._companies, _companies) &&
@@ -184,16 +186,16 @@ class _$_ApplicationFilterModel extends _ApplicationFilterModel {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ApplicationFilterModelCopyWith<_$_ApplicationFilterModel> get copyWith =>
-      __$$_ApplicationFilterModelCopyWithImpl<_$_ApplicationFilterModel>(
-          this, _$identity);
+  _$$ApplicationFilterModelImplCopyWith<_$ApplicationFilterModelImpl>
+      get copyWith => __$$ApplicationFilterModelImplCopyWithImpl<
+          _$ApplicationFilterModelImpl>(this, _$identity);
 }
 
 abstract class _ApplicationFilterModel extends ApplicationFilterModel {
   const factory _ApplicationFilterModel(
       {final List<FilterItemModel> statuses,
       final List<FilterItemModel> companies,
-      final List<FilterItemModel> roles}) = _$_ApplicationFilterModel;
+      final List<FilterItemModel> roles}) = _$ApplicationFilterModelImpl;
   const _ApplicationFilterModel._() : super._();
 
   @override
@@ -204,6 +206,6 @@ abstract class _ApplicationFilterModel extends ApplicationFilterModel {
   List<FilterItemModel> get roles;
   @override
   @JsonKey(ignore: true)
-  _$$_ApplicationFilterModelCopyWith<_$_ApplicationFilterModel> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$ApplicationFilterModelImplCopyWith<_$ApplicationFilterModelImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }

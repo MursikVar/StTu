@@ -12,7 +12,7 @@ part of 'project_details_bloc.dart';
 T _$identity<T>(T value) => value;
 
 final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#custom-getters-and-methods');
+    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
 
 /// @nodoc
 mixin _$ProjectDetailsEvent {
@@ -82,20 +82,21 @@ class _$ProjectDetailsEventCopyWithImpl<$Res, $Val extends ProjectDetailsEvent>
 }
 
 /// @nodoc
-abstract class _$$_ProjectDetailsFetchedCopyWith<$Res> {
-  factory _$$_ProjectDetailsFetchedCopyWith(_$_ProjectDetailsFetched value,
-          $Res Function(_$_ProjectDetailsFetched) then) =
-      __$$_ProjectDetailsFetchedCopyWithImpl<$Res>;
+abstract class _$$ProjectDetailsFetchedImplCopyWith<$Res> {
+  factory _$$ProjectDetailsFetchedImplCopyWith(
+          _$ProjectDetailsFetchedImpl value,
+          $Res Function(_$ProjectDetailsFetchedImpl) then) =
+      __$$ProjectDetailsFetchedImplCopyWithImpl<$Res>;
   @useResult
   $Res call({String id});
 }
 
 /// @nodoc
-class __$$_ProjectDetailsFetchedCopyWithImpl<$Res>
-    extends _$ProjectDetailsEventCopyWithImpl<$Res, _$_ProjectDetailsFetched>
-    implements _$$_ProjectDetailsFetchedCopyWith<$Res> {
-  __$$_ProjectDetailsFetchedCopyWithImpl(_$_ProjectDetailsFetched _value,
-      $Res Function(_$_ProjectDetailsFetched) _then)
+class __$$ProjectDetailsFetchedImplCopyWithImpl<$Res>
+    extends _$ProjectDetailsEventCopyWithImpl<$Res, _$ProjectDetailsFetchedImpl>
+    implements _$$ProjectDetailsFetchedImplCopyWith<$Res> {
+  __$$ProjectDetailsFetchedImplCopyWithImpl(_$ProjectDetailsFetchedImpl _value,
+      $Res Function(_$ProjectDetailsFetchedImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -103,7 +104,7 @@ class __$$_ProjectDetailsFetchedCopyWithImpl<$Res>
   $Res call({
     Object? id = null,
   }) {
-    return _then(_$_ProjectDetailsFetched(
+    return _then(_$ProjectDetailsFetchedImpl(
       null == id
           ? _value.id
           : id // ignore: cast_nullable_to_non_nullable
@@ -114,8 +115,8 @@ class __$$_ProjectDetailsFetchedCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ProjectDetailsFetched implements _ProjectDetailsFetched {
-  const _$_ProjectDetailsFetched(this.id);
+class _$ProjectDetailsFetchedImpl implements _ProjectDetailsFetched {
+  const _$ProjectDetailsFetchedImpl(this.id);
 
   @override
   final String id;
@@ -126,10 +127,10 @@ class _$_ProjectDetailsFetched implements _ProjectDetailsFetched {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProjectDetailsFetched &&
+            other is _$ProjectDetailsFetchedImpl &&
             (identical(other.id, id) || other.id == id));
   }
 
@@ -139,9 +140,9 @@ class _$_ProjectDetailsFetched implements _ProjectDetailsFetched {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProjectDetailsFetchedCopyWith<_$_ProjectDetailsFetched> get copyWith =>
-      __$$_ProjectDetailsFetchedCopyWithImpl<_$_ProjectDetailsFetched>(
-          this, _$identity);
+  _$$ProjectDetailsFetchedImplCopyWith<_$ProjectDetailsFetchedImpl>
+      get copyWith => __$$ProjectDetailsFetchedImplCopyWithImpl<
+          _$ProjectDetailsFetchedImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -215,20 +216,20 @@ class _$_ProjectDetailsFetched implements _ProjectDetailsFetched {
 
 abstract class _ProjectDetailsFetched implements ProjectDetailsEvent {
   const factory _ProjectDetailsFetched(final String id) =
-      _$_ProjectDetailsFetched;
+      _$ProjectDetailsFetchedImpl;
 
   String get id;
   @JsonKey(ignore: true)
-  _$$_ProjectDetailsFetchedCopyWith<_$_ProjectDetailsFetched> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$ProjectDetailsFetchedImplCopyWith<_$ProjectDetailsFetchedImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_ProjectDetailsAddedReportCopyWith<$Res> {
-  factory _$$_ProjectDetailsAddedReportCopyWith(
-          _$_ProjectDetailsAddedReport value,
-          $Res Function(_$_ProjectDetailsAddedReport) then) =
-      __$$_ProjectDetailsAddedReportCopyWithImpl<$Res>;
+abstract class _$$ProjectDetailsAddedReportImplCopyWith<$Res> {
+  factory _$$ProjectDetailsAddedReportImplCopyWith(
+          _$ProjectDetailsAddedReportImpl value,
+          $Res Function(_$ProjectDetailsAddedReportImpl) then) =
+      __$$ProjectDetailsAddedReportImplCopyWithImpl<$Res>;
   @useResult
   $Res call({ReportModel report});
 
@@ -236,13 +237,13 @@ abstract class _$$_ProjectDetailsAddedReportCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$_ProjectDetailsAddedReportCopyWithImpl<$Res>
+class __$$ProjectDetailsAddedReportImplCopyWithImpl<$Res>
     extends _$ProjectDetailsEventCopyWithImpl<$Res,
-        _$_ProjectDetailsAddedReport>
-    implements _$$_ProjectDetailsAddedReportCopyWith<$Res> {
-  __$$_ProjectDetailsAddedReportCopyWithImpl(
-      _$_ProjectDetailsAddedReport _value,
-      $Res Function(_$_ProjectDetailsAddedReport) _then)
+        _$ProjectDetailsAddedReportImpl>
+    implements _$$ProjectDetailsAddedReportImplCopyWith<$Res> {
+  __$$ProjectDetailsAddedReportImplCopyWithImpl(
+      _$ProjectDetailsAddedReportImpl _value,
+      $Res Function(_$ProjectDetailsAddedReportImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -250,7 +251,7 @@ class __$$_ProjectDetailsAddedReportCopyWithImpl<$Res>
   $Res call({
     Object? report = null,
   }) {
-    return _then(_$_ProjectDetailsAddedReport(
+    return _then(_$ProjectDetailsAddedReportImpl(
       null == report
           ? _value.report
           : report // ignore: cast_nullable_to_non_nullable
@@ -269,8 +270,8 @@ class __$$_ProjectDetailsAddedReportCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$_ProjectDetailsAddedReport implements _ProjectDetailsAddedReport {
-  const _$_ProjectDetailsAddedReport(this.report);
+class _$ProjectDetailsAddedReportImpl implements _ProjectDetailsAddedReport {
+  const _$ProjectDetailsAddedReportImpl(this.report);
 
   @override
   final ReportModel report;
@@ -281,10 +282,10 @@ class _$_ProjectDetailsAddedReport implements _ProjectDetailsAddedReport {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProjectDetailsAddedReport &&
+            other is _$ProjectDetailsAddedReportImpl &&
             (identical(other.report, report) || other.report == report));
   }
 
@@ -294,9 +295,9 @@ class _$_ProjectDetailsAddedReport implements _ProjectDetailsAddedReport {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$_ProjectDetailsAddedReportCopyWith<_$_ProjectDetailsAddedReport>
-      get copyWith => __$$_ProjectDetailsAddedReportCopyWithImpl<
-          _$_ProjectDetailsAddedReport>(this, _$identity);
+  _$$ProjectDetailsAddedReportImplCopyWith<_$ProjectDetailsAddedReportImpl>
+      get copyWith => __$$ProjectDetailsAddedReportImplCopyWithImpl<
+          _$ProjectDetailsAddedReportImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -370,38 +371,38 @@ class _$_ProjectDetailsAddedReport implements _ProjectDetailsAddedReport {
 
 abstract class _ProjectDetailsAddedReport implements ProjectDetailsEvent {
   const factory _ProjectDetailsAddedReport(final ReportModel report) =
-      _$_ProjectDetailsAddedReport;
+      _$ProjectDetailsAddedReportImpl;
 
   ReportModel get report;
   @JsonKey(ignore: true)
-  _$$_ProjectDetailsAddedReportCopyWith<_$_ProjectDetailsAddedReport>
+  _$$ProjectDetailsAddedReportImplCopyWith<_$ProjectDetailsAddedReportImpl>
       get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
-abstract class _$$_ProjectDetailsApplicationSentCopyWith<$Res> {
-  factory _$$_ProjectDetailsApplicationSentCopyWith(
-          _$_ProjectDetailsApplicationSent value,
-          $Res Function(_$_ProjectDetailsApplicationSent) then) =
-      __$$_ProjectDetailsApplicationSentCopyWithImpl<$Res>;
+abstract class _$$ProjectDetailsApplicationSentImplCopyWith<$Res> {
+  factory _$$ProjectDetailsApplicationSentImplCopyWith(
+          _$ProjectDetailsApplicationSentImpl value,
+          $Res Function(_$ProjectDetailsApplicationSentImpl) then) =
+      __$$ProjectDetailsApplicationSentImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ProjectDetailsApplicationSentCopyWithImpl<$Res>
+class __$$ProjectDetailsApplicationSentImplCopyWithImpl<$Res>
     extends _$ProjectDetailsEventCopyWithImpl<$Res,
-        _$_ProjectDetailsApplicationSent>
-    implements _$$_ProjectDetailsApplicationSentCopyWith<$Res> {
-  __$$_ProjectDetailsApplicationSentCopyWithImpl(
-      _$_ProjectDetailsApplicationSent _value,
-      $Res Function(_$_ProjectDetailsApplicationSent) _then)
+        _$ProjectDetailsApplicationSentImpl>
+    implements _$$ProjectDetailsApplicationSentImplCopyWith<$Res> {
+  __$$ProjectDetailsApplicationSentImplCopyWithImpl(
+      _$ProjectDetailsApplicationSentImpl _value,
+      $Res Function(_$ProjectDetailsApplicationSentImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ProjectDetailsApplicationSent
+class _$ProjectDetailsApplicationSentImpl
     implements _ProjectDetailsApplicationSent {
-  const _$_ProjectDetailsApplicationSent();
+  const _$ProjectDetailsApplicationSentImpl();
 
   @override
   String toString() {
@@ -409,10 +410,10 @@ class _$_ProjectDetailsApplicationSent
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$_ProjectDetailsApplicationSent);
+            other is _$ProjectDetailsApplicationSentImpl);
   }
 
   @override
@@ -490,7 +491,7 @@ class _$_ProjectDetailsApplicationSent
 
 abstract class _ProjectDetailsApplicationSent implements ProjectDetailsEvent {
   const factory _ProjectDetailsApplicationSent() =
-      _$_ProjectDetailsApplicationSent;
+      _$ProjectDetailsApplicationSentImpl;
 }
 
 /// @nodoc
@@ -566,25 +567,26 @@ class _$ProjectDetailsStateCopyWithImpl<$Res, $Val extends ProjectDetailsState>
 }
 
 /// @nodoc
-abstract class _$$_ProjectDetailsLoadingCopyWith<$Res> {
-  factory _$$_ProjectDetailsLoadingCopyWith(_$_ProjectDetailsLoading value,
-          $Res Function(_$_ProjectDetailsLoading) then) =
-      __$$_ProjectDetailsLoadingCopyWithImpl<$Res>;
+abstract class _$$ProjectDetailsLoadingImplCopyWith<$Res> {
+  factory _$$ProjectDetailsLoadingImplCopyWith(
+          _$ProjectDetailsLoadingImpl value,
+          $Res Function(_$ProjectDetailsLoadingImpl) then) =
+      __$$ProjectDetailsLoadingImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ProjectDetailsLoadingCopyWithImpl<$Res>
-    extends _$ProjectDetailsStateCopyWithImpl<$Res, _$_ProjectDetailsLoading>
-    implements _$$_ProjectDetailsLoadingCopyWith<$Res> {
-  __$$_ProjectDetailsLoadingCopyWithImpl(_$_ProjectDetailsLoading _value,
-      $Res Function(_$_ProjectDetailsLoading) _then)
+class __$$ProjectDetailsLoadingImplCopyWithImpl<$Res>
+    extends _$ProjectDetailsStateCopyWithImpl<$Res, _$ProjectDetailsLoadingImpl>
+    implements _$$ProjectDetailsLoadingImplCopyWith<$Res> {
+  __$$ProjectDetailsLoadingImplCopyWithImpl(_$ProjectDetailsLoadingImpl _value,
+      $Res Function(_$ProjectDetailsLoadingImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ProjectDetailsLoading implements _ProjectDetailsLoading {
-  const _$_ProjectDetailsLoading();
+class _$ProjectDetailsLoadingImpl implements _ProjectDetailsLoading {
+  const _$ProjectDetailsLoadingImpl();
 
   @override
   String toString() {
@@ -592,9 +594,10 @@ class _$_ProjectDetailsLoading implements _ProjectDetailsLoading {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ProjectDetailsLoading);
+        (other.runtimeType == runtimeType &&
+            other is _$ProjectDetailsLoadingImpl);
   }
 
   @override
@@ -676,29 +679,30 @@ class _$_ProjectDetailsLoading implements _ProjectDetailsLoading {
 }
 
 abstract class _ProjectDetailsLoading implements ProjectDetailsState {
-  const factory _ProjectDetailsLoading() = _$_ProjectDetailsLoading;
+  const factory _ProjectDetailsLoading() = _$ProjectDetailsLoadingImpl;
 }
 
 /// @nodoc
-abstract class _$$_ProjectDetailsFailureCopyWith<$Res> {
-  factory _$$_ProjectDetailsFailureCopyWith(_$_ProjectDetailsFailure value,
-          $Res Function(_$_ProjectDetailsFailure) then) =
-      __$$_ProjectDetailsFailureCopyWithImpl<$Res>;
+abstract class _$$ProjectDetailsFailureImplCopyWith<$Res> {
+  factory _$$ProjectDetailsFailureImplCopyWith(
+          _$ProjectDetailsFailureImpl value,
+          $Res Function(_$ProjectDetailsFailureImpl) then) =
+      __$$ProjectDetailsFailureImplCopyWithImpl<$Res>;
 }
 
 /// @nodoc
-class __$$_ProjectDetailsFailureCopyWithImpl<$Res>
-    extends _$ProjectDetailsStateCopyWithImpl<$Res, _$_ProjectDetailsFailure>
-    implements _$$_ProjectDetailsFailureCopyWith<$Res> {
-  __$$_ProjectDetailsFailureCopyWithImpl(_$_ProjectDetailsFailure _value,
-      $Res Function(_$_ProjectDetailsFailure) _then)
+class __$$ProjectDetailsFailureImplCopyWithImpl<$Res>
+    extends _$ProjectDetailsStateCopyWithImpl<$Res, _$ProjectDetailsFailureImpl>
+    implements _$$ProjectDetailsFailureImplCopyWith<$Res> {
+  __$$ProjectDetailsFailureImplCopyWithImpl(_$ProjectDetailsFailureImpl _value,
+      $Res Function(_$ProjectDetailsFailureImpl) _then)
       : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$_ProjectDetailsFailure implements _ProjectDetailsFailure {
-  const _$_ProjectDetailsFailure();
+class _$ProjectDetailsFailureImpl implements _ProjectDetailsFailure {
+  const _$ProjectDetailsFailureImpl();
 
   @override
   String toString() {
@@ -706,9 +710,10 @@ class _$_ProjectDetailsFailure implements _ProjectDetailsFailure {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$_ProjectDetailsFailure);
+        (other.runtimeType == runtimeType &&
+            other is _$ProjectDetailsFailureImpl);
   }
 
   @override
@@ -790,14 +795,15 @@ class _$_ProjectDetailsFailure implements _ProjectDetailsFailure {
 }
 
 abstract class _ProjectDetailsFailure implements ProjectDetailsState {
-  const factory _ProjectDetailsFailure() = _$_ProjectDetailsFailure;
+  const factory _ProjectDetailsFailure() = _$ProjectDetailsFailureImpl;
 }
 
 /// @nodoc
-abstract class _$$ProjectDetailsSuccessCopyWith<$Res> {
-  factory _$$ProjectDetailsSuccessCopyWith(_$ProjectDetailsSuccess value,
-          $Res Function(_$ProjectDetailsSuccess) then) =
-      __$$ProjectDetailsSuccessCopyWithImpl<$Res>;
+abstract class _$$ProjectDetailsSuccessImplCopyWith<$Res> {
+  factory _$$ProjectDetailsSuccessImplCopyWith(
+          _$ProjectDetailsSuccessImpl value,
+          $Res Function(_$ProjectDetailsSuccessImpl) then) =
+      __$$ProjectDetailsSuccessImplCopyWithImpl<$Res>;
   @useResult
   $Res call(
       {ProjectDetailsModel project,
@@ -807,11 +813,11 @@ abstract class _$$ProjectDetailsSuccessCopyWith<$Res> {
 }
 
 /// @nodoc
-class __$$ProjectDetailsSuccessCopyWithImpl<$Res>
-    extends _$ProjectDetailsStateCopyWithImpl<$Res, _$ProjectDetailsSuccess>
-    implements _$$ProjectDetailsSuccessCopyWith<$Res> {
-  __$$ProjectDetailsSuccessCopyWithImpl(_$ProjectDetailsSuccess _value,
-      $Res Function(_$ProjectDetailsSuccess) _then)
+class __$$ProjectDetailsSuccessImplCopyWithImpl<$Res>
+    extends _$ProjectDetailsStateCopyWithImpl<$Res, _$ProjectDetailsSuccessImpl>
+    implements _$$ProjectDetailsSuccessImplCopyWith<$Res> {
+  __$$ProjectDetailsSuccessImplCopyWithImpl(_$ProjectDetailsSuccessImpl _value,
+      $Res Function(_$ProjectDetailsSuccessImpl) _then)
       : super(_value, _then);
 
   @pragma('vm:prefer-inline')
@@ -820,7 +826,7 @@ class __$$ProjectDetailsSuccessCopyWithImpl<$Res>
     Object? project = null,
     Object? availableProjectReports = null,
   }) {
-    return _then(_$ProjectDetailsSuccess(
+    return _then(_$ProjectDetailsSuccessImpl(
       project: null == project
           ? _value.project
           : project // ignore: cast_nullable_to_non_nullable
@@ -843,8 +849,8 @@ class __$$ProjectDetailsSuccessCopyWithImpl<$Res>
 
 /// @nodoc
 
-class _$ProjectDetailsSuccess implements ProjectDetailsSuccess {
-  const _$ProjectDetailsSuccess(
+class _$ProjectDetailsSuccessImpl implements ProjectDetailsSuccess {
+  const _$ProjectDetailsSuccessImpl(
       {required this.project,
       required final List<ReportProjectModel> availableProjectReports})
       : _availableProjectReports = availableProjectReports;
@@ -870,10 +876,10 @@ class _$ProjectDetailsSuccess implements ProjectDetailsSuccess {
   }
 
   @override
-  bool operator ==(dynamic other) {
+  bool operator ==(Object other) {
     return identical(this, other) ||
         (other.runtimeType == runtimeType &&
-            other is _$ProjectDetailsSuccess &&
+            other is _$ProjectDetailsSuccessImpl &&
             (identical(other.project, project) || other.project == project) &&
             const DeepCollectionEquality().equals(
                 other._availableProjectReports, _availableProjectReports));
@@ -886,9 +892,9 @@ class _$ProjectDetailsSuccess implements ProjectDetailsSuccess {
   @JsonKey(ignore: true)
   @override
   @pragma('vm:prefer-inline')
-  _$$ProjectDetailsSuccessCopyWith<_$ProjectDetailsSuccess> get copyWith =>
-      __$$ProjectDetailsSuccessCopyWithImpl<_$ProjectDetailsSuccess>(
-          this, _$identity);
+  _$$ProjectDetailsSuccessImplCopyWith<_$ProjectDetailsSuccessImpl>
+      get copyWith => __$$ProjectDetailsSuccessImplCopyWithImpl<
+          _$ProjectDetailsSuccessImpl>(this, _$identity);
 
   @override
   @optionalTypeArgs
@@ -969,13 +975,13 @@ abstract class ProjectDetailsSuccess implements ProjectDetailsState {
   const factory ProjectDetailsSuccess(
           {required final ProjectDetailsModel project,
           required final List<ReportProjectModel> availableProjectReports}) =
-      _$ProjectDetailsSuccess;
+      _$ProjectDetailsSuccessImpl;
 
   ProjectDetailsModel get project;
 
   /// Доступные для добавления в проект отчеты
   List<ReportProjectModel> get availableProjectReports;
   @JsonKey(ignore: true)
-  _$$ProjectDetailsSuccessCopyWith<_$ProjectDetailsSuccess> get copyWith =>
-      throw _privateConstructorUsedError;
+  _$$ProjectDetailsSuccessImplCopyWith<_$ProjectDetailsSuccessImpl>
+      get copyWith => throw _privateConstructorUsedError;
 }
