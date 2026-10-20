@@ -8,7 +8,7 @@ part 'project_filters_dto.freezed.dart';
 part 'project_filters_dto.g.dart';
 
 @freezed
-class ProjectFiltersDto with _$ProjectFiltersDto {
+abstract class ProjectFiltersDto with _$ProjectFiltersDto {
   const factory ProjectFiltersDto({
     @Default([]) List<ValueDto> projectStatuses,
     @Default([]) List<ValueDto> projectTypes,

@@ -22,7 +22,7 @@ enum GradeStatus {
 }
 
 @freezed
-class PerformanceGradeModel with _$PerformanceGradeModel {
+abstract class PerformanceGradeModel with _$PerformanceGradeModel {
   const factory PerformanceGradeModel({
     required GradeStatus status,
     required String assessment,

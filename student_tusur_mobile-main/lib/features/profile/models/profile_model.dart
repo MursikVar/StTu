@@ -5,7 +5,7 @@ part 'profile_model.freezed.dart';
 
 /// Сущность пользователя, представляющая всю информацию о пользователе
 @freezed
-class ProfileModel with _$ProfileModel {
+abstract class ProfileModel with _$ProfileModel {
   const factory ProfileModel({
     required int id,
     @Default('') String firstName,

@@ -6,7 +6,7 @@ part 'manager_dto.freezed.dart';
 part 'manager_dto.g.dart';
 
 @freezed
-class ManagerDto with _$ManagerDto {
+abstract class ManagerDto with _$ManagerDto {
   const factory ManagerDto({
     // required int id, // todo: в сваггере указано non nullable, хотя по факту это не так, вернуть когда поправят
     required String fio,

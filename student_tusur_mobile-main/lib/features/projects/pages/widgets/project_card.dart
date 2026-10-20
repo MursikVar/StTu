@@ -72,7 +72,7 @@ class ProjectCard extends StatelessWidget {
                 );
               })
             : null,
-        onTap = ((ctx) => ctx.pushRoute(ProjectDetailsRoute(id: model.id)));
+        onTap = ((ctx) => ctx.router.push(ProjectDetailsRoute(id: model.id)));
 
   ProjectCard.loading({super.key})
       : status = ProjectStatus.underRecruitment,

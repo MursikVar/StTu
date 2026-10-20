@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_flutter/hive_flutter.dart';
 import 'package:marketplace/features/notifications/data/notifications_local_data_source.dart';
 import 'package:marketplace/features/notifications/models/notification_model.dart';
+import 'package:marketplace/features/notifications/models/notification_model_adapter.dart';
 
 extension _ on Faker {
   int get integer => randomGenerator.integer(10000);

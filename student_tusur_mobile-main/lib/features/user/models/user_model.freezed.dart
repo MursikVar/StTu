@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'user_model.dart';
@@ -9,352 +9,300 @@ part of 'user_model.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$UserModel {
-  int get id => throw _privateConstructorUsedError;
-  String get lastName => throw _privateConstructorUsedError;
-  String get firstName => throw _privateConstructorUsedError;
-  String get patronymic => throw _privateConstructorUsedError;
-  String get email => throw _privateConstructorUsedError;
-  List<String> get roles => throw _privateConstructorUsedError;
-  String get group => throw _privateConstructorUsedError;
-  int get course => throw _privateConstructorUsedError;
-  DateTime get educationStartDate => throw _privateConstructorUsedError;
-  String get avatar => throw _privateConstructorUsedError;
-  bool get isEmailConfirmed => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $UserModelCopyWith<UserModel> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get id; String get lastName; String get firstName; String get patronymic; String get email; List<String> get roles; String get group; int get course; DateTime get educationStartDate; String get avatar; bool get isEmailConfirmed;
+/// Create a copy of UserModel
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$UserModelCopyWith<UserModel> get copyWith => _$UserModelCopyWithImpl<UserModel>(this as UserModel, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is UserModel&&(identical(other.id, id) || other.id == id)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.patronymic, patronymic) || other.patronymic == patronymic)&&(identical(other.email, email) || other.email == email)&&const DeepCollectionEquality().equals(other.roles, roles)&&(identical(other.group, group) || other.group == group)&&(identical(other.course, course) || other.course == course)&&(identical(other.educationStartDate, educationStartDate) || other.educationStartDate == educationStartDate)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.isEmailConfirmed, isEmailConfirmed) || other.isEmailConfirmed == isEmailConfirmed));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,lastName,firstName,patronymic,email,const DeepCollectionEquality().hash(roles),group,course,educationStartDate,avatar,isEmailConfirmed);
+
+@override
+String toString() {
+  return 'UserModel(id: $id, lastName: $lastName, firstName: $firstName, patronymic: $patronymic, email: $email, roles: $roles, group: $group, course: $course, educationStartDate: $educationStartDate, avatar: $avatar, isEmailConfirmed: $isEmailConfirmed)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $UserModelCopyWith<$Res> {
-  factory $UserModelCopyWith(UserModel value, $Res Function(UserModel) then) =
-      _$UserModelCopyWithImpl<$Res, UserModel>;
-  @useResult
-  $Res call(
-      {int id,
-      String lastName,
-      String firstName,
-      String patronymic,
-      String email,
-      List<String> roles,
-      String group,
-      int course,
-      DateTime educationStartDate,
-      String avatar,
-      bool isEmailConfirmed});
-}
+abstract mixin class $UserModelCopyWith<$Res>  {
+  factory $UserModelCopyWith(UserModel value, $Res Function(UserModel) _then) = _$UserModelCopyWithImpl;
+@useResult
+$Res call({
+ int id, String lastName, String firstName, String patronymic, String email, List<String> roles, String group, int course, DateTime educationStartDate, String avatar, bool isEmailConfirmed
+});
 
+
+
+
+}
 /// @nodoc
-class _$UserModelCopyWithImpl<$Res, $Val extends UserModel>
+class _$UserModelCopyWithImpl<$Res>
     implements $UserModelCopyWith<$Res> {
-  _$UserModelCopyWithImpl(this._value, this._then);
+  _$UserModelCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final UserModel _self;
+  final $Res Function(UserModel) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? lastName = null,
-    Object? firstName = null,
-    Object? patronymic = null,
-    Object? email = null,
-    Object? roles = null,
-    Object? group = null,
-    Object? course = null,
-    Object? educationStartDate = null,
-    Object? avatar = null,
-    Object? isEmailConfirmed = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      lastName: null == lastName
-          ? _value.lastName
-          : lastName // ignore: cast_nullable_to_non_nullable
-              as String,
-      firstName: null == firstName
-          ? _value.firstName
-          : firstName // ignore: cast_nullable_to_non_nullable
-              as String,
-      patronymic: null == patronymic
-          ? _value.patronymic
-          : patronymic // ignore: cast_nullable_to_non_nullable
-              as String,
-      email: null == email
-          ? _value.email
-          : email // ignore: cast_nullable_to_non_nullable
-              as String,
-      roles: null == roles
-          ? _value.roles
-          : roles // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      group: null == group
-          ? _value.group
-          : group // ignore: cast_nullable_to_non_nullable
-              as String,
-      course: null == course
-          ? _value.course
-          : course // ignore: cast_nullable_to_non_nullable
-              as int,
-      educationStartDate: null == educationStartDate
-          ? _value.educationStartDate
-          : educationStartDate // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      avatar: null == avatar
-          ? _value.avatar
-          : avatar // ignore: cast_nullable_to_non_nullable
-              as String,
-      isEmailConfirmed: null == isEmailConfirmed
-          ? _value.isEmailConfirmed
-          : isEmailConfirmed // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ) as $Val);
-  }
+/// Create a copy of UserModel
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? lastName = null,Object? firstName = null,Object? patronymic = null,Object? email = null,Object? roles = null,Object? group = null,Object? course = null,Object? educationStartDate = null,Object? avatar = null,Object? isEmailConfirmed = null,}) {
+  return _then(UserModel(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,lastName: null == lastName ? _self.lastName : lastName // ignore: cast_nullable_to_non_nullable
+as String,firstName: null == firstName ? _self.firstName : firstName // ignore: cast_nullable_to_non_nullable
+as String,patronymic: null == patronymic ? _self.patronymic : patronymic // ignore: cast_nullable_to_non_nullable
+as String,email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
+as String,roles: null == roles ? _self.roles : roles // ignore: cast_nullable_to_non_nullable
+as List<String>,group: null == group ? _self.group : group // ignore: cast_nullable_to_non_nullable
+as String,course: null == course ? _self.course : course // ignore: cast_nullable_to_non_nullable
+as int,educationStartDate: null == educationStartDate ? _self.educationStartDate : educationStartDate // ignore: cast_nullable_to_non_nullable
+as DateTime,avatar: null == avatar ? _self.avatar : avatar // ignore: cast_nullable_to_non_nullable
+as String,isEmailConfirmed: null == isEmailConfirmed ? _self.isEmailConfirmed : isEmailConfirmed // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
 }
 
-/// @nodoc
-abstract class _$$UserModelImplCopyWith<$Res>
-    implements $UserModelCopyWith<$Res> {
-  factory _$$UserModelImplCopyWith(
-          _$UserModelImpl value, $Res Function(_$UserModelImpl) then) =
-      __$$UserModelImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {int id,
-      String lastName,
-      String firstName,
-      String patronymic,
-      String email,
-      List<String> roles,
-      String group,
-      int course,
-      DateTime educationStartDate,
-      String avatar,
-      bool isEmailConfirmed});
 }
 
-/// @nodoc
-class __$$UserModelImplCopyWithImpl<$Res>
-    extends _$UserModelCopyWithImpl<$Res, _$UserModelImpl>
-    implements _$$UserModelImplCopyWith<$Res> {
-  __$$UserModelImplCopyWithImpl(
-      _$UserModelImpl _value, $Res Function(_$UserModelImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? lastName = null,
-    Object? firstName = null,
-    Object? patronymic = null,
-    Object? email = null,
-    Object? roles = null,
-    Object? group = null,
-    Object? course = null,
-    Object? educationStartDate = null,
-    Object? avatar = null,
-    Object? isEmailConfirmed = null,
-  }) {
-    return _then(_$UserModelImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      lastName: null == lastName
-          ? _value.lastName
-          : lastName // ignore: cast_nullable_to_non_nullable
-              as String,
-      firstName: null == firstName
-          ? _value.firstName
-          : firstName // ignore: cast_nullable_to_non_nullable
-              as String,
-      patronymic: null == patronymic
-          ? _value.patronymic
-          : patronymic // ignore: cast_nullable_to_non_nullable
-              as String,
-      email: null == email
-          ? _value.email
-          : email // ignore: cast_nullable_to_non_nullable
-              as String,
-      roles: null == roles
-          ? _value._roles
-          : roles // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      group: null == group
-          ? _value.group
-          : group // ignore: cast_nullable_to_non_nullable
-              as String,
-      course: null == course
-          ? _value.course
-          : course // ignore: cast_nullable_to_non_nullable
-              as int,
-      educationStartDate: null == educationStartDate
-          ? _value.educationStartDate
-          : educationStartDate // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      avatar: null == avatar
-          ? _value.avatar
-          : avatar // ignore: cast_nullable_to_non_nullable
-              as String,
-      isEmailConfirmed: null == isEmailConfirmed
-          ? _value.isEmailConfirmed
-          : isEmailConfirmed // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
-  }
+/// Adds pattern-matching-related methods to [UserModel].
+extension UserModelPatterns on UserModel {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _UserModel value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _UserModel() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _UserModel value)  $default,){
+final _that = this;
+switch (_that) {
+case _UserModel():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _UserModel value)?  $default,){
+final _that = this;
+switch (_that) {
+case _UserModel() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String lastName,  String firstName,  String patronymic,  String email,  List<String> roles,  String group,  int course,  DateTime educationStartDate,  String avatar,  bool isEmailConfirmed)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _UserModel() when $default != null:
+return $default(_that.id,_that.lastName,_that.firstName,_that.patronymic,_that.email,_that.roles,_that.group,_that.course,_that.educationStartDate,_that.avatar,_that.isEmailConfirmed);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String lastName,  String firstName,  String patronymic,  String email,  List<String> roles,  String group,  int course,  DateTime educationStartDate,  String avatar,  bool isEmailConfirmed)  $default,) {final _that = this;
+switch (_that) {
+case _UserModel():
+return $default(_that.id,_that.lastName,_that.firstName,_that.patronymic,_that.email,_that.roles,_that.group,_that.course,_that.educationStartDate,_that.avatar,_that.isEmailConfirmed);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String lastName,  String firstName,  String patronymic,  String email,  List<String> roles,  String group,  int course,  DateTime educationStartDate,  String avatar,  bool isEmailConfirmed)?  $default,) {final _that = this;
+switch (_that) {
+case _UserModel() when $default != null:
+return $default(_that.id,_that.lastName,_that.firstName,_that.patronymic,_that.email,_that.roles,_that.group,_that.course,_that.educationStartDate,_that.avatar,_that.isEmailConfirmed);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 
-class _$UserModelImpl implements _UserModel {
-  const _$UserModelImpl(
-      {required this.id,
-      required this.lastName,
-      required this.firstName,
-      required this.patronymic,
-      required this.email,
-      required final List<String> roles,
-      required this.group,
-      required this.course,
-      required this.educationStartDate,
-      required this.avatar,
-      this.isEmailConfirmed = true})
-      : _roles = roles;
 
-  @override
-  final int id;
-  @override
-  final String lastName;
-  @override
-  final String firstName;
-  @override
-  final String patronymic;
-  @override
-  final String email;
-  final List<String> _roles;
-  @override
-  List<String> get roles {
-    if (_roles is EqualUnmodifiableListView) return _roles;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_roles);
-  }
+class _UserModel implements UserModel {
+  const _UserModel({required this.id, required this.lastName, required this.firstName, required this.patronymic, required this.email, required  List<String> roles, required this.group, required this.course, required this.educationStartDate, required this.avatar, this.isEmailConfirmed = true}): _roles = roles;
+  
 
-  @override
-  final String group;
-  @override
-  final int course;
-  @override
-  final DateTime educationStartDate;
-  @override
-  final String avatar;
-  @override
-  @JsonKey()
-  final bool isEmailConfirmed;
-
-  @override
-  String toString() {
-    return 'UserModel(id: $id, lastName: $lastName, firstName: $firstName, patronymic: $patronymic, email: $email, roles: $roles, group: $group, course: $course, educationStartDate: $educationStartDate, avatar: $avatar, isEmailConfirmed: $isEmailConfirmed)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$UserModelImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.lastName, lastName) ||
-                other.lastName == lastName) &&
-            (identical(other.firstName, firstName) ||
-                other.firstName == firstName) &&
-            (identical(other.patronymic, patronymic) ||
-                other.patronymic == patronymic) &&
-            (identical(other.email, email) || other.email == email) &&
-            const DeepCollectionEquality().equals(other._roles, _roles) &&
-            (identical(other.group, group) || other.group == group) &&
-            (identical(other.course, course) || other.course == course) &&
-            (identical(other.educationStartDate, educationStartDate) ||
-                other.educationStartDate == educationStartDate) &&
-            (identical(other.avatar, avatar) || other.avatar == avatar) &&
-            (identical(other.isEmailConfirmed, isEmailConfirmed) ||
-                other.isEmailConfirmed == isEmailConfirmed));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      lastName,
-      firstName,
-      patronymic,
-      email,
-      const DeepCollectionEquality().hash(_roles),
-      group,
-      course,
-      educationStartDate,
-      avatar,
-      isEmailConfirmed);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$UserModelImplCopyWith<_$UserModelImpl> get copyWith =>
-      __$$UserModelImplCopyWithImpl<_$UserModelImpl>(this, _$identity);
+@override final  int id;
+@override final  String lastName;
+@override final  String firstName;
+@override final  String patronymic;
+@override final  String email;
+ final  List<String> _roles;
+@override List<String> get roles {
+  if (_roles is EqualUnmodifiableListView) return _roles;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_roles);
 }
 
-abstract class _UserModel implements UserModel {
-  const factory _UserModel(
-      {required final int id,
-      required final String lastName,
-      required final String firstName,
-      required final String patronymic,
-      required final String email,
-      required final List<String> roles,
-      required final String group,
-      required final int course,
-      required final DateTime educationStartDate,
-      required final String avatar,
-      final bool isEmailConfirmed}) = _$UserModelImpl;
+@override final  String group;
+@override final  int course;
+@override final  DateTime educationStartDate;
+@override final  String avatar;
+@override@JsonKey() final  bool isEmailConfirmed;
 
-  @override
-  int get id;
-  @override
-  String get lastName;
-  @override
-  String get firstName;
-  @override
-  String get patronymic;
-  @override
-  String get email;
-  @override
-  List<String> get roles;
-  @override
-  String get group;
-  @override
-  int get course;
-  @override
-  DateTime get educationStartDate;
-  @override
-  String get avatar;
-  @override
-  bool get isEmailConfirmed;
-  @override
-  @JsonKey(ignore: true)
-  _$$UserModelImplCopyWith<_$UserModelImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+/// Create a copy of UserModel
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$UserModelCopyWith<_UserModel> get copyWith => __$UserModelCopyWithImpl<_UserModel>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _UserModel&&(identical(other.id, id) || other.id == id)&&(identical(other.lastName, lastName) || other.lastName == lastName)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.patronymic, patronymic) || other.patronymic == patronymic)&&(identical(other.email, email) || other.email == email)&&const DeepCollectionEquality().equals(other._roles, _roles)&&(identical(other.group, group) || other.group == group)&&(identical(other.course, course) || other.course == course)&&(identical(other.educationStartDate, educationStartDate) || other.educationStartDate == educationStartDate)&&(identical(other.avatar, avatar) || other.avatar == avatar)&&(identical(other.isEmailConfirmed, isEmailConfirmed) || other.isEmailConfirmed == isEmailConfirmed));
 }
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,lastName,firstName,patronymic,email,const DeepCollectionEquality().hash(_roles),group,course,educationStartDate,avatar,isEmailConfirmed);
+
+@override
+String toString() {
+  return 'UserModel(id: $id, lastName: $lastName, firstName: $firstName, patronymic: $patronymic, email: $email, roles: $roles, group: $group, course: $course, educationStartDate: $educationStartDate, avatar: $avatar, isEmailConfirmed: $isEmailConfirmed)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$UserModelCopyWith<$Res> implements $UserModelCopyWith<$Res> {
+  factory _$UserModelCopyWith(_UserModel value, $Res Function(_UserModel) _then) = __$UserModelCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, String lastName, String firstName, String patronymic, String email, List<String> roles, String group, int course, DateTime educationStartDate, String avatar, bool isEmailConfirmed
+});
+
+
+
+
+}
+/// @nodoc
+class __$UserModelCopyWithImpl<$Res>
+    implements _$UserModelCopyWith<$Res> {
+  __$UserModelCopyWithImpl(this._self, this._then);
+
+  final _UserModel _self;
+  final $Res Function(_UserModel) _then;
+
+/// Create a copy of UserModel
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? lastName = null,Object? firstName = null,Object? patronymic = null,Object? email = null,Object? roles = null,Object? group = null,Object? course = null,Object? educationStartDate = null,Object? avatar = null,Object? isEmailConfirmed = null,}) {
+  return _then(_UserModel(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,lastName: null == lastName ? _self.lastName : lastName // ignore: cast_nullable_to_non_nullable
+as String,firstName: null == firstName ? _self.firstName : firstName // ignore: cast_nullable_to_non_nullable
+as String,patronymic: null == patronymic ? _self.patronymic : patronymic // ignore: cast_nullable_to_non_nullable
+as String,email: null == email ? _self.email : email // ignore: cast_nullable_to_non_nullable
+as String,roles: null == roles ? _self._roles : roles // ignore: cast_nullable_to_non_nullable
+as List<String>,group: null == group ? _self.group : group // ignore: cast_nullable_to_non_nullable
+as String,course: null == course ? _self.course : course // ignore: cast_nullable_to_non_nullable
+as int,educationStartDate: null == educationStartDate ? _self.educationStartDate : educationStartDate // ignore: cast_nullable_to_non_nullable
+as DateTime,avatar: null == avatar ? _self.avatar : avatar // ignore: cast_nullable_to_non_nullable
+as String,isEmailConfirmed: null == isEmailConfirmed ? _self.isEmailConfirmed : isEmailConfirmed // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
+}
+
+
+}
+
+// dart format on

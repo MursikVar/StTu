@@ -1,7 +1,7 @@
 import 'package:hive/hive.dart';
 import 'package:marketplace/services/storage/hive_module.dart';
 
-part 'notification_model.g.dart';
+// part 'notification_model.g.dart';
 
 @HiveType(typeId: HiveTypes.notificationTypeId)
 class NotificationModel {

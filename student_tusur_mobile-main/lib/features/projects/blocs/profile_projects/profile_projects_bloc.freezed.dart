@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'profile_projects_bloc.dart';
@@ -9,462 +9,542 @@ part of 'profile_projects_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$ProfileProjectsEvent {
-  int get id => throw _privateConstructorUsedError;
-  ProjectCategory get category => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(int id, ProjectCategory category) fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(int id, ProjectCategory category)? fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(int id, ProjectCategory category)? fetched,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ProfileProjectsFetched value) fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ProfileProjectsFetched value)? fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ProfileProjectsFetched value)? fetched,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $ProfileProjectsEventCopyWith<ProfileProjectsEvent> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get id; ProjectCategory get category;
+/// Create a copy of ProfileProjectsEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ProfileProjectsEventCopyWith<ProfileProjectsEvent> get copyWith => _$ProfileProjectsEventCopyWithImpl<ProfileProjectsEvent>(this as ProfileProjectsEvent, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileProjectsEvent&&(identical(other.id, id) || other.id == id)&&(identical(other.category, category) || other.category == category));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,category);
+
+@override
+String toString() {
+  return 'ProfileProjectsEvent(id: $id, category: $category)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ProfileProjectsEventCopyWith<$Res> {
-  factory $ProfileProjectsEventCopyWith(ProfileProjectsEvent value,
-          $Res Function(ProfileProjectsEvent) then) =
-      _$ProfileProjectsEventCopyWithImpl<$Res, ProfileProjectsEvent>;
-  @useResult
-  $Res call({int id, ProjectCategory category});
-}
+abstract mixin class $ProfileProjectsEventCopyWith<$Res>  {
+  factory $ProfileProjectsEventCopyWith(ProfileProjectsEvent value, $Res Function(ProfileProjectsEvent) _then) = _$ProfileProjectsEventCopyWithImpl;
+@useResult
+$Res call({
+ int id, ProjectCategory category
+});
 
+
+
+
+}
 /// @nodoc
-class _$ProfileProjectsEventCopyWithImpl<$Res,
-        $Val extends ProfileProjectsEvent>
+class _$ProfileProjectsEventCopyWithImpl<$Res>
     implements $ProfileProjectsEventCopyWith<$Res> {
-  _$ProfileProjectsEventCopyWithImpl(this._value, this._then);
+  _$ProfileProjectsEventCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ProfileProjectsEvent _self;
+  final $Res Function(ProfileProjectsEvent) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? category = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      category: null == category
-          ? _value.category
-          : category // ignore: cast_nullable_to_non_nullable
-              as ProjectCategory,
-    ) as $Val);
-  }
+/// Create a copy of ProfileProjectsEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? category = null,}) {
+  return _then(ProfileProjectsEvent.fetched(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,category: null == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
+as ProjectCategory,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [ProfileProjectsEvent].
+extension ProfileProjectsEventPatterns on ProfileProjectsEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _ProfileProjectsFetched value)?  fetched,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ProfileProjectsFetched() when fetched != null:
+return fetched(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _ProfileProjectsFetched value)  fetched,}){
+final _that = this;
+switch (_that) {
+case _ProfileProjectsFetched():
+return fetched(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _ProfileProjectsFetched value)?  fetched,}){
+final _that = this;
+switch (_that) {
+case _ProfileProjectsFetched() when fetched != null:
+return fetched(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( int id,  ProjectCategory category)?  fetched,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ProfileProjectsFetched() when fetched != null:
+return fetched(_that.id,_that.category);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( int id,  ProjectCategory category)  fetched,}) {final _that = this;
+switch (_that) {
+case _ProfileProjectsFetched():
+return fetched(_that.id,_that.category);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( int id,  ProjectCategory category)?  fetched,}) {final _that = this;
+switch (_that) {
+case _ProfileProjectsFetched() when fetched != null:
+return fetched(_that.id,_that.category);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$ProfileProjectsFetchedImplCopyWith<$Res>
-    implements $ProfileProjectsEventCopyWith<$Res> {
-  factory _$$ProfileProjectsFetchedImplCopyWith(
-          _$ProfileProjectsFetchedImpl value,
-          $Res Function(_$ProfileProjectsFetchedImpl) then) =
-      __$$ProfileProjectsFetchedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({int id, ProjectCategory category});
+
+
+class _ProfileProjectsFetched implements ProfileProjectsEvent {
+  const _ProfileProjectsFetched({required this.id, this.category = ProjectCategory.active});
+  
+
+@override final  int id;
+@override@JsonKey() final  ProjectCategory category;
+
+/// Create a copy of ProfileProjectsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ProfileProjectsFetchedCopyWith<_ProfileProjectsFetched> get copyWith => __$ProfileProjectsFetchedCopyWithImpl<_ProfileProjectsFetched>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileProjectsFetched&&(identical(other.id, id) || other.id == id)&&(identical(other.category, category) || other.category == category));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,category);
+
+@override
+String toString() {
+  return 'ProfileProjectsEvent.fetched(id: $id, category: $category)';
+}
+
+
 }
 
 /// @nodoc
-class __$$ProfileProjectsFetchedImplCopyWithImpl<$Res>
-    extends _$ProfileProjectsEventCopyWithImpl<$Res,
-        _$ProfileProjectsFetchedImpl>
-    implements _$$ProfileProjectsFetchedImplCopyWith<$Res> {
-  __$$ProfileProjectsFetchedImplCopyWithImpl(
-      _$ProfileProjectsFetchedImpl _value,
-      $Res Function(_$ProfileProjectsFetchedImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$ProfileProjectsFetchedCopyWith<$Res> implements $ProfileProjectsEventCopyWith<$Res> {
+  factory _$ProfileProjectsFetchedCopyWith(_ProfileProjectsFetched value, $Res Function(_ProfileProjectsFetched) _then) = __$ProfileProjectsFetchedCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, ProjectCategory category
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? category = null,
-  }) {
-    return _then(_$ProfileProjectsFetchedImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      category: null == category
-          ? _value.category
-          : category // ignore: cast_nullable_to_non_nullable
-              as ProjectCategory,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$ProfileProjectsFetchedCopyWithImpl<$Res>
+    implements _$ProfileProjectsFetchedCopyWith<$Res> {
+  __$ProfileProjectsFetchedCopyWithImpl(this._self, this._then);
 
-class _$ProfileProjectsFetchedImpl implements _ProfileProjectsFetched {
-  const _$ProfileProjectsFetchedImpl(
-      {required this.id, this.category = ProjectCategory.active});
+  final _ProfileProjectsFetched _self;
+  final $Res Function(_ProfileProjectsFetched) _then;
 
-  @override
-  final int id;
-  @override
-  @JsonKey()
-  final ProjectCategory category;
-
-  @override
-  String toString() {
-    return 'ProfileProjectsEvent.fetched(id: $id, category: $category)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ProfileProjectsFetchedImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.category, category) ||
-                other.category == category));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, id, category);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ProfileProjectsFetchedImplCopyWith<_$ProfileProjectsFetchedImpl>
-      get copyWith => __$$ProfileProjectsFetchedImplCopyWithImpl<
-          _$ProfileProjectsFetchedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(int id, ProjectCategory category) fetched,
-  }) {
-    return fetched(id, category);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(int id, ProjectCategory category)? fetched,
-  }) {
-    return fetched?.call(id, category);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(int id, ProjectCategory category)? fetched,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched(id, category);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ProfileProjectsFetched value) fetched,
-  }) {
-    return fetched(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ProfileProjectsFetched value)? fetched,
-  }) {
-    return fetched?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ProfileProjectsFetched value)? fetched,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched(this);
-    }
-    return orElse();
-  }
+/// Create a copy of ProfileProjectsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? category = null,}) {
+  return _then(_ProfileProjectsFetched(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,category: null == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
+as ProjectCategory,
+  ));
 }
 
-abstract class _ProfileProjectsFetched implements ProfileProjectsEvent {
-  const factory _ProfileProjectsFetched(
-      {required final int id,
-      final ProjectCategory category}) = _$ProfileProjectsFetchedImpl;
 
-  @override
-  int get id;
-  @override
-  ProjectCategory get category;
-  @override
-  @JsonKey(ignore: true)
-  _$$ProfileProjectsFetchedImplCopyWith<_$ProfileProjectsFetchedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 mixin _$ProfileProjectsState {
-  List<ProjectModel> get items => throw _privateConstructorUsedError;
-  ListStatus get status => throw _privateConstructorUsedError;
-  bool get hasReachedMax => throw _privateConstructorUsedError;
-  ProjectCategory get category => throw _privateConstructorUsedError;
-  int? get profileId => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $ProfileProjectsStateCopyWith<ProfileProjectsState> get copyWith =>
-      throw _privateConstructorUsedError;
+ List<ProjectModel> get items; ListStatus get status; bool get hasReachedMax; ProjectCategory get category; int? get profileId;
+/// Create a copy of ProfileProjectsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ProfileProjectsStateCopyWith<ProfileProjectsState> get copyWith => _$ProfileProjectsStateCopyWithImpl<ProfileProjectsState>(this as ProfileProjectsState, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProfileProjectsState&&const DeepCollectionEquality().equals(other.items, items)&&(identical(other.status, status) || other.status == status)&&(identical(other.hasReachedMax, hasReachedMax) || other.hasReachedMax == hasReachedMax)&&(identical(other.category, category) || other.category == category)&&(identical(other.profileId, profileId) || other.profileId == profileId));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(items),status,hasReachedMax,category,profileId);
+
+@override
+String toString() {
+  return 'ProfileProjectsState(items: $items, status: $status, hasReachedMax: $hasReachedMax, category: $category, profileId: $profileId)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ProfileProjectsStateCopyWith<$Res> {
-  factory $ProfileProjectsStateCopyWith(ProfileProjectsState value,
-          $Res Function(ProfileProjectsState) then) =
-      _$ProfileProjectsStateCopyWithImpl<$Res, ProfileProjectsState>;
-  @useResult
-  $Res call(
-      {List<ProjectModel> items,
-      ListStatus status,
-      bool hasReachedMax,
-      ProjectCategory category,
-      int? profileId});
-}
+abstract mixin class $ProfileProjectsStateCopyWith<$Res>  {
+  factory $ProfileProjectsStateCopyWith(ProfileProjectsState value, $Res Function(ProfileProjectsState) _then) = _$ProfileProjectsStateCopyWithImpl;
+@useResult
+$Res call({
+ List<ProjectModel> items, ListStatus status, bool hasReachedMax, ProjectCategory category, int? profileId
+});
 
+
+
+
+}
 /// @nodoc
-class _$ProfileProjectsStateCopyWithImpl<$Res,
-        $Val extends ProfileProjectsState>
+class _$ProfileProjectsStateCopyWithImpl<$Res>
     implements $ProfileProjectsStateCopyWith<$Res> {
-  _$ProfileProjectsStateCopyWithImpl(this._value, this._then);
+  _$ProfileProjectsStateCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ProfileProjectsState _self;
+  final $Res Function(ProfileProjectsState) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? items = null,
-    Object? status = null,
-    Object? hasReachedMax = null,
-    Object? category = null,
-    Object? profileId = freezed,
-  }) {
-    return _then(_value.copyWith(
-      items: null == items
-          ? _value.items
-          : items // ignore: cast_nullable_to_non_nullable
-              as List<ProjectModel>,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ListStatus,
-      hasReachedMax: null == hasReachedMax
-          ? _value.hasReachedMax
-          : hasReachedMax // ignore: cast_nullable_to_non_nullable
-              as bool,
-      category: null == category
-          ? _value.category
-          : category // ignore: cast_nullable_to_non_nullable
-              as ProjectCategory,
-      profileId: freezed == profileId
-          ? _value.profileId
-          : profileId // ignore: cast_nullable_to_non_nullable
-              as int?,
-    ) as $Val);
-  }
+/// Create a copy of ProfileProjectsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? items = null,Object? status = null,Object? hasReachedMax = null,Object? category = null,Object? profileId = freezed,}) {
+  return _then(ProfileProjectsState(
+items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
+as List<ProjectModel>,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ListStatus,hasReachedMax: null == hasReachedMax ? _self.hasReachedMax : hasReachedMax // ignore: cast_nullable_to_non_nullable
+as bool,category: null == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
+as ProjectCategory,profileId: freezed == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
+as int?,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [ProfileProjectsState].
+extension ProfileProjectsStatePatterns on ProfileProjectsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ProfileProjects value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ProfileProjects() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ProfileProjects value)  $default,){
+final _that = this;
+switch (_that) {
+case _ProfileProjects():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ProfileProjects value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ProfileProjects() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( List<ProjectModel> items,  ListStatus status,  bool hasReachedMax,  ProjectCategory category,  int? profileId)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ProfileProjects() when $default != null:
+return $default(_that.items,_that.status,_that.hasReachedMax,_that.category,_that.profileId);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( List<ProjectModel> items,  ListStatus status,  bool hasReachedMax,  ProjectCategory category,  int? profileId)  $default,) {final _that = this;
+switch (_that) {
+case _ProfileProjects():
+return $default(_that.items,_that.status,_that.hasReachedMax,_that.category,_that.profileId);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( List<ProjectModel> items,  ListStatus status,  bool hasReachedMax,  ProjectCategory category,  int? profileId)?  $default,) {final _that = this;
+switch (_that) {
+case _ProfileProjects() when $default != null:
+return $default(_that.items,_that.status,_that.hasReachedMax,_that.category,_that.profileId);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$ProfileProjectsImplCopyWith<$Res>
-    implements $ProfileProjectsStateCopyWith<$Res> {
-  factory _$$ProfileProjectsImplCopyWith(_$ProfileProjectsImpl value,
-          $Res Function(_$ProfileProjectsImpl) then) =
-      __$$ProfileProjectsImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {List<ProjectModel> items,
-      ListStatus status,
-      bool hasReachedMax,
-      ProjectCategory category,
-      int? profileId});
+
+
+class _ProfileProjects extends ProfileProjectsState {
+  const _ProfileProjects({required  List<ProjectModel> items, this.status = ListStatus.loading, this.hasReachedMax = false, this.category = ProjectCategory.active, this.profileId}): _items = items,super._();
+  
+
+ final  List<ProjectModel> _items;
+@override List<ProjectModel> get items {
+  if (_items is EqualUnmodifiableListView) return _items;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_items);
+}
+
+@override@JsonKey() final  ListStatus status;
+@override@JsonKey() final  bool hasReachedMax;
+@override@JsonKey() final  ProjectCategory category;
+@override final  int? profileId;
+
+/// Create a copy of ProfileProjectsState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ProfileProjectsCopyWith<_ProfileProjects> get copyWith => __$ProfileProjectsCopyWithImpl<_ProfileProjects>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProfileProjects&&const DeepCollectionEquality().equals(other._items, _items)&&(identical(other.status, status) || other.status == status)&&(identical(other.hasReachedMax, hasReachedMax) || other.hasReachedMax == hasReachedMax)&&(identical(other.category, category) || other.category == category)&&(identical(other.profileId, profileId) || other.profileId == profileId));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(_items),status,hasReachedMax,category,profileId);
+
+@override
+String toString() {
+  return 'ProfileProjectsState(items: $items, status: $status, hasReachedMax: $hasReachedMax, category: $category, profileId: $profileId)';
+}
+
+
 }
 
 /// @nodoc
-class __$$ProfileProjectsImplCopyWithImpl<$Res>
-    extends _$ProfileProjectsStateCopyWithImpl<$Res, _$ProfileProjectsImpl>
-    implements _$$ProfileProjectsImplCopyWith<$Res> {
-  __$$ProfileProjectsImplCopyWithImpl(
-      _$ProfileProjectsImpl _value, $Res Function(_$ProfileProjectsImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$ProfileProjectsCopyWith<$Res> implements $ProfileProjectsStateCopyWith<$Res> {
+  factory _$ProfileProjectsCopyWith(_ProfileProjects value, $Res Function(_ProfileProjects) _then) = __$ProfileProjectsCopyWithImpl;
+@override @useResult
+$Res call({
+ List<ProjectModel> items, ListStatus status, bool hasReachedMax, ProjectCategory category, int? profileId
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? items = null,
-    Object? status = null,
-    Object? hasReachedMax = null,
-    Object? category = null,
-    Object? profileId = freezed,
-  }) {
-    return _then(_$ProfileProjectsImpl(
-      items: null == items
-          ? _value._items
-          : items // ignore: cast_nullable_to_non_nullable
-              as List<ProjectModel>,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ListStatus,
-      hasReachedMax: null == hasReachedMax
-          ? _value.hasReachedMax
-          : hasReachedMax // ignore: cast_nullable_to_non_nullable
-              as bool,
-      category: null == category
-          ? _value.category
-          : category // ignore: cast_nullable_to_non_nullable
-              as ProjectCategory,
-      profileId: freezed == profileId
-          ? _value.profileId
-          : profileId // ignore: cast_nullable_to_non_nullable
-              as int?,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$ProfileProjectsCopyWithImpl<$Res>
+    implements _$ProfileProjectsCopyWith<$Res> {
+  __$ProfileProjectsCopyWithImpl(this._self, this._then);
 
-class _$ProfileProjectsImpl extends _ProfileProjects {
-  const _$ProfileProjectsImpl(
-      {required final List<ProjectModel> items,
-      this.status = ListStatus.loading,
-      this.hasReachedMax = false,
-      this.category = ProjectCategory.active,
-      this.profileId})
-      : _items = items,
-        super._();
+  final _ProfileProjects _self;
+  final $Res Function(_ProfileProjects) _then;
 
-  final List<ProjectModel> _items;
-  @override
-  List<ProjectModel> get items {
-    if (_items is EqualUnmodifiableListView) return _items;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_items);
-  }
-
-  @override
-  @JsonKey()
-  final ListStatus status;
-  @override
-  @JsonKey()
-  final bool hasReachedMax;
-  @override
-  @JsonKey()
-  final ProjectCategory category;
-  @override
-  final int? profileId;
-
-  @override
-  String toString() {
-    return 'ProfileProjectsState(items: $items, status: $status, hasReachedMax: $hasReachedMax, category: $category, profileId: $profileId)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ProfileProjectsImpl &&
-            const DeepCollectionEquality().equals(other._items, _items) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.hasReachedMax, hasReachedMax) ||
-                other.hasReachedMax == hasReachedMax) &&
-            (identical(other.category, category) ||
-                other.category == category) &&
-            (identical(other.profileId, profileId) ||
-                other.profileId == profileId));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      const DeepCollectionEquality().hash(_items),
-      status,
-      hasReachedMax,
-      category,
-      profileId);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ProfileProjectsImplCopyWith<_$ProfileProjectsImpl> get copyWith =>
-      __$$ProfileProjectsImplCopyWithImpl<_$ProfileProjectsImpl>(
-          this, _$identity);
+/// Create a copy of ProfileProjectsState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? items = null,Object? status = null,Object? hasReachedMax = null,Object? category = null,Object? profileId = freezed,}) {
+  return _then(_ProfileProjects(
+items: null == items ? _self._items : items // ignore: cast_nullable_to_non_nullable
+as List<ProjectModel>,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ListStatus,hasReachedMax: null == hasReachedMax ? _self.hasReachedMax : hasReachedMax // ignore: cast_nullable_to_non_nullable
+as bool,category: null == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
+as ProjectCategory,profileId: freezed == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
+as int?,
+  ));
 }
 
-abstract class _ProfileProjects extends ProfileProjectsState {
-  const factory _ProfileProjects(
-      {required final List<ProjectModel> items,
-      final ListStatus status,
-      final bool hasReachedMax,
-      final ProjectCategory category,
-      final int? profileId}) = _$ProfileProjectsImpl;
-  const _ProfileProjects._() : super._();
 
-  @override
-  List<ProjectModel> get items;
-  @override
-  ListStatus get status;
-  @override
-  bool get hasReachedMax;
-  @override
-  ProjectCategory get category;
-  @override
-  int? get profileId;
-  @override
-  @JsonKey(ignore: true)
-  _$$ProfileProjectsImplCopyWith<_$ProfileProjectsImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
+
+// dart format on

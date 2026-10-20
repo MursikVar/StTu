@@ -4,9 +4,11 @@ import 'package:interpolator/interpolator.dart';
 import 'package:marketplace/config.dart';
 import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/widgets/webview.dart';
+import 'package:auto_route/auto_route.dart';
 
 const _kTemplatePath = 'assets/templates/biography.html';
 
+@RoutePage()
 class PersonBiographyPage extends StatelessWidget {
   final String biography;
 

@@ -3,7 +3,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'portfolio_model.freezed.dart';
 
 @freezed
-class PortfolioResultModel with _$PortfolioResultModel {
+abstract class PortfolioResultModel with _$PortfolioResultModel {
   const factory PortfolioResultModel({
     @Default([]) List<PortfolioModel> courseProjects,
     @Default([]) List<PortfolioModel> practices,
@@ -25,7 +25,7 @@ class PortfolioResultModel with _$PortfolioResultModel {
 }
 
 @freezed
-class PortfolioModel with _$PortfolioModel {
+abstract class PortfolioModel with _$PortfolioModel {
   const factory PortfolioModel({
     required String title,
     required String link,

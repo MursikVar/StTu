@@ -5,7 +5,7 @@ part 'author_dto.freezed.dart';
 part 'author_dto.g.dart';
 
 @freezed
-class AuthorDto with _$AuthorDto {
+abstract class AuthorDto with _$AuthorDto {
   const factory AuthorDto({
     required int id,
     @Default('') String firstName,

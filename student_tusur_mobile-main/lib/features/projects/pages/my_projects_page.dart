@@ -19,7 +19,9 @@ import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/tabs.dart';
 import 'package:sliver_tools/sliver_tools.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class MyProjectsPage extends StatefulWidget {
   const MyProjectsPage({super.key});
 

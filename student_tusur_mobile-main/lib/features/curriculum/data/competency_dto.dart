@@ -5,7 +5,7 @@ part 'competency_dto.freezed.dart';
 part 'competency_dto.g.dart';
 
 @freezed
-class CompetencyDto with _$CompetencyDto {
+abstract class CompetencyDto with _$CompetencyDto {
   const factory CompetencyDto({
     required String code,
     required String content,

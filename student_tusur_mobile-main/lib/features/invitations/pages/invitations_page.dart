@@ -20,8 +20,11 @@ import 'package:marketplace/widgets/paginator.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:sliver_tools/sliver_tools.dart';
+import 'package:auto_route/auto_route.dart';
 
 part 'widgets/invitations_page_view.dart';
+
+@RoutePage()
 class InvitationsPage extends StatelessWidget {
   const InvitationsPage({super.key});
 
@@ -30,7 +33,7 @@ class InvitationsPage extends StatelessWidget {
     final userId = context.read<UserBloc>().state.user!.id;
     return BlocProvider<InvitationsBloc>(
       create: (_) {
-        return inject(param1: userId)..add(const InvitationsEvent.fetched());
+        return inject(param1: userId)..add(InvitationsEvent.fetched());
       },
       child: const InvitationsPageView(),
     );

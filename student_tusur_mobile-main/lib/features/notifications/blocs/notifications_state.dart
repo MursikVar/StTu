@@ -1,7 +1,7 @@
 part of 'notifications_bloc.dart';
 
-@Freezed()
-class NotificationsState with _$NotificationsState {
+@freezed
+abstract class NotificationsState with _$NotificationsState {
   const factory NotificationsState.loading() = _NotificationsLoading;
 
   const factory NotificationsState.failure() = _NotificationsFailure;

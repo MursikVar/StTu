@@ -4,7 +4,8 @@ abstract class AppConfig {
   static const String serverUrl = String.fromEnvironment(
     'SERVER_URL',
     // defaultValue: 'https://dev-ag-tusur.k8s.userstory.ru',
-    defaultValue: 'https://api.tusur.ru',
+    defaultValue: 'https://api-mobile.tusur.ru',
+    // defaultValue: 'https://api.tusur.ru',
   );
 
   static const String frontendUrl = String.fromEnvironment(
@@ -37,8 +38,20 @@ abstract class AppConfig {
     defaultValue: 'https://resume.tusur.ru/',
   );
 
-  static String userAvatar(int id) =>
-      '${AppConfig.serverUrl}/student-photo/$id';
+  // static String userAvatar(int id) =>
+  //     '${AppConfig.serverUrl}/student-photo/$id';
+
+  static String userAvatar(int id) {
+
+    final url =  '${AppConfig.serverUrl}/api/v1/student/$id/photo';
+    print ('+++++++++++++++++++ : $url');
+    return url;
+  }
+  // static String userAvatar(int id) =>
+  //     '${AppConfig.serverUrl}/student-photo/$id';
+
+  // static String userAvatar(int id) =>
+  //     'https://ls.2i.tusur.ru/Productive/services/lws.nsf/getstudentcardphoto?OpenAgent&contingentID=$id';
 
   static final isTesting = Platform.environment.containsKey('FLUTTER_TEST');
 

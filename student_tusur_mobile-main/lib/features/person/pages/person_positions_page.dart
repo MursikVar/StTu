@@ -5,7 +5,9 @@ import 'package:marketplace/features/contacts/widgets/person_positions.dart';
 import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class PersonPositionsPage extends StatelessWidget {
   final List<PositionModel> positions;
 

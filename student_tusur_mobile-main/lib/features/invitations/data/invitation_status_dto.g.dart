@@ -13,8 +13,5 @@ InvitationStatusDto _$InvitationStatusDtoFromJson(Map<String, dynamic> json) =>
     );
 
 Map<String, dynamic> _$InvitationStatusDtoToJson(
-        InvitationStatusDto instance) =>
-    <String, dynamic>{
-      'id': instance.id,
-      'name': instance.name,
-    };
+  InvitationStatusDto instance,
+) => <String, dynamic>{'id': instance.id, 'name': instance.name};

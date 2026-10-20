@@ -38,7 +38,7 @@ class NotificationList extends StatelessWidget {
                 item,
                 onRead: () => bloc.add(NotificationsEvent.read(item)),
                 onDelete: () => bloc.add(NotificationsEvent.deleted(item)),
-                onTap: PushNotificationsListener.onOpen(item),
+                onTap: PushNotificationsListener.onOpen(context,item),
               );
             },
           ),

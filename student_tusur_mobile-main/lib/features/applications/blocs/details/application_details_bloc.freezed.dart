@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'application_details_bloc.dart';
@@ -9,654 +9,566 @@ part of 'application_details_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$ApplicationDetailsEvent {
-  String get id => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? fetched,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ApplicationDetailsFetched value) fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ApplicationDetailsFetched value)? fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ApplicationDetailsFetched value)? fetched,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $ApplicationDetailsEventCopyWith<ApplicationDetailsEvent> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get id;
+/// Create a copy of ApplicationDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ApplicationDetailsEventCopyWith<ApplicationDetailsEvent> get copyWith => _$ApplicationDetailsEventCopyWithImpl<ApplicationDetailsEvent>(this as ApplicationDetailsEvent, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ApplicationDetailsEvent&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'ApplicationDetailsEvent(id: $id)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ApplicationDetailsEventCopyWith<$Res> {
-  factory $ApplicationDetailsEventCopyWith(ApplicationDetailsEvent value,
-          $Res Function(ApplicationDetailsEvent) then) =
-      _$ApplicationDetailsEventCopyWithImpl<$Res, ApplicationDetailsEvent>;
-  @useResult
-  $Res call({String id});
-}
+abstract mixin class $ApplicationDetailsEventCopyWith<$Res>  {
+  factory $ApplicationDetailsEventCopyWith(ApplicationDetailsEvent value, $Res Function(ApplicationDetailsEvent) _then) = _$ApplicationDetailsEventCopyWithImpl;
+@useResult
+$Res call({
+ String id
+});
 
+
+
+
+}
 /// @nodoc
-class _$ApplicationDetailsEventCopyWithImpl<$Res,
-        $Val extends ApplicationDetailsEvent>
+class _$ApplicationDetailsEventCopyWithImpl<$Res>
     implements $ApplicationDetailsEventCopyWith<$Res> {
-  _$ApplicationDetailsEventCopyWithImpl(this._value, this._then);
+  _$ApplicationDetailsEventCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ApplicationDetailsEvent _self;
+  final $Res Function(ApplicationDetailsEvent) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of ApplicationDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,}) {
+  return _then(ApplicationDetailsEvent.fetched(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [ApplicationDetailsEvent].
+extension ApplicationDetailsEventPatterns on ApplicationDetailsEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _ApplicationDetailsFetched value)?  fetched,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ApplicationDetailsFetched() when fetched != null:
+return fetched(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _ApplicationDetailsFetched value)  fetched,}){
+final _that = this;
+switch (_that) {
+case _ApplicationDetailsFetched():
+return fetched(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _ApplicationDetailsFetched value)?  fetched,}){
+final _that = this;
+switch (_that) {
+case _ApplicationDetailsFetched() when fetched != null:
+return fetched(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String id)?  fetched,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ApplicationDetailsFetched() when fetched != null:
+return fetched(_that.id);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String id)  fetched,}) {final _that = this;
+switch (_that) {
+case _ApplicationDetailsFetched():
+return fetched(_that.id);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String id)?  fetched,}) {final _that = this;
+switch (_that) {
+case _ApplicationDetailsFetched() when fetched != null:
+return fetched(_that.id);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$ApplicationDetailsFetchedImplCopyWith<$Res>
-    implements $ApplicationDetailsEventCopyWith<$Res> {
-  factory _$$ApplicationDetailsFetchedImplCopyWith(
-          _$ApplicationDetailsFetchedImpl value,
-          $Res Function(_$ApplicationDetailsFetchedImpl) then) =
-      __$$ApplicationDetailsFetchedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String id});
+
+
+class _ApplicationDetailsFetched implements ApplicationDetailsEvent {
+  const _ApplicationDetailsFetched(this.id);
+  
+
+@override final  String id;
+
+/// Create a copy of ApplicationDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ApplicationDetailsFetchedCopyWith<_ApplicationDetailsFetched> get copyWith => __$ApplicationDetailsFetchedCopyWithImpl<_ApplicationDetailsFetched>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ApplicationDetailsFetched&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'ApplicationDetailsEvent.fetched(id: $id)';
+}
+
+
 }
 
 /// @nodoc
-class __$$ApplicationDetailsFetchedImplCopyWithImpl<$Res>
-    extends _$ApplicationDetailsEventCopyWithImpl<$Res,
-        _$ApplicationDetailsFetchedImpl>
-    implements _$$ApplicationDetailsFetchedImplCopyWith<$Res> {
-  __$$ApplicationDetailsFetchedImplCopyWithImpl(
-      _$ApplicationDetailsFetchedImpl _value,
-      $Res Function(_$ApplicationDetailsFetchedImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$ApplicationDetailsFetchedCopyWith<$Res> implements $ApplicationDetailsEventCopyWith<$Res> {
+  factory _$ApplicationDetailsFetchedCopyWith(_ApplicationDetailsFetched value, $Res Function(_ApplicationDetailsFetched) _then) = __$ApplicationDetailsFetchedCopyWithImpl;
+@override @useResult
+$Res call({
+ String id
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_$ApplicationDetailsFetchedImpl(
-      null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$ApplicationDetailsFetchedCopyWithImpl<$Res>
+    implements _$ApplicationDetailsFetchedCopyWith<$Res> {
+  __$ApplicationDetailsFetchedCopyWithImpl(this._self, this._then);
 
-class _$ApplicationDetailsFetchedImpl implements _ApplicationDetailsFetched {
-  const _$ApplicationDetailsFetchedImpl(this.id);
+  final _ApplicationDetailsFetched _self;
+  final $Res Function(_ApplicationDetailsFetched) _then;
 
-  @override
-  final String id;
-
-  @override
-  String toString() {
-    return 'ApplicationDetailsEvent.fetched(id: $id)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ApplicationDetailsFetchedImpl &&
-            (identical(other.id, id) || other.id == id));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, id);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ApplicationDetailsFetchedImplCopyWith<_$ApplicationDetailsFetchedImpl>
-      get copyWith => __$$ApplicationDetailsFetchedImplCopyWithImpl<
-          _$ApplicationDetailsFetchedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) fetched,
-  }) {
-    return fetched(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? fetched,
-  }) {
-    return fetched?.call(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? fetched,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched(id);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ApplicationDetailsFetched value) fetched,
-  }) {
-    return fetched(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ApplicationDetailsFetched value)? fetched,
-  }) {
-    return fetched?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ApplicationDetailsFetched value)? fetched,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched(this);
-    }
-    return orElse();
-  }
+/// Create a copy of ApplicationDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,}) {
+  return _then(_ApplicationDetailsFetched(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-abstract class _ApplicationDetailsFetched implements ApplicationDetailsEvent {
-  const factory _ApplicationDetailsFetched(final String id) =
-      _$ApplicationDetailsFetchedImpl;
 
-  @override
-  String get id;
-  @override
-  @JsonKey(ignore: true)
-  _$$ApplicationDetailsFetchedImplCopyWith<_$ApplicationDetailsFetchedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 mixin _$ApplicationDetailsState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function(ApplicationDetailsModel details) success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function(ApplicationDetailsModel details)? success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function(ApplicationDetailsModel details)? success,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ApplicationDetailsLoading value) loading,
-    required TResult Function(_ApplicationDetailsFailure value) failure,
-    required TResult Function(_ApplicationDetailsSuccess value) success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ApplicationDetailsLoading value)? loading,
-    TResult? Function(_ApplicationDetailsFailure value)? failure,
-    TResult? Function(_ApplicationDetailsSuccess value)? success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ApplicationDetailsLoading value)? loading,
-    TResult Function(_ApplicationDetailsFailure value)? failure,
-    TResult Function(_ApplicationDetailsSuccess value)? success,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ApplicationDetailsState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'ApplicationDetailsState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ApplicationDetailsStateCopyWith<$Res> {
-  factory $ApplicationDetailsStateCopyWith(ApplicationDetailsState value,
-          $Res Function(ApplicationDetailsState) then) =
-      _$ApplicationDetailsStateCopyWithImpl<$Res, ApplicationDetailsState>;
+class $ApplicationDetailsStateCopyWith<$Res>  {
+$ApplicationDetailsStateCopyWith(ApplicationDetailsState _, $Res Function(ApplicationDetailsState) __);
 }
 
-/// @nodoc
-class _$ApplicationDetailsStateCopyWithImpl<$Res,
-        $Val extends ApplicationDetailsState>
-    implements $ApplicationDetailsStateCopyWith<$Res> {
-  _$ApplicationDetailsStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+/// Adds pattern-matching-related methods to [ApplicationDetailsState].
+extension ApplicationDetailsStatePatterns on ApplicationDetailsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _ApplicationDetailsLoading value)?  loading,TResult Function( _ApplicationDetailsFailure value)?  failure,TResult Function( _ApplicationDetailsSuccess value)?  success,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ApplicationDetailsLoading() when loading != null:
+return loading(_that);case _ApplicationDetailsFailure() when failure != null:
+return failure(_that);case _ApplicationDetailsSuccess() when success != null:
+return success(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _ApplicationDetailsLoading value)  loading,required TResult Function( _ApplicationDetailsFailure value)  failure,required TResult Function( _ApplicationDetailsSuccess value)  success,}){
+final _that = this;
+switch (_that) {
+case _ApplicationDetailsLoading():
+return loading(_that);case _ApplicationDetailsFailure():
+return failure(_that);case _ApplicationDetailsSuccess():
+return success(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _ApplicationDetailsLoading value)?  loading,TResult? Function( _ApplicationDetailsFailure value)?  failure,TResult? Function( _ApplicationDetailsSuccess value)?  success,}){
+final _that = this;
+switch (_that) {
+case _ApplicationDetailsLoading() when loading != null:
+return loading(_that);case _ApplicationDetailsFailure() when failure != null:
+return failure(_that);case _ApplicationDetailsSuccess() when success != null:
+return success(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  loading,TResult Function()?  failure,TResult Function( ApplicationDetailsModel details)?  success,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ApplicationDetailsLoading() when loading != null:
+return loading();case _ApplicationDetailsFailure() when failure != null:
+return failure();case _ApplicationDetailsSuccess() when success != null:
+return success(_that.details);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  loading,required TResult Function()  failure,required TResult Function( ApplicationDetailsModel details)  success,}) {final _that = this;
+switch (_that) {
+case _ApplicationDetailsLoading():
+return loading();case _ApplicationDetailsFailure():
+return failure();case _ApplicationDetailsSuccess():
+return success(_that.details);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  loading,TResult? Function()?  failure,TResult? Function( ApplicationDetailsModel details)?  success,}) {final _that = this;
+switch (_that) {
+case _ApplicationDetailsLoading() when loading != null:
+return loading();case _ApplicationDetailsFailure() when failure != null:
+return failure();case _ApplicationDetailsSuccess() when success != null:
+return success(_that.details);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-abstract class _$$ApplicationDetailsLoadingImplCopyWith<$Res> {
-  factory _$$ApplicationDetailsLoadingImplCopyWith(
-          _$ApplicationDetailsLoadingImpl value,
-          $Res Function(_$ApplicationDetailsLoadingImpl) then) =
-      __$$ApplicationDetailsLoadingImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$ApplicationDetailsLoadingImplCopyWithImpl<$Res>
-    extends _$ApplicationDetailsStateCopyWithImpl<$Res,
-        _$ApplicationDetailsLoadingImpl>
-    implements _$$ApplicationDetailsLoadingImplCopyWith<$Res> {
-  __$$ApplicationDetailsLoadingImplCopyWithImpl(
-      _$ApplicationDetailsLoadingImpl _value,
-      $Res Function(_$ApplicationDetailsLoadingImpl) _then)
-      : super(_value, _then);
-}
-
-/// @nodoc
-
-class _$ApplicationDetailsLoadingImpl implements _ApplicationDetailsLoading {
-  const _$ApplicationDetailsLoadingImpl();
-
-  @override
-  String toString() {
-    return 'ApplicationDetailsState.loading()';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ApplicationDetailsLoadingImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function(ApplicationDetailsModel details) success,
-  }) {
-    return loading();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function(ApplicationDetailsModel details)? success,
-  }) {
-    return loading?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function(ApplicationDetailsModel details)? success,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ApplicationDetailsLoading value) loading,
-    required TResult Function(_ApplicationDetailsFailure value) failure,
-    required TResult Function(_ApplicationDetailsSuccess value) success,
-  }) {
-    return loading(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ApplicationDetailsLoading value)? loading,
-    TResult? Function(_ApplicationDetailsFailure value)? failure,
-    TResult? Function(_ApplicationDetailsSuccess value)? success,
-  }) {
-    return loading?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ApplicationDetailsLoading value)? loading,
-    TResult Function(_ApplicationDetailsFailure value)? failure,
-    TResult Function(_ApplicationDetailsSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _ApplicationDetailsLoading implements ApplicationDetailsState {
-  const factory _ApplicationDetailsLoading() = _$ApplicationDetailsLoadingImpl;
-}
-
-/// @nodoc
-abstract class _$$ApplicationDetailsFailureImplCopyWith<$Res> {
-  factory _$$ApplicationDetailsFailureImplCopyWith(
-          _$ApplicationDetailsFailureImpl value,
-          $Res Function(_$ApplicationDetailsFailureImpl) then) =
-      __$$ApplicationDetailsFailureImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$ApplicationDetailsFailureImplCopyWithImpl<$Res>
-    extends _$ApplicationDetailsStateCopyWithImpl<$Res,
-        _$ApplicationDetailsFailureImpl>
-    implements _$$ApplicationDetailsFailureImplCopyWith<$Res> {
-  __$$ApplicationDetailsFailureImplCopyWithImpl(
-      _$ApplicationDetailsFailureImpl _value,
-      $Res Function(_$ApplicationDetailsFailureImpl) _then)
-      : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$ApplicationDetailsFailureImpl implements _ApplicationDetailsFailure {
-  const _$ApplicationDetailsFailureImpl();
 
-  @override
-  String toString() {
-    return 'ApplicationDetailsState.failure()';
-  }
+class _ApplicationDetailsLoading implements ApplicationDetailsState {
+  const _ApplicationDetailsLoading();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ApplicationDetailsFailureImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function(ApplicationDetailsModel details) success,
-  }) {
-    return failure();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function(ApplicationDetailsModel details)? success,
-  }) {
-    return failure?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function(ApplicationDetailsModel details)? success,
-    required TResult orElse(),
-  }) {
-    if (failure != null) {
-      return failure();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ApplicationDetailsLoading value) loading,
-    required TResult Function(_ApplicationDetailsFailure value) failure,
-    required TResult Function(_ApplicationDetailsSuccess value) success,
-  }) {
-    return failure(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ApplicationDetailsLoading value)? loading,
-    TResult? Function(_ApplicationDetailsFailure value)? failure,
-    TResult? Function(_ApplicationDetailsSuccess value)? success,
-  }) {
-    return failure?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ApplicationDetailsLoading value)? loading,
-    TResult Function(_ApplicationDetailsFailure value)? failure,
-    TResult Function(_ApplicationDetailsSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (failure != null) {
-      return failure(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ApplicationDetailsLoading);
 }
 
-abstract class _ApplicationDetailsFailure implements ApplicationDetailsState {
-  const factory _ApplicationDetailsFailure() = _$ApplicationDetailsFailureImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'ApplicationDetailsState.loading()';
 }
 
-/// @nodoc
-abstract class _$$ApplicationDetailsSuccessImplCopyWith<$Res> {
-  factory _$$ApplicationDetailsSuccessImplCopyWith(
-          _$ApplicationDetailsSuccessImpl value,
-          $Res Function(_$ApplicationDetailsSuccessImpl) then) =
-      __$$ApplicationDetailsSuccessImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({ApplicationDetailsModel details});
+
 }
 
-/// @nodoc
-class __$$ApplicationDetailsSuccessImplCopyWithImpl<$Res>
-    extends _$ApplicationDetailsStateCopyWithImpl<$Res,
-        _$ApplicationDetailsSuccessImpl>
-    implements _$$ApplicationDetailsSuccessImplCopyWith<$Res> {
-  __$$ApplicationDetailsSuccessImplCopyWithImpl(
-      _$ApplicationDetailsSuccessImpl _value,
-      $Res Function(_$ApplicationDetailsSuccessImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? details = null,
-  }) {
-    return _then(_$ApplicationDetailsSuccessImpl(
-      details: null == details
-          ? _value.details
-          : details // ignore: cast_nullable_to_non_nullable
-              as ApplicationDetailsModel,
-    ));
-  }
-}
+
 
 /// @nodoc
 
-class _$ApplicationDetailsSuccessImpl implements _ApplicationDetailsSuccess {
-  const _$ApplicationDetailsSuccessImpl({required this.details});
 
-  @override
-  final ApplicationDetailsModel details;
+class _ApplicationDetailsFailure implements ApplicationDetailsState {
+  const _ApplicationDetailsFailure();
+  
 
-  @override
-  String toString() {
-    return 'ApplicationDetailsState.success(details: $details)';
-  }
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ApplicationDetailsSuccessImpl &&
-            (identical(other.details, details) || other.details == details));
-  }
 
-  @override
-  int get hashCode => Object.hash(runtimeType, details);
 
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ApplicationDetailsSuccessImplCopyWith<_$ApplicationDetailsSuccessImpl>
-      get copyWith => __$$ApplicationDetailsSuccessImplCopyWithImpl<
-          _$ApplicationDetailsSuccessImpl>(this, _$identity);
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function(ApplicationDetailsModel details) success,
-  }) {
-    return success(details);
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function(ApplicationDetailsModel details)? success,
-  }) {
-    return success?.call(details);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function(ApplicationDetailsModel details)? success,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(details);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ApplicationDetailsLoading value) loading,
-    required TResult Function(_ApplicationDetailsFailure value) failure,
-    required TResult Function(_ApplicationDetailsSuccess value) success,
-  }) {
-    return success(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ApplicationDetailsLoading value)? loading,
-    TResult? Function(_ApplicationDetailsFailure value)? failure,
-    TResult? Function(_ApplicationDetailsSuccess value)? success,
-  }) {
-    return success?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ApplicationDetailsLoading value)? loading,
-    TResult Function(_ApplicationDetailsFailure value)? failure,
-    TResult Function(_ApplicationDetailsSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ApplicationDetailsFailure);
 }
 
-abstract class _ApplicationDetailsSuccess implements ApplicationDetailsState {
-  const factory _ApplicationDetailsSuccess(
-          {required final ApplicationDetailsModel details}) =
-      _$ApplicationDetailsSuccessImpl;
 
-  ApplicationDetailsModel get details;
-  @JsonKey(ignore: true)
-  _$$ApplicationDetailsSuccessImplCopyWith<_$ApplicationDetailsSuccessImpl>
-      get copyWith => throw _privateConstructorUsedError;
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'ApplicationDetailsState.failure()';
 }
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class _ApplicationDetailsSuccess implements ApplicationDetailsState {
+  const _ApplicationDetailsSuccess({required this.details});
+  
+
+ final  ApplicationDetailsModel details;
+
+/// Create a copy of ApplicationDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ApplicationDetailsSuccessCopyWith<_ApplicationDetailsSuccess> get copyWith => __$ApplicationDetailsSuccessCopyWithImpl<_ApplicationDetailsSuccess>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ApplicationDetailsSuccess&&(identical(other.details, details) || other.details == details));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,details);
+
+@override
+String toString() {
+  return 'ApplicationDetailsState.success(details: $details)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ApplicationDetailsSuccessCopyWith<$Res> implements $ApplicationDetailsStateCopyWith<$Res> {
+  factory _$ApplicationDetailsSuccessCopyWith(_ApplicationDetailsSuccess value, $Res Function(_ApplicationDetailsSuccess) _then) = __$ApplicationDetailsSuccessCopyWithImpl;
+@useResult
+$Res call({
+ ApplicationDetailsModel details
+});
+
+
+
+
+}
+/// @nodoc
+class __$ApplicationDetailsSuccessCopyWithImpl<$Res>
+    implements _$ApplicationDetailsSuccessCopyWith<$Res> {
+  __$ApplicationDetailsSuccessCopyWithImpl(this._self, this._then);
+
+  final _ApplicationDetailsSuccess _self;
+  final $Res Function(_ApplicationDetailsSuccess) _then;
+
+/// Create a copy of ApplicationDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? details = null,}) {
+  return _then(_ApplicationDetailsSuccess(
+details: null == details ? _self.details : details // ignore: cast_nullable_to_non_nullable
+as ApplicationDetailsModel,
+  ));
+}
+
+
+}
+
+// dart format on

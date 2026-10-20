@@ -10,7 +10,9 @@ import 'package:marketplace/widgets/cards/company_row.dart';
 import 'package:marketplace/widgets/collapsible_text.dart';
 import 'package:marketplace/widgets/two_column_text.dart';
 import 'package:modal_bottom_sheet/modal_bottom_sheet.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class ReviewDetailsPage extends StatelessWidget {
   final ReviewModel review;
   final VoidCallback onTapProject;

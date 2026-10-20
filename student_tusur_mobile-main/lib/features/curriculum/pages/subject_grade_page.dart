@@ -7,7 +7,9 @@ import 'package:marketplace/utilities/extensions/sp_extension.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/two_column_text.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class SubjectGradePage extends StatelessWidget {
   final List<SubjectGradeModel> grades;
 

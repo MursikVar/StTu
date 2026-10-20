@@ -37,7 +37,7 @@ class EventCarousel extends StatelessWidget {
       ),
       Button(
         theme: context.theme.buttonLink,
-        onPressed: () => context.pushRoute(const EventsRoute()),
+        onPressed: () => context.router.push(const EventsRoute()),
         child: Text($.all),
       )
     ]);
@@ -101,6 +101,6 @@ class EventCarousel extends StatelessWidget {
   }
 
   Future<void> _onEventPressed(BuildContext context, EventModel event) {
-    return context.pushRoute(EventDetailsRoute(id: event.id));
+    return context.router.push(EventDetailsRoute(id: event.id));
   }
 }

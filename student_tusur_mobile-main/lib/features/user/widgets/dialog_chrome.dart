@@ -27,7 +27,7 @@ class DialogChrome extends StatelessWidget {
         backgroundColor: AppColors.white100,
         actions: [
           IconButton(
-            onPressed: () => context.popRoute(),
+            onPressed: () => context.pop(),
             icon: const Icon(
               AppIcons.close20,
               color: AppColors.black50,

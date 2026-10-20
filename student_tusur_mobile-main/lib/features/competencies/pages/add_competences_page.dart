@@ -14,7 +14,9 @@ import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/utilities/extensions/sp_extension.dart';
 import 'package:marketplace/widgets/app_snackbar.dart';
 import 'package:marketplace/widgets/scaffold_chrome.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class AddCompetencesPage extends StatefulWidget {
   final CompetenciesResultModel available;
   final CompetenciesResultModel selected;

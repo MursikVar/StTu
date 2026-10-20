@@ -3,7 +3,7 @@ part of 'applications_bloc.dart';
 const _kEmptyFilter = ApplicationFilterModel.empty;
 
 @freezed
-class ApplicationsState extends InfiniteListState<ApplicationModel>
+abstract class ApplicationsState extends InfiniteListState<ApplicationModel>
     with _$ApplicationsState {
   const factory ApplicationsState({
     @Default(0) int page,

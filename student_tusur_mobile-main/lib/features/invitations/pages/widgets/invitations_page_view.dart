@@ -114,7 +114,7 @@ class _InvitationsPageViewState extends State<InvitationsPageView> {
         separatorBuilder: (_, __) => 24.verticalSpace,
         loadingItem: InvitationCard.loading(),
         onRetry: (bloc) {
-          bloc.add(const InvitationsEvent.fetched());
+          bloc.add(InvitationsEvent.fetched());
         },
         itemBuilder: (_, item, __) => InvitationCard.fromModel(item),
         emptyBuilder: (_) => Center(
@@ -132,19 +132,20 @@ class _InvitationsPageViewState extends State<InvitationsPageView> {
   }
 
   void onTapFilters(InvitationsState state) {
-    final bloc = context.read<InvitationsBloc>();
+  final bloc = context.read<InvitationsBloc>();
 
-    Navigator.of(context, rootNavigator: true).push(
-      AppRouter.bottomSheetDraggable(
-        context,
-        InvitationsFilters(
-          selectedFilter: state.selectedFilters,
-          availableFilter: state.availableFilters,
-          onChanged: (value) {
-            bloc.add(InvitationsEvent.filterChanged(value));
-          },
-        ),
+  Navigator.of(context, rootNavigator: true).push(
+    AppRouter.bottomSheetDraggableShrink(
+      context,
+      InvitationsFilters(
+        selectedFilter: state.selectedFilters,
+        availableFilter: state.availableFilters,
+        onChanged: (value) {
+          bloc.add(InvitationsEvent.filterChanged(value));
+        },
       ),
-    );
-  }
+      const RouteSettings(name: 'invitations_filters'), // добавить имя
+    ),
+  );
+}
 }

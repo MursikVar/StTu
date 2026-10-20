@@ -7,7 +7,7 @@ enum UserStatus {
 }
 
 @freezed
-class UserState with _$UserState {
+abstract class UserState with _$UserState {
   const factory UserState({
     UserModel? user,
     @Default('') String error,

@@ -7,7 +7,7 @@ part 'member_dto.freezed.dart';
 part 'member_dto.g.dart';
 
 @freezed
-class MemberDto with _$MemberDto {
+abstract class MemberDto with _$MemberDto {
   const factory MemberDto({
     required int contingentPersonId,
     required int projectRoleId,
@@ -21,7 +21,7 @@ class MemberDto with _$MemberDto {
 }
 
 @freezed
-class StudentDto with _$StudentDto {
+abstract class StudentDto with _$StudentDto {
   const factory StudentDto({
     required int contingentPersonId,
     @ImagePathConverter() String? photo,

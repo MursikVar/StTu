@@ -7,11 +7,12 @@ import 'package:injectable/injectable.dart';
 class FilePickerService {
   ///Возвращает путь к выбранному файлу
   Future<String> pickDocumentPath() async {
-    final result = await FilePicker.platform.pickFiles(
+    final result = await FilePicker.pickFiles(
       type: FileType.custom,
       allowedExtensions: ['pdf', 'doc', 'docx'],
     );
-    return result?.files.single.path ?? '';
+
+    return result.single.path ?? '';
   }
 
   Future<File?> pickDocument() async {

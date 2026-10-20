@@ -7,10 +7,10 @@ part of 'division_dto.dart';
 // **************************************************************************
 
 DivisionDto _$DivisionDtoFromJson(Map<String, dynamic> json) => DivisionDto(
-      id: (json['id'] as num).toInt(),
-      sort: (json['sort'] as num?)?.toInt() ?? 0,
-      title: json['title'] as String,
-    );
+  id: (json['id'] as num).toInt(),
+  sort: (json['sort'] as num?)?.toInt() ?? 0,
+  title: json['title'] as String,
+);
 
 Map<String, dynamic> _$DivisionDtoToJson(DivisionDto instance) =>
     <String, dynamic>{

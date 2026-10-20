@@ -10,7 +10,9 @@ import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/paginator.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class NewsPage extends StatefulWidget {
   const NewsPage({super.key});
 
@@ -24,7 +26,7 @@ class _NewsPageState extends State<NewsPage> {
   @override
   Widget build(BuildContext context) {
     return BlocProvider<NewsBloc>(
-      create: (_) => inject()..add(const NewsEvent.fetched()),
+      create: (_) => inject()..add(NewsEvent.fetched()),
       child: BlocBuilder<NewsBloc, NewsState>(
         builder: (context, state) {
           return SliverScaffold(
@@ -52,7 +54,7 @@ class _NewsPageState extends State<NewsPage> {
         bloc: context.read(),
         separatorBuilder: (_, __) => 24.verticalSpace,
         loadingItem: NewsCard.loading(),
-        onRetry: (b) => b.add(const NewsEvent.fetched()),
+        onRetry: (b) => b.add(NewsEvent.fetched()),
         itemBuilder: (_, item, __) => NewsCard.fromModel(item),
       ),
     );

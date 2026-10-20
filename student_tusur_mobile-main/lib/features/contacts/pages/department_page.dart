@@ -14,7 +14,9 @@ import 'package:marketplace/widgets/list_item.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class DepartmentPage extends StatelessWidget {
   final String departmentId;
 
@@ -82,12 +84,12 @@ class DepartmentPage extends StatelessWidget {
             ListItem(
               title: Text($.staff),
               onTap: () =>
-                  context.pushRoute(EmployeesRoute(employees: model.employees)),
+                  context.router.push(EmployeesRoute(employees: model.employees)),
             ),
           if (model.subdepartments.isNotEmpty)
             ListItem(
               title: Text($.departments),
-              onTap: () => context.pushRoute(
+              onTap: () => context.router.push(
                 UnitsRoute(units: model.subdepartments),
               ),
             ),

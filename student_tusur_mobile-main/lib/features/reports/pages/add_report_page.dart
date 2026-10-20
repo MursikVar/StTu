@@ -16,7 +16,9 @@ import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/app_snackbar.dart';
 import 'package:marketplace/widgets/attached_file.dart';
 import 'package:marketplace/widgets/select.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class AddReportPage extends StatefulWidget {
   final List<ReportProjectModel> available;
   final void Function(ReportModel report) onSaved;

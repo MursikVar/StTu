@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'performance_grade_model.dart';
@@ -9,165 +9,270 @@ part of 'performance_grade_model.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$PerformanceGradeModel {
-  GradeStatus get status => throw _privateConstructorUsedError;
-  String get assessment => throw _privateConstructorUsedError;
-  String get type => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $PerformanceGradeModelCopyWith<PerformanceGradeModel> get copyWith =>
-      throw _privateConstructorUsedError;
+ GradeStatus get status; String get assessment; String get type;
+/// Create a copy of PerformanceGradeModel
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$PerformanceGradeModelCopyWith<PerformanceGradeModel> get copyWith => _$PerformanceGradeModelCopyWithImpl<PerformanceGradeModel>(this as PerformanceGradeModel, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PerformanceGradeModel&&(identical(other.status, status) || other.status == status)&&(identical(other.assessment, assessment) || other.assessment == assessment)&&(identical(other.type, type) || other.type == type));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,status,assessment,type);
+
+@override
+String toString() {
+  return 'PerformanceGradeModel(status: $status, assessment: $assessment, type: $type)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $PerformanceGradeModelCopyWith<$Res> {
-  factory $PerformanceGradeModelCopyWith(PerformanceGradeModel value,
-          $Res Function(PerformanceGradeModel) then) =
-      _$PerformanceGradeModelCopyWithImpl<$Res, PerformanceGradeModel>;
-  @useResult
-  $Res call({GradeStatus status, String assessment, String type});
-}
+abstract mixin class $PerformanceGradeModelCopyWith<$Res>  {
+  factory $PerformanceGradeModelCopyWith(PerformanceGradeModel value, $Res Function(PerformanceGradeModel) _then) = _$PerformanceGradeModelCopyWithImpl;
+@useResult
+$Res call({
+ GradeStatus status, String assessment, String type
+});
 
+
+
+
+}
 /// @nodoc
-class _$PerformanceGradeModelCopyWithImpl<$Res,
-        $Val extends PerformanceGradeModel>
+class _$PerformanceGradeModelCopyWithImpl<$Res>
     implements $PerformanceGradeModelCopyWith<$Res> {
-  _$PerformanceGradeModelCopyWithImpl(this._value, this._then);
+  _$PerformanceGradeModelCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final PerformanceGradeModel _self;
+  final $Res Function(PerformanceGradeModel) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? status = null,
-    Object? assessment = null,
-    Object? type = null,
-  }) {
-    return _then(_value.copyWith(
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as GradeStatus,
-      assessment: null == assessment
-          ? _value.assessment
-          : assessment // ignore: cast_nullable_to_non_nullable
-              as String,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of PerformanceGradeModel
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? status = null,Object? assessment = null,Object? type = null,}) {
+  return _then(PerformanceGradeModel(
+status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as GradeStatus,assessment: null == assessment ? _self.assessment : assessment // ignore: cast_nullable_to_non_nullable
+as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [PerformanceGradeModel].
+extension PerformanceGradeModelPatterns on PerformanceGradeModel {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _PerformanceGradeModel value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _PerformanceGradeModel() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _PerformanceGradeModel value)  $default,){
+final _that = this;
+switch (_that) {
+case _PerformanceGradeModel():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _PerformanceGradeModel value)?  $default,){
+final _that = this;
+switch (_that) {
+case _PerformanceGradeModel() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( GradeStatus status,  String assessment,  String type)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _PerformanceGradeModel() when $default != null:
+return $default(_that.status,_that.assessment,_that.type);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( GradeStatus status,  String assessment,  String type)  $default,) {final _that = this;
+switch (_that) {
+case _PerformanceGradeModel():
+return $default(_that.status,_that.assessment,_that.type);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( GradeStatus status,  String assessment,  String type)?  $default,) {final _that = this;
+switch (_that) {
+case _PerformanceGradeModel() when $default != null:
+return $default(_that.status,_that.assessment,_that.type);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$PerformanceGradeModelImplCopyWith<$Res>
-    implements $PerformanceGradeModelCopyWith<$Res> {
-  factory _$$PerformanceGradeModelImplCopyWith(
-          _$PerformanceGradeModelImpl value,
-          $Res Function(_$PerformanceGradeModelImpl) then) =
-      __$$PerformanceGradeModelImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({GradeStatus status, String assessment, String type});
+
+
+class _PerformanceGradeModel implements PerformanceGradeModel {
+  const _PerformanceGradeModel({required this.status, required this.assessment, required this.type});
+  
+
+@override final  GradeStatus status;
+@override final  String assessment;
+@override final  String type;
+
+/// Create a copy of PerformanceGradeModel
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$PerformanceGradeModelCopyWith<_PerformanceGradeModel> get copyWith => __$PerformanceGradeModelCopyWithImpl<_PerformanceGradeModel>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PerformanceGradeModel&&(identical(other.status, status) || other.status == status)&&(identical(other.assessment, assessment) || other.assessment == assessment)&&(identical(other.type, type) || other.type == type));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,status,assessment,type);
+
+@override
+String toString() {
+  return 'PerformanceGradeModel(status: $status, assessment: $assessment, type: $type)';
+}
+
+
 }
 
 /// @nodoc
-class __$$PerformanceGradeModelImplCopyWithImpl<$Res>
-    extends _$PerformanceGradeModelCopyWithImpl<$Res,
-        _$PerformanceGradeModelImpl>
-    implements _$$PerformanceGradeModelImplCopyWith<$Res> {
-  __$$PerformanceGradeModelImplCopyWithImpl(_$PerformanceGradeModelImpl _value,
-      $Res Function(_$PerformanceGradeModelImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$PerformanceGradeModelCopyWith<$Res> implements $PerformanceGradeModelCopyWith<$Res> {
+  factory _$PerformanceGradeModelCopyWith(_PerformanceGradeModel value, $Res Function(_PerformanceGradeModel) _then) = __$PerformanceGradeModelCopyWithImpl;
+@override @useResult
+$Res call({
+ GradeStatus status, String assessment, String type
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? status = null,
-    Object? assessment = null,
-    Object? type = null,
-  }) {
-    return _then(_$PerformanceGradeModelImpl(
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as GradeStatus,
-      assessment: null == assessment
-          ? _value.assessment
-          : assessment // ignore: cast_nullable_to_non_nullable
-              as String,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$PerformanceGradeModelCopyWithImpl<$Res>
+    implements _$PerformanceGradeModelCopyWith<$Res> {
+  __$PerformanceGradeModelCopyWithImpl(this._self, this._then);
 
-class _$PerformanceGradeModelImpl implements _PerformanceGradeModel {
-  const _$PerformanceGradeModelImpl(
-      {required this.status, required this.assessment, required this.type});
+  final _PerformanceGradeModel _self;
+  final $Res Function(_PerformanceGradeModel) _then;
 
-  @override
-  final GradeStatus status;
-  @override
-  final String assessment;
-  @override
-  final String type;
-
-  @override
-  String toString() {
-    return 'PerformanceGradeModel(status: $status, assessment: $assessment, type: $type)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$PerformanceGradeModelImpl &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.assessment, assessment) ||
-                other.assessment == assessment) &&
-            (identical(other.type, type) || other.type == type));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, status, assessment, type);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$PerformanceGradeModelImplCopyWith<_$PerformanceGradeModelImpl>
-      get copyWith => __$$PerformanceGradeModelImplCopyWithImpl<
-          _$PerformanceGradeModelImpl>(this, _$identity);
+/// Create a copy of PerformanceGradeModel
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? status = null,Object? assessment = null,Object? type = null,}) {
+  return _then(_PerformanceGradeModel(
+status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as GradeStatus,assessment: null == assessment ? _self.assessment : assessment // ignore: cast_nullable_to_non_nullable
+as String,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-abstract class _PerformanceGradeModel implements PerformanceGradeModel {
-  const factory _PerformanceGradeModel(
-      {required final GradeStatus status,
-      required final String assessment,
-      required final String type}) = _$PerformanceGradeModelImpl;
 
-  @override
-  GradeStatus get status;
-  @override
-  String get assessment;
-  @override
-  String get type;
-  @override
-  @JsonKey(ignore: true)
-  _$$PerformanceGradeModelImplCopyWith<_$PerformanceGradeModelImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
+
+// dart format on

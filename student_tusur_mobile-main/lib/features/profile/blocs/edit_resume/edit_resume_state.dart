@@ -1,7 +1,7 @@
 part of 'edit_resume_cubit.dart';
 
 @freezed
-class EditResumeState with _$EditResumeState {
+abstract class EditResumeState with _$EditResumeState {
   const factory EditResumeState({
     @Default('') String resumeLink,
     @Default(false) bool isLoading,

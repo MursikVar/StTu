@@ -3,7 +3,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'company_model.freezed.dart';
 
 @freezed
-class CompanyModel with _$CompanyModel {
+abstract class CompanyModel with _$CompanyModel {
   const factory CompanyModel({
     required String id,
     required String title,

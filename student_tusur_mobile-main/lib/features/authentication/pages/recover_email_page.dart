@@ -3,7 +3,9 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:marketplace/features/authentication/pages/widgets/contacts.dart';
 import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/theme/app_theme.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class RecoverEmailPage extends StatelessWidget {
   const RecoverEmailPage({super.key});
 

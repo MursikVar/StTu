@@ -15,17 +15,18 @@ GradeDisciplinesDto _$GradeDisciplinesDtoFromJson(Map<String, dynamic> json) =>
     );
 
 Map<String, dynamic> _$GradeDisciplinesDtoToJson(
-        GradeDisciplinesDto instance) =>
-    <String, dynamic>{
-      'average': instance.average,
-      'disciplines': instance.disciplines,
-    };
+  GradeDisciplinesDto instance,
+) => <String, dynamic>{
+  'average': instance.average,
+  'disciplines': instance.disciplines,
+};
 
 GradeDisciplineDto _$GradeDisciplineDtoFromJson(Map<String, dynamic> json) =>
     GradeDisciplineDto(
       id: (json['id'] as num).toInt(),
       abbr: json['abbr'] as String? ?? '',
-      semesters: (json['semesters'] as List<dynamic>?)
+      semesters:
+          (json['semesters'] as List<dynamic>?)
               ?.map((e) => GradeSemesterDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           [],

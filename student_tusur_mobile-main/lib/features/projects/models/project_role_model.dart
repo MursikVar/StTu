@@ -3,7 +3,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'project_role_model.freezed.dart';
 
 @freezed
-class ProjectRoleModel with _$ProjectRoleModel {
+abstract class ProjectRoleModel with _$ProjectRoleModel {
   const factory ProjectRoleModel({
     required String id,
     required String title,

@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'change_password_bloc.dart';
@@ -9,771 +9,573 @@ part of 'change_password_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$ChangePasswordEvent {
-  String get oldPassword => throw _privateConstructorUsedError;
-  String get newPassword => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String oldPassword, String newPassword) changed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String oldPassword, String newPassword)? changed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String oldPassword, String newPassword)? changed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ChangePasswordChanged value) changed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ChangePasswordChanged value)? changed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ChangePasswordChanged value)? changed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $ChangePasswordEventCopyWith<ChangePasswordEvent> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get oldPassword; String get newPassword;
+/// Create a copy of ChangePasswordEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ChangePasswordEventCopyWith<ChangePasswordEvent> get copyWith => _$ChangePasswordEventCopyWithImpl<ChangePasswordEvent>(this as ChangePasswordEvent, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ChangePasswordEvent&&(identical(other.oldPassword, oldPassword) || other.oldPassword == oldPassword)&&(identical(other.newPassword, newPassword) || other.newPassword == newPassword));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,oldPassword,newPassword);
+
+@override
+String toString() {
+  return 'ChangePasswordEvent(oldPassword: $oldPassword, newPassword: $newPassword)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ChangePasswordEventCopyWith<$Res> {
-  factory $ChangePasswordEventCopyWith(
-          ChangePasswordEvent value, $Res Function(ChangePasswordEvent) then) =
-      _$ChangePasswordEventCopyWithImpl<$Res, ChangePasswordEvent>;
-  @useResult
-  $Res call({String oldPassword, String newPassword});
-}
+abstract mixin class $ChangePasswordEventCopyWith<$Res>  {
+  factory $ChangePasswordEventCopyWith(ChangePasswordEvent value, $Res Function(ChangePasswordEvent) _then) = _$ChangePasswordEventCopyWithImpl;
+@useResult
+$Res call({
+ String oldPassword, String newPassword
+});
 
+
+
+
+}
 /// @nodoc
-class _$ChangePasswordEventCopyWithImpl<$Res, $Val extends ChangePasswordEvent>
+class _$ChangePasswordEventCopyWithImpl<$Res>
     implements $ChangePasswordEventCopyWith<$Res> {
-  _$ChangePasswordEventCopyWithImpl(this._value, this._then);
+  _$ChangePasswordEventCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ChangePasswordEvent _self;
+  final $Res Function(ChangePasswordEvent) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? oldPassword = null,
-    Object? newPassword = null,
-  }) {
-    return _then(_value.copyWith(
-      oldPassword: null == oldPassword
-          ? _value.oldPassword
-          : oldPassword // ignore: cast_nullable_to_non_nullable
-              as String,
-      newPassword: null == newPassword
-          ? _value.newPassword
-          : newPassword // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of ChangePasswordEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? oldPassword = null,Object? newPassword = null,}) {
+  return _then(ChangePasswordEvent.changed(
+oldPassword: null == oldPassword ? _self.oldPassword : oldPassword // ignore: cast_nullable_to_non_nullable
+as String,newPassword: null == newPassword ? _self.newPassword : newPassword // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [ChangePasswordEvent].
+extension ChangePasswordEventPatterns on ChangePasswordEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _ChangePasswordChanged value)?  changed,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ChangePasswordChanged() when changed != null:
+return changed(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _ChangePasswordChanged value)  changed,}){
+final _that = this;
+switch (_that) {
+case _ChangePasswordChanged():
+return changed(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _ChangePasswordChanged value)?  changed,}){
+final _that = this;
+switch (_that) {
+case _ChangePasswordChanged() when changed != null:
+return changed(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String oldPassword,  String newPassword)?  changed,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ChangePasswordChanged() when changed != null:
+return changed(_that.oldPassword,_that.newPassword);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String oldPassword,  String newPassword)  changed,}) {final _that = this;
+switch (_that) {
+case _ChangePasswordChanged():
+return changed(_that.oldPassword,_that.newPassword);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String oldPassword,  String newPassword)?  changed,}) {final _that = this;
+switch (_that) {
+case _ChangePasswordChanged() when changed != null:
+return changed(_that.oldPassword,_that.newPassword);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$ChangePasswordChangedImplCopyWith<$Res>
-    implements $ChangePasswordEventCopyWith<$Res> {
-  factory _$$ChangePasswordChangedImplCopyWith(
-          _$ChangePasswordChangedImpl value,
-          $Res Function(_$ChangePasswordChangedImpl) then) =
-      __$$ChangePasswordChangedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String oldPassword, String newPassword});
+
+
+class _ChangePasswordChanged implements ChangePasswordEvent {
+  const _ChangePasswordChanged({required this.oldPassword, required this.newPassword});
+  
+
+@override final  String oldPassword;
+@override final  String newPassword;
+
+/// Create a copy of ChangePasswordEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ChangePasswordChangedCopyWith<_ChangePasswordChanged> get copyWith => __$ChangePasswordChangedCopyWithImpl<_ChangePasswordChanged>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ChangePasswordChanged&&(identical(other.oldPassword, oldPassword) || other.oldPassword == oldPassword)&&(identical(other.newPassword, newPassword) || other.newPassword == newPassword));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,oldPassword,newPassword);
+
+@override
+String toString() {
+  return 'ChangePasswordEvent.changed(oldPassword: $oldPassword, newPassword: $newPassword)';
+}
+
+
 }
 
 /// @nodoc
-class __$$ChangePasswordChangedImplCopyWithImpl<$Res>
-    extends _$ChangePasswordEventCopyWithImpl<$Res, _$ChangePasswordChangedImpl>
-    implements _$$ChangePasswordChangedImplCopyWith<$Res> {
-  __$$ChangePasswordChangedImplCopyWithImpl(_$ChangePasswordChangedImpl _value,
-      $Res Function(_$ChangePasswordChangedImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$ChangePasswordChangedCopyWith<$Res> implements $ChangePasswordEventCopyWith<$Res> {
+  factory _$ChangePasswordChangedCopyWith(_ChangePasswordChanged value, $Res Function(_ChangePasswordChanged) _then) = __$ChangePasswordChangedCopyWithImpl;
+@override @useResult
+$Res call({
+ String oldPassword, String newPassword
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? oldPassword = null,
-    Object? newPassword = null,
-  }) {
-    return _then(_$ChangePasswordChangedImpl(
-      oldPassword: null == oldPassword
-          ? _value.oldPassword
-          : oldPassword // ignore: cast_nullable_to_non_nullable
-              as String,
-      newPassword: null == newPassword
-          ? _value.newPassword
-          : newPassword // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$ChangePasswordChangedCopyWithImpl<$Res>
+    implements _$ChangePasswordChangedCopyWith<$Res> {
+  __$ChangePasswordChangedCopyWithImpl(this._self, this._then);
 
-class _$ChangePasswordChangedImpl implements _ChangePasswordChanged {
-  const _$ChangePasswordChangedImpl(
-      {required this.oldPassword, required this.newPassword});
+  final _ChangePasswordChanged _self;
+  final $Res Function(_ChangePasswordChanged) _then;
 
-  @override
-  final String oldPassword;
-  @override
-  final String newPassword;
-
-  @override
-  String toString() {
-    return 'ChangePasswordEvent.changed(oldPassword: $oldPassword, newPassword: $newPassword)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ChangePasswordChangedImpl &&
-            (identical(other.oldPassword, oldPassword) ||
-                other.oldPassword == oldPassword) &&
-            (identical(other.newPassword, newPassword) ||
-                other.newPassword == newPassword));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, oldPassword, newPassword);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ChangePasswordChangedImplCopyWith<_$ChangePasswordChangedImpl>
-      get copyWith => __$$ChangePasswordChangedImplCopyWithImpl<
-          _$ChangePasswordChangedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String oldPassword, String newPassword) changed,
-  }) {
-    return changed(oldPassword, newPassword);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String oldPassword, String newPassword)? changed,
-  }) {
-    return changed?.call(oldPassword, newPassword);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String oldPassword, String newPassword)? changed,
-    required TResult orElse(),
-  }) {
-    if (changed != null) {
-      return changed(oldPassword, newPassword);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ChangePasswordChanged value) changed,
-  }) {
-    return changed(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ChangePasswordChanged value)? changed,
-  }) {
-    return changed?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ChangePasswordChanged value)? changed,
-    required TResult orElse(),
-  }) {
-    if (changed != null) {
-      return changed(this);
-    }
-    return orElse();
-  }
+/// Create a copy of ChangePasswordEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? oldPassword = null,Object? newPassword = null,}) {
+  return _then(_ChangePasswordChanged(
+oldPassword: null == oldPassword ? _self.oldPassword : oldPassword // ignore: cast_nullable_to_non_nullable
+as String,newPassword: null == newPassword ? _self.newPassword : newPassword // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-abstract class _ChangePasswordChanged implements ChangePasswordEvent {
-  const factory _ChangePasswordChanged(
-      {required final String oldPassword,
-      required final String newPassword}) = _$ChangePasswordChangedImpl;
 
-  @override
-  String get oldPassword;
-  @override
-  String get newPassword;
-  @override
-  @JsonKey(ignore: true)
-  _$$ChangePasswordChangedImplCopyWith<_$ChangePasswordChangedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 mixin _$ChangePasswordState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function() success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function()? success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function()? success,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ChangePasswordInitial value) initial,
-    required TResult Function(_ChangePasswordLoading value) loading,
-    required TResult Function(_ChangePasswordFailure value) failure,
-    required TResult Function(_ChangePasswordSuccess value) success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ChangePasswordInitial value)? initial,
-    TResult? Function(_ChangePasswordLoading value)? loading,
-    TResult? Function(_ChangePasswordFailure value)? failure,
-    TResult? Function(_ChangePasswordSuccess value)? success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ChangePasswordInitial value)? initial,
-    TResult Function(_ChangePasswordLoading value)? loading,
-    TResult Function(_ChangePasswordFailure value)? failure,
-    TResult Function(_ChangePasswordSuccess value)? success,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ChangePasswordState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'ChangePasswordState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ChangePasswordStateCopyWith<$Res> {
-  factory $ChangePasswordStateCopyWith(
-          ChangePasswordState value, $Res Function(ChangePasswordState) then) =
-      _$ChangePasswordStateCopyWithImpl<$Res, ChangePasswordState>;
+class $ChangePasswordStateCopyWith<$Res>  {
+$ChangePasswordStateCopyWith(ChangePasswordState _, $Res Function(ChangePasswordState) __);
 }
 
-/// @nodoc
-class _$ChangePasswordStateCopyWithImpl<$Res, $Val extends ChangePasswordState>
-    implements $ChangePasswordStateCopyWith<$Res> {
-  _$ChangePasswordStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+/// Adds pattern-matching-related methods to [ChangePasswordState].
+extension ChangePasswordStatePatterns on ChangePasswordState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _ChangePasswordInitial value)?  initial,TResult Function( _ChangePasswordLoading value)?  loading,TResult Function( _ChangePasswordFailure value)?  failure,TResult Function( _ChangePasswordSuccess value)?  success,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ChangePasswordInitial() when initial != null:
+return initial(_that);case _ChangePasswordLoading() when loading != null:
+return loading(_that);case _ChangePasswordFailure() when failure != null:
+return failure(_that);case _ChangePasswordSuccess() when success != null:
+return success(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _ChangePasswordInitial value)  initial,required TResult Function( _ChangePasswordLoading value)  loading,required TResult Function( _ChangePasswordFailure value)  failure,required TResult Function( _ChangePasswordSuccess value)  success,}){
+final _that = this;
+switch (_that) {
+case _ChangePasswordInitial():
+return initial(_that);case _ChangePasswordLoading():
+return loading(_that);case _ChangePasswordFailure():
+return failure(_that);case _ChangePasswordSuccess():
+return success(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _ChangePasswordInitial value)?  initial,TResult? Function( _ChangePasswordLoading value)?  loading,TResult? Function( _ChangePasswordFailure value)?  failure,TResult? Function( _ChangePasswordSuccess value)?  success,}){
+final _that = this;
+switch (_that) {
+case _ChangePasswordInitial() when initial != null:
+return initial(_that);case _ChangePasswordLoading() when loading != null:
+return loading(_that);case _ChangePasswordFailure() when failure != null:
+return failure(_that);case _ChangePasswordSuccess() when success != null:
+return success(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  initial,TResult Function()?  loading,TResult Function()?  failure,TResult Function()?  success,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ChangePasswordInitial() when initial != null:
+return initial();case _ChangePasswordLoading() when loading != null:
+return loading();case _ChangePasswordFailure() when failure != null:
+return failure();case _ChangePasswordSuccess() when success != null:
+return success();case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  initial,required TResult Function()  loading,required TResult Function()  failure,required TResult Function()  success,}) {final _that = this;
+switch (_that) {
+case _ChangePasswordInitial():
+return initial();case _ChangePasswordLoading():
+return loading();case _ChangePasswordFailure():
+return failure();case _ChangePasswordSuccess():
+return success();case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  initial,TResult? Function()?  loading,TResult? Function()?  failure,TResult? Function()?  success,}) {final _that = this;
+switch (_that) {
+case _ChangePasswordInitial() when initial != null:
+return initial();case _ChangePasswordLoading() when loading != null:
+return loading();case _ChangePasswordFailure() when failure != null:
+return failure();case _ChangePasswordSuccess() when success != null:
+return success();case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-abstract class _$$ChangePasswordInitialImplCopyWith<$Res> {
-  factory _$$ChangePasswordInitialImplCopyWith(
-          _$ChangePasswordInitialImpl value,
-          $Res Function(_$ChangePasswordInitialImpl) then) =
-      __$$ChangePasswordInitialImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$ChangePasswordInitialImplCopyWithImpl<$Res>
-    extends _$ChangePasswordStateCopyWithImpl<$Res, _$ChangePasswordInitialImpl>
-    implements _$$ChangePasswordInitialImplCopyWith<$Res> {
-  __$$ChangePasswordInitialImplCopyWithImpl(_$ChangePasswordInitialImpl _value,
-      $Res Function(_$ChangePasswordInitialImpl) _then)
-      : super(_value, _then);
-}
-
-/// @nodoc
-
-class _$ChangePasswordInitialImpl implements _ChangePasswordInitial {
-  const _$ChangePasswordInitialImpl();
-
-  @override
-  String toString() {
-    return 'ChangePasswordState.initial()';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ChangePasswordInitialImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function() success,
-  }) {
-    return initial();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function()? success,
-  }) {
-    return initial?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function()? success,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ChangePasswordInitial value) initial,
-    required TResult Function(_ChangePasswordLoading value) loading,
-    required TResult Function(_ChangePasswordFailure value) failure,
-    required TResult Function(_ChangePasswordSuccess value) success,
-  }) {
-    return initial(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ChangePasswordInitial value)? initial,
-    TResult? Function(_ChangePasswordLoading value)? loading,
-    TResult? Function(_ChangePasswordFailure value)? failure,
-    TResult? Function(_ChangePasswordSuccess value)? success,
-  }) {
-    return initial?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ChangePasswordInitial value)? initial,
-    TResult Function(_ChangePasswordLoading value)? loading,
-    TResult Function(_ChangePasswordFailure value)? failure,
-    TResult Function(_ChangePasswordSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _ChangePasswordInitial implements ChangePasswordState {
-  const factory _ChangePasswordInitial() = _$ChangePasswordInitialImpl;
-}
-
-/// @nodoc
-abstract class _$$ChangePasswordLoadingImplCopyWith<$Res> {
-  factory _$$ChangePasswordLoadingImplCopyWith(
-          _$ChangePasswordLoadingImpl value,
-          $Res Function(_$ChangePasswordLoadingImpl) then) =
-      __$$ChangePasswordLoadingImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$ChangePasswordLoadingImplCopyWithImpl<$Res>
-    extends _$ChangePasswordStateCopyWithImpl<$Res, _$ChangePasswordLoadingImpl>
-    implements _$$ChangePasswordLoadingImplCopyWith<$Res> {
-  __$$ChangePasswordLoadingImplCopyWithImpl(_$ChangePasswordLoadingImpl _value,
-      $Res Function(_$ChangePasswordLoadingImpl) _then)
-      : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$ChangePasswordLoadingImpl implements _ChangePasswordLoading {
-  const _$ChangePasswordLoadingImpl();
 
-  @override
-  String toString() {
-    return 'ChangePasswordState.loading()';
-  }
+class _ChangePasswordInitial implements ChangePasswordState {
+  const _ChangePasswordInitial();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ChangePasswordLoadingImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function() success,
-  }) {
-    return loading();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function()? success,
-  }) {
-    return loading?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function()? success,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ChangePasswordInitial value) initial,
-    required TResult Function(_ChangePasswordLoading value) loading,
-    required TResult Function(_ChangePasswordFailure value) failure,
-    required TResult Function(_ChangePasswordSuccess value) success,
-  }) {
-    return loading(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ChangePasswordInitial value)? initial,
-    TResult? Function(_ChangePasswordLoading value)? loading,
-    TResult? Function(_ChangePasswordFailure value)? failure,
-    TResult? Function(_ChangePasswordSuccess value)? success,
-  }) {
-    return loading?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ChangePasswordInitial value)? initial,
-    TResult Function(_ChangePasswordLoading value)? loading,
-    TResult Function(_ChangePasswordFailure value)? failure,
-    TResult Function(_ChangePasswordSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ChangePasswordInitial);
 }
 
-abstract class _ChangePasswordLoading implements ChangePasswordState {
-  const factory _ChangePasswordLoading() = _$ChangePasswordLoadingImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'ChangePasswordState.initial()';
 }
 
-/// @nodoc
-abstract class _$$ChangePasswordFailureImplCopyWith<$Res> {
-  factory _$$ChangePasswordFailureImplCopyWith(
-          _$ChangePasswordFailureImpl value,
-          $Res Function(_$ChangePasswordFailureImpl) then) =
-      __$$ChangePasswordFailureImplCopyWithImpl<$Res>;
+
 }
 
-/// @nodoc
-class __$$ChangePasswordFailureImplCopyWithImpl<$Res>
-    extends _$ChangePasswordStateCopyWithImpl<$Res, _$ChangePasswordFailureImpl>
-    implements _$$ChangePasswordFailureImplCopyWith<$Res> {
-  __$$ChangePasswordFailureImplCopyWithImpl(_$ChangePasswordFailureImpl _value,
-      $Res Function(_$ChangePasswordFailureImpl) _then)
-      : super(_value, _then);
-}
+
+
 
 /// @nodoc
 
-class _$ChangePasswordFailureImpl implements _ChangePasswordFailure {
-  const _$ChangePasswordFailureImpl();
 
-  @override
-  String toString() {
-    return 'ChangePasswordState.failure()';
-  }
+class _ChangePasswordLoading implements ChangePasswordState {
+  const _ChangePasswordLoading();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ChangePasswordFailureImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function() success,
-  }) {
-    return failure();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function()? success,
-  }) {
-    return failure?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function()? success,
-    required TResult orElse(),
-  }) {
-    if (failure != null) {
-      return failure();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ChangePasswordInitial value) initial,
-    required TResult Function(_ChangePasswordLoading value) loading,
-    required TResult Function(_ChangePasswordFailure value) failure,
-    required TResult Function(_ChangePasswordSuccess value) success,
-  }) {
-    return failure(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ChangePasswordInitial value)? initial,
-    TResult? Function(_ChangePasswordLoading value)? loading,
-    TResult? Function(_ChangePasswordFailure value)? failure,
-    TResult? Function(_ChangePasswordSuccess value)? success,
-  }) {
-    return failure?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ChangePasswordInitial value)? initial,
-    TResult Function(_ChangePasswordLoading value)? loading,
-    TResult Function(_ChangePasswordFailure value)? failure,
-    TResult Function(_ChangePasswordSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (failure != null) {
-      return failure(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ChangePasswordLoading);
 }
 
-abstract class _ChangePasswordFailure implements ChangePasswordState {
-  const factory _ChangePasswordFailure() = _$ChangePasswordFailureImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'ChangePasswordState.loading()';
 }
 
-/// @nodoc
-abstract class _$$ChangePasswordSuccessImplCopyWith<$Res> {
-  factory _$$ChangePasswordSuccessImplCopyWith(
-          _$ChangePasswordSuccessImpl value,
-          $Res Function(_$ChangePasswordSuccessImpl) then) =
-      __$$ChangePasswordSuccessImplCopyWithImpl<$Res>;
+
 }
 
-/// @nodoc
-class __$$ChangePasswordSuccessImplCopyWithImpl<$Res>
-    extends _$ChangePasswordStateCopyWithImpl<$Res, _$ChangePasswordSuccessImpl>
-    implements _$$ChangePasswordSuccessImplCopyWith<$Res> {
-  __$$ChangePasswordSuccessImplCopyWithImpl(_$ChangePasswordSuccessImpl _value,
-      $Res Function(_$ChangePasswordSuccessImpl) _then)
-      : super(_value, _then);
-}
+
+
 
 /// @nodoc
 
-class _$ChangePasswordSuccessImpl implements _ChangePasswordSuccess {
-  const _$ChangePasswordSuccessImpl();
 
-  @override
-  String toString() {
-    return 'ChangePasswordState.success()';
-  }
+class _ChangePasswordFailure implements ChangePasswordState {
+  const _ChangePasswordFailure();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ChangePasswordSuccessImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function() success,
-  }) {
-    return success();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function()? success,
-  }) {
-    return success?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function()? success,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_ChangePasswordInitial value) initial,
-    required TResult Function(_ChangePasswordLoading value) loading,
-    required TResult Function(_ChangePasswordFailure value) failure,
-    required TResult Function(_ChangePasswordSuccess value) success,
-  }) {
-    return success(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_ChangePasswordInitial value)? initial,
-    TResult? Function(_ChangePasswordLoading value)? loading,
-    TResult? Function(_ChangePasswordFailure value)? failure,
-    TResult? Function(_ChangePasswordSuccess value)? success,
-  }) {
-    return success?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_ChangePasswordInitial value)? initial,
-    TResult Function(_ChangePasswordLoading value)? loading,
-    TResult Function(_ChangePasswordFailure value)? failure,
-    TResult Function(_ChangePasswordSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ChangePasswordFailure);
 }
 
-abstract class _ChangePasswordSuccess implements ChangePasswordState {
-  const factory _ChangePasswordSuccess() = _$ChangePasswordSuccessImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'ChangePasswordState.failure()';
 }
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class _ChangePasswordSuccess implements ChangePasswordState {
+  const _ChangePasswordSuccess();
+  
+
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ChangePasswordSuccess);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'ChangePasswordState.success()';
+}
+
+
+}
+
+
+
+
+// dart format on

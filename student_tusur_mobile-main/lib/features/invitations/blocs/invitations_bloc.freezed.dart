@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'invitations_bloc.dart';
@@ -9,964 +9,713 @@ part of 'invitations_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$InvitationsEvent {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() fetched,
-    required TResult Function() refreshed,
-    required TResult Function(InvitationCategory category) categoryChanged,
-    required TResult Function(InvitationFilterModel filter) filterChanged,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? fetched,
-    TResult? Function()? refreshed,
-    TResult? Function(InvitationCategory category)? categoryChanged,
-    TResult? Function(InvitationFilterModel filter)? filterChanged,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? fetched,
-    TResult Function()? refreshed,
-    TResult Function(InvitationCategory category)? categoryChanged,
-    TResult Function(InvitationFilterModel filter)? filterChanged,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_InvitationsFetched value) fetched,
-    required TResult Function(_InvitationsRefreshed value) refreshed,
-    required TResult Function(_InvitationsCategoryChanged value)
-        categoryChanged,
-    required TResult Function(_InvitationsFilterChanged value) filterChanged,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_InvitationsFetched value)? fetched,
-    TResult? Function(_InvitationsRefreshed value)? refreshed,
-    TResult? Function(_InvitationsCategoryChanged value)? categoryChanged,
-    TResult? Function(_InvitationsFilterChanged value)? filterChanged,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_InvitationsFetched value)? fetched,
-    TResult Function(_InvitationsRefreshed value)? refreshed,
-    TResult Function(_InvitationsCategoryChanged value)? categoryChanged,
-    TResult Function(_InvitationsFilterChanged value)? filterChanged,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InvitationsEvent);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'InvitationsEvent()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $InvitationsEventCopyWith<$Res> {
-  factory $InvitationsEventCopyWith(
-          InvitationsEvent value, $Res Function(InvitationsEvent) then) =
-      _$InvitationsEventCopyWithImpl<$Res, InvitationsEvent>;
+class $InvitationsEventCopyWith<$Res>  {
+$InvitationsEventCopyWith(InvitationsEvent _, $Res Function(InvitationsEvent) __);
 }
 
-/// @nodoc
-class _$InvitationsEventCopyWithImpl<$Res, $Val extends InvitationsEvent>
-    implements $InvitationsEventCopyWith<$Res> {
-  _$InvitationsEventCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+/// Adds pattern-matching-related methods to [InvitationsEvent].
+extension InvitationsEventPatterns on InvitationsEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _InvitationsFetched value)?  fetched,TResult Function( _InvitationsRefreshed value)?  refreshed,TResult Function( _InvitationsCategoryChanged value)?  categoryChanged,TResult Function( _InvitationsFilterChanged value)?  filterChanged,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _InvitationsFetched() when fetched != null:
+return fetched(_that);case _InvitationsRefreshed() when refreshed != null:
+return refreshed(_that);case _InvitationsCategoryChanged() when categoryChanged != null:
+return categoryChanged(_that);case _InvitationsFilterChanged() when filterChanged != null:
+return filterChanged(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _InvitationsFetched value)  fetched,required TResult Function( _InvitationsRefreshed value)  refreshed,required TResult Function( _InvitationsCategoryChanged value)  categoryChanged,required TResult Function( _InvitationsFilterChanged value)  filterChanged,}){
+final _that = this;
+switch (_that) {
+case _InvitationsFetched():
+return fetched(_that);case _InvitationsRefreshed():
+return refreshed(_that);case _InvitationsCategoryChanged():
+return categoryChanged(_that);case _InvitationsFilterChanged():
+return filterChanged(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _InvitationsFetched value)?  fetched,TResult? Function( _InvitationsRefreshed value)?  refreshed,TResult? Function( _InvitationsCategoryChanged value)?  categoryChanged,TResult? Function( _InvitationsFilterChanged value)?  filterChanged,}){
+final _that = this;
+switch (_that) {
+case _InvitationsFetched() when fetched != null:
+return fetched(_that);case _InvitationsRefreshed() when refreshed != null:
+return refreshed(_that);case _InvitationsCategoryChanged() when categoryChanged != null:
+return categoryChanged(_that);case _InvitationsFilterChanged() when filterChanged != null:
+return filterChanged(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  fetched,TResult Function()?  refreshed,TResult Function( InvitationCategory category)?  categoryChanged,TResult Function( InvitationFilterModel filter)?  filterChanged,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _InvitationsFetched() when fetched != null:
+return fetched();case _InvitationsRefreshed() when refreshed != null:
+return refreshed();case _InvitationsCategoryChanged() when categoryChanged != null:
+return categoryChanged(_that.category);case _InvitationsFilterChanged() when filterChanged != null:
+return filterChanged(_that.filter);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  fetched,required TResult Function()  refreshed,required TResult Function( InvitationCategory category)  categoryChanged,required TResult Function( InvitationFilterModel filter)  filterChanged,}) {final _that = this;
+switch (_that) {
+case _InvitationsFetched():
+return fetched();case _InvitationsRefreshed():
+return refreshed();case _InvitationsCategoryChanged():
+return categoryChanged(_that.category);case _InvitationsFilterChanged():
+return filterChanged(_that.filter);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  fetched,TResult? Function()?  refreshed,TResult? Function( InvitationCategory category)?  categoryChanged,TResult? Function( InvitationFilterModel filter)?  filterChanged,}) {final _that = this;
+switch (_that) {
+case _InvitationsFetched() when fetched != null:
+return fetched();case _InvitationsRefreshed() when refreshed != null:
+return refreshed();case _InvitationsCategoryChanged() when categoryChanged != null:
+return categoryChanged(_that.category);case _InvitationsFilterChanged() when filterChanged != null:
+return filterChanged(_that.filter);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-abstract class _$$InvitationsFetchedImplCopyWith<$Res> {
-  factory _$$InvitationsFetchedImplCopyWith(_$InvitationsFetchedImpl value,
-          $Res Function(_$InvitationsFetchedImpl) then) =
-      __$$InvitationsFetchedImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$InvitationsFetchedImplCopyWithImpl<$Res>
-    extends _$InvitationsEventCopyWithImpl<$Res, _$InvitationsFetchedImpl>
-    implements _$$InvitationsFetchedImplCopyWith<$Res> {
-  __$$InvitationsFetchedImplCopyWithImpl(_$InvitationsFetchedImpl _value,
-      $Res Function(_$InvitationsFetchedImpl) _then)
-      : super(_value, _then);
-}
-
-/// @nodoc
-
-class _$InvitationsFetchedImpl implements _InvitationsFetched {
-  const _$InvitationsFetchedImpl();
-
-  @override
-  String toString() {
-    return 'InvitationsEvent.fetched()';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$InvitationsFetchedImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() fetched,
-    required TResult Function() refreshed,
-    required TResult Function(InvitationCategory category) categoryChanged,
-    required TResult Function(InvitationFilterModel filter) filterChanged,
-  }) {
-    return fetched();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? fetched,
-    TResult? Function()? refreshed,
-    TResult? Function(InvitationCategory category)? categoryChanged,
-    TResult? Function(InvitationFilterModel filter)? filterChanged,
-  }) {
-    return fetched?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? fetched,
-    TResult Function()? refreshed,
-    TResult Function(InvitationCategory category)? categoryChanged,
-    TResult Function(InvitationFilterModel filter)? filterChanged,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_InvitationsFetched value) fetched,
-    required TResult Function(_InvitationsRefreshed value) refreshed,
-    required TResult Function(_InvitationsCategoryChanged value)
-        categoryChanged,
-    required TResult Function(_InvitationsFilterChanged value) filterChanged,
-  }) {
-    return fetched(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_InvitationsFetched value)? fetched,
-    TResult? Function(_InvitationsRefreshed value)? refreshed,
-    TResult? Function(_InvitationsCategoryChanged value)? categoryChanged,
-    TResult? Function(_InvitationsFilterChanged value)? filterChanged,
-  }) {
-    return fetched?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_InvitationsFetched value)? fetched,
-    TResult Function(_InvitationsRefreshed value)? refreshed,
-    TResult Function(_InvitationsCategoryChanged value)? categoryChanged,
-    TResult Function(_InvitationsFilterChanged value)? filterChanged,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _InvitationsFetched
-    implements InvitationsEvent, InfiniteListFetched {
-  const factory _InvitationsFetched() = _$InvitationsFetchedImpl;
-}
-
-/// @nodoc
-abstract class _$$InvitationsRefreshedImplCopyWith<$Res> {
-  factory _$$InvitationsRefreshedImplCopyWith(_$InvitationsRefreshedImpl value,
-          $Res Function(_$InvitationsRefreshedImpl) then) =
-      __$$InvitationsRefreshedImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$InvitationsRefreshedImplCopyWithImpl<$Res>
-    extends _$InvitationsEventCopyWithImpl<$Res, _$InvitationsRefreshedImpl>
-    implements _$$InvitationsRefreshedImplCopyWith<$Res> {
-  __$$InvitationsRefreshedImplCopyWithImpl(_$InvitationsRefreshedImpl _value,
-      $Res Function(_$InvitationsRefreshedImpl) _then)
-      : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$InvitationsRefreshedImpl implements _InvitationsRefreshed {
-  const _$InvitationsRefreshedImpl();
 
-  @override
-  String toString() {
-    return 'InvitationsEvent.refreshed()';
-  }
+class _InvitationsFetched extends InvitationsEvent implements InfiniteListFetched {
+   _InvitationsFetched(): super._();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$InvitationsRefreshedImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() fetched,
-    required TResult Function() refreshed,
-    required TResult Function(InvitationCategory category) categoryChanged,
-    required TResult Function(InvitationFilterModel filter) filterChanged,
-  }) {
-    return refreshed();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? fetched,
-    TResult? Function()? refreshed,
-    TResult? Function(InvitationCategory category)? categoryChanged,
-    TResult? Function(InvitationFilterModel filter)? filterChanged,
-  }) {
-    return refreshed?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? fetched,
-    TResult Function()? refreshed,
-    TResult Function(InvitationCategory category)? categoryChanged,
-    TResult Function(InvitationFilterModel filter)? filterChanged,
-    required TResult orElse(),
-  }) {
-    if (refreshed != null) {
-      return refreshed();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_InvitationsFetched value) fetched,
-    required TResult Function(_InvitationsRefreshed value) refreshed,
-    required TResult Function(_InvitationsCategoryChanged value)
-        categoryChanged,
-    required TResult Function(_InvitationsFilterChanged value) filterChanged,
-  }) {
-    return refreshed(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_InvitationsFetched value)? fetched,
-    TResult? Function(_InvitationsRefreshed value)? refreshed,
-    TResult? Function(_InvitationsCategoryChanged value)? categoryChanged,
-    TResult? Function(_InvitationsFilterChanged value)? filterChanged,
-  }) {
-    return refreshed?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_InvitationsFetched value)? fetched,
-    TResult Function(_InvitationsRefreshed value)? refreshed,
-    TResult Function(_InvitationsCategoryChanged value)? categoryChanged,
-    TResult Function(_InvitationsFilterChanged value)? filterChanged,
-    required TResult orElse(),
-  }) {
-    if (refreshed != null) {
-      return refreshed(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InvitationsFetched);
 }
 
-abstract class _InvitationsRefreshed implements InvitationsEvent {
-  const factory _InvitationsRefreshed() = _$InvitationsRefreshedImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'InvitationsEvent.fetched()';
+}
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class _InvitationsRefreshed extends InvitationsEvent {
+   _InvitationsRefreshed(): super._();
+  
+
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InvitationsRefreshed);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'InvitationsEvent.refreshed()';
+}
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class _InvitationsCategoryChanged extends InvitationsEvent {
+   _InvitationsCategoryChanged(this.category): super._();
+  
+
+ final  InvitationCategory category;
+
+/// Create a copy of InvitationsEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$InvitationsCategoryChangedCopyWith<_InvitationsCategoryChanged> get copyWith => __$InvitationsCategoryChangedCopyWithImpl<_InvitationsCategoryChanged>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InvitationsCategoryChanged&&(identical(other.category, category) || other.category == category));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,category);
+
+@override
+String toString() {
+  return 'InvitationsEvent.categoryChanged(category: $category)';
+}
+
+
 }
 
 /// @nodoc
-abstract class _$$InvitationsCategoryChangedImplCopyWith<$Res> {
-  factory _$$InvitationsCategoryChangedImplCopyWith(
-          _$InvitationsCategoryChangedImpl value,
-          $Res Function(_$InvitationsCategoryChangedImpl) then) =
-      __$$InvitationsCategoryChangedImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({InvitationCategory category});
+abstract mixin class _$InvitationsCategoryChangedCopyWith<$Res> implements $InvitationsEventCopyWith<$Res> {
+  factory _$InvitationsCategoryChangedCopyWith(_InvitationsCategoryChanged value, $Res Function(_InvitationsCategoryChanged) _then) = __$InvitationsCategoryChangedCopyWithImpl;
+@useResult
+$Res call({
+ InvitationCategory category
+});
+
+
+
+
+}
+/// @nodoc
+class __$InvitationsCategoryChangedCopyWithImpl<$Res>
+    implements _$InvitationsCategoryChangedCopyWith<$Res> {
+  __$InvitationsCategoryChangedCopyWithImpl(this._self, this._then);
+
+  final _InvitationsCategoryChanged _self;
+  final $Res Function(_InvitationsCategoryChanged) _then;
+
+/// Create a copy of InvitationsEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? category = null,}) {
+  return _then(_InvitationsCategoryChanged(
+null == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
+as InvitationCategory,
+  ));
 }
 
-/// @nodoc
-class __$$InvitationsCategoryChangedImplCopyWithImpl<$Res>
-    extends _$InvitationsEventCopyWithImpl<$Res,
-        _$InvitationsCategoryChangedImpl>
-    implements _$$InvitationsCategoryChangedImplCopyWith<$Res> {
-  __$$InvitationsCategoryChangedImplCopyWithImpl(
-      _$InvitationsCategoryChangedImpl _value,
-      $Res Function(_$InvitationsCategoryChangedImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? category = null,
-  }) {
-    return _then(_$InvitationsCategoryChangedImpl(
-      null == category
-          ? _value.category
-          : category // ignore: cast_nullable_to_non_nullable
-              as InvitationCategory,
-    ));
-  }
 }
 
 /// @nodoc
 
-class _$InvitationsCategoryChangedImpl implements _InvitationsCategoryChanged {
-  const _$InvitationsCategoryChangedImpl(this.category);
 
-  @override
-  final InvitationCategory category;
+class _InvitationsFilterChanged extends InvitationsEvent {
+   _InvitationsFilterChanged(this.filter): super._();
+  
 
-  @override
-  String toString() {
-    return 'InvitationsEvent.categoryChanged(category: $category)';
-  }
+ final  InvitationFilterModel filter;
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$InvitationsCategoryChangedImpl &&
-            (identical(other.category, category) ||
-                other.category == category));
-  }
+/// Create a copy of InvitationsEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$InvitationsFilterChangedCopyWith<_InvitationsFilterChanged> get copyWith => __$InvitationsFilterChangedCopyWithImpl<_InvitationsFilterChanged>(this, _$identity);
 
-  @override
-  int get hashCode => Object.hash(runtimeType, category);
 
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$InvitationsCategoryChangedImplCopyWith<_$InvitationsCategoryChangedImpl>
-      get copyWith => __$$InvitationsCategoryChangedImplCopyWithImpl<
-          _$InvitationsCategoryChangedImpl>(this, _$identity);
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() fetched,
-    required TResult Function() refreshed,
-    required TResult Function(InvitationCategory category) categoryChanged,
-    required TResult Function(InvitationFilterModel filter) filterChanged,
-  }) {
-    return categoryChanged(category);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? fetched,
-    TResult? Function()? refreshed,
-    TResult? Function(InvitationCategory category)? categoryChanged,
-    TResult? Function(InvitationFilterModel filter)? filterChanged,
-  }) {
-    return categoryChanged?.call(category);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? fetched,
-    TResult Function()? refreshed,
-    TResult Function(InvitationCategory category)? categoryChanged,
-    TResult Function(InvitationFilterModel filter)? filterChanged,
-    required TResult orElse(),
-  }) {
-    if (categoryChanged != null) {
-      return categoryChanged(category);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_InvitationsFetched value) fetched,
-    required TResult Function(_InvitationsRefreshed value) refreshed,
-    required TResult Function(_InvitationsCategoryChanged value)
-        categoryChanged,
-    required TResult Function(_InvitationsFilterChanged value) filterChanged,
-  }) {
-    return categoryChanged(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_InvitationsFetched value)? fetched,
-    TResult? Function(_InvitationsRefreshed value)? refreshed,
-    TResult? Function(_InvitationsCategoryChanged value)? categoryChanged,
-    TResult? Function(_InvitationsFilterChanged value)? filterChanged,
-  }) {
-    return categoryChanged?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_InvitationsFetched value)? fetched,
-    TResult Function(_InvitationsRefreshed value)? refreshed,
-    TResult Function(_InvitationsCategoryChanged value)? categoryChanged,
-    TResult Function(_InvitationsFilterChanged value)? filterChanged,
-    required TResult orElse(),
-  }) {
-    if (categoryChanged != null) {
-      return categoryChanged(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InvitationsFilterChanged&&(identical(other.filter, filter) || other.filter == filter));
 }
 
-abstract class _InvitationsCategoryChanged implements InvitationsEvent {
-  const factory _InvitationsCategoryChanged(final InvitationCategory category) =
-      _$InvitationsCategoryChangedImpl;
 
-  InvitationCategory get category;
-  @JsonKey(ignore: true)
-  _$$InvitationsCategoryChangedImplCopyWith<_$InvitationsCategoryChangedImpl>
-      get copyWith => throw _privateConstructorUsedError;
+@override
+int get hashCode => Object.hash(runtimeType,filter);
+
+@override
+String toString() {
+  return 'InvitationsEvent.filterChanged(filter: $filter)';
+}
+
+
 }
 
 /// @nodoc
-abstract class _$$InvitationsFilterChangedImplCopyWith<$Res> {
-  factory _$$InvitationsFilterChangedImplCopyWith(
-          _$InvitationsFilterChangedImpl value,
-          $Res Function(_$InvitationsFilterChangedImpl) then) =
-      __$$InvitationsFilterChangedImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({InvitationFilterModel filter});
+abstract mixin class _$InvitationsFilterChangedCopyWith<$Res> implements $InvitationsEventCopyWith<$Res> {
+  factory _$InvitationsFilterChangedCopyWith(_InvitationsFilterChanged value, $Res Function(_InvitationsFilterChanged) _then) = __$InvitationsFilterChangedCopyWithImpl;
+@useResult
+$Res call({
+ InvitationFilterModel filter
+});
 
-  $InvitationFilterModelCopyWith<$Res> get filter;
+
+$InvitationFilterModelCopyWith<$Res> get filter;
+
 }
-
 /// @nodoc
-class __$$InvitationsFilterChangedImplCopyWithImpl<$Res>
-    extends _$InvitationsEventCopyWithImpl<$Res, _$InvitationsFilterChangedImpl>
-    implements _$$InvitationsFilterChangedImplCopyWith<$Res> {
-  __$$InvitationsFilterChangedImplCopyWithImpl(
-      _$InvitationsFilterChangedImpl _value,
-      $Res Function(_$InvitationsFilterChangedImpl) _then)
-      : super(_value, _then);
+class __$InvitationsFilterChangedCopyWithImpl<$Res>
+    implements _$InvitationsFilterChangedCopyWith<$Res> {
+  __$InvitationsFilterChangedCopyWithImpl(this._self, this._then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? filter = null,
-  }) {
-    return _then(_$InvitationsFilterChangedImpl(
-      null == filter
-          ? _value.filter
-          : filter // ignore: cast_nullable_to_non_nullable
-              as InvitationFilterModel,
-    ));
-  }
+  final _InvitationsFilterChanged _self;
+  final $Res Function(_InvitationsFilterChanged) _then;
 
-  @override
-  @pragma('vm:prefer-inline')
-  $InvitationFilterModelCopyWith<$Res> get filter {
-    return $InvitationFilterModelCopyWith<$Res>(_value.filter, (value) {
-      return _then(_value.copyWith(filter: value));
-    });
-  }
+/// Create a copy of InvitationsEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? filter = null,}) {
+  return _then(_InvitationsFilterChanged(
+null == filter ? _self.filter : filter // ignore: cast_nullable_to_non_nullable
+as InvitationFilterModel,
+  ));
 }
 
-/// @nodoc
-
-class _$InvitationsFilterChangedImpl implements _InvitationsFilterChanged {
-  const _$InvitationsFilterChangedImpl(this.filter);
-
-  @override
-  final InvitationFilterModel filter;
-
-  @override
-  String toString() {
-    return 'InvitationsEvent.filterChanged(filter: $filter)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$InvitationsFilterChangedImpl &&
-            (identical(other.filter, filter) || other.filter == filter));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, filter);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$InvitationsFilterChangedImplCopyWith<_$InvitationsFilterChangedImpl>
-      get copyWith => __$$InvitationsFilterChangedImplCopyWithImpl<
-          _$InvitationsFilterChangedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() fetched,
-    required TResult Function() refreshed,
-    required TResult Function(InvitationCategory category) categoryChanged,
-    required TResult Function(InvitationFilterModel filter) filterChanged,
-  }) {
-    return filterChanged(filter);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? fetched,
-    TResult? Function()? refreshed,
-    TResult? Function(InvitationCategory category)? categoryChanged,
-    TResult? Function(InvitationFilterModel filter)? filterChanged,
-  }) {
-    return filterChanged?.call(filter);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? fetched,
-    TResult Function()? refreshed,
-    TResult Function(InvitationCategory category)? categoryChanged,
-    TResult Function(InvitationFilterModel filter)? filterChanged,
-    required TResult orElse(),
-  }) {
-    if (filterChanged != null) {
-      return filterChanged(filter);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_InvitationsFetched value) fetched,
-    required TResult Function(_InvitationsRefreshed value) refreshed,
-    required TResult Function(_InvitationsCategoryChanged value)
-        categoryChanged,
-    required TResult Function(_InvitationsFilterChanged value) filterChanged,
-  }) {
-    return filterChanged(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_InvitationsFetched value)? fetched,
-    TResult? Function(_InvitationsRefreshed value)? refreshed,
-    TResult? Function(_InvitationsCategoryChanged value)? categoryChanged,
-    TResult? Function(_InvitationsFilterChanged value)? filterChanged,
-  }) {
-    return filterChanged?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_InvitationsFetched value)? fetched,
-    TResult Function(_InvitationsRefreshed value)? refreshed,
-    TResult Function(_InvitationsCategoryChanged value)? categoryChanged,
-    TResult Function(_InvitationsFilterChanged value)? filterChanged,
-    required TResult orElse(),
-  }) {
-    if (filterChanged != null) {
-      return filterChanged(this);
-    }
-    return orElse();
-  }
+/// Create a copy of InvitationsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$InvitationFilterModelCopyWith<$Res> get filter {
+  
+  return $InvitationFilterModelCopyWith<$Res>(_self.filter, (value) {
+    return _then(_self.copyWith(filter: value));
+  });
 }
-
-abstract class _InvitationsFilterChanged implements InvitationsEvent {
-  const factory _InvitationsFilterChanged(final InvitationFilterModel filter) =
-      _$InvitationsFilterChangedImpl;
-
-  InvitationFilterModel get filter;
-  @JsonKey(ignore: true)
-  _$$InvitationsFilterChangedImplCopyWith<_$InvitationsFilterChangedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 mixin _$InvitationsState {
-  int get page => throw _privateConstructorUsedError;
-  List<InvitationModel> get items => throw _privateConstructorUsedError;
-  ListStatus get status => throw _privateConstructorUsedError;
-  bool get hasReachedMax => throw _privateConstructorUsedError;
-  InvitationCategory get category => throw _privateConstructorUsedError;
-  String get error => throw _privateConstructorUsedError;
-  int get userId => throw _privateConstructorUsedError;
-  InvitationFilterModel get selectedFilters =>
-      throw _privateConstructorUsedError;
-  InvitationFilterModel get availableFilters =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $InvitationsStateCopyWith<InvitationsState> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get page; List<InvitationModel> get items; ListStatus get status; bool get hasReachedMax; InvitationCategory get category; String get error; int get userId; InvitationFilterModel get selectedFilters; InvitationFilterModel get availableFilters;
+/// Create a copy of InvitationsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$InvitationsStateCopyWith<InvitationsState> get copyWith => _$InvitationsStateCopyWithImpl<InvitationsState>(this as InvitationsState, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InvitationsState&&(identical(other.page, page) || other.page == page)&&const DeepCollectionEquality().equals(other.items, items)&&(identical(other.status, status) || other.status == status)&&(identical(other.hasReachedMax, hasReachedMax) || other.hasReachedMax == hasReachedMax)&&(identical(other.category, category) || other.category == category)&&(identical(other.error, error) || other.error == error)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.selectedFilters, selectedFilters) || other.selectedFilters == selectedFilters)&&(identical(other.availableFilters, availableFilters) || other.availableFilters == availableFilters));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,page,const DeepCollectionEquality().hash(items),status,hasReachedMax,category,error,userId,selectedFilters,availableFilters);
+
+@override
+String toString() {
+  return 'InvitationsState(page: $page, items: $items, status: $status, hasReachedMax: $hasReachedMax, category: $category, error: $error, userId: $userId, selectedFilters: $selectedFilters, availableFilters: $availableFilters)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $InvitationsStateCopyWith<$Res> {
-  factory $InvitationsStateCopyWith(
-          InvitationsState value, $Res Function(InvitationsState) then) =
-      _$InvitationsStateCopyWithImpl<$Res, InvitationsState>;
-  @useResult
-  $Res call(
-      {int page,
-      List<InvitationModel> items,
-      ListStatus status,
-      bool hasReachedMax,
-      InvitationCategory category,
-      String error,
-      int userId,
-      InvitationFilterModel selectedFilters,
-      InvitationFilterModel availableFilters});
+abstract mixin class $InvitationsStateCopyWith<$Res>  {
+  factory $InvitationsStateCopyWith(InvitationsState value, $Res Function(InvitationsState) _then) = _$InvitationsStateCopyWithImpl;
+@useResult
+$Res call({
+ int page, List<InvitationModel> items, ListStatus status, bool hasReachedMax, InvitationCategory category, String error, int userId, InvitationFilterModel selectedFilters, InvitationFilterModel availableFilters
+});
 
-  $InvitationFilterModelCopyWith<$Res> get selectedFilters;
-  $InvitationFilterModelCopyWith<$Res> get availableFilters;
+
+$InvitationFilterModelCopyWith<$Res> get selectedFilters;$InvitationFilterModelCopyWith<$Res> get availableFilters;
+
 }
-
 /// @nodoc
-class _$InvitationsStateCopyWithImpl<$Res, $Val extends InvitationsState>
+class _$InvitationsStateCopyWithImpl<$Res>
     implements $InvitationsStateCopyWith<$Res> {
-  _$InvitationsStateCopyWithImpl(this._value, this._then);
+  _$InvitationsStateCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final InvitationsState _self;
+  final $Res Function(InvitationsState) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? page = null,
-    Object? items = null,
-    Object? status = null,
-    Object? hasReachedMax = null,
-    Object? category = null,
-    Object? error = null,
-    Object? userId = null,
-    Object? selectedFilters = null,
-    Object? availableFilters = null,
-  }) {
-    return _then(_value.copyWith(
-      page: null == page
-          ? _value.page
-          : page // ignore: cast_nullable_to_non_nullable
-              as int,
-      items: null == items
-          ? _value.items
-          : items // ignore: cast_nullable_to_non_nullable
-              as List<InvitationModel>,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ListStatus,
-      hasReachedMax: null == hasReachedMax
-          ? _value.hasReachedMax
-          : hasReachedMax // ignore: cast_nullable_to_non_nullable
-              as bool,
-      category: null == category
-          ? _value.category
-          : category // ignore: cast_nullable_to_non_nullable
-              as InvitationCategory,
-      error: null == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as String,
-      userId: null == userId
-          ? _value.userId
-          : userId // ignore: cast_nullable_to_non_nullable
-              as int,
-      selectedFilters: null == selectedFilters
-          ? _value.selectedFilters
-          : selectedFilters // ignore: cast_nullable_to_non_nullable
-              as InvitationFilterModel,
-      availableFilters: null == availableFilters
-          ? _value.availableFilters
-          : availableFilters // ignore: cast_nullable_to_non_nullable
-              as InvitationFilterModel,
-    ) as $Val);
-  }
+/// Create a copy of InvitationsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? page = null,Object? items = null,Object? status = null,Object? hasReachedMax = null,Object? category = null,Object? error = null,Object? userId = null,Object? selectedFilters = null,Object? availableFilters = null,}) {
+  return _then(InvitationsState(
+page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as int,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
+as List<InvitationModel>,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ListStatus,hasReachedMax: null == hasReachedMax ? _self.hasReachedMax : hasReachedMax // ignore: cast_nullable_to_non_nullable
+as bool,category: null == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
+as InvitationCategory,error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as String,userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
+as int,selectedFilters: null == selectedFilters ? _self.selectedFilters : selectedFilters // ignore: cast_nullable_to_non_nullable
+as InvitationFilterModel,availableFilters: null == availableFilters ? _self.availableFilters : availableFilters // ignore: cast_nullable_to_non_nullable
+as InvitationFilterModel,
+  ));
+}
+/// Create a copy of InvitationsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$InvitationFilterModelCopyWith<$Res> get selectedFilters {
+  
+  return $InvitationFilterModelCopyWith<$Res>(_self.selectedFilters, (value) {
+    return _then(_self.copyWith(selectedFilters: value));
+  });
+}/// Create a copy of InvitationsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$InvitationFilterModelCopyWith<$Res> get availableFilters {
+  
+  return $InvitationFilterModelCopyWith<$Res>(_self.availableFilters, (value) {
+    return _then(_self.copyWith(availableFilters: value));
+  });
+}
+}
 
-  @override
-  @pragma('vm:prefer-inline')
-  $InvitationFilterModelCopyWith<$Res> get selectedFilters {
-    return $InvitationFilterModelCopyWith<$Res>(_value.selectedFilters,
-        (value) {
-      return _then(_value.copyWith(selectedFilters: value) as $Val);
-    });
-  }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $InvitationFilterModelCopyWith<$Res> get availableFilters {
-    return $InvitationFilterModelCopyWith<$Res>(_value.availableFilters,
-        (value) {
-      return _then(_value.copyWith(availableFilters: value) as $Val);
-    });
-  }
+/// Adds pattern-matching-related methods to [InvitationsState].
+extension InvitationsStatePatterns on InvitationsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _InvitationsState value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _InvitationsState() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _InvitationsState value)  $default,){
+final _that = this;
+switch (_that) {
+case _InvitationsState():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _InvitationsState value)?  $default,){
+final _that = this;
+switch (_that) {
+case _InvitationsState() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int page,  List<InvitationModel> items,  ListStatus status,  bool hasReachedMax,  InvitationCategory category,  String error,  int userId,  InvitationFilterModel selectedFilters,  InvitationFilterModel availableFilters)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _InvitationsState() when $default != null:
+return $default(_that.page,_that.items,_that.status,_that.hasReachedMax,_that.category,_that.error,_that.userId,_that.selectedFilters,_that.availableFilters);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int page,  List<InvitationModel> items,  ListStatus status,  bool hasReachedMax,  InvitationCategory category,  String error,  int userId,  InvitationFilterModel selectedFilters,  InvitationFilterModel availableFilters)  $default,) {final _that = this;
+switch (_that) {
+case _InvitationsState():
+return $default(_that.page,_that.items,_that.status,_that.hasReachedMax,_that.category,_that.error,_that.userId,_that.selectedFilters,_that.availableFilters);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int page,  List<InvitationModel> items,  ListStatus status,  bool hasReachedMax,  InvitationCategory category,  String error,  int userId,  InvitationFilterModel selectedFilters,  InvitationFilterModel availableFilters)?  $default,) {final _that = this;
+switch (_that) {
+case _InvitationsState() when $default != null:
+return $default(_that.page,_that.items,_that.status,_that.hasReachedMax,_that.category,_that.error,_that.userId,_that.selectedFilters,_that.availableFilters);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$InvitationsStateImplCopyWith<$Res>
-    implements $InvitationsStateCopyWith<$Res> {
-  factory _$$InvitationsStateImplCopyWith(_$InvitationsStateImpl value,
-          $Res Function(_$InvitationsStateImpl) then) =
-      __$$InvitationsStateImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {int page,
-      List<InvitationModel> items,
-      ListStatus status,
-      bool hasReachedMax,
-      InvitationCategory category,
-      String error,
-      int userId,
-      InvitationFilterModel selectedFilters,
-      InvitationFilterModel availableFilters});
 
-  @override
-  $InvitationFilterModelCopyWith<$Res> get selectedFilters;
-  @override
-  $InvitationFilterModelCopyWith<$Res> get availableFilters;
+
+class _InvitationsState extends InvitationsState {
+  const _InvitationsState({this.page = 0, required  List<InvitationModel> items, this.status = ListStatus.loading, this.hasReachedMax = false, required this.category, this.error = '', this.userId = 0, this.selectedFilters = _kEmptyFilter, this.availableFilters = _kEmptyFilter}): _items = items,super._();
+  
+
+@override@JsonKey() final  int page;
+ final  List<InvitationModel> _items;
+@override List<InvitationModel> get items {
+  if (_items is EqualUnmodifiableListView) return _items;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_items);
+}
+
+@override@JsonKey() final  ListStatus status;
+@override@JsonKey() final  bool hasReachedMax;
+@override final  InvitationCategory category;
+@override@JsonKey() final  String error;
+@override@JsonKey() final  int userId;
+@override@JsonKey() final  InvitationFilterModel selectedFilters;
+@override@JsonKey() final  InvitationFilterModel availableFilters;
+
+/// Create a copy of InvitationsState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$InvitationsStateCopyWith<_InvitationsState> get copyWith => __$InvitationsStateCopyWithImpl<_InvitationsState>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InvitationsState&&(identical(other.page, page) || other.page == page)&&const DeepCollectionEquality().equals(other._items, _items)&&(identical(other.status, status) || other.status == status)&&(identical(other.hasReachedMax, hasReachedMax) || other.hasReachedMax == hasReachedMax)&&(identical(other.category, category) || other.category == category)&&(identical(other.error, error) || other.error == error)&&(identical(other.userId, userId) || other.userId == userId)&&(identical(other.selectedFilters, selectedFilters) || other.selectedFilters == selectedFilters)&&(identical(other.availableFilters, availableFilters) || other.availableFilters == availableFilters));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,page,const DeepCollectionEquality().hash(_items),status,hasReachedMax,category,error,userId,selectedFilters,availableFilters);
+
+@override
+String toString() {
+  return 'InvitationsState(page: $page, items: $items, status: $status, hasReachedMax: $hasReachedMax, category: $category, error: $error, userId: $userId, selectedFilters: $selectedFilters, availableFilters: $availableFilters)';
+}
+
+
 }
 
 /// @nodoc
-class __$$InvitationsStateImplCopyWithImpl<$Res>
-    extends _$InvitationsStateCopyWithImpl<$Res, _$InvitationsStateImpl>
-    implements _$$InvitationsStateImplCopyWith<$Res> {
-  __$$InvitationsStateImplCopyWithImpl(_$InvitationsStateImpl _value,
-      $Res Function(_$InvitationsStateImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$InvitationsStateCopyWith<$Res> implements $InvitationsStateCopyWith<$Res> {
+  factory _$InvitationsStateCopyWith(_InvitationsState value, $Res Function(_InvitationsState) _then) = __$InvitationsStateCopyWithImpl;
+@override @useResult
+$Res call({
+ int page, List<InvitationModel> items, ListStatus status, bool hasReachedMax, InvitationCategory category, String error, int userId, InvitationFilterModel selectedFilters, InvitationFilterModel availableFilters
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? page = null,
-    Object? items = null,
-    Object? status = null,
-    Object? hasReachedMax = null,
-    Object? category = null,
-    Object? error = null,
-    Object? userId = null,
-    Object? selectedFilters = null,
-    Object? availableFilters = null,
-  }) {
-    return _then(_$InvitationsStateImpl(
-      page: null == page
-          ? _value.page
-          : page // ignore: cast_nullable_to_non_nullable
-              as int,
-      items: null == items
-          ? _value._items
-          : items // ignore: cast_nullable_to_non_nullable
-              as List<InvitationModel>,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ListStatus,
-      hasReachedMax: null == hasReachedMax
-          ? _value.hasReachedMax
-          : hasReachedMax // ignore: cast_nullable_to_non_nullable
-              as bool,
-      category: null == category
-          ? _value.category
-          : category // ignore: cast_nullable_to_non_nullable
-              as InvitationCategory,
-      error: null == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as String,
-      userId: null == userId
-          ? _value.userId
-          : userId // ignore: cast_nullable_to_non_nullable
-              as int,
-      selectedFilters: null == selectedFilters
-          ? _value.selectedFilters
-          : selectedFilters // ignore: cast_nullable_to_non_nullable
-              as InvitationFilterModel,
-      availableFilters: null == availableFilters
-          ? _value.availableFilters
-          : availableFilters // ignore: cast_nullable_to_non_nullable
-              as InvitationFilterModel,
-    ));
-  }
+
+@override $InvitationFilterModelCopyWith<$Res> get selectedFilters;@override $InvitationFilterModelCopyWith<$Res> get availableFilters;
+
 }
-
 /// @nodoc
+class __$InvitationsStateCopyWithImpl<$Res>
+    implements _$InvitationsStateCopyWith<$Res> {
+  __$InvitationsStateCopyWithImpl(this._self, this._then);
 
-class _$InvitationsStateImpl extends _InvitationsState {
-  const _$InvitationsStateImpl(
-      {this.page = 0,
-      required final List<InvitationModel> items,
-      this.status = ListStatus.loading,
-      this.hasReachedMax = false,
-      required this.category,
-      this.error = '',
-      this.userId = 0,
-      this.selectedFilters = _kEmptyFilter,
-      this.availableFilters = _kEmptyFilter})
-      : _items = items,
-        super._();
+  final _InvitationsState _self;
+  final $Res Function(_InvitationsState) _then;
 
-  @override
-  @JsonKey()
-  final int page;
-  final List<InvitationModel> _items;
-  @override
-  List<InvitationModel> get items {
-    if (_items is EqualUnmodifiableListView) return _items;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_items);
-  }
-
-  @override
-  @JsonKey()
-  final ListStatus status;
-  @override
-  @JsonKey()
-  final bool hasReachedMax;
-  @override
-  final InvitationCategory category;
-  @override
-  @JsonKey()
-  final String error;
-  @override
-  @JsonKey()
-  final int userId;
-  @override
-  @JsonKey()
-  final InvitationFilterModel selectedFilters;
-  @override
-  @JsonKey()
-  final InvitationFilterModel availableFilters;
-
-  @override
-  String toString() {
-    return 'InvitationsState(page: $page, items: $items, status: $status, hasReachedMax: $hasReachedMax, category: $category, error: $error, userId: $userId, selectedFilters: $selectedFilters, availableFilters: $availableFilters)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$InvitationsStateImpl &&
-            (identical(other.page, page) || other.page == page) &&
-            const DeepCollectionEquality().equals(other._items, _items) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.hasReachedMax, hasReachedMax) ||
-                other.hasReachedMax == hasReachedMax) &&
-            (identical(other.category, category) ||
-                other.category == category) &&
-            (identical(other.error, error) || other.error == error) &&
-            (identical(other.userId, userId) || other.userId == userId) &&
-            (identical(other.selectedFilters, selectedFilters) ||
-                other.selectedFilters == selectedFilters) &&
-            (identical(other.availableFilters, availableFilters) ||
-                other.availableFilters == availableFilters));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      page,
-      const DeepCollectionEquality().hash(_items),
-      status,
-      hasReachedMax,
-      category,
-      error,
-      userId,
-      selectedFilters,
-      availableFilters);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$InvitationsStateImplCopyWith<_$InvitationsStateImpl> get copyWith =>
-      __$$InvitationsStateImplCopyWithImpl<_$InvitationsStateImpl>(
-          this, _$identity);
+/// Create a copy of InvitationsState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? page = null,Object? items = null,Object? status = null,Object? hasReachedMax = null,Object? category = null,Object? error = null,Object? userId = null,Object? selectedFilters = null,Object? availableFilters = null,}) {
+  return _then(_InvitationsState(
+page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as int,items: null == items ? _self._items : items // ignore: cast_nullable_to_non_nullable
+as List<InvitationModel>,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ListStatus,hasReachedMax: null == hasReachedMax ? _self.hasReachedMax : hasReachedMax // ignore: cast_nullable_to_non_nullable
+as bool,category: null == category ? _self.category : category // ignore: cast_nullable_to_non_nullable
+as InvitationCategory,error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as String,userId: null == userId ? _self.userId : userId // ignore: cast_nullable_to_non_nullable
+as int,selectedFilters: null == selectedFilters ? _self.selectedFilters : selectedFilters // ignore: cast_nullable_to_non_nullable
+as InvitationFilterModel,availableFilters: null == availableFilters ? _self.availableFilters : availableFilters // ignore: cast_nullable_to_non_nullable
+as InvitationFilterModel,
+  ));
 }
 
-abstract class _InvitationsState extends InvitationsState {
-  const factory _InvitationsState(
-      {final int page,
-      required final List<InvitationModel> items,
-      final ListStatus status,
-      final bool hasReachedMax,
-      required final InvitationCategory category,
-      final String error,
-      final int userId,
-      final InvitationFilterModel selectedFilters,
-      final InvitationFilterModel availableFilters}) = _$InvitationsStateImpl;
-  const _InvitationsState._() : super._();
-
-  @override
-  int get page;
-  @override
-  List<InvitationModel> get items;
-  @override
-  ListStatus get status;
-  @override
-  bool get hasReachedMax;
-  @override
-  InvitationCategory get category;
-  @override
-  String get error;
-  @override
-  int get userId;
-  @override
-  InvitationFilterModel get selectedFilters;
-  @override
-  InvitationFilterModel get availableFilters;
-  @override
-  @JsonKey(ignore: true)
-  _$$InvitationsStateImplCopyWith<_$InvitationsStateImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+/// Create a copy of InvitationsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$InvitationFilterModelCopyWith<$Res> get selectedFilters {
+  
+  return $InvitationFilterModelCopyWith<$Res>(_self.selectedFilters, (value) {
+    return _then(_self.copyWith(selectedFilters: value));
+  });
+}/// Create a copy of InvitationsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$InvitationFilterModelCopyWith<$Res> get availableFilters {
+  
+  return $InvitationFilterModelCopyWith<$Res>(_self.availableFilters, (value) {
+    return _then(_self.copyWith(availableFilters: value));
+  });
 }
+}
+
+// dart format on

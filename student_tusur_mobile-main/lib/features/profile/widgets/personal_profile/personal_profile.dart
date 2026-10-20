@@ -92,7 +92,7 @@ class PersonalProfile extends StatelessWidget {
           child: Button(
             theme: context.theme.buttonLink,
             onPressed: () =>
-                context.pushRoute(MyProfilePublicRoute(id: profile.id)),
+                context.router.push(PublicProfileRoute(id: profile.id)),
             child: Text($.howOthersSeeMe),
           ),
         ),

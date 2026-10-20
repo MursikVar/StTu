@@ -12,7 +12,9 @@ import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/error_placeholder.dart';
 import 'package:marketplace/widgets/spinner.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class SchedulePage extends StatelessWidget {
   final String? lecturer;
 

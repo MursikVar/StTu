@@ -40,7 +40,7 @@ class ApplicationCompany extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           InkWell(
-            onTap: () => context.pushRoute(CompanyDetailsRoute(id: id)),
+            onTap: () => context.router.push(CompanyDetailsRoute(id: id)),
             child: Row(children: [
               Expanded(
                 child: Text(
@@ -100,11 +100,12 @@ class ApplicationCompany extends StatelessWidget {
   }
 
   void _onTapRepresentative(BuildContext context) {
-    Navigator.of(context, rootNavigator: true).push(
-      AppRouter.bottomSheetDraggableShrink(
-        context,
-        RepresentativeContacts(model: manager!),
-      ),
-    );
-  }
+  Navigator.of(context, rootNavigator: true).push(
+    AppRouter.bottomSheetDraggableShrink(
+      context,
+      RepresentativeContacts(model: manager!),
+      const RouteSettings(name: 'representative_contacts'),
+    ),
+  );
+}
 }

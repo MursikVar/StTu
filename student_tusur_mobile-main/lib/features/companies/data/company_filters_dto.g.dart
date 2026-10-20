@@ -6,9 +6,8 @@ part of 'company_filters_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$CompanyFiltersDtoImpl _$$CompanyFiltersDtoImplFromJson(
-        Map<String, dynamic> json) =>
-    _$CompanyFiltersDtoImpl(
+_CompanyFiltersDto _$CompanyFiltersDtoFromJson(Map<String, dynamic> json) =>
+    _CompanyFiltersDto(
       projectStatuses: (json['projectStatuses'] as List<dynamic>)
           .map((e) => ValueDto.fromJson(e as Map<String, dynamic>))
           .toList(),
@@ -17,8 +16,7 @@ _$CompanyFiltersDtoImpl _$$CompanyFiltersDtoImplFromJson(
           .toList(),
     );
 
-Map<String, dynamic> _$$CompanyFiltersDtoImplToJson(
-        _$CompanyFiltersDtoImpl instance) =>
+Map<String, dynamic> _$CompanyFiltersDtoToJson(_CompanyFiltersDto instance) =>
     <String, dynamic>{
       'projectStatuses': instance.projectStatuses,
       'typeActivities': instance.typeActivities,

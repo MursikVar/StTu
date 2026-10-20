@@ -30,7 +30,7 @@ class _ReportsListSliver extends StatelessWidget {
   void _onReplaceReport(BuildContext context, ReportModel report) {
     final bloc = context.read<ReportsBloc>();
 
-    context.pushRoute(
+    context.router.push(
       AddReportRoute(
         available: bloc.state.availableToAddProjects,
         selectedReport: report,

@@ -6,18 +6,18 @@ part of 'curriculum_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$CurriculumDtoImpl _$$CurriculumDtoImplFromJson(Map<String, dynamic> json) =>
-    _$CurriculumDtoImpl(
+_CurriculumDto _$CurriculumDtoFromJson(Map<String, dynamic> json) =>
+    _CurriculumDto(
       url: json['url'] as String? ?? '',
-      disciplines: (json['disciplines'] as List<dynamic>?)
-              ?.map((e) =>
-                  CurriculumDisciplineDto.fromJson(e as Map<String, dynamic>))
+      disciplines:
+          (json['disciplines'] as List<dynamic>?)
+              ?.map(
+                (e) =>
+                    CurriculumDisciplineDto.fromJson(e as Map<String, dynamic>),
+              )
               .toList() ??
           const [],
     );
 
-Map<String, dynamic> _$$CurriculumDtoImplToJson(_$CurriculumDtoImpl instance) =>
-    <String, dynamic>{
-      'url': instance.url,
-      'disciplines': instance.disciplines,
-    };
+Map<String, dynamic> _$CurriculumDtoToJson(_CurriculumDto instance) =>
+    <String, dynamic>{'url': instance.url, 'disciplines': instance.disciplines};

@@ -61,7 +61,7 @@ class MyCompetenciesContent extends StatelessWidget {
                   width: 223.sp,
                   child: Button(
                     theme: context.theme.buttonSecondaryMedium,
-                    onPressed: () => context.pushRoute(AddCompetencesRoute(
+                    onPressed: () => context.router.push(AddCompetencesRoute(
                       available: available,
                       selected: const CompetenciesResultModel(),
                       onSaved: (result) => context

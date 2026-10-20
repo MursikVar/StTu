@@ -5,7 +5,7 @@ import 'literature_model.dart';
 part 'literature_list_model.freezed.dart';
 
 @freezed
-class LiteratureListModel with _$LiteratureListModel {
+abstract class LiteratureListModel with _$LiteratureListModel {
   const factory LiteratureListModel({
     required List<LiteratureModel> primary,
     required List<LiteratureModel> additional,

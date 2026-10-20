@@ -3,7 +3,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'report_period_model.freezed.dart';
 
 @freezed
-class ReportPeriodModel with _$ReportPeriodModel {
+abstract class ReportPeriodModel with _$ReportPeriodModel {
   const factory ReportPeriodModel({
     required String id,
     required String title,

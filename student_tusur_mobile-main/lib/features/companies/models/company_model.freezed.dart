@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'company_model.dart';
@@ -9,270 +9,288 @@ part of 'company_model.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$CompanyModel {
-  String get id => throw _privateConstructorUsedError;
-  String get title => throw _privateConstructorUsedError;
-  int get recruitingProjectsCount => throw _privateConstructorUsedError;
-  int get totalProjectsCount => throw _privateConstructorUsedError;
-  bool get hasAccreditation => throw _privateConstructorUsedError;
-  List<String> get tags => throw _privateConstructorUsedError;
-  String get logoUrl => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $CompanyModelCopyWith<CompanyModel> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get id; String get title; int get recruitingProjectsCount; int get totalProjectsCount; bool get hasAccreditation; List<String> get tags; String get logoUrl;
+/// Create a copy of CompanyModel
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CompanyModelCopyWith<CompanyModel> get copyWith => _$CompanyModelCopyWithImpl<CompanyModel>(this as CompanyModel, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CompanyModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.recruitingProjectsCount, recruitingProjectsCount) || other.recruitingProjectsCount == recruitingProjectsCount)&&(identical(other.totalProjectsCount, totalProjectsCount) || other.totalProjectsCount == totalProjectsCount)&&(identical(other.hasAccreditation, hasAccreditation) || other.hasAccreditation == hasAccreditation)&&const DeepCollectionEquality().equals(other.tags, tags)&&(identical(other.logoUrl, logoUrl) || other.logoUrl == logoUrl));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,title,recruitingProjectsCount,totalProjectsCount,hasAccreditation,const DeepCollectionEquality().hash(tags),logoUrl);
+
+@override
+String toString() {
+  return 'CompanyModel(id: $id, title: $title, recruitingProjectsCount: $recruitingProjectsCount, totalProjectsCount: $totalProjectsCount, hasAccreditation: $hasAccreditation, tags: $tags, logoUrl: $logoUrl)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CompanyModelCopyWith<$Res> {
-  factory $CompanyModelCopyWith(
-          CompanyModel value, $Res Function(CompanyModel) then) =
-      _$CompanyModelCopyWithImpl<$Res, CompanyModel>;
-  @useResult
-  $Res call(
-      {String id,
-      String title,
-      int recruitingProjectsCount,
-      int totalProjectsCount,
-      bool hasAccreditation,
-      List<String> tags,
-      String logoUrl});
-}
+abstract mixin class $CompanyModelCopyWith<$Res>  {
+  factory $CompanyModelCopyWith(CompanyModel value, $Res Function(CompanyModel) _then) = _$CompanyModelCopyWithImpl;
+@useResult
+$Res call({
+ String id, String title, int recruitingProjectsCount, int totalProjectsCount, bool hasAccreditation, List<String> tags, String logoUrl
+});
 
+
+
+
+}
 /// @nodoc
-class _$CompanyModelCopyWithImpl<$Res, $Val extends CompanyModel>
+class _$CompanyModelCopyWithImpl<$Res>
     implements $CompanyModelCopyWith<$Res> {
-  _$CompanyModelCopyWithImpl(this._value, this._then);
+  _$CompanyModelCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final CompanyModel _self;
+  final $Res Function(CompanyModel) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? title = null,
-    Object? recruitingProjectsCount = null,
-    Object? totalProjectsCount = null,
-    Object? hasAccreditation = null,
-    Object? tags = null,
-    Object? logoUrl = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      title: null == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String,
-      recruitingProjectsCount: null == recruitingProjectsCount
-          ? _value.recruitingProjectsCount
-          : recruitingProjectsCount // ignore: cast_nullable_to_non_nullable
-              as int,
-      totalProjectsCount: null == totalProjectsCount
-          ? _value.totalProjectsCount
-          : totalProjectsCount // ignore: cast_nullable_to_non_nullable
-              as int,
-      hasAccreditation: null == hasAccreditation
-          ? _value.hasAccreditation
-          : hasAccreditation // ignore: cast_nullable_to_non_nullable
-              as bool,
-      tags: null == tags
-          ? _value.tags
-          : tags // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      logoUrl: null == logoUrl
-          ? _value.logoUrl
-          : logoUrl // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of CompanyModel
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? recruitingProjectsCount = null,Object? totalProjectsCount = null,Object? hasAccreditation = null,Object? tags = null,Object? logoUrl = null,}) {
+  return _then(CompanyModel(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,recruitingProjectsCount: null == recruitingProjectsCount ? _self.recruitingProjectsCount : recruitingProjectsCount // ignore: cast_nullable_to_non_nullable
+as int,totalProjectsCount: null == totalProjectsCount ? _self.totalProjectsCount : totalProjectsCount // ignore: cast_nullable_to_non_nullable
+as int,hasAccreditation: null == hasAccreditation ? _self.hasAccreditation : hasAccreditation // ignore: cast_nullable_to_non_nullable
+as bool,tags: null == tags ? _self.tags : tags // ignore: cast_nullable_to_non_nullable
+as List<String>,logoUrl: null == logoUrl ? _self.logoUrl : logoUrl // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [CompanyModel].
+extension CompanyModelPatterns on CompanyModel {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CompanyModel value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CompanyModel() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CompanyModel value)  $default,){
+final _that = this;
+switch (_that) {
+case _CompanyModel():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CompanyModel value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CompanyModel() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String title,  int recruitingProjectsCount,  int totalProjectsCount,  bool hasAccreditation,  List<String> tags,  String logoUrl)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CompanyModel() when $default != null:
+return $default(_that.id,_that.title,_that.recruitingProjectsCount,_that.totalProjectsCount,_that.hasAccreditation,_that.tags,_that.logoUrl);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String title,  int recruitingProjectsCount,  int totalProjectsCount,  bool hasAccreditation,  List<String> tags,  String logoUrl)  $default,) {final _that = this;
+switch (_that) {
+case _CompanyModel():
+return $default(_that.id,_that.title,_that.recruitingProjectsCount,_that.totalProjectsCount,_that.hasAccreditation,_that.tags,_that.logoUrl);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String title,  int recruitingProjectsCount,  int totalProjectsCount,  bool hasAccreditation,  List<String> tags,  String logoUrl)?  $default,) {final _that = this;
+switch (_that) {
+case _CompanyModel() when $default != null:
+return $default(_that.id,_that.title,_that.recruitingProjectsCount,_that.totalProjectsCount,_that.hasAccreditation,_that.tags,_that.logoUrl);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$CompanyModelImplCopyWith<$Res>
-    implements $CompanyModelCopyWith<$Res> {
-  factory _$$CompanyModelImplCopyWith(
-          _$CompanyModelImpl value, $Res Function(_$CompanyModelImpl) then) =
-      __$$CompanyModelImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {String id,
-      String title,
-      int recruitingProjectsCount,
-      int totalProjectsCount,
-      bool hasAccreditation,
-      List<String> tags,
-      String logoUrl});
+
+
+class _CompanyModel implements CompanyModel {
+  const _CompanyModel({required this.id, required this.title, required this.recruitingProjectsCount, required this.totalProjectsCount, this.hasAccreditation = false,  List<String> tags = const [], this.logoUrl = ''}): _tags = tags;
+  
+
+@override final  String id;
+@override final  String title;
+@override final  int recruitingProjectsCount;
+@override final  int totalProjectsCount;
+@override@JsonKey() final  bool hasAccreditation;
+ final  List<String> _tags;
+@override@JsonKey() List<String> get tags {
+  if (_tags is EqualUnmodifiableListView) return _tags;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_tags);
+}
+
+@override@JsonKey() final  String logoUrl;
+
+/// Create a copy of CompanyModel
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CompanyModelCopyWith<_CompanyModel> get copyWith => __$CompanyModelCopyWithImpl<_CompanyModel>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CompanyModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.recruitingProjectsCount, recruitingProjectsCount) || other.recruitingProjectsCount == recruitingProjectsCount)&&(identical(other.totalProjectsCount, totalProjectsCount) || other.totalProjectsCount == totalProjectsCount)&&(identical(other.hasAccreditation, hasAccreditation) || other.hasAccreditation == hasAccreditation)&&const DeepCollectionEquality().equals(other._tags, _tags)&&(identical(other.logoUrl, logoUrl) || other.logoUrl == logoUrl));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,title,recruitingProjectsCount,totalProjectsCount,hasAccreditation,const DeepCollectionEquality().hash(_tags),logoUrl);
+
+@override
+String toString() {
+  return 'CompanyModel(id: $id, title: $title, recruitingProjectsCount: $recruitingProjectsCount, totalProjectsCount: $totalProjectsCount, hasAccreditation: $hasAccreditation, tags: $tags, logoUrl: $logoUrl)';
+}
+
+
 }
 
 /// @nodoc
-class __$$CompanyModelImplCopyWithImpl<$Res>
-    extends _$CompanyModelCopyWithImpl<$Res, _$CompanyModelImpl>
-    implements _$$CompanyModelImplCopyWith<$Res> {
-  __$$CompanyModelImplCopyWithImpl(
-      _$CompanyModelImpl _value, $Res Function(_$CompanyModelImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$CompanyModelCopyWith<$Res> implements $CompanyModelCopyWith<$Res> {
+  factory _$CompanyModelCopyWith(_CompanyModel value, $Res Function(_CompanyModel) _then) = __$CompanyModelCopyWithImpl;
+@override @useResult
+$Res call({
+ String id, String title, int recruitingProjectsCount, int totalProjectsCount, bool hasAccreditation, List<String> tags, String logoUrl
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? title = null,
-    Object? recruitingProjectsCount = null,
-    Object? totalProjectsCount = null,
-    Object? hasAccreditation = null,
-    Object? tags = null,
-    Object? logoUrl = null,
-  }) {
-    return _then(_$CompanyModelImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      title: null == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String,
-      recruitingProjectsCount: null == recruitingProjectsCount
-          ? _value.recruitingProjectsCount
-          : recruitingProjectsCount // ignore: cast_nullable_to_non_nullable
-              as int,
-      totalProjectsCount: null == totalProjectsCount
-          ? _value.totalProjectsCount
-          : totalProjectsCount // ignore: cast_nullable_to_non_nullable
-              as int,
-      hasAccreditation: null == hasAccreditation
-          ? _value.hasAccreditation
-          : hasAccreditation // ignore: cast_nullable_to_non_nullable
-              as bool,
-      tags: null == tags
-          ? _value._tags
-          : tags // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      logoUrl: null == logoUrl
-          ? _value.logoUrl
-          : logoUrl // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$CompanyModelCopyWithImpl<$Res>
+    implements _$CompanyModelCopyWith<$Res> {
+  __$CompanyModelCopyWithImpl(this._self, this._then);
 
-class _$CompanyModelImpl implements _CompanyModel {
-  const _$CompanyModelImpl(
-      {required this.id,
-      required this.title,
-      required this.recruitingProjectsCount,
-      required this.totalProjectsCount,
-      this.hasAccreditation = false,
-      final List<String> tags = const [],
-      this.logoUrl = ''})
-      : _tags = tags;
+  final _CompanyModel _self;
+  final $Res Function(_CompanyModel) _then;
 
-  @override
-  final String id;
-  @override
-  final String title;
-  @override
-  final int recruitingProjectsCount;
-  @override
-  final int totalProjectsCount;
-  @override
-  @JsonKey()
-  final bool hasAccreditation;
-  final List<String> _tags;
-  @override
-  @JsonKey()
-  List<String> get tags {
-    if (_tags is EqualUnmodifiableListView) return _tags;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_tags);
-  }
-
-  @override
-  @JsonKey()
-  final String logoUrl;
-
-  @override
-  String toString() {
-    return 'CompanyModel(id: $id, title: $title, recruitingProjectsCount: $recruitingProjectsCount, totalProjectsCount: $totalProjectsCount, hasAccreditation: $hasAccreditation, tags: $tags, logoUrl: $logoUrl)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CompanyModelImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.title, title) || other.title == title) &&
-            (identical(
-                    other.recruitingProjectsCount, recruitingProjectsCount) ||
-                other.recruitingProjectsCount == recruitingProjectsCount) &&
-            (identical(other.totalProjectsCount, totalProjectsCount) ||
-                other.totalProjectsCount == totalProjectsCount) &&
-            (identical(other.hasAccreditation, hasAccreditation) ||
-                other.hasAccreditation == hasAccreditation) &&
-            const DeepCollectionEquality().equals(other._tags, _tags) &&
-            (identical(other.logoUrl, logoUrl) || other.logoUrl == logoUrl));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      title,
-      recruitingProjectsCount,
-      totalProjectsCount,
-      hasAccreditation,
-      const DeepCollectionEquality().hash(_tags),
-      logoUrl);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CompanyModelImplCopyWith<_$CompanyModelImpl> get copyWith =>
-      __$$CompanyModelImplCopyWithImpl<_$CompanyModelImpl>(this, _$identity);
+/// Create a copy of CompanyModel
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? recruitingProjectsCount = null,Object? totalProjectsCount = null,Object? hasAccreditation = null,Object? tags = null,Object? logoUrl = null,}) {
+  return _then(_CompanyModel(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,recruitingProjectsCount: null == recruitingProjectsCount ? _self.recruitingProjectsCount : recruitingProjectsCount // ignore: cast_nullable_to_non_nullable
+as int,totalProjectsCount: null == totalProjectsCount ? _self.totalProjectsCount : totalProjectsCount // ignore: cast_nullable_to_non_nullable
+as int,hasAccreditation: null == hasAccreditation ? _self.hasAccreditation : hasAccreditation // ignore: cast_nullable_to_non_nullable
+as bool,tags: null == tags ? _self._tags : tags // ignore: cast_nullable_to_non_nullable
+as List<String>,logoUrl: null == logoUrl ? _self.logoUrl : logoUrl // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-abstract class _CompanyModel implements CompanyModel {
-  const factory _CompanyModel(
-      {required final String id,
-      required final String title,
-      required final int recruitingProjectsCount,
-      required final int totalProjectsCount,
-      final bool hasAccreditation,
-      final List<String> tags,
-      final String logoUrl}) = _$CompanyModelImpl;
 
-  @override
-  String get id;
-  @override
-  String get title;
-  @override
-  int get recruitingProjectsCount;
-  @override
-  int get totalProjectsCount;
-  @override
-  bool get hasAccreditation;
-  @override
-  List<String> get tags;
-  @override
-  String get logoUrl;
-  @override
-  @JsonKey(ignore: true)
-  _$$CompanyModelImplCopyWith<_$CompanyModelImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
+
+// dart format on

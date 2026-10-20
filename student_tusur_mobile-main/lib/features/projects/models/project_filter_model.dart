@@ -6,7 +6,7 @@ import 'package:marketplace/shared/models/filter_item_model.dart';
 part 'project_filter_model.freezed.dart';
 
 @Freezed(makeCollectionsUnmodifiable: false)
-class ProjectFiltersModel with _$ProjectFiltersModel {
+abstract class ProjectFiltersModel with _$ProjectFiltersModel {
   const factory ProjectFiltersModel({
     /// Статус проекта
     @Default([]) List<ProjectStatus> status,

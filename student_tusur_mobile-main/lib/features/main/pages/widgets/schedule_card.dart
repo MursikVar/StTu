@@ -25,12 +25,7 @@ class _ScheduleCard extends StatelessWidget {
   Widget build(BuildContext context) {
     return GestureDetector(
       onTap: () {
-        final tabsRouter = context.tabsRouter;
-        final schedule =
-            tabsRouter.innerRouterOf<StackRouter>(ScheduleRouter.name);
-        tabsRouter.setActiveIndex(1);
-        schedule?.popUntilRoot();
-        schedule?.replace(ScheduleRoute(key: UniqueKey()));
+        context.router.push(ScheduleRoute());
       },
       child: Container(
         padding: REdgeInsets.all(16),

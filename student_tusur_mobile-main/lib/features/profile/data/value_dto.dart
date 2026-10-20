@@ -5,7 +5,7 @@ part 'value_dto.freezed.dart';
 part 'value_dto.g.dart';
 
 @freezed
-class ValueDto with _$ValueDto {
+abstract class ValueDto with _$ValueDto {
   const factory ValueDto({
     required int id,
     required String name,

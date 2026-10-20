@@ -64,6 +64,6 @@ class DefaultFirebaseOptions {
     projectId: 'tusur-b7308',
     storageBucket: 'tusur-b7308.appspot.com',
     iosClientId: '562431333855-dkl81hapahqd6e0tsd3f0a2enm6r4kvt.apps.googleusercontent.com',
-    iosBundleId: 'ru.tusur.marketplace',
+    iosBundleId: 'ru.tusur.sttu',
   );
 }

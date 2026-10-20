@@ -1,7 +1,7 @@
 part of 'application_form_bloc.dart';
 
 @freezed
-class ApplicationFormEvent with _$ApplicationFormEvent {
+abstract class ApplicationFormEvent with _$ApplicationFormEvent {
   const factory ApplicationFormEvent.sent({
     required int projectRoleId,
     required String about,

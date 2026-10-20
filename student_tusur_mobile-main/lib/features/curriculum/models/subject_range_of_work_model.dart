@@ -3,7 +3,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'subject_range_of_work_model.freezed.dart';
 
 @freezed
-class SubjectRangeOfWorkModel with _$SubjectRangeOfWorkModel {
+abstract class SubjectRangeOfWorkModel with _$SubjectRangeOfWorkModel {
   const factory SubjectRangeOfWorkModel({
     required int? semester,
 

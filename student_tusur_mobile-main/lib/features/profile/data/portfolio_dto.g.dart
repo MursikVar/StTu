@@ -6,8 +6,8 @@ part of 'portfolio_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$PortfolioDtoImpl _$$PortfolioDtoImplFromJson(Map<String, dynamic> json) =>
-    _$PortfolioDtoImpl(
+_PortfolioDto _$PortfolioDtoFromJson(Map<String, dynamic> json) =>
+    _PortfolioDto(
       title: json['title'] as String,
       link: json['link'] as String,
       grade: json['grade'] as String? ?? '',
@@ -20,7 +20,7 @@ _$PortfolioDtoImpl _$$PortfolioDtoImplFromJson(Map<String, dynamic> json) =>
       type: json['type'] as String? ?? '',
     );
 
-Map<String, dynamic> _$$PortfolioDtoImplToJson(_$PortfolioDtoImpl instance) =>
+Map<String, dynamic> _$PortfolioDtoToJson(_PortfolioDto instance) =>
     <String, dynamic>{
       'title': instance.title,
       'link': instance.link,

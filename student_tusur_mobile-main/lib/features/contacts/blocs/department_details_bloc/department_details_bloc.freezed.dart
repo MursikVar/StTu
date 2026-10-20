@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'department_details_bloc.dart';
@@ -9,653 +9,575 @@ part of 'department_details_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$DepartmentDetailsEvent {
-  String get id => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) requested,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? requested,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? requested,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_DepartmentDetailsRequested value) requested,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_DepartmentDetailsRequested value)? requested,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_DepartmentDetailsRequested value)? requested,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $DepartmentDetailsEventCopyWith<DepartmentDetailsEvent> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get id;
+/// Create a copy of DepartmentDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$DepartmentDetailsEventCopyWith<DepartmentDetailsEvent> get copyWith => _$DepartmentDetailsEventCopyWithImpl<DepartmentDetailsEvent>(this as DepartmentDetailsEvent, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DepartmentDetailsEvent&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'DepartmentDetailsEvent(id: $id)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DepartmentDetailsEventCopyWith<$Res> {
-  factory $DepartmentDetailsEventCopyWith(DepartmentDetailsEvent value,
-          $Res Function(DepartmentDetailsEvent) then) =
-      _$DepartmentDetailsEventCopyWithImpl<$Res, DepartmentDetailsEvent>;
-  @useResult
-  $Res call({String id});
-}
+abstract mixin class $DepartmentDetailsEventCopyWith<$Res>  {
+  factory $DepartmentDetailsEventCopyWith(DepartmentDetailsEvent value, $Res Function(DepartmentDetailsEvent) _then) = _$DepartmentDetailsEventCopyWithImpl;
+@useResult
+$Res call({
+ String id
+});
 
+
+
+
+}
 /// @nodoc
-class _$DepartmentDetailsEventCopyWithImpl<$Res,
-        $Val extends DepartmentDetailsEvent>
+class _$DepartmentDetailsEventCopyWithImpl<$Res>
     implements $DepartmentDetailsEventCopyWith<$Res> {
-  _$DepartmentDetailsEventCopyWithImpl(this._value, this._then);
+  _$DepartmentDetailsEventCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final DepartmentDetailsEvent _self;
+  final $Res Function(DepartmentDetailsEvent) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of DepartmentDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,}) {
+  return _then(DepartmentDetailsEvent.requested(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [DepartmentDetailsEvent].
+extension DepartmentDetailsEventPatterns on DepartmentDetailsEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _DepartmentDetailsRequested value)?  requested,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _DepartmentDetailsRequested() when requested != null:
+return requested(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _DepartmentDetailsRequested value)  requested,}){
+final _that = this;
+switch (_that) {
+case _DepartmentDetailsRequested():
+return requested(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _DepartmentDetailsRequested value)?  requested,}){
+final _that = this;
+switch (_that) {
+case _DepartmentDetailsRequested() when requested != null:
+return requested(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String id)?  requested,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _DepartmentDetailsRequested() when requested != null:
+return requested(_that.id);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String id)  requested,}) {final _that = this;
+switch (_that) {
+case _DepartmentDetailsRequested():
+return requested(_that.id);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String id)?  requested,}) {final _that = this;
+switch (_that) {
+case _DepartmentDetailsRequested() when requested != null:
+return requested(_that.id);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$DepartmentDetailsRequestedImplCopyWith<$Res>
-    implements $DepartmentDetailsEventCopyWith<$Res> {
-  factory _$$DepartmentDetailsRequestedImplCopyWith(
-          _$DepartmentDetailsRequestedImpl value,
-          $Res Function(_$DepartmentDetailsRequestedImpl) then) =
-      __$$DepartmentDetailsRequestedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String id});
+
+
+class _DepartmentDetailsRequested implements DepartmentDetailsEvent {
+  const _DepartmentDetailsRequested(this.id);
+  
+
+@override final  String id;
+
+/// Create a copy of DepartmentDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DepartmentDetailsRequestedCopyWith<_DepartmentDetailsRequested> get copyWith => __$DepartmentDetailsRequestedCopyWithImpl<_DepartmentDetailsRequested>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DepartmentDetailsRequested&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'DepartmentDetailsEvent.requested(id: $id)';
+}
+
+
 }
 
 /// @nodoc
-class __$$DepartmentDetailsRequestedImplCopyWithImpl<$Res>
-    extends _$DepartmentDetailsEventCopyWithImpl<$Res,
-        _$DepartmentDetailsRequestedImpl>
-    implements _$$DepartmentDetailsRequestedImplCopyWith<$Res> {
-  __$$DepartmentDetailsRequestedImplCopyWithImpl(
-      _$DepartmentDetailsRequestedImpl _value,
-      $Res Function(_$DepartmentDetailsRequestedImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$DepartmentDetailsRequestedCopyWith<$Res> implements $DepartmentDetailsEventCopyWith<$Res> {
+  factory _$DepartmentDetailsRequestedCopyWith(_DepartmentDetailsRequested value, $Res Function(_DepartmentDetailsRequested) _then) = __$DepartmentDetailsRequestedCopyWithImpl;
+@override @useResult
+$Res call({
+ String id
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_$DepartmentDetailsRequestedImpl(
-      null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$DepartmentDetailsRequestedCopyWithImpl<$Res>
+    implements _$DepartmentDetailsRequestedCopyWith<$Res> {
+  __$DepartmentDetailsRequestedCopyWithImpl(this._self, this._then);
 
-class _$DepartmentDetailsRequestedImpl implements _DepartmentDetailsRequested {
-  const _$DepartmentDetailsRequestedImpl(this.id);
+  final _DepartmentDetailsRequested _self;
+  final $Res Function(_DepartmentDetailsRequested) _then;
 
-  @override
-  final String id;
-
-  @override
-  String toString() {
-    return 'DepartmentDetailsEvent.requested(id: $id)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DepartmentDetailsRequestedImpl &&
-            (identical(other.id, id) || other.id == id));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, id);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DepartmentDetailsRequestedImplCopyWith<_$DepartmentDetailsRequestedImpl>
-      get copyWith => __$$DepartmentDetailsRequestedImplCopyWithImpl<
-          _$DepartmentDetailsRequestedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) requested,
-  }) {
-    return requested(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? requested,
-  }) {
-    return requested?.call(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? requested,
-    required TResult orElse(),
-  }) {
-    if (requested != null) {
-      return requested(id);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_DepartmentDetailsRequested value) requested,
-  }) {
-    return requested(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_DepartmentDetailsRequested value)? requested,
-  }) {
-    return requested?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_DepartmentDetailsRequested value)? requested,
-    required TResult orElse(),
-  }) {
-    if (requested != null) {
-      return requested(this);
-    }
-    return orElse();
-  }
+/// Create a copy of DepartmentDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,}) {
+  return _then(_DepartmentDetailsRequested(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-abstract class _DepartmentDetailsRequested implements DepartmentDetailsEvent {
-  const factory _DepartmentDetailsRequested(final String id) =
-      _$DepartmentDetailsRequestedImpl;
 
-  @override
-  String get id;
-  @override
-  @JsonKey(ignore: true)
-  _$$DepartmentDetailsRequestedImplCopyWith<_$DepartmentDetailsRequestedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 mixin _$DepartmentDetailsState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function(DepartmentDetailsModel department) success,
-    required TResult Function() failure,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function(DepartmentDetailsModel department)? success,
-    TResult? Function()? failure,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function(DepartmentDetailsModel department)? success,
-    TResult Function()? failure,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_DepartmentLoading value) loading,
-    required TResult Function(_DepartmentSuccess value) success,
-    required TResult Function(_DepartmentFailure value) failure,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_DepartmentLoading value)? loading,
-    TResult? Function(_DepartmentSuccess value)? success,
-    TResult? Function(_DepartmentFailure value)? failure,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_DepartmentLoading value)? loading,
-    TResult Function(_DepartmentSuccess value)? success,
-    TResult Function(_DepartmentFailure value)? failure,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is DepartmentDetailsState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'DepartmentDetailsState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $DepartmentDetailsStateCopyWith<$Res> {
-  factory $DepartmentDetailsStateCopyWith(DepartmentDetailsState value,
-          $Res Function(DepartmentDetailsState) then) =
-      _$DepartmentDetailsStateCopyWithImpl<$Res, DepartmentDetailsState>;
+class $DepartmentDetailsStateCopyWith<$Res>  {
+$DepartmentDetailsStateCopyWith(DepartmentDetailsState _, $Res Function(DepartmentDetailsState) __);
 }
 
-/// @nodoc
-class _$DepartmentDetailsStateCopyWithImpl<$Res,
-        $Val extends DepartmentDetailsState>
-    implements $DepartmentDetailsStateCopyWith<$Res> {
-  _$DepartmentDetailsStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+/// Adds pattern-matching-related methods to [DepartmentDetailsState].
+extension DepartmentDetailsStatePatterns on DepartmentDetailsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _DepartmentLoading value)?  loading,TResult Function( _DepartmentSuccess value)?  success,TResult Function( _DepartmentFailure value)?  failure,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _DepartmentLoading() when loading != null:
+return loading(_that);case _DepartmentSuccess() when success != null:
+return success(_that);case _DepartmentFailure() when failure != null:
+return failure(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _DepartmentLoading value)  loading,required TResult Function( _DepartmentSuccess value)  success,required TResult Function( _DepartmentFailure value)  failure,}){
+final _that = this;
+switch (_that) {
+case _DepartmentLoading():
+return loading(_that);case _DepartmentSuccess():
+return success(_that);case _DepartmentFailure():
+return failure(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _DepartmentLoading value)?  loading,TResult? Function( _DepartmentSuccess value)?  success,TResult? Function( _DepartmentFailure value)?  failure,}){
+final _that = this;
+switch (_that) {
+case _DepartmentLoading() when loading != null:
+return loading(_that);case _DepartmentSuccess() when success != null:
+return success(_that);case _DepartmentFailure() when failure != null:
+return failure(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  loading,TResult Function( DepartmentDetailsModel department)?  success,TResult Function()?  failure,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _DepartmentLoading() when loading != null:
+return loading();case _DepartmentSuccess() when success != null:
+return success(_that.department);case _DepartmentFailure() when failure != null:
+return failure();case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  loading,required TResult Function( DepartmentDetailsModel department)  success,required TResult Function()  failure,}) {final _that = this;
+switch (_that) {
+case _DepartmentLoading():
+return loading();case _DepartmentSuccess():
+return success(_that.department);case _DepartmentFailure():
+return failure();case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  loading,TResult? Function( DepartmentDetailsModel department)?  success,TResult? Function()?  failure,}) {final _that = this;
+switch (_that) {
+case _DepartmentLoading() when loading != null:
+return loading();case _DepartmentSuccess() when success != null:
+return success(_that.department);case _DepartmentFailure() when failure != null:
+return failure();case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-abstract class _$$DepartmentLoadingImplCopyWith<$Res> {
-  factory _$$DepartmentLoadingImplCopyWith(_$DepartmentLoadingImpl value,
-          $Res Function(_$DepartmentLoadingImpl) then) =
-      __$$DepartmentLoadingImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$DepartmentLoadingImplCopyWithImpl<$Res>
-    extends _$DepartmentDetailsStateCopyWithImpl<$Res, _$DepartmentLoadingImpl>
-    implements _$$DepartmentLoadingImplCopyWith<$Res> {
-  __$$DepartmentLoadingImplCopyWithImpl(_$DepartmentLoadingImpl _value,
-      $Res Function(_$DepartmentLoadingImpl) _then)
-      : super(_value, _then);
-}
-
-/// @nodoc
-
-class _$DepartmentLoadingImpl implements _DepartmentLoading {
-  const _$DepartmentLoadingImpl();
-
-  @override
-  String toString() {
-    return 'DepartmentDetailsState.loading()';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$DepartmentLoadingImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function(DepartmentDetailsModel department) success,
-    required TResult Function() failure,
-  }) {
-    return loading();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function(DepartmentDetailsModel department)? success,
-    TResult? Function()? failure,
-  }) {
-    return loading?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function(DepartmentDetailsModel department)? success,
-    TResult Function()? failure,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_DepartmentLoading value) loading,
-    required TResult Function(_DepartmentSuccess value) success,
-    required TResult Function(_DepartmentFailure value) failure,
-  }) {
-    return loading(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_DepartmentLoading value)? loading,
-    TResult? Function(_DepartmentSuccess value)? success,
-    TResult? Function(_DepartmentFailure value)? failure,
-  }) {
-    return loading?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_DepartmentLoading value)? loading,
-    TResult Function(_DepartmentSuccess value)? success,
-    TResult Function(_DepartmentFailure value)? failure,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _DepartmentLoading implements DepartmentDetailsState {
-  const factory _DepartmentLoading() = _$DepartmentLoadingImpl;
-}
-
-/// @nodoc
-abstract class _$$DepartmentSuccessImplCopyWith<$Res> {
-  factory _$$DepartmentSuccessImplCopyWith(_$DepartmentSuccessImpl value,
-          $Res Function(_$DepartmentSuccessImpl) then) =
-      __$$DepartmentSuccessImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({DepartmentDetailsModel department});
-
-  $DepartmentDetailsModelCopyWith<$Res> get department;
-}
-
-/// @nodoc
-class __$$DepartmentSuccessImplCopyWithImpl<$Res>
-    extends _$DepartmentDetailsStateCopyWithImpl<$Res, _$DepartmentSuccessImpl>
-    implements _$$DepartmentSuccessImplCopyWith<$Res> {
-  __$$DepartmentSuccessImplCopyWithImpl(_$DepartmentSuccessImpl _value,
-      $Res Function(_$DepartmentSuccessImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? department = null,
-  }) {
-    return _then(_$DepartmentSuccessImpl(
-      null == department
-          ? _value.department
-          : department // ignore: cast_nullable_to_non_nullable
-              as DepartmentDetailsModel,
-    ));
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $DepartmentDetailsModelCopyWith<$Res> get department {
-    return $DepartmentDetailsModelCopyWith<$Res>(_value.department, (value) {
-      return _then(_value.copyWith(department: value));
-    });
-  }
 }
 
 /// @nodoc
 
-class _$DepartmentSuccessImpl implements _DepartmentSuccess {
-  const _$DepartmentSuccessImpl(this.department);
 
-  @override
-  final DepartmentDetailsModel department;
+class _DepartmentLoading implements DepartmentDetailsState {
+  const _DepartmentLoading();
+  
 
-  @override
-  String toString() {
-    return 'DepartmentDetailsState.success(department: $department)';
-  }
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$DepartmentSuccessImpl &&
-            (identical(other.department, department) ||
-                other.department == department));
-  }
 
-  @override
-  int get hashCode => Object.hash(runtimeType, department);
 
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$DepartmentSuccessImplCopyWith<_$DepartmentSuccessImpl> get copyWith =>
-      __$$DepartmentSuccessImplCopyWithImpl<_$DepartmentSuccessImpl>(
-          this, _$identity);
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function(DepartmentDetailsModel department) success,
-    required TResult Function() failure,
-  }) {
-    return success(department);
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function(DepartmentDetailsModel department)? success,
-    TResult? Function()? failure,
-  }) {
-    return success?.call(department);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function(DepartmentDetailsModel department)? success,
-    TResult Function()? failure,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(department);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_DepartmentLoading value) loading,
-    required TResult Function(_DepartmentSuccess value) success,
-    required TResult Function(_DepartmentFailure value) failure,
-  }) {
-    return success(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_DepartmentLoading value)? loading,
-    TResult? Function(_DepartmentSuccess value)? success,
-    TResult? Function(_DepartmentFailure value)? failure,
-  }) {
-    return success?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_DepartmentLoading value)? loading,
-    TResult Function(_DepartmentSuccess value)? success,
-    TResult Function(_DepartmentFailure value)? failure,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DepartmentLoading);
 }
 
-abstract class _DepartmentSuccess implements DepartmentDetailsState {
-  const factory _DepartmentSuccess(final DepartmentDetailsModel department) =
-      _$DepartmentSuccessImpl;
 
-  DepartmentDetailsModel get department;
-  @JsonKey(ignore: true)
-  _$$DepartmentSuccessImplCopyWith<_$DepartmentSuccessImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'DepartmentDetailsState.loading()';
+}
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class _DepartmentSuccess implements DepartmentDetailsState {
+  const _DepartmentSuccess(this.department);
+  
+
+ final  DepartmentDetailsModel department;
+
+/// Create a copy of DepartmentDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$DepartmentSuccessCopyWith<_DepartmentSuccess> get copyWith => __$DepartmentSuccessCopyWithImpl<_DepartmentSuccess>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DepartmentSuccess&&(identical(other.department, department) || other.department == department));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,department);
+
+@override
+String toString() {
+  return 'DepartmentDetailsState.success(department: $department)';
+}
+
+
 }
 
 /// @nodoc
-abstract class _$$DepartmentFailureImplCopyWith<$Res> {
-  factory _$$DepartmentFailureImplCopyWith(_$DepartmentFailureImpl value,
-          $Res Function(_$DepartmentFailureImpl) then) =
-      __$$DepartmentFailureImplCopyWithImpl<$Res>;
+abstract mixin class _$DepartmentSuccessCopyWith<$Res> implements $DepartmentDetailsStateCopyWith<$Res> {
+  factory _$DepartmentSuccessCopyWith(_DepartmentSuccess value, $Res Function(_DepartmentSuccess) _then) = __$DepartmentSuccessCopyWithImpl;
+@useResult
+$Res call({
+ DepartmentDetailsModel department
+});
+
+
+$DepartmentDetailsModelCopyWith<$Res> get department;
+
+}
+/// @nodoc
+class __$DepartmentSuccessCopyWithImpl<$Res>
+    implements _$DepartmentSuccessCopyWith<$Res> {
+  __$DepartmentSuccessCopyWithImpl(this._self, this._then);
+
+  final _DepartmentSuccess _self;
+  final $Res Function(_DepartmentSuccess) _then;
+
+/// Create a copy of DepartmentDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? department = null,}) {
+  return _then(_DepartmentSuccess(
+null == department ? _self.department : department // ignore: cast_nullable_to_non_nullable
+as DepartmentDetailsModel,
+  ));
 }
 
-/// @nodoc
-class __$$DepartmentFailureImplCopyWithImpl<$Res>
-    extends _$DepartmentDetailsStateCopyWithImpl<$Res, _$DepartmentFailureImpl>
-    implements _$$DepartmentFailureImplCopyWith<$Res> {
-  __$$DepartmentFailureImplCopyWithImpl(_$DepartmentFailureImpl _value,
-      $Res Function(_$DepartmentFailureImpl) _then)
-      : super(_value, _then);
+/// Create a copy of DepartmentDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$DepartmentDetailsModelCopyWith<$Res> get department {
+  
+  return $DepartmentDetailsModelCopyWith<$Res>(_self.department, (value) {
+    return _then(_self.copyWith(department: value));
+  });
+}
 }
 
 /// @nodoc
 
-class _$DepartmentFailureImpl implements _DepartmentFailure {
-  const _$DepartmentFailureImpl();
 
-  @override
-  String toString() {
-    return 'DepartmentDetailsState.failure()';
-  }
+class _DepartmentFailure implements DepartmentDetailsState {
+  const _DepartmentFailure();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$DepartmentFailureImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function(DepartmentDetailsModel department) success,
-    required TResult Function() failure,
-  }) {
-    return failure();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function(DepartmentDetailsModel department)? success,
-    TResult? Function()? failure,
-  }) {
-    return failure?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function(DepartmentDetailsModel department)? success,
-    TResult Function()? failure,
-    required TResult orElse(),
-  }) {
-    if (failure != null) {
-      return failure();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_DepartmentLoading value) loading,
-    required TResult Function(_DepartmentSuccess value) success,
-    required TResult Function(_DepartmentFailure value) failure,
-  }) {
-    return failure(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_DepartmentLoading value)? loading,
-    TResult? Function(_DepartmentSuccess value)? success,
-    TResult? Function(_DepartmentFailure value)? failure,
-  }) {
-    return failure?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_DepartmentLoading value)? loading,
-    TResult Function(_DepartmentSuccess value)? success,
-    TResult Function(_DepartmentFailure value)? failure,
-    required TResult orElse(),
-  }) {
-    if (failure != null) {
-      return failure(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _DepartmentFailure);
 }
 
-abstract class _DepartmentFailure implements DepartmentDetailsState {
-  const factory _DepartmentFailure() = _$DepartmentFailureImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'DepartmentDetailsState.failure()';
 }
+
+
+}
+
+
+
+
+// dart format on

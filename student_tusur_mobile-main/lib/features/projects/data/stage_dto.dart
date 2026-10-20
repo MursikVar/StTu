@@ -5,7 +5,7 @@ part 'stage_dto.freezed.dart';
 part 'stage_dto.g.dart';
 
 @freezed
-class StageDto with _$StageDto {
+abstract class StageDto with _$StageDto {
   const factory StageDto({
     required int id,
     required String name,

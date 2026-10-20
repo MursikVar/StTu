@@ -1,7 +1,7 @@
 part of 'personal_bloc.dart';
 
 @freezed
-class PersonalState with _$PersonalState {
+abstract class PersonalState with _$PersonalState {
   const factory PersonalState({
     ProfileModel? profile,
     String? error,

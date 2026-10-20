@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'company_details_bloc.dart';
@@ -9,567 +9,624 @@ part of 'company_details_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$CompanyDetailsEvent {
-  String get id => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) fetched,
-    required TResult Function(String id) subscribed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? fetched,
-    TResult? Function(String id)? subscribed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? fetched,
-    TResult Function(String id)? subscribed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_CompanyDetailsFetched value) fetched,
-    required TResult Function(_CompanyDetailsSubscribed value) subscribed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_CompanyDetailsFetched value)? fetched,
-    TResult? Function(_CompanyDetailsSubscribed value)? subscribed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_CompanyDetailsFetched value)? fetched,
-    TResult Function(_CompanyDetailsSubscribed value)? subscribed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $CompanyDetailsEventCopyWith<CompanyDetailsEvent> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get id;
+/// Create a copy of CompanyDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CompanyDetailsEventCopyWith<CompanyDetailsEvent> get copyWith => _$CompanyDetailsEventCopyWithImpl<CompanyDetailsEvent>(this as CompanyDetailsEvent, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CompanyDetailsEvent&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'CompanyDetailsEvent(id: $id)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CompanyDetailsEventCopyWith<$Res> {
-  factory $CompanyDetailsEventCopyWith(
-          CompanyDetailsEvent value, $Res Function(CompanyDetailsEvent) then) =
-      _$CompanyDetailsEventCopyWithImpl<$Res, CompanyDetailsEvent>;
-  @useResult
-  $Res call({String id});
-}
+abstract mixin class $CompanyDetailsEventCopyWith<$Res>  {
+  factory $CompanyDetailsEventCopyWith(CompanyDetailsEvent value, $Res Function(CompanyDetailsEvent) _then) = _$CompanyDetailsEventCopyWithImpl;
+@useResult
+$Res call({
+ String id
+});
 
+
+
+
+}
 /// @nodoc
-class _$CompanyDetailsEventCopyWithImpl<$Res, $Val extends CompanyDetailsEvent>
+class _$CompanyDetailsEventCopyWithImpl<$Res>
     implements $CompanyDetailsEventCopyWith<$Res> {
-  _$CompanyDetailsEventCopyWithImpl(this._value, this._then);
+  _$CompanyDetailsEventCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final CompanyDetailsEvent _self;
+  final $Res Function(CompanyDetailsEvent) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of CompanyDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,}) {
+  return _then(_self.copyWith(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-/// @nodoc
-abstract class _$$CompanyDetailsFetchedImplCopyWith<$Res>
-    implements $CompanyDetailsEventCopyWith<$Res> {
-  factory _$$CompanyDetailsFetchedImplCopyWith(
-          _$CompanyDetailsFetchedImpl value,
-          $Res Function(_$CompanyDetailsFetchedImpl) then) =
-      __$$CompanyDetailsFetchedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String id});
 }
 
-/// @nodoc
-class __$$CompanyDetailsFetchedImplCopyWithImpl<$Res>
-    extends _$CompanyDetailsEventCopyWithImpl<$Res, _$CompanyDetailsFetchedImpl>
-    implements _$$CompanyDetailsFetchedImplCopyWith<$Res> {
-  __$$CompanyDetailsFetchedImplCopyWithImpl(_$CompanyDetailsFetchedImpl _value,
-      $Res Function(_$CompanyDetailsFetchedImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_$CompanyDetailsFetchedImpl(
-      null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+/// Adds pattern-matching-related methods to [CompanyDetailsEvent].
+extension CompanyDetailsEventPatterns on CompanyDetailsEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _CompanyDetailsFetched value)?  fetched,TResult Function( _CompanyDetailsSubscribed value)?  subscribed,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CompanyDetailsFetched() when fetched != null:
+return fetched(_that);case _CompanyDetailsSubscribed() when subscribed != null:
+return subscribed(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _CompanyDetailsFetched value)  fetched,required TResult Function( _CompanyDetailsSubscribed value)  subscribed,}){
+final _that = this;
+switch (_that) {
+case _CompanyDetailsFetched():
+return fetched(_that);case _CompanyDetailsSubscribed():
+return subscribed(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _CompanyDetailsFetched value)?  fetched,TResult? Function( _CompanyDetailsSubscribed value)?  subscribed,}){
+final _that = this;
+switch (_that) {
+case _CompanyDetailsFetched() when fetched != null:
+return fetched(_that);case _CompanyDetailsSubscribed() when subscribed != null:
+return subscribed(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String id)?  fetched,TResult Function( String id)?  subscribed,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CompanyDetailsFetched() when fetched != null:
+return fetched(_that.id);case _CompanyDetailsSubscribed() when subscribed != null:
+return subscribed(_that.id);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String id)  fetched,required TResult Function( String id)  subscribed,}) {final _that = this;
+switch (_that) {
+case _CompanyDetailsFetched():
+return fetched(_that.id);case _CompanyDetailsSubscribed():
+return subscribed(_that.id);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String id)?  fetched,TResult? Function( String id)?  subscribed,}) {final _that = this;
+switch (_that) {
+case _CompanyDetailsFetched() when fetched != null:
+return fetched(_that.id);case _CompanyDetailsSubscribed() when subscribed != null:
+return subscribed(_that.id);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-
-class _$CompanyDetailsFetchedImpl implements _CompanyDetailsFetched {
-  const _$CompanyDetailsFetchedImpl(this.id);
-
-  @override
-  final String id;
-
-  @override
-  String toString() {
-    return 'CompanyDetailsEvent.fetched(id: $id)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CompanyDetailsFetchedImpl &&
-            (identical(other.id, id) || other.id == id));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, id);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CompanyDetailsFetchedImplCopyWith<_$CompanyDetailsFetchedImpl>
-      get copyWith => __$$CompanyDetailsFetchedImplCopyWithImpl<
-          _$CompanyDetailsFetchedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) fetched,
-    required TResult Function(String id) subscribed,
-  }) {
-    return fetched(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? fetched,
-    TResult? Function(String id)? subscribed,
-  }) {
-    return fetched?.call(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? fetched,
-    TResult Function(String id)? subscribed,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched(id);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_CompanyDetailsFetched value) fetched,
-    required TResult Function(_CompanyDetailsSubscribed value) subscribed,
-  }) {
-    return fetched(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_CompanyDetailsFetched value)? fetched,
-    TResult? Function(_CompanyDetailsSubscribed value)? subscribed,
-  }) {
-    return fetched?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_CompanyDetailsFetched value)? fetched,
-    TResult Function(_CompanyDetailsSubscribed value)? subscribed,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _CompanyDetailsFetched implements CompanyDetailsEvent {
-  const factory _CompanyDetailsFetched(final String id) =
-      _$CompanyDetailsFetchedImpl;
-
-  @override
-  String get id;
-  @override
-  @JsonKey(ignore: true)
-  _$$CompanyDetailsFetchedImplCopyWith<_$CompanyDetailsFetchedImpl>
-      get copyWith => throw _privateConstructorUsedError;
-}
-
-/// @nodoc
-abstract class _$$CompanyDetailsSubscribedImplCopyWith<$Res>
-    implements $CompanyDetailsEventCopyWith<$Res> {
-  factory _$$CompanyDetailsSubscribedImplCopyWith(
-          _$CompanyDetailsSubscribedImpl value,
-          $Res Function(_$CompanyDetailsSubscribedImpl) then) =
-      __$$CompanyDetailsSubscribedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String id});
-}
-
-/// @nodoc
-class __$$CompanyDetailsSubscribedImplCopyWithImpl<$Res>
-    extends _$CompanyDetailsEventCopyWithImpl<$Res,
-        _$CompanyDetailsSubscribedImpl>
-    implements _$$CompanyDetailsSubscribedImplCopyWith<$Res> {
-  __$$CompanyDetailsSubscribedImplCopyWithImpl(
-      _$CompanyDetailsSubscribedImpl _value,
-      $Res Function(_$CompanyDetailsSubscribedImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_$CompanyDetailsSubscribedImpl(
-      null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
 }
 
 /// @nodoc
 
-class _$CompanyDetailsSubscribedImpl implements _CompanyDetailsSubscribed {
-  const _$CompanyDetailsSubscribedImpl(this.id);
 
-  @override
-  final String id;
+class _CompanyDetailsFetched implements CompanyDetailsEvent {
+  const _CompanyDetailsFetched(this.id);
+  
 
-  @override
-  String toString() {
-    return 'CompanyDetailsEvent.subscribed(id: $id)';
-  }
+@override final  String id;
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CompanyDetailsSubscribedImpl &&
-            (identical(other.id, id) || other.id == id));
-  }
+/// Create a copy of CompanyDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CompanyDetailsFetchedCopyWith<_CompanyDetailsFetched> get copyWith => __$CompanyDetailsFetchedCopyWithImpl<_CompanyDetailsFetched>(this, _$identity);
 
-  @override
-  int get hashCode => Object.hash(runtimeType, id);
 
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CompanyDetailsSubscribedImplCopyWith<_$CompanyDetailsSubscribedImpl>
-      get copyWith => __$$CompanyDetailsSubscribedImplCopyWithImpl<
-          _$CompanyDetailsSubscribedImpl>(this, _$identity);
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) fetched,
-    required TResult Function(String id) subscribed,
-  }) {
-    return subscribed(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? fetched,
-    TResult? Function(String id)? subscribed,
-  }) {
-    return subscribed?.call(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? fetched,
-    TResult Function(String id)? subscribed,
-    required TResult orElse(),
-  }) {
-    if (subscribed != null) {
-      return subscribed(id);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_CompanyDetailsFetched value) fetched,
-    required TResult Function(_CompanyDetailsSubscribed value) subscribed,
-  }) {
-    return subscribed(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_CompanyDetailsFetched value)? fetched,
-    TResult? Function(_CompanyDetailsSubscribed value)? subscribed,
-  }) {
-    return subscribed?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_CompanyDetailsFetched value)? fetched,
-    TResult Function(_CompanyDetailsSubscribed value)? subscribed,
-    required TResult orElse(),
-  }) {
-    if (subscribed != null) {
-      return subscribed(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CompanyDetailsFetched&&(identical(other.id, id) || other.id == id));
 }
 
-abstract class _CompanyDetailsSubscribed implements CompanyDetailsEvent {
-  const factory _CompanyDetailsSubscribed(final String id) =
-      _$CompanyDetailsSubscribedImpl;
 
-  @override
-  String get id;
-  @override
-  @JsonKey(ignore: true)
-  _$$CompanyDetailsSubscribedImplCopyWith<_$CompanyDetailsSubscribedImpl>
-      get copyWith => throw _privateConstructorUsedError;
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'CompanyDetailsEvent.fetched(id: $id)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CompanyDetailsFetchedCopyWith<$Res> implements $CompanyDetailsEventCopyWith<$Res> {
+  factory _$CompanyDetailsFetchedCopyWith(_CompanyDetailsFetched value, $Res Function(_CompanyDetailsFetched) _then) = __$CompanyDetailsFetchedCopyWithImpl;
+@override @useResult
+$Res call({
+ String id
+});
+
+
+
+
+}
+/// @nodoc
+class __$CompanyDetailsFetchedCopyWithImpl<$Res>
+    implements _$CompanyDetailsFetchedCopyWith<$Res> {
+  __$CompanyDetailsFetchedCopyWithImpl(this._self, this._then);
+
+  final _CompanyDetailsFetched _self;
+  final $Res Function(_CompanyDetailsFetched) _then;
+
+/// Create a copy of CompanyDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,}) {
+  return _then(_CompanyDetailsFetched(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+/// @nodoc
+
+
+class _CompanyDetailsSubscribed implements CompanyDetailsEvent {
+  const _CompanyDetailsSubscribed(this.id);
+  
+
+@override final  String id;
+
+/// Create a copy of CompanyDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CompanyDetailsSubscribedCopyWith<_CompanyDetailsSubscribed> get copyWith => __$CompanyDetailsSubscribedCopyWithImpl<_CompanyDetailsSubscribed>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CompanyDetailsSubscribed&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'CompanyDetailsEvent.subscribed(id: $id)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CompanyDetailsSubscribedCopyWith<$Res> implements $CompanyDetailsEventCopyWith<$Res> {
+  factory _$CompanyDetailsSubscribedCopyWith(_CompanyDetailsSubscribed value, $Res Function(_CompanyDetailsSubscribed) _then) = __$CompanyDetailsSubscribedCopyWithImpl;
+@override @useResult
+$Res call({
+ String id
+});
+
+
+
+
+}
+/// @nodoc
+class __$CompanyDetailsSubscribedCopyWithImpl<$Res>
+    implements _$CompanyDetailsSubscribedCopyWith<$Res> {
+  __$CompanyDetailsSubscribedCopyWithImpl(this._self, this._then);
+
+  final _CompanyDetailsSubscribed _self;
+  final $Res Function(_CompanyDetailsSubscribed) _then;
+
+/// Create a copy of CompanyDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,}) {
+  return _then(_CompanyDetailsSubscribed(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
 }
 
 /// @nodoc
 mixin _$CompanyDetailsState {
-  bool get isLoading => throw _privateConstructorUsedError;
-  Object? get error => throw _privateConstructorUsedError;
-  CompanyDetailsModel? get company => throw _privateConstructorUsedError;
-  bool get isSubscribed => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $CompanyDetailsStateCopyWith<CompanyDetailsState> get copyWith =>
-      throw _privateConstructorUsedError;
+ bool get isLoading; Object? get error; CompanyDetailsModel? get company; bool get isSubscribed;
+/// Create a copy of CompanyDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CompanyDetailsStateCopyWith<CompanyDetailsState> get copyWith => _$CompanyDetailsStateCopyWithImpl<CompanyDetailsState>(this as CompanyDetailsState, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CompanyDetailsState&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&const DeepCollectionEquality().equals(other.error, error)&&(identical(other.company, company) || other.company == company)&&(identical(other.isSubscribed, isSubscribed) || other.isSubscribed == isSubscribed));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,isLoading,const DeepCollectionEquality().hash(error),company,isSubscribed);
+
+@override
+String toString() {
+  return 'CompanyDetailsState(isLoading: $isLoading, error: $error, company: $company, isSubscribed: $isSubscribed)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CompanyDetailsStateCopyWith<$Res> {
-  factory $CompanyDetailsStateCopyWith(
-          CompanyDetailsState value, $Res Function(CompanyDetailsState) then) =
-      _$CompanyDetailsStateCopyWithImpl<$Res, CompanyDetailsState>;
-  @useResult
-  $Res call(
-      {bool isLoading,
-      Object? error,
-      CompanyDetailsModel? company,
-      bool isSubscribed});
+abstract mixin class $CompanyDetailsStateCopyWith<$Res>  {
+  factory $CompanyDetailsStateCopyWith(CompanyDetailsState value, $Res Function(CompanyDetailsState) _then) = _$CompanyDetailsStateCopyWithImpl;
+@useResult
+$Res call({
+ bool isLoading, Object? error, CompanyDetailsModel? company, bool isSubscribed
+});
 
-  $CompanyDetailsModelCopyWith<$Res>? get company;
+
+$CompanyDetailsModelCopyWith<$Res>? get company;
+
 }
-
 /// @nodoc
-class _$CompanyDetailsStateCopyWithImpl<$Res, $Val extends CompanyDetailsState>
+class _$CompanyDetailsStateCopyWithImpl<$Res>
     implements $CompanyDetailsStateCopyWith<$Res> {
-  _$CompanyDetailsStateCopyWithImpl(this._value, this._then);
+  _$CompanyDetailsStateCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final CompanyDetailsState _self;
+  final $Res Function(CompanyDetailsState) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? isLoading = null,
-    Object? error = freezed,
-    Object? company = freezed,
-    Object? isSubscribed = null,
-  }) {
-    return _then(_value.copyWith(
-      isLoading: null == isLoading
-          ? _value.isLoading
-          : isLoading // ignore: cast_nullable_to_non_nullable
-              as bool,
-      error: freezed == error ? _value.error : error,
-      company: freezed == company
-          ? _value.company
-          : company // ignore: cast_nullable_to_non_nullable
-              as CompanyDetailsModel?,
-      isSubscribed: null == isSubscribed
-          ? _value.isSubscribed
-          : isSubscribed // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ) as $Val);
+/// Create a copy of CompanyDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? isLoading = null,Object? error = freezed,Object? company = freezed,Object? isSubscribed = null,}) {
+  return _then(CompanyDetailsState(
+isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
+as bool,error: freezed == error ? _self.error : error ,company: freezed == company ? _self.company : company // ignore: cast_nullable_to_non_nullable
+as CompanyDetailsModel?,isSubscribed: null == isSubscribed ? _self.isSubscribed : isSubscribed // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
+}
+/// Create a copy of CompanyDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CompanyDetailsModelCopyWith<$Res>? get company {
+    if (_self.company == null) {
+    return null;
   }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $CompanyDetailsModelCopyWith<$Res>? get company {
-    if (_value.company == null) {
-      return null;
-    }
+  return $CompanyDetailsModelCopyWith<$Res>(_self.company!, (value) {
+    return _then(_self.copyWith(company: value));
+  });
+}
+}
 
-    return $CompanyDetailsModelCopyWith<$Res>(_value.company!, (value) {
-      return _then(_value.copyWith(company: value) as $Val);
-    });
-  }
+
+/// Adds pattern-matching-related methods to [CompanyDetailsState].
+extension CompanyDetailsStatePatterns on CompanyDetailsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CompanyDetailsState value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CompanyDetailsState() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CompanyDetailsState value)  $default,){
+final _that = this;
+switch (_that) {
+case _CompanyDetailsState():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CompanyDetailsState value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CompanyDetailsState() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( bool isLoading,  Object? error,  CompanyDetailsModel? company,  bool isSubscribed)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CompanyDetailsState() when $default != null:
+return $default(_that.isLoading,_that.error,_that.company,_that.isSubscribed);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( bool isLoading,  Object? error,  CompanyDetailsModel? company,  bool isSubscribed)  $default,) {final _that = this;
+switch (_that) {
+case _CompanyDetailsState():
+return $default(_that.isLoading,_that.error,_that.company,_that.isSubscribed);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( bool isLoading,  Object? error,  CompanyDetailsModel? company,  bool isSubscribed)?  $default,) {final _that = this;
+switch (_that) {
+case _CompanyDetailsState() when $default != null:
+return $default(_that.isLoading,_that.error,_that.company,_that.isSubscribed);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$CompanyDetailsStateImplCopyWith<$Res>
-    implements $CompanyDetailsStateCopyWith<$Res> {
-  factory _$$CompanyDetailsStateImplCopyWith(_$CompanyDetailsStateImpl value,
-          $Res Function(_$CompanyDetailsStateImpl) then) =
-      __$$CompanyDetailsStateImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {bool isLoading,
-      Object? error,
-      CompanyDetailsModel? company,
-      bool isSubscribed});
 
-  @override
-  $CompanyDetailsModelCopyWith<$Res>? get company;
+
+class _CompanyDetailsState implements CompanyDetailsState {
+  const _CompanyDetailsState({this.isLoading = true, this.error, this.company, this.isSubscribed = false});
+  
+
+@override@JsonKey() final  bool isLoading;
+@override final  Object? error;
+@override final  CompanyDetailsModel? company;
+@override@JsonKey() final  bool isSubscribed;
+
+/// Create a copy of CompanyDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CompanyDetailsStateCopyWith<_CompanyDetailsState> get copyWith => __$CompanyDetailsStateCopyWithImpl<_CompanyDetailsState>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CompanyDetailsState&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&const DeepCollectionEquality().equals(other.error, error)&&(identical(other.company, company) || other.company == company)&&(identical(other.isSubscribed, isSubscribed) || other.isSubscribed == isSubscribed));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,isLoading,const DeepCollectionEquality().hash(error),company,isSubscribed);
+
+@override
+String toString() {
+  return 'CompanyDetailsState(isLoading: $isLoading, error: $error, company: $company, isSubscribed: $isSubscribed)';
+}
+
+
 }
 
 /// @nodoc
-class __$$CompanyDetailsStateImplCopyWithImpl<$Res>
-    extends _$CompanyDetailsStateCopyWithImpl<$Res, _$CompanyDetailsStateImpl>
-    implements _$$CompanyDetailsStateImplCopyWith<$Res> {
-  __$$CompanyDetailsStateImplCopyWithImpl(_$CompanyDetailsStateImpl _value,
-      $Res Function(_$CompanyDetailsStateImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$CompanyDetailsStateCopyWith<$Res> implements $CompanyDetailsStateCopyWith<$Res> {
+  factory _$CompanyDetailsStateCopyWith(_CompanyDetailsState value, $Res Function(_CompanyDetailsState) _then) = __$CompanyDetailsStateCopyWithImpl;
+@override @useResult
+$Res call({
+ bool isLoading, Object? error, CompanyDetailsModel? company, bool isSubscribed
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? isLoading = null,
-    Object? error = freezed,
-    Object? company = freezed,
-    Object? isSubscribed = null,
-  }) {
-    return _then(_$CompanyDetailsStateImpl(
-      isLoading: null == isLoading
-          ? _value.isLoading
-          : isLoading // ignore: cast_nullable_to_non_nullable
-              as bool,
-      error: freezed == error ? _value.error : error,
-      company: freezed == company
-          ? _value.company
-          : company // ignore: cast_nullable_to_non_nullable
-              as CompanyDetailsModel?,
-      isSubscribed: null == isSubscribed
-          ? _value.isSubscribed
-          : isSubscribed // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
-  }
+
+@override $CompanyDetailsModelCopyWith<$Res>? get company;
+
 }
-
 /// @nodoc
+class __$CompanyDetailsStateCopyWithImpl<$Res>
+    implements _$CompanyDetailsStateCopyWith<$Res> {
+  __$CompanyDetailsStateCopyWithImpl(this._self, this._then);
 
-class _$CompanyDetailsStateImpl implements _CompanyDetailsState {
-  const _$CompanyDetailsStateImpl(
-      {this.isLoading = true,
-      this.error,
-      this.company,
-      this.isSubscribed = false});
+  final _CompanyDetailsState _self;
+  final $Res Function(_CompanyDetailsState) _then;
 
-  @override
-  @JsonKey()
-  final bool isLoading;
-  @override
-  final Object? error;
-  @override
-  final CompanyDetailsModel? company;
-  @override
-  @JsonKey()
-  final bool isSubscribed;
-
-  @override
-  String toString() {
-    return 'CompanyDetailsState(isLoading: $isLoading, error: $error, company: $company, isSubscribed: $isSubscribed)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CompanyDetailsStateImpl &&
-            (identical(other.isLoading, isLoading) ||
-                other.isLoading == isLoading) &&
-            const DeepCollectionEquality().equals(other.error, error) &&
-            (identical(other.company, company) || other.company == company) &&
-            (identical(other.isSubscribed, isSubscribed) ||
-                other.isSubscribed == isSubscribed));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, isLoading,
-      const DeepCollectionEquality().hash(error), company, isSubscribed);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CompanyDetailsStateImplCopyWith<_$CompanyDetailsStateImpl> get copyWith =>
-      __$$CompanyDetailsStateImplCopyWithImpl<_$CompanyDetailsStateImpl>(
-          this, _$identity);
+/// Create a copy of CompanyDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? isLoading = null,Object? error = freezed,Object? company = freezed,Object? isSubscribed = null,}) {
+  return _then(_CompanyDetailsState(
+isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
+as bool,error: freezed == error ? _self.error : error ,company: freezed == company ? _self.company : company // ignore: cast_nullable_to_non_nullable
+as CompanyDetailsModel?,isSubscribed: null == isSubscribed ? _self.isSubscribed : isSubscribed // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
 }
 
-abstract class _CompanyDetailsState implements CompanyDetailsState {
-  const factory _CompanyDetailsState(
-      {final bool isLoading,
-      final Object? error,
-      final CompanyDetailsModel? company,
-      final bool isSubscribed}) = _$CompanyDetailsStateImpl;
+/// Create a copy of CompanyDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CompanyDetailsModelCopyWith<$Res>? get company {
+    if (_self.company == null) {
+    return null;
+  }
 
-  @override
-  bool get isLoading;
-  @override
-  Object? get error;
-  @override
-  CompanyDetailsModel? get company;
-  @override
-  bool get isSubscribed;
-  @override
-  @JsonKey(ignore: true)
-  _$$CompanyDetailsStateImplCopyWith<_$CompanyDetailsStateImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+  return $CompanyDetailsModelCopyWith<$Res>(_self.company!, (value) {
+    return _then(_self.copyWith(company: value));
+  });
 }
+}
+
+// dart format on

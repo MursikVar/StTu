@@ -105,21 +105,11 @@ class RadioButton<T> extends StatelessWidget {
     final innerRadius = effectiveValue((t) => t?.innerRadius);
     final strokeWidth = effectiveValue((t) => t?.strokeWidth);
 
-    final Widget control = RawRadio<T>(
-      value: value,
-      groupValue: groupValue,
-      outerRadius: outerRadius!,
-      innerRadius: innerRadius!,
-      strokeWidth: strokeWidth!,
-      onChanged: onChanged,
-      // fillColor: MaterialStateColor.resolveWith((states) {
-      //   if (states.contains(MaterialState.selected)) {
-      //     return AppColors.primary;
-      //   }
-      //
-      //   return AppColors.black10;
-      // }),
-    );
+    final Widget control = Radio<T>(
+  value: value,
+  groupValue: groupValue,
+  onChanged: onChanged,
+);
 
     Widget? leading, trailing;
     switch (controlAffinity) {
@@ -171,7 +161,7 @@ class RadioButton<T> extends StatelessWidget {
 
   RadioButtonTheme defaultThemeOf(BuildContext context) {
     final theme = Theme.of(context);
-    final textTheme = theme.textTheme.button!;
+    final textTheme = theme.textTheme.labelLarge!;
     return RadioButtonTheme(
       outerRadius: kRadioOuterRadius,
       innerRadius: kRadioInnerRadius,

@@ -5,7 +5,7 @@ import 'position.dart';
 part 'employee.freezed.dart';
 
 @freezed
-class EmployeeModel with _$EmployeeModel {
+abstract class EmployeeModel with _$EmployeeModel {
   const factory EmployeeModel({
     required String id,
     required String name,

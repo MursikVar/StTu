@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'invitation_details_bloc.dart';
@@ -9,162 +9,268 @@ part of 'invitation_details_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$InvitationDetailsState {
-  InvitationDetailsModel? get details => throw _privateConstructorUsedError;
-  bool get isLoading => throw _privateConstructorUsedError;
-  Object? get error => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $InvitationDetailsStateCopyWith<InvitationDetailsState> get copyWith =>
-      throw _privateConstructorUsedError;
+ InvitationDetailsModel? get details; bool get isLoading; Object? get error;
+/// Create a copy of InvitationDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$InvitationDetailsStateCopyWith<InvitationDetailsState> get copyWith => _$InvitationDetailsStateCopyWithImpl<InvitationDetailsState>(this as InvitationDetailsState, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is InvitationDetailsState&&(identical(other.details, details) || other.details == details)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&const DeepCollectionEquality().equals(other.error, error));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,details,isLoading,const DeepCollectionEquality().hash(error));
+
+@override
+String toString() {
+  return 'InvitationDetailsState(details: $details, isLoading: $isLoading, error: $error)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $InvitationDetailsStateCopyWith<$Res> {
-  factory $InvitationDetailsStateCopyWith(InvitationDetailsState value,
-          $Res Function(InvitationDetailsState) then) =
-      _$InvitationDetailsStateCopyWithImpl<$Res, InvitationDetailsState>;
-  @useResult
-  $Res call({InvitationDetailsModel? details, bool isLoading, Object? error});
-}
+abstract mixin class $InvitationDetailsStateCopyWith<$Res>  {
+  factory $InvitationDetailsStateCopyWith(InvitationDetailsState value, $Res Function(InvitationDetailsState) _then) = _$InvitationDetailsStateCopyWithImpl;
+@useResult
+$Res call({
+ InvitationDetailsModel? details, bool isLoading, Object? error
+});
 
+
+
+
+}
 /// @nodoc
-class _$InvitationDetailsStateCopyWithImpl<$Res,
-        $Val extends InvitationDetailsState>
+class _$InvitationDetailsStateCopyWithImpl<$Res>
     implements $InvitationDetailsStateCopyWith<$Res> {
-  _$InvitationDetailsStateCopyWithImpl(this._value, this._then);
+  _$InvitationDetailsStateCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final InvitationDetailsState _self;
+  final $Res Function(InvitationDetailsState) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? details = freezed,
-    Object? isLoading = null,
-    Object? error = freezed,
-  }) {
-    return _then(_value.copyWith(
-      details: freezed == details
-          ? _value.details
-          : details // ignore: cast_nullable_to_non_nullable
-              as InvitationDetailsModel?,
-      isLoading: null == isLoading
-          ? _value.isLoading
-          : isLoading // ignore: cast_nullable_to_non_nullable
-              as bool,
-      error: freezed == error ? _value.error : error,
-    ) as $Val);
-  }
+/// Create a copy of InvitationDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? details = freezed,Object? isLoading = null,Object? error = freezed,}) {
+  return _then(InvitationDetailsState(
+details: freezed == details ? _self.details : details // ignore: cast_nullable_to_non_nullable
+as InvitationDetailsModel?,isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
+as bool,error: freezed == error ? _self.error : error ,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [InvitationDetailsState].
+extension InvitationDetailsStatePatterns on InvitationDetailsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _InvitationDetailsState value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _InvitationDetailsState() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _InvitationDetailsState value)  $default,){
+final _that = this;
+switch (_that) {
+case _InvitationDetailsState():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _InvitationDetailsState value)?  $default,){
+final _that = this;
+switch (_that) {
+case _InvitationDetailsState() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( InvitationDetailsModel? details,  bool isLoading,  Object? error)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _InvitationDetailsState() when $default != null:
+return $default(_that.details,_that.isLoading,_that.error);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( InvitationDetailsModel? details,  bool isLoading,  Object? error)  $default,) {final _that = this;
+switch (_that) {
+case _InvitationDetailsState():
+return $default(_that.details,_that.isLoading,_that.error);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( InvitationDetailsModel? details,  bool isLoading,  Object? error)?  $default,) {final _that = this;
+switch (_that) {
+case _InvitationDetailsState() when $default != null:
+return $default(_that.details,_that.isLoading,_that.error);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$InvitationDetailsStateImplCopyWith<$Res>
-    implements $InvitationDetailsStateCopyWith<$Res> {
-  factory _$$InvitationDetailsStateImplCopyWith(
-          _$InvitationDetailsStateImpl value,
-          $Res Function(_$InvitationDetailsStateImpl) then) =
-      __$$InvitationDetailsStateImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({InvitationDetailsModel? details, bool isLoading, Object? error});
+
+
+class _InvitationDetailsState implements InvitationDetailsState {
+  const _InvitationDetailsState({this.details, this.isLoading = true, this.error});
+  
+
+@override final  InvitationDetailsModel? details;
+@override@JsonKey() final  bool isLoading;
+@override final  Object? error;
+
+/// Create a copy of InvitationDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$InvitationDetailsStateCopyWith<_InvitationDetailsState> get copyWith => __$InvitationDetailsStateCopyWithImpl<_InvitationDetailsState>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _InvitationDetailsState&&(identical(other.details, details) || other.details == details)&&(identical(other.isLoading, isLoading) || other.isLoading == isLoading)&&const DeepCollectionEquality().equals(other.error, error));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,details,isLoading,const DeepCollectionEquality().hash(error));
+
+@override
+String toString() {
+  return 'InvitationDetailsState(details: $details, isLoading: $isLoading, error: $error)';
+}
+
+
 }
 
 /// @nodoc
-class __$$InvitationDetailsStateImplCopyWithImpl<$Res>
-    extends _$InvitationDetailsStateCopyWithImpl<$Res,
-        _$InvitationDetailsStateImpl>
-    implements _$$InvitationDetailsStateImplCopyWith<$Res> {
-  __$$InvitationDetailsStateImplCopyWithImpl(
-      _$InvitationDetailsStateImpl _value,
-      $Res Function(_$InvitationDetailsStateImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$InvitationDetailsStateCopyWith<$Res> implements $InvitationDetailsStateCopyWith<$Res> {
+  factory _$InvitationDetailsStateCopyWith(_InvitationDetailsState value, $Res Function(_InvitationDetailsState) _then) = __$InvitationDetailsStateCopyWithImpl;
+@override @useResult
+$Res call({
+ InvitationDetailsModel? details, bool isLoading, Object? error
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? details = freezed,
-    Object? isLoading = null,
-    Object? error = freezed,
-  }) {
-    return _then(_$InvitationDetailsStateImpl(
-      details: freezed == details
-          ? _value.details
-          : details // ignore: cast_nullable_to_non_nullable
-              as InvitationDetailsModel?,
-      isLoading: null == isLoading
-          ? _value.isLoading
-          : isLoading // ignore: cast_nullable_to_non_nullable
-              as bool,
-      error: freezed == error ? _value.error : error,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$InvitationDetailsStateCopyWithImpl<$Res>
+    implements _$InvitationDetailsStateCopyWith<$Res> {
+  __$InvitationDetailsStateCopyWithImpl(this._self, this._then);
 
-class _$InvitationDetailsStateImpl implements _InvitationDetailsState {
-  const _$InvitationDetailsStateImpl(
-      {this.details, this.isLoading = true, this.error});
+  final _InvitationDetailsState _self;
+  final $Res Function(_InvitationDetailsState) _then;
 
-  @override
-  final InvitationDetailsModel? details;
-  @override
-  @JsonKey()
-  final bool isLoading;
-  @override
-  final Object? error;
-
-  @override
-  String toString() {
-    return 'InvitationDetailsState(details: $details, isLoading: $isLoading, error: $error)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$InvitationDetailsStateImpl &&
-            (identical(other.details, details) || other.details == details) &&
-            (identical(other.isLoading, isLoading) ||
-                other.isLoading == isLoading) &&
-            const DeepCollectionEquality().equals(other.error, error));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, details, isLoading,
-      const DeepCollectionEquality().hash(error));
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$InvitationDetailsStateImplCopyWith<_$InvitationDetailsStateImpl>
-      get copyWith => __$$InvitationDetailsStateImplCopyWithImpl<
-          _$InvitationDetailsStateImpl>(this, _$identity);
+/// Create a copy of InvitationDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? details = freezed,Object? isLoading = null,Object? error = freezed,}) {
+  return _then(_InvitationDetailsState(
+details: freezed == details ? _self.details : details // ignore: cast_nullable_to_non_nullable
+as InvitationDetailsModel?,isLoading: null == isLoading ? _self.isLoading : isLoading // ignore: cast_nullable_to_non_nullable
+as bool,error: freezed == error ? _self.error : error ,
+  ));
 }
 
-abstract class _InvitationDetailsState implements InvitationDetailsState {
-  const factory _InvitationDetailsState(
-      {final InvitationDetailsModel? details,
-      final bool isLoading,
-      final Object? error}) = _$InvitationDetailsStateImpl;
 
-  @override
-  InvitationDetailsModel? get details;
-  @override
-  bool get isLoading;
-  @override
-  Object? get error;
-  @override
-  @JsonKey(ignore: true)
-  _$$InvitationDetailsStateImplCopyWith<_$InvitationDetailsStateImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
+
+// dart format on

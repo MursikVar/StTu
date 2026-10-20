@@ -1,7 +1,7 @@
 part of  'search_bloc.dart';
 
 @freezed
-class SearchState with _$SearchState {
+abstract class SearchState with _$SearchState {
   ///присутствие @Default('') String query в конструкторе SearchState.idle() позволяет
   ///использовать state.query без уточнения типа состояния
   const factory SearchState.idle({@Default('') String query}) = SearchIdle;

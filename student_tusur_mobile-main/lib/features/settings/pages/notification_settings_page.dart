@@ -1,5 +1,6 @@
 part of 'settings_page.dart';
 
+@RoutePage()
 class NotificationSettingsPage extends StatelessWidget {
   final SettingsBloc bloc;
 
@@ -22,21 +23,7 @@ class NotificationSettingsPage extends StatelessWidget {
                 description: $.pushNotificationsNotice,
                 type: NotificationSettingsType.push,
               ),
-              // NotificationSettingsGroup(
-              //   name: $.projectInvitations,
-              //   description: $.projectInvitationsNotice,
-              //   type: NotificationSettingsType.projectsInvitations,
-              // ),
-              // NotificationSettingsGroup(
-              //   name: $.applicationResponses,
-              //   description: $.applicationResponsesNotice,
-              //   type: NotificationSettingsType.applicationResponses,
-              // ),
-              // NotificationSettingsGroup(
-              //   name: $.newProjectsOfCompany,
-              //   description: $.newProjectsOfCompanyNotice,
-              //   type: NotificationSettingsType.newProjectsOfCompany,
-              // ),
+              // остальные закомментированы
             ],
             separatorBuilder: (context, index) {
               return Divider(

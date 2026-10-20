@@ -34,13 +34,13 @@ class _ClassCard extends StatelessWidget {
     }
 
     return GestureDetector(
-      onTap: () => context.pushRoute(
+      onTap: () => context.router.push(
         SubjectInfoRoute(
           entry: entry,
           date: date,
           interval: classInterval,
           onTapLecturer: (e) {
-            context.pushRoute(ScheduleRoute(lecturer: e.fullName));
+            context.router.push(ScheduleRoute(lecturer: e.fullName));
           },
         ),
       ),

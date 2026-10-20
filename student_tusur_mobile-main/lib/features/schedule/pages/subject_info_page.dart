@@ -9,6 +9,7 @@ import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/utilities/helpers/date_formatter.dart';
 import 'package:marketplace/widgets/two_column_text.dart';
 
+@RoutePage()
 class SubjectInfoPage extends StatelessWidget {
   final ClassEntry entry;
   final DateTime date;
@@ -68,8 +69,8 @@ class SubjectInfoPage extends StatelessWidget {
                 children: entry.lecturers.map(
                   (e) {
                     return GestureDetector(
-                      onTap: () async {
-                        await context.popRoute();
+                      onTap: () {
+                        context.pop(); // ← исправлено
                         onTapLecturer(e);
                       },
                       child: Text(

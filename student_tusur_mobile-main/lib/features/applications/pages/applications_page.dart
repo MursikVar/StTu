@@ -20,7 +20,10 @@ import 'package:marketplace/widgets/paginator.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:sliver_tools/sliver_tools.dart';
+import 'package:auto_route/auto_route.dart';
 
+
+@RoutePage()
 class ApplicationsPage extends StatefulWidget {
   const ApplicationsPage({super.key});
 
@@ -36,7 +39,7 @@ class _ApplicationsPageState extends State<ApplicationsPage> {
     final userId = context.read<UserBloc>().state.user!.id;
     return BlocProvider<ApplicationsBloc>(
       create: (_) {
-        return inject(param1: userId)..add(const ApplicationsEvent.fetched());
+        return inject(param1: userId)..add(ApplicationsEvent.fetched());
       },
       child: BlocConsumer<ApplicationsBloc, ApplicationsState>(
         listenWhen: (previous, current) {
@@ -136,7 +139,7 @@ class _ApplicationsPageState extends State<ApplicationsPage> {
       separatorBuilder: (_, __) => 24.verticalSpace,
       loadingItem: ApplicationCard.loading(),
       onRetry: (bloc) {
-        bloc.add(const ApplicationsEvent.fetched());
+        bloc.add(ApplicationsEvent.fetched());
       },
       itemBuilder: (_, item, __) => ApplicationCard.fromModel(item),
       emptyBuilder: (context) => Center(
@@ -149,20 +152,21 @@ class _ApplicationsPageState extends State<ApplicationsPage> {
   }
 
   void _onTapFilters(BuildContext context) {
-    final bloc = context.read<ApplicationsBloc>();
-    Navigator.of(context, rootNavigator: true).push(
-      AppRouter.bottomSheetDraggable(
-        context,
-        ApplicationsFilters(
-          selectedFilter: bloc.state.selectedFilters,
-          availableFilter: bloc.state.availableFilters,
-          onChanged: (value) {
-            bloc.add(ApplicationsEvent.filterChanged(value));
-          },
-        ),
+  final bloc = context.read<ApplicationsBloc>();
+  Navigator.of(context, rootNavigator: true).push(
+    AppRouter.bottomSheetDraggableShrink(
+      context,
+      ApplicationsFilters(
+        selectedFilter: bloc.state.selectedFilters,
+        availableFilter: bloc.state.availableFilters,
+        onChanged: (value) {
+          bloc.add(ApplicationsEvent.filterChanged(value));
+        },
       ),
-    );
-  }
+      const RouteSettings(name: 'applications_filters'), // третий аргумент
+    ),
+  );
+}
 
   void _onTabChanged(
     ApplicationCategory tab,

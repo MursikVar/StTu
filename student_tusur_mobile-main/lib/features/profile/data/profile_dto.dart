@@ -7,7 +7,7 @@ part 'profile_dto.freezed.dart';
 part 'profile_dto.g.dart';
 
 @freezed
-class ProfileResultDto with _$ProfileResultDto {
+abstract class ProfileResultDto with _$ProfileResultDto {
   const factory ProfileResultDto({
     required ProfileDto profile,
   }) = _ProfileResultDto;
@@ -17,7 +17,7 @@ class ProfileResultDto with _$ProfileResultDto {
 }
 
 @freezed
-class ProfileDto with _$ProfileDto {
+abstract class ProfileDto with _$ProfileDto {
   const factory ProfileDto({
     @Default('') String about,
     @Default(0) double averageBallByCredit,
@@ -91,7 +91,7 @@ class ProfileDto with _$ProfileDto {
 }
 
 @freezed
-class CousinDto with _$CousinDto {
+abstract class CousinDto with _$CousinDto {
   const factory CousinDto({
     @Default('') String cousinType,
     @Default('') String firstName,

@@ -30,6 +30,7 @@ import 'package:marketplace/widgets/list_item.dart';
 import 'package:marketplace/widgets/loader.dart';
 import 'package:marketplace/widgets/short_block_error.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
+import 'package:auto_route/auto_route.dart';
 
 part 'widgets/activities_block.dart';
 part 'widgets/class_card.dart';
@@ -38,6 +39,7 @@ part 'widgets/main_view.dart';
 part 'widgets/participate_in_projects.dart';
 part 'widgets/schedule_card.dart';
 
+@RoutePage()
 class MainPage extends StatelessWidget {
   const MainPage({super.key});
 
@@ -48,23 +50,23 @@ class MainPage extends StatelessWidget {
         BlocProvider<EventsBloc>(
           create: (_) => inject()
             ..add(
-              const EventsEvent.refreshed(),
+               EventsEvent.refreshed(),
             ),
         ),
         BlocProvider<MediaBloc>(
           create: (_) => inject()
             ..add(
-              const MediaEvent.refreshed(),
+               MediaEvent.refreshed(),
             ),
         ),
         BlocProvider<NewsBloc>(
           create: (context) => inject()
             ..add(
-              const NewsEvent.fetched(),
+              NewsEvent.fetched(),
             ),
         ),
         BlocProvider<SchedulerBloc>(
-          create: (context) => inject()..add(const SchedulerEvent.loaded()),
+          create: (context) => inject()..add( SchedulerEvent.loaded()),
         ),
       ],
       child: const MainView(),

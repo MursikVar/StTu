@@ -18,10 +18,12 @@ import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 import 'package:sliver_tools/sliver_tools.dart';
+import 'package:auto_route/auto_route.dart';
 
 part 'widgets/notification_card.dart';
 part 'widgets/notification_list.dart';
 
+@RoutePage()
 class NotificationsPage extends StatelessWidget {
   const NotificationsPage({super.key});
 

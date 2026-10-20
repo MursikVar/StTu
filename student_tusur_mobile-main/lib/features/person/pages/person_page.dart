@@ -18,6 +18,7 @@ import 'package:marketplace/widgets/scrolled_under.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 
+@RoutePage()
 class PersonPage extends StatefulWidget {
   final String id;
 
@@ -117,8 +118,8 @@ class _PersonPageState extends State<PersonPage> {
                 style: context.typography.body + AppColors.white100,
               ),
             false => GestureDetector(
-                onTap: () => context
-                    .pushRoute(DepartmentRoute(departmentId: model.facultyId)),
+                onTap: () => context.router
+                    .push(DepartmentRoute(departmentId: model.facultyId)),
                 child: Text(
                   model.faculty,
                   textAlign: TextAlign.center,
@@ -147,18 +148,18 @@ class _PersonPageState extends State<PersonPage> {
     final menu = {
       if (person.subjects.isNotEmpty) ...{
         $.schedule: () =>
-            context.pushRoute(PersonScheduleRoute(lecturer: person.name)),
+            context.router.push(ScheduleRoute(lecturer: person.name)),
         $.coursesTaught: () =>
-            context.pushRoute(PersonSubjectsRoute(subjects: person.subjects)),
+            context.router.push(PersonSubjectsRoute(subjects: person.subjects)),
       },
       if (person.bio.isNotEmpty)
         $.biography: () =>
-            context.pushRoute(PersonBiographyRoute(biography: person.bio)),
+            context.router.push(PersonBiographyRoute(biography: person.bio)),
       if (person.positions.isNotEmpty)
-        $.otherPositions: () => context
-            .pushRoute(PersonPositionsRoute(positions: person.positions)),
+        $.otherPositions: () => context.router
+            .push(PersonPositionsRoute(positions: person.positions)),
       if (person.publications.isNotEmpty)
-        $.publishingInformation: () => context.pushRoute(
+        $.publishingInformation: () => context.router.push(
             PersonPublicationsRoute(publications: person.publications)),
     };
 

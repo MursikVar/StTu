@@ -10,6 +10,8 @@ import 'package:logging/logging.dart';
 import 'package:marketplace/config.dart';
 import 'package:sentry_flutter/sentry_flutter.dart';
 import 'package:sentry_logging/sentry_logging.dart';
+import 'package:marketplace/di/injector.dart';
+import 'package:hive_flutter/hive_flutter.dart';
 
 import 'firebase_options.dart';
 import 'widgets/app.dart';
@@ -30,10 +32,9 @@ Future<void> main() async {
 /// Инициализация зависимостей приложения, также используется для тестирования
 Future<void> initAppDependencies({bool enableLogging = false}) async {
   WidgetsFlutterBinding.ensureInitialized();
-  await Firebase.initializeApp(
-    options: DefaultFirebaseOptions.currentPlatform,
-  );
-
+  await Hive.initFlutter();
+  await Firebase.initializeApp(options: DefaultFirebaseOptions.currentPlatform);
+  await initializeDependencies();
   if (enableLogging) {
     Logger.root.level = Level.ALL;
     Logger.root.addHandler(
@@ -41,10 +42,7 @@ Future<void> initAppDependencies({bool enableLogging = false}) async {
         SimpleFormatter(
           methodCount: 2,
           noBoxingByDefault: true,
-          excludeBox: {
-            Level.SEVERE: false,
-            Level.FINEST: false,
-          },
+          excludeBox: {Level.SEVERE: false, Level.FINEST: false},
         ),
       ),
     );
@@ -66,10 +64,12 @@ Future<void> initAppDependencies({bool enableLogging = false}) async {
 /// Try/catch используется для того, чтобы не падало при тестировании
 Future<void> _loadCertificate() async {
   try {
-    final data =
-        await PlatformAssetBundle().load('assets/ca/lets-encrypt-r3.pem');
-    SecurityContext.defaultContext
-        .setTrustedCertificatesBytes(data.buffer.asUint8List());
+    final data = await PlatformAssetBundle().load(
+      'assets/ca/lets-encrypt-r3.pem',
+    );
+    SecurityContext.defaultContext.setTrustedCertificatesBytes(
+      data.buffer.asUint8List(),
+    );
   } catch (e) {
     // ignore
   }

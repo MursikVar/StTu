@@ -3,7 +3,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'literature_model.freezed.dart';
 
 @freezed
-class LiteratureModel with _$LiteratureModel {
+abstract class LiteratureModel with _$LiteratureModel {
   const factory LiteratureModel({
     required String id,
     required String title,

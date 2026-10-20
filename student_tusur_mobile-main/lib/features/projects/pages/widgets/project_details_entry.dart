@@ -45,7 +45,7 @@ class ProjectDetailsEntry extends StatelessWidget {
     return ProjectDetailsEntry._(
       title: student.name,
       description: $.studentGroupCourse(student.group, student.course),
-      onTap: (ctx) => ctx.pushRoute(PublicProfileRoute(id: student.id)),
+      onTap: (ctx) => ctx.router.push(PublicProfileRoute(id: student.id)),
       avatar: Avatar(
         isMale: student.isMale,
         isStudent: true,

@@ -67,8 +67,8 @@ class Position extends StatelessWidget {
           padding: padding,
           onTapSubtitle: departmentId.isEmpty
               ? null
-              : (context) => context
-                  .pushRoute(DepartmentRoute(departmentId: departmentId)),
+              : (context) => context.router
+                  .push(DepartmentRoute(departmentId: departmentId)),
         );
 
   Position.fromDepartmentModel(
@@ -171,7 +171,7 @@ class Position extends StatelessWidget {
         TwoColumnText(
           left: Text($.responsibleForContactFill),
           right: GestureDetector(
-            onTap: () => context.pushRoute(
+            onTap: () => context.router.push(
               PersonRoute(id: departmentResponsible!.id),
             ),
             child: Text(

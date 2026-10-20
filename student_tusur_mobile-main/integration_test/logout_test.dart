@@ -30,7 +30,6 @@ void main() {
   /// когда не получилось его обновить)
   patrolTest(
     'Test auto logout',
-    nativeAutomation: true,
     ($) async {
       await $.pumpApp();
       await $.logIn();

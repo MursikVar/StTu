@@ -6,15 +6,14 @@ part of 'resume_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$ResumeDtoImpl _$$ResumeDtoImplFromJson(Map<String, dynamic> json) =>
-    _$ResumeDtoImpl(
-      about: json['about'] as String? ?? '',
-      contingentPersonId: (json['contingentPersonId'] as num).toInt(),
-      isFullFeedback: json['isFullFeedback'] as bool? ?? false,
-      resume: json['resume'] as String? ?? '',
-    );
+_ResumeDto _$ResumeDtoFromJson(Map<String, dynamic> json) => _ResumeDto(
+  about: json['about'] as String? ?? '',
+  contingentPersonId: (json['contingentPersonId'] as num).toInt(),
+  isFullFeedback: json['isFullFeedback'] as bool? ?? false,
+  resume: json['resume'] as String? ?? '',
+);
 
-Map<String, dynamic> _$$ResumeDtoImplToJson(_$ResumeDtoImpl instance) =>
+Map<String, dynamic> _$ResumeDtoToJson(_ResumeDto instance) =>
     <String, dynamic>{
       'about': instance.about,
       'contingentPersonId': instance.contingentPersonId,

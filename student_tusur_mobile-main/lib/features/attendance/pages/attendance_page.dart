@@ -26,6 +26,8 @@ import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 import 'package:marketplace/widgets/tabs.dart';
 
+import 'package:auto_route/auto_route.dart';
+
 part 'widgets/attendance_chart.dart';
 part 'widgets/attendance_chart_tab.dart';
 part 'widgets/discipline_percentage.dart';
@@ -33,8 +35,11 @@ part 'widgets/disciplines_tab.dart';
 part 'widgets/missed_class.dart';
 part 'widgets/missed_classes.dart';
 
+
+
 enum _AttendanceTab { byDays, byDiscipline, bySkippedLessons }
 
+@RoutePage()
 class AttendancePage extends StatefulWidget {
   const AttendancePage({super.key});
 

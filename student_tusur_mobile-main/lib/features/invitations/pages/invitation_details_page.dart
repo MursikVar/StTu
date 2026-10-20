@@ -20,10 +20,12 @@ import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 
 import 'widgets/invitation_details_header.dart';
+import 'package:auto_route/auto_route.dart';
 
 part 'accept_invitation_dialog.dart';
 part 'refuse_invitation_dialog.dart';
 
+@RoutePage()
 class InvitationDetailsPage extends StatefulWidget {
   final String id;
 

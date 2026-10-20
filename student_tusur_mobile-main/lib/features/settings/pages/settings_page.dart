@@ -24,6 +24,7 @@ part 'notification_settings_page.dart';
 part 'reviews_settings_page.dart';
 part 'switchable_settings_page.dart';
 
+@RoutePage()
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
 
@@ -47,13 +48,13 @@ class SettingsPage extends StatelessWidget {
                   ListItem(
                     title: Text($.account),
                     onTap: () {
-                      context.pushRoute(const AccountRoute());
+                      context.router.push(const AccountRoute());
                     },
                   ),
                   ListItem(
                     title: Text($.notifications),
                     onTap: () {
-                      context.pushRoute(
+                      context.router.push(
                         NotificationSettingsRoute(bloc: context.read()),
                       );
                     },
@@ -61,7 +62,7 @@ class SettingsPage extends StatelessWidget {
                   ListItem(
                     title: Text($.displayingReviews),
                     onTap: () {
-                      context.pushRoute(
+                      context.router.push(
                         ReviewsSettingsRoute(bloc: context.read()),
                       );
                     },

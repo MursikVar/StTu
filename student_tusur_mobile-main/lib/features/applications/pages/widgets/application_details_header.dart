@@ -55,7 +55,7 @@ class ApplicationDetailsHeader extends StatelessWidget {
           4.verticalSpace,
           GestureDetector(
             onTap: () {
-              context.pushRoute(ProjectDetailsRoute(id: model.projectId));
+              context.router.push(ProjectDetailsRoute(id: model.projectId));
             },
             child: Transform.translate(
               offset: const Offset(0, 3),

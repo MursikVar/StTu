@@ -1,7 +1,7 @@
 part of 'attendance_bloc.dart';
 
 @freezed
-class AttendanceState with _$AttendanceState {
+abstract class AttendanceState with _$AttendanceState {
   const factory AttendanceState.loading({SemesterYearModel? selectedSemester}) =
       _AttendanceLoading;
 

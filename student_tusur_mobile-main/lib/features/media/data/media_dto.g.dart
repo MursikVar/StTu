@@ -7,13 +7,13 @@ part of 'media_dto.dart';
 // **************************************************************************
 
 MediaDto _$MediaDtoFromJson(Map<String, dynamic> json) => MediaDto(
-      slug: json['slug'] as String,
-      title: json['title'] as String,
-      preview: json['preview'] as String?,
-      date: DateTime.parse(json['date'] as String),
-      category: $enumDecode(_$MediaCategoryEnumMap, json['category']),
-      photoCount: (json['photoCount'] as num?)?.toInt() ?? 0,
-    );
+  slug: json['slug'] as String,
+  title: json['title'] as String,
+  preview: json['preview'] as String?,
+  date: DateTime.parse(json['date'] as String),
+  category: $enumDecode(_$MediaCategoryEnumMap, json['category']),
+  photoCount: (json['photoCount'] as num?)?.toInt() ?? 0,
+);
 
 const _$MediaCategoryEnumMap = {
   MediaCategory.video: 'video',
@@ -27,11 +27,12 @@ MediaDetailsDto _$MediaDetailsDtoFromJson(Map<String, dynamic> json) =>
       preview: json['preview'] as String?,
       date: DateTime.parse(json['date'] as String),
       category: $enumDecode(_$MediaCategoryEnumMap, json['category']),
-      photoCount: (json['photoCount'] as num?)?.toInt() ?? 0,
+      photoCount: (json['photoCount'] as num).toInt(),
       content: json['content'] as String?,
       url: json['url'] as String,
       videoUrl: json['videoUrl'] as String?,
-      images: (json['images'] as List<dynamic>?)
+      images:
+          (json['images'] as List<dynamic>?)
               ?.map((e) => ImageDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           const [],

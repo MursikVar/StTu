@@ -9,7 +9,7 @@ part 'student_report_dto.freezed.dart';
 part 'student_report_dto.g.dart';
 
 @freezed
-class StudentReportDto with _$StudentReportDto {
+abstract class StudentReportDto with _$StudentReportDto {
   const factory StudentReportDto({
     required int id,
     required String filename,

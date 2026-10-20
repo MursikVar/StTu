@@ -139,17 +139,17 @@ class _RawRadioState<T> extends State<RawRadio<T>>
   bool? get value => widget._selected;
 
   MaterialStateProperty<Color> get _defaultFillColor {
-    final ThemeData themeData = Theme.of(context);
-    return MaterialStateProperty.resolveWith((Set<MaterialState> states) {
-      if (states.contains(MaterialState.disabled)) {
-        return themeData.disabledColor;
-      }
-      if (states.contains(MaterialState.selected)) {
-        return themeData.toggleableActiveColor;
-      }
-      return themeData.unselectedWidgetColor;
-    });
-  }
+  final ThemeData themeData = Theme.of(context);
+  return MaterialStateProperty.resolveWith((Set<MaterialState> states) {
+    if (states.contains(MaterialState.disabled)) {
+      return themeData.disabledColor;
+    }
+    if (states.contains(MaterialState.selected)) {
+      return themeData.colorScheme.primary;
+    }
+    return themeData.unselectedWidgetColor;
+  });
+}
 
   MaterialStateProperty<Color?> get _widgetFillColor {
     return MaterialStateProperty.resolveWith((Set<MaterialState> states) {

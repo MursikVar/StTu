@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'report_project_dto.dart';
@@ -9,183 +9,276 @@ part of 'report_project_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-ReportProjectDto _$ReportProjectDtoFromJson(Map<String, dynamic> json) {
-  return _ReportProjectDto.fromJson(json);
-}
 
 /// @nodoc
 mixin _$ReportProjectDto {
-  int get id => throw _privateConstructorUsedError;
-  String get name => throw _privateConstructorUsedError;
-  bool get isVisible => throw _privateConstructorUsedError;
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $ReportProjectDtoCopyWith<ReportProjectDto> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get id; String get name; bool get isVisible;
+/// Create a copy of ReportProjectDto
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ReportProjectDtoCopyWith<ReportProjectDto> get copyWith => _$ReportProjectDtoCopyWithImpl<ReportProjectDto>(this as ReportProjectDto, _$identity);
+
+  /// Serializes this ReportProjectDto to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReportProjectDto&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.isVisible, isVisible) || other.isVisible == isVisible));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,name,isVisible);
+
+@override
+String toString() {
+  return 'ReportProjectDto(id: $id, name: $name, isVisible: $isVisible)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ReportProjectDtoCopyWith<$Res> {
-  factory $ReportProjectDtoCopyWith(
-          ReportProjectDto value, $Res Function(ReportProjectDto) then) =
-      _$ReportProjectDtoCopyWithImpl<$Res, ReportProjectDto>;
-  @useResult
-  $Res call({int id, String name, bool isVisible});
-}
+abstract mixin class $ReportProjectDtoCopyWith<$Res>  {
+  factory $ReportProjectDtoCopyWith(ReportProjectDto value, $Res Function(ReportProjectDto) _then) = _$ReportProjectDtoCopyWithImpl;
+@useResult
+$Res call({
+ int id, String name, bool isVisible
+});
 
+
+
+
+}
 /// @nodoc
-class _$ReportProjectDtoCopyWithImpl<$Res, $Val extends ReportProjectDto>
+class _$ReportProjectDtoCopyWithImpl<$Res>
     implements $ReportProjectDtoCopyWith<$Res> {
-  _$ReportProjectDtoCopyWithImpl(this._value, this._then);
+  _$ReportProjectDtoCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ReportProjectDto _self;
+  final $Res Function(ReportProjectDto) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? name = null,
-    Object? isVisible = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      isVisible: null == isVisible
-          ? _value.isVisible
-          : isVisible // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ) as $Val);
-  }
+/// Create a copy of ReportProjectDto
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? isVisible = null,}) {
+  return _then(ReportProjectDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,isVisible: null == isVisible ? _self.isVisible : isVisible // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
 }
 
-/// @nodoc
-abstract class _$$ReportProjectDtoImplCopyWith<$Res>
-    implements $ReportProjectDtoCopyWith<$Res> {
-  factory _$$ReportProjectDtoImplCopyWith(_$ReportProjectDtoImpl value,
-          $Res Function(_$ReportProjectDtoImpl) then) =
-      __$$ReportProjectDtoImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({int id, String name, bool isVisible});
 }
 
-/// @nodoc
-class __$$ReportProjectDtoImplCopyWithImpl<$Res>
-    extends _$ReportProjectDtoCopyWithImpl<$Res, _$ReportProjectDtoImpl>
-    implements _$$ReportProjectDtoImplCopyWith<$Res> {
-  __$$ReportProjectDtoImplCopyWithImpl(_$ReportProjectDtoImpl _value,
-      $Res Function(_$ReportProjectDtoImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? name = null,
-    Object? isVisible = null,
-  }) {
-    return _then(_$ReportProjectDtoImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      isVisible: null == isVisible
-          ? _value.isVisible
-          : isVisible // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
-  }
+/// Adds pattern-matching-related methods to [ReportProjectDto].
+extension ReportProjectDtoPatterns on ReportProjectDto {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ReportProjectDto value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ReportProjectDto() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ReportProjectDto value)  $default,){
+final _that = this;
+switch (_that) {
+case _ReportProjectDto():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ReportProjectDto value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ReportProjectDto() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String name,  bool isVisible)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ReportProjectDto() when $default != null:
+return $default(_that.id,_that.name,_that.isVisible);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String name,  bool isVisible)  $default,) {final _that = this;
+switch (_that) {
+case _ReportProjectDto():
+return $default(_that.id,_that.name,_that.isVisible);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String name,  bool isVisible)?  $default,) {final _that = this;
+switch (_that) {
+case _ReportProjectDto() when $default != null:
+return $default(_that.id,_that.name,_that.isVisible);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ReportProjectDtoImpl extends _ReportProjectDto {
-  const _$ReportProjectDtoImpl(
-      {required this.id, required this.name, required this.isVisible})
-      : super._();
 
-  factory _$ReportProjectDtoImpl.fromJson(Map<String, dynamic> json) =>
-      _$$ReportProjectDtoImplFromJson(json);
+class _ReportProjectDto extends ReportProjectDto {
+  const _ReportProjectDto({required this.id, required this.name, required this.isVisible}): super._();
+  factory _ReportProjectDto.fromJson(Map<String, dynamic> json) => _$ReportProjectDtoFromJson(json);
 
-  @override
-  final int id;
-  @override
-  final String name;
-  @override
-  final bool isVisible;
+@override final  int id;
+@override final  String name;
+@override final  bool isVisible;
 
-  @override
-  String toString() {
-    return 'ReportProjectDto(id: $id, name: $name, isVisible: $isVisible)';
-  }
+/// Create a copy of ReportProjectDto
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ReportProjectDtoCopyWith<_ReportProjectDto> get copyWith => __$ReportProjectDtoCopyWithImpl<_ReportProjectDto>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ReportProjectDtoImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.isVisible, isVisible) ||
-                other.isVisible == isVisible));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(runtimeType, id, name, isVisible);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ReportProjectDtoImplCopyWith<_$ReportProjectDtoImpl> get copyWith =>
-      __$$ReportProjectDtoImplCopyWithImpl<_$ReportProjectDtoImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ReportProjectDtoImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$ReportProjectDtoToJson(this, );
 }
 
-abstract class _ReportProjectDto extends ReportProjectDto {
-  const factory _ReportProjectDto(
-      {required final int id,
-      required final String name,
-      required final bool isVisible}) = _$ReportProjectDtoImpl;
-  const _ReportProjectDto._() : super._();
-
-  factory _ReportProjectDto.fromJson(Map<String, dynamic> json) =
-      _$ReportProjectDtoImpl.fromJson;
-
-  @override
-  int get id;
-  @override
-  String get name;
-  @override
-  bool get isVisible;
-  @override
-  @JsonKey(ignore: true)
-  _$$ReportProjectDtoImplCopyWith<_$ReportProjectDtoImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReportProjectDto&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.isVisible, isVisible) || other.isVisible == isVisible));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,name,isVisible);
+
+@override
+String toString() {
+  return 'ReportProjectDto(id: $id, name: $name, isVisible: $isVisible)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ReportProjectDtoCopyWith<$Res> implements $ReportProjectDtoCopyWith<$Res> {
+  factory _$ReportProjectDtoCopyWith(_ReportProjectDto value, $Res Function(_ReportProjectDto) _then) = __$ReportProjectDtoCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, String name, bool isVisible
+});
+
+
+
+
+}
+/// @nodoc
+class __$ReportProjectDtoCopyWithImpl<$Res>
+    implements _$ReportProjectDtoCopyWith<$Res> {
+  __$ReportProjectDtoCopyWithImpl(this._self, this._then);
+
+  final _ReportProjectDto _self;
+  final $Res Function(_ReportProjectDto) _then;
+
+/// Create a copy of ReportProjectDto
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? name = null,Object? isVisible = null,}) {
+  return _then(_ReportProjectDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,isVisible: null == isVisible ? _self.isVisible : isVisible // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
+}
+
+
+}
+
+// dart format on

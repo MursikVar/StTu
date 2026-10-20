@@ -13,11 +13,19 @@ class _LoginFormState extends State<LoginForm> {
   final _passwordController = TextEditingController();
 
   @override
+  void dispose() {
+    _emailController.dispose();
+    _passwordController.dispose();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     return BlocConsumer<LoginBloc, LoginState>(
       listener: (context, state) {
         state.whenOrNull(
-          codeSent: (email, password) => _navigateToTotp(email, password),
+          codeSent: (email, password, token) =>
+              _navigateToTotp(email, password, token),
         );
       },
       builder: (_, state) {
@@ -30,7 +38,7 @@ class _LoginFormState extends State<LoginForm> {
   }
 
   Widget _buildForm(LoginState state) {
-    final children = [
+    final children = <Widget>[
       const TusurLogo(
         color: AppColors.violet100,
       ),
@@ -100,11 +108,11 @@ class _LoginFormState extends State<LoginForm> {
     }
   }
 
-  void _onSuccess() {
-    context.replaceRoute(const RootRoute());
+  void _navigateToTotp(String email, String password, String token) {
+    context.router.push(EmailTotpRoute(
+      email: email,
+      password: password,
+      token: token,
+    ));
   }
-
-  void _navigateToTotp(String email, String password) {
-  context.pushRoute(EmailTotpRoute(email: email, password: password));
-}
 }

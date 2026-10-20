@@ -14,21 +14,13 @@ AccountBodyDto _$AccountBodyDtoFromJson(Map<String, dynamic> json) =>
       confirmPassword: json['password_confirmation'] as String?,
     );
 
-Map<String, dynamic> _$AccountBodyDtoToJson(AccountBodyDto instance) {
-  final val = <String, dynamic>{};
-
-  void writeNotNull(String key, dynamic value) {
-    if (value != null) {
-      val[key] = value;
-    }
-  }
-
-  writeNotNull('email', instance.email);
-  writeNotNull('current_password', instance.currentPassword);
-  writeNotNull('password', instance.newPassword);
-  writeNotNull('password_confirmation', instance.confirmPassword);
-  return val;
-}
+Map<String, dynamic> _$AccountBodyDtoToJson(AccountBodyDto instance) =>
+    <String, dynamic>{
+      'email': ?instance.email,
+      'current_password': ?instance.currentPassword,
+      'password': ?instance.newPassword,
+      'password_confirmation': ?instance.confirmPassword,
+    };
 
 AccountRequestDto _$AccountRequestDtoFromJson(Map<String, dynamic> json) =>
     AccountRequestDto(
@@ -36,6 +28,4 @@ AccountRequestDto _$AccountRequestDtoFromJson(Map<String, dynamic> json) =>
     );
 
 Map<String, dynamic> _$AccountRequestDtoToJson(AccountRequestDto instance) =>
-    <String, dynamic>{
-      'user': instance.user,
-    };
+    <String, dynamic>{'user': instance.user};

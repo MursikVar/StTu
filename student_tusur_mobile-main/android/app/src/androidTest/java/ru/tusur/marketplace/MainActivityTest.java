@@ -1,4 +1,4 @@
-package ru.tusur.marketplace;
+package ru.tusur.sttu;
 
 import androidx.test.platform.app.InstrumentationRegistry;
 import org.junit.Test;

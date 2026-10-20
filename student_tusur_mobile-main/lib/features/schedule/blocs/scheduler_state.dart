@@ -1,7 +1,7 @@
 part of 'scheduler_bloc.dart';
 
 @freezed
-class SchedulerState with _$SchedulerState {
+abstract class SchedulerState with _$SchedulerState {
   const SchedulerState._();
   const factory SchedulerState({
     SchoolWeek? currentWeek,

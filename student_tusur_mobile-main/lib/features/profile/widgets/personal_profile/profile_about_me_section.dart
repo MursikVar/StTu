@@ -46,7 +46,7 @@ class ProfileAboutMeSection extends StatelessWidget {
   }
 
   void _onEdit(BuildContext context) {
-    context.pushRoute(
+    context.router.push(
       EditPersonalDataRoute(
         info: info,
         onSave: (value) {

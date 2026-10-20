@@ -2,7 +2,7 @@ import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:marketplace/features/profile/models/average_grade_model.dart';
-import 'package:marketplace/l10n/localizations.dart';
+// import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/utilities/extensions/sp_extension.dart';
 
@@ -57,7 +57,7 @@ class _AcademicPerformanceChartState extends State<AcademicPerformanceChart> {
             rightTitles: AxisTitles(),
             topTitles: AxisTitles(),
             leftTitles: _leftAxisTitles,
-            bottomTitles: _bottomAxisTitles(context),
+            bottomTitles: _bottomAxisTitles,
           ),
           showingTooltipIndicators: [
             if (_tooltipSpotIndex != -1)
@@ -152,7 +152,7 @@ class _AcademicPerformanceChartState extends State<AcademicPerformanceChart> {
     );
   }
 
-  AxisTitles _bottomAxisTitles(BuildContext context) {
+  AxisTitles get _bottomAxisTitles {
     return AxisTitles(
       sideTitles: SideTitles(
         reservedSize: 22.sp,
@@ -173,7 +173,7 @@ class _AcademicPerformanceChartState extends State<AcademicPerformanceChart> {
               color: Colors.white,
               padding: const EdgeInsets.only(top: 6),
               child: Text(
-                '${x.round()} ${$.course}',
+                '${x.round()} курс',
                 style: context.typography.caption + AppColors.black50,
               ),
             ),
@@ -217,29 +217,29 @@ class _AcademicPerformanceChartState extends State<AcademicPerformanceChart> {
   }
 
   LineTouchTooltipData get _tooltips {
-    return LineTouchTooltipData(
-      fitInsideVertically: true,
-      fitInsideHorizontally: true,
-      maxContentWidth: 220.sp,
-      tooltipBgColor: AppColors.black70,
-      tooltipRoundedRadius: 8.sp,
-      tooltipPadding: const EdgeInsets.symmetric(
-        horizontal: 12,
-        vertical: 10,
-      ).sp,
-      getTooltipItems: (touchedSpots) {
-        return touchedSpots.map((e) {
-          final data = widget.grades[e.spotIndex];
-
-          return LineTooltipItem(
-            $.averageGradeValue(data.description, data.average),
-            context.typography.subHeadline + AppColors.white100,
-            textAlign: TextAlign.left,
-          );
-        }).toList();
-      },
-    );
-  }
+  return LineTouchTooltipData(
+    fitInsideVertically: true,
+    fitInsideHorizontally: true,
+    maxContentWidth: 220.sp,
+    getTooltipColor : (spot) =>  AppColors.black70,
+    tooltipBorderRadius: BorderRadius.circular(8.r),
+    tooltipPadding: const EdgeInsets.symmetric(
+      horizontal: 12,
+      vertical: 10,
+    ).sp,
+    getTooltipItems: (touchedSpots) {
+      return touchedSpots.map((e) {
+        final data = widget.grades[e.spotIndex];
+        final tooltipText = '${data.description}: ${data.average.toStringAsFixed(1)}';
+        return LineTooltipItem(
+          tooltipText,
+          context.typography.subHeadline + AppColors.white100,
+          textAlign: TextAlign.left,
+        );
+      }).toList();
+    },
+  );
+}
 
   void _onHorizontalDrag(DragUpdateDetails dragUpdDet) {
     final resultingShift = _shift - dragUpdDet.delta.dx / 100;

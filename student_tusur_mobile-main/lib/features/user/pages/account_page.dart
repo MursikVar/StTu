@@ -13,7 +13,9 @@ import 'package:marketplace/widgets/list_item.dart';
 import 'package:marketplace/widgets/pinned_info.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class AccountPage extends StatelessWidget {
   const AccountPage({super.key});
 
@@ -39,7 +41,7 @@ class AccountView extends StatelessWidget {
         title: Text($.email),
         subtitle: Text(bloc.state.user?.email ?? ''),
         onTap: () {
-          context.pushRoute(const ChangeEmailRoute());
+          context.router.push(ChangeEmailRoute());
         },
       ),
       PinnedInfo(
@@ -52,7 +54,7 @@ class AccountView extends StatelessWidget {
       ListItem(
         title: Text($.password),
         onTap: () {
-          context.pushRoute(const ChangePasswordRoute());
+          context.router.push(ChangePasswordRoute());
         },
       ),
       const Spacer(),

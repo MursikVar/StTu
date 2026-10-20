@@ -3,7 +3,7 @@ import 'dart:convert';
 import 'package:dio/dio.dart';
 import 'package:logging/logging.dart';
 
-class LoggerInterceptor implements Interceptor {
+class LoggerInterceptor extends Interceptor  {
   final bool logRequest;
   final bool logRequestHeaders;
   final bool logRequestBody;
@@ -67,10 +67,12 @@ class LoggerInterceptor implements Interceptor {
   }
 
   @override
-  void onRequest(
-    RequestOptions options,
-    RequestInterceptorHandler handler,
-  ) {
+void onRequest(
+  RequestOptions options,
+  RequestInterceptorHandler handler,
+) {
+  try {
+    print('🟡 [LoggerInterceptor] onRequest: ${options.method} ${options.uri}');
     if (logRequest) {
       final buffer = StringBuffer();
       buffer.writeln('${options.method} -> ${options.uri}');
@@ -78,18 +80,24 @@ class LoggerInterceptor implements Interceptor {
         buffer.writeln();
         options.headers.forEach((key, v) => buffer.writeln('$key: $v'));
       }
-      if (logRequestBody) {
-        if (options.data != null) {
-          buffer.writeln();
-          buffer.write(stringify(options.data));
-        }
+      if (logRequestBody && options.data != null) {
+        buffer.writeln();
+        buffer.write(stringify(options.data));
       }
       logger.finest(buffer.toString());
     }
 
     options.extra['startTime'] = DateTime.now();
+    print('🟡 [LoggerInterceptor] передаём запрос дальше');
+    handler.next(options);
+    print('🟡 [LoggerInterceptor] запрос передан');
+  } catch (e, s) {
+    print('🔴 [LoggerInterceptor] УПАЛ: $e');
+    print('🔴 Stack: $s');
+    // Передаём запрос дальше, даже если логирование упало
     handler.next(options);
   }
+}
 
   @override
   void onResponse(

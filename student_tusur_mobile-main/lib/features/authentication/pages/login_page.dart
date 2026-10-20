@@ -5,15 +5,16 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:marketplace/di/injector.dart';
 import 'package:marketplace/features/authentication/blocs/login_bloc.dart';
-import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/routing/router.dart';
 import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/email_input.dart';
 import 'package:marketplace/widgets/logo.dart';
 import 'package:marketplace/widgets/password_input.dart';
+import 'package:marketplace/l10n/localizations.dart';
 
 part 'widgets/login_form.dart';
 
+@RoutePage()
 class LoginPage extends StatelessWidget {
   const LoginPage({super.key});
 

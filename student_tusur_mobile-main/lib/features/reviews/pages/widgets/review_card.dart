@@ -42,7 +42,7 @@ class ReviewCard extends StatelessWidget {
             review: model,
             onTapProject: () {
               Navigator.of(context, rootNavigator: true).pop();
-              context.pushRoute(ProjectDetailsRoute(id: model.project.id));
+              context.router.push(ProjectDetailsRoute(id: model.project.id));
             })));
 
   @override

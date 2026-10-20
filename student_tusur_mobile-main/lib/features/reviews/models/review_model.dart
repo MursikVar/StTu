@@ -4,7 +4,7 @@ import 'package:marketplace/shared/models/filter_item_model.dart';
 part 'review_model.freezed.dart';
 
 @freezed
-class ReviewModel with _$ReviewModel {
+abstract class ReviewModel with _$ReviewModel {
   const factory ReviewModel({
     required String id,
     required int rate,

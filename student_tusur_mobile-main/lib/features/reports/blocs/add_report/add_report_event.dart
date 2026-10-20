@@ -1,7 +1,7 @@
 part of 'add_report_bloc.dart';
 
 @freezed
-class AddReportEvent with _$AddReportEvent {
+abstract class AddReportEvent with _$AddReportEvent {
   const factory AddReportEvent.added({
     required ReportProjectModel project,
     required ReportPeriodModel period,

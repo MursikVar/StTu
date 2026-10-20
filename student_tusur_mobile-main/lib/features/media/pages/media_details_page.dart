@@ -22,7 +22,9 @@ import 'package:marketplace/widgets/share.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 import 'package:url_launcher/url_launcher_string.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class MediaDetailsPage extends StatefulWidget {
   final String id;
   final MediaCategory category;
@@ -149,7 +151,7 @@ class _MediaDetailsPageState extends State<MediaDetailsPage> {
           for (final photo in model.images)
             _Photo(
               photo: photo,
-              onTap: () => context.pushRoute(
+              onTap: () => context.router.push(
                 MediaViewRoute(
                   images: model.images,
                   index: model.images.indexOf(photo),

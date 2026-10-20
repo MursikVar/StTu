@@ -25,10 +25,12 @@ import 'package:marketplace/widgets/error_placeholder.dart';
 import 'package:marketplace/widgets/share.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
+import 'package:auto_route/auto_route.dart';
 
 part 'widgets/add_report_button.dart';
 part 'widgets/send_application_button.dart';
 
+@RoutePage()
 class ProjectDetailsPage extends StatefulWidget {
   final String id;
 

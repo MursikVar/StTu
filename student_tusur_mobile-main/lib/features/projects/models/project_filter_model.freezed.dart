@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'project_filter_model.dart';
@@ -9,364 +9,320 @@ part of 'project_filter_model.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$ProjectFiltersModel {
-  /// Статус проекта
-  List<ProjectStatus> get status => throw _privateConstructorUsedError;
 
-  /// Тип проекта
-  List<FilterItemModel> get type => throw _privateConstructorUsedError;
+/// Статус проекта
+ List<ProjectStatus> get status;/// Тип проекта
+ List<FilterItemModel> get type;/// Формат работы
+ List<FilterItemModel> get format;/// Вид проекта
+ List<FilterItemModel> get kind; ProjectRangeModel get range; List<FilterItemModel> get roles;/// Предметные области
+ List<FilterItemModel> get subjectAreas;/// Навыки (Компетенции)
+ List<FilterItemModel> get skills;/// Компания
+ String? get companyId;
+/// Create a copy of ProjectFiltersModel
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ProjectFiltersModelCopyWith<ProjectFiltersModel> get copyWith => _$ProjectFiltersModelCopyWithImpl<ProjectFiltersModel>(this as ProjectFiltersModel, _$identity);
 
-  /// Формат работы
-  List<FilterItemModel> get format => throw _privateConstructorUsedError;
 
-  /// Вид проекта
-  List<FilterItemModel> get kind => throw _privateConstructorUsedError;
-  ProjectRangeModel get range => throw _privateConstructorUsedError;
-  List<FilterItemModel> get roles => throw _privateConstructorUsedError;
 
-  /// Предметные области
-  List<FilterItemModel> get subjectAreas => throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProjectFiltersModel&&const DeepCollectionEquality().equals(other.status, status)&&const DeepCollectionEquality().equals(other.type, type)&&const DeepCollectionEquality().equals(other.format, format)&&const DeepCollectionEquality().equals(other.kind, kind)&&(identical(other.range, range) || other.range == range)&&const DeepCollectionEquality().equals(other.roles, roles)&&const DeepCollectionEquality().equals(other.subjectAreas, subjectAreas)&&const DeepCollectionEquality().equals(other.skills, skills)&&(identical(other.companyId, companyId) || other.companyId == companyId));
+}
 
-  /// Навыки (Компетенции)
-  List<FilterItemModel> get skills => throw _privateConstructorUsedError;
 
-  /// Компания
-  String? get companyId => throw _privateConstructorUsedError;
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(status),const DeepCollectionEquality().hash(type),const DeepCollectionEquality().hash(format),const DeepCollectionEquality().hash(kind),range,const DeepCollectionEquality().hash(roles),const DeepCollectionEquality().hash(subjectAreas),const DeepCollectionEquality().hash(skills),companyId);
 
-  @JsonKey(ignore: true)
-  $ProjectFiltersModelCopyWith<ProjectFiltersModel> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+String toString() {
+  return 'ProjectFiltersModel(status: $status, type: $type, format: $format, kind: $kind, range: $range, roles: $roles, subjectAreas: $subjectAreas, skills: $skills, companyId: $companyId)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ProjectFiltersModelCopyWith<$Res> {
-  factory $ProjectFiltersModelCopyWith(
-          ProjectFiltersModel value, $Res Function(ProjectFiltersModel) then) =
-      _$ProjectFiltersModelCopyWithImpl<$Res, ProjectFiltersModel>;
-  @useResult
-  $Res call(
-      {List<ProjectStatus> status,
-      List<FilterItemModel> type,
-      List<FilterItemModel> format,
-      List<FilterItemModel> kind,
-      ProjectRangeModel range,
-      List<FilterItemModel> roles,
-      List<FilterItemModel> subjectAreas,
-      List<FilterItemModel> skills,
-      String? companyId});
+abstract mixin class $ProjectFiltersModelCopyWith<$Res>  {
+  factory $ProjectFiltersModelCopyWith(ProjectFiltersModel value, $Res Function(ProjectFiltersModel) _then) = _$ProjectFiltersModelCopyWithImpl;
+@useResult
+$Res call({
+ List<ProjectStatus> status, List<FilterItemModel> type, List<FilterItemModel> format, List<FilterItemModel> kind, ProjectRangeModel range, List<FilterItemModel> roles, List<FilterItemModel> subjectAreas, List<FilterItemModel> skills, String? companyId
+});
 
-  $ProjectRangeModelCopyWith<$Res> get range;
+
+$ProjectRangeModelCopyWith<$Res> get range;
+
 }
-
 /// @nodoc
-class _$ProjectFiltersModelCopyWithImpl<$Res, $Val extends ProjectFiltersModel>
+class _$ProjectFiltersModelCopyWithImpl<$Res>
     implements $ProjectFiltersModelCopyWith<$Res> {
-  _$ProjectFiltersModelCopyWithImpl(this._value, this._then);
+  _$ProjectFiltersModelCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ProjectFiltersModel _self;
+  final $Res Function(ProjectFiltersModel) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? status = null,
-    Object? type = null,
-    Object? format = null,
-    Object? kind = null,
-    Object? range = null,
-    Object? roles = null,
-    Object? subjectAreas = null,
-    Object? skills = null,
-    Object? companyId = freezed,
-  }) {
-    return _then(_value.copyWith(
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as List<ProjectStatus>,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      format: null == format
-          ? _value.format
-          : format // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      kind: null == kind
-          ? _value.kind
-          : kind // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      range: null == range
-          ? _value.range
-          : range // ignore: cast_nullable_to_non_nullable
-              as ProjectRangeModel,
-      roles: null == roles
-          ? _value.roles
-          : roles // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      subjectAreas: null == subjectAreas
-          ? _value.subjectAreas
-          : subjectAreas // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      skills: null == skills
-          ? _value.skills
-          : skills // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      companyId: freezed == companyId
-          ? _value.companyId
-          : companyId // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
-  }
+/// Create a copy of ProjectFiltersModel
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? status = null,Object? type = null,Object? format = null,Object? kind = null,Object? range = null,Object? roles = null,Object? subjectAreas = null,Object? skills = null,Object? companyId = freezed,}) {
+  return _then(ProjectFiltersModel(
+status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as List<ProjectStatus>,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,format: null == format ? _self.format : format // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,kind: null == kind ? _self.kind : kind // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,range: null == range ? _self.range : range // ignore: cast_nullable_to_non_nullable
+as ProjectRangeModel,roles: null == roles ? _self.roles : roles // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,subjectAreas: null == subjectAreas ? _self.subjectAreas : subjectAreas // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,skills: null == skills ? _self.skills : skills // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,companyId: freezed == companyId ? _self.companyId : companyId // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
+}
+/// Create a copy of ProjectFiltersModel
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ProjectRangeModelCopyWith<$Res> get range {
+  
+  return $ProjectRangeModelCopyWith<$Res>(_self.range, (value) {
+    return _then(_self.copyWith(range: value));
+  });
+}
+}
 
-  @override
-  @pragma('vm:prefer-inline')
-  $ProjectRangeModelCopyWith<$Res> get range {
-    return $ProjectRangeModelCopyWith<$Res>(_value.range, (value) {
-      return _then(_value.copyWith(range: value) as $Val);
-    });
-  }
+
+/// Adds pattern-matching-related methods to [ProjectFiltersModel].
+extension ProjectFiltersModelPatterns on ProjectFiltersModel {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ProjectFiltersModel value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ProjectFiltersModel() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ProjectFiltersModel value)  $default,){
+final _that = this;
+switch (_that) {
+case _ProjectFiltersModel():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ProjectFiltersModel value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ProjectFiltersModel() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( List<ProjectStatus> status,  List<FilterItemModel> type,  List<FilterItemModel> format,  List<FilterItemModel> kind,  ProjectRangeModel range,  List<FilterItemModel> roles,  List<FilterItemModel> subjectAreas,  List<FilterItemModel> skills,  String? companyId)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ProjectFiltersModel() when $default != null:
+return $default(_that.status,_that.type,_that.format,_that.kind,_that.range,_that.roles,_that.subjectAreas,_that.skills,_that.companyId);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( List<ProjectStatus> status,  List<FilterItemModel> type,  List<FilterItemModel> format,  List<FilterItemModel> kind,  ProjectRangeModel range,  List<FilterItemModel> roles,  List<FilterItemModel> subjectAreas,  List<FilterItemModel> skills,  String? companyId)  $default,) {final _that = this;
+switch (_that) {
+case _ProjectFiltersModel():
+return $default(_that.status,_that.type,_that.format,_that.kind,_that.range,_that.roles,_that.subjectAreas,_that.skills,_that.companyId);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( List<ProjectStatus> status,  List<FilterItemModel> type,  List<FilterItemModel> format,  List<FilterItemModel> kind,  ProjectRangeModel range,  List<FilterItemModel> roles,  List<FilterItemModel> subjectAreas,  List<FilterItemModel> skills,  String? companyId)?  $default,) {final _that = this;
+switch (_that) {
+case _ProjectFiltersModel() when $default != null:
+return $default(_that.status,_that.type,_that.format,_that.kind,_that.range,_that.roles,_that.subjectAreas,_that.skills,_that.companyId);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$ProjectFiltersModelImplCopyWith<$Res>
-    implements $ProjectFiltersModelCopyWith<$Res> {
-  factory _$$ProjectFiltersModelImplCopyWith(_$ProjectFiltersModelImpl value,
-          $Res Function(_$ProjectFiltersModelImpl) then) =
-      __$$ProjectFiltersModelImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {List<ProjectStatus> status,
-      List<FilterItemModel> type,
-      List<FilterItemModel> format,
-      List<FilterItemModel> kind,
-      ProjectRangeModel range,
-      List<FilterItemModel> roles,
-      List<FilterItemModel> subjectAreas,
-      List<FilterItemModel> skills,
-      String? companyId});
 
-  @override
-  $ProjectRangeModelCopyWith<$Res> get range;
+
+class _ProjectFiltersModel extends ProjectFiltersModel {
+  const _ProjectFiltersModel({this.status = const [], this.type = const [], this.format = const [], this.kind = const [], this.range = const ProjectRangeModel(), this.roles = const [], this.subjectAreas = const [], this.skills = const [], this.companyId}): super._();
+  
+
+/// Статус проекта
+@override@JsonKey() final  List<ProjectStatus> status;
+/// Тип проекта
+@override@JsonKey() final  List<FilterItemModel> type;
+/// Формат работы
+@override@JsonKey() final  List<FilterItemModel> format;
+/// Вид проекта
+@override@JsonKey() final  List<FilterItemModel> kind;
+@override@JsonKey() final  ProjectRangeModel range;
+@override@JsonKey() final  List<FilterItemModel> roles;
+/// Предметные области
+@override@JsonKey() final  List<FilterItemModel> subjectAreas;
+/// Навыки (Компетенции)
+@override@JsonKey() final  List<FilterItemModel> skills;
+/// Компания
+@override final  String? companyId;
+
+/// Create a copy of ProjectFiltersModel
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ProjectFiltersModelCopyWith<_ProjectFiltersModel> get copyWith => __$ProjectFiltersModelCopyWithImpl<_ProjectFiltersModel>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProjectFiltersModel&&const DeepCollectionEquality().equals(other.status, status)&&const DeepCollectionEquality().equals(other.type, type)&&const DeepCollectionEquality().equals(other.format, format)&&const DeepCollectionEquality().equals(other.kind, kind)&&(identical(other.range, range) || other.range == range)&&const DeepCollectionEquality().equals(other.roles, roles)&&const DeepCollectionEquality().equals(other.subjectAreas, subjectAreas)&&const DeepCollectionEquality().equals(other.skills, skills)&&(identical(other.companyId, companyId) || other.companyId == companyId));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(status),const DeepCollectionEquality().hash(type),const DeepCollectionEquality().hash(format),const DeepCollectionEquality().hash(kind),range,const DeepCollectionEquality().hash(roles),const DeepCollectionEquality().hash(subjectAreas),const DeepCollectionEquality().hash(skills),companyId);
+
+@override
+String toString() {
+  return 'ProjectFiltersModel(status: $status, type: $type, format: $format, kind: $kind, range: $range, roles: $roles, subjectAreas: $subjectAreas, skills: $skills, companyId: $companyId)';
+}
+
+
 }
 
 /// @nodoc
-class __$$ProjectFiltersModelImplCopyWithImpl<$Res>
-    extends _$ProjectFiltersModelCopyWithImpl<$Res, _$ProjectFiltersModelImpl>
-    implements _$$ProjectFiltersModelImplCopyWith<$Res> {
-  __$$ProjectFiltersModelImplCopyWithImpl(_$ProjectFiltersModelImpl _value,
-      $Res Function(_$ProjectFiltersModelImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$ProjectFiltersModelCopyWith<$Res> implements $ProjectFiltersModelCopyWith<$Res> {
+  factory _$ProjectFiltersModelCopyWith(_ProjectFiltersModel value, $Res Function(_ProjectFiltersModel) _then) = __$ProjectFiltersModelCopyWithImpl;
+@override @useResult
+$Res call({
+ List<ProjectStatus> status, List<FilterItemModel> type, List<FilterItemModel> format, List<FilterItemModel> kind, ProjectRangeModel range, List<FilterItemModel> roles, List<FilterItemModel> subjectAreas, List<FilterItemModel> skills, String? companyId
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? status = null,
-    Object? type = null,
-    Object? format = null,
-    Object? kind = null,
-    Object? range = null,
-    Object? roles = null,
-    Object? subjectAreas = null,
-    Object? skills = null,
-    Object? companyId = freezed,
-  }) {
-    return _then(_$ProjectFiltersModelImpl(
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as List<ProjectStatus>,
-      type: null == type
-          ? _value.type
-          : type // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      format: null == format
-          ? _value.format
-          : format // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      kind: null == kind
-          ? _value.kind
-          : kind // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      range: null == range
-          ? _value.range
-          : range // ignore: cast_nullable_to_non_nullable
-              as ProjectRangeModel,
-      roles: null == roles
-          ? _value.roles
-          : roles // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      subjectAreas: null == subjectAreas
-          ? _value.subjectAreas
-          : subjectAreas // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      skills: null == skills
-          ? _value.skills
-          : skills // ignore: cast_nullable_to_non_nullable
-              as List<FilterItemModel>,
-      companyId: freezed == companyId
-          ? _value.companyId
-          : companyId // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
-  }
+
+@override $ProjectRangeModelCopyWith<$Res> get range;
+
 }
-
 /// @nodoc
+class __$ProjectFiltersModelCopyWithImpl<$Res>
+    implements _$ProjectFiltersModelCopyWith<$Res> {
+  __$ProjectFiltersModelCopyWithImpl(this._self, this._then);
 
-class _$ProjectFiltersModelImpl extends _ProjectFiltersModel {
-  const _$ProjectFiltersModelImpl(
-      {this.status = const [],
-      this.type = const [],
-      this.format = const [],
-      this.kind = const [],
-      this.range = const ProjectRangeModel(),
-      this.roles = const [],
-      this.subjectAreas = const [],
-      this.skills = const [],
-      this.companyId})
-      : super._();
+  final _ProjectFiltersModel _self;
+  final $Res Function(_ProjectFiltersModel) _then;
 
-  /// Статус проекта
-  @override
-  @JsonKey()
-  final List<ProjectStatus> status;
-
-  /// Тип проекта
-  @override
-  @JsonKey()
-  final List<FilterItemModel> type;
-
-  /// Формат работы
-  @override
-  @JsonKey()
-  final List<FilterItemModel> format;
-
-  /// Вид проекта
-  @override
-  @JsonKey()
-  final List<FilterItemModel> kind;
-  @override
-  @JsonKey()
-  final ProjectRangeModel range;
-  @override
-  @JsonKey()
-  final List<FilterItemModel> roles;
-
-  /// Предметные области
-  @override
-  @JsonKey()
-  final List<FilterItemModel> subjectAreas;
-
-  /// Навыки (Компетенции)
-  @override
-  @JsonKey()
-  final List<FilterItemModel> skills;
-
-  /// Компания
-  @override
-  final String? companyId;
-
-  @override
-  String toString() {
-    return 'ProjectFiltersModel(status: $status, type: $type, format: $format, kind: $kind, range: $range, roles: $roles, subjectAreas: $subjectAreas, skills: $skills, companyId: $companyId)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ProjectFiltersModelImpl &&
-            const DeepCollectionEquality().equals(other.status, status) &&
-            const DeepCollectionEquality().equals(other.type, type) &&
-            const DeepCollectionEquality().equals(other.format, format) &&
-            const DeepCollectionEquality().equals(other.kind, kind) &&
-            (identical(other.range, range) || other.range == range) &&
-            const DeepCollectionEquality().equals(other.roles, roles) &&
-            const DeepCollectionEquality()
-                .equals(other.subjectAreas, subjectAreas) &&
-            const DeepCollectionEquality().equals(other.skills, skills) &&
-            (identical(other.companyId, companyId) ||
-                other.companyId == companyId));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      const DeepCollectionEquality().hash(status),
-      const DeepCollectionEquality().hash(type),
-      const DeepCollectionEquality().hash(format),
-      const DeepCollectionEquality().hash(kind),
-      range,
-      const DeepCollectionEquality().hash(roles),
-      const DeepCollectionEquality().hash(subjectAreas),
-      const DeepCollectionEquality().hash(skills),
-      companyId);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ProjectFiltersModelImplCopyWith<_$ProjectFiltersModelImpl> get copyWith =>
-      __$$ProjectFiltersModelImplCopyWithImpl<_$ProjectFiltersModelImpl>(
-          this, _$identity);
+/// Create a copy of ProjectFiltersModel
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? status = null,Object? type = null,Object? format = null,Object? kind = null,Object? range = null,Object? roles = null,Object? subjectAreas = null,Object? skills = null,Object? companyId = freezed,}) {
+  return _then(_ProjectFiltersModel(
+status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as List<ProjectStatus>,type: null == type ? _self.type : type // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,format: null == format ? _self.format : format // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,kind: null == kind ? _self.kind : kind // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,range: null == range ? _self.range : range // ignore: cast_nullable_to_non_nullable
+as ProjectRangeModel,roles: null == roles ? _self.roles : roles // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,subjectAreas: null == subjectAreas ? _self.subjectAreas : subjectAreas // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,skills: null == skills ? _self.skills : skills // ignore: cast_nullable_to_non_nullable
+as List<FilterItemModel>,companyId: freezed == companyId ? _self.companyId : companyId // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
 }
 
-abstract class _ProjectFiltersModel extends ProjectFiltersModel {
-  const factory _ProjectFiltersModel(
-      {final List<ProjectStatus> status,
-      final List<FilterItemModel> type,
-      final List<FilterItemModel> format,
-      final List<FilterItemModel> kind,
-      final ProjectRangeModel range,
-      final List<FilterItemModel> roles,
-      final List<FilterItemModel> subjectAreas,
-      final List<FilterItemModel> skills,
-      final String? companyId}) = _$ProjectFiltersModelImpl;
-  const _ProjectFiltersModel._() : super._();
-
-  @override
-
-  /// Статус проекта
-  List<ProjectStatus> get status;
-  @override
-
-  /// Тип проекта
-  List<FilterItemModel> get type;
-  @override
-
-  /// Формат работы
-  List<FilterItemModel> get format;
-  @override
-
-  /// Вид проекта
-  List<FilterItemModel> get kind;
-  @override
-  ProjectRangeModel get range;
-  @override
-  List<FilterItemModel> get roles;
-  @override
-
-  /// Предметные области
-  List<FilterItemModel> get subjectAreas;
-  @override
-
-  /// Навыки (Компетенции)
-  List<FilterItemModel> get skills;
-  @override
-
-  /// Компания
-  String? get companyId;
-  @override
-  @JsonKey(ignore: true)
-  _$$ProjectFiltersModelImplCopyWith<_$ProjectFiltersModelImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+/// Create a copy of ProjectFiltersModel
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ProjectRangeModelCopyWith<$Res> get range {
+  
+  return $ProjectRangeModelCopyWith<$Res>(_self.range, (value) {
+    return _then(_self.copyWith(range: value));
+  });
 }
+}
+
+// dart format on

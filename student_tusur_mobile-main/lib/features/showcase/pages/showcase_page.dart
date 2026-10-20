@@ -68,6 +68,7 @@ import 'package:marketplace/widgets/switch_button.dart';
 import 'package:marketplace/widgets/tabs.dart';
 import 'package:marketplace/widgets/two_column_text.dart';
 import 'package:storybook_flutter/storybook_flutter.dart';
+import 'package:auto_route/auto_route.dart';
 
 part 'attendance_showcase_page.dart';
 part 'competencies_showcase_page.dart';
@@ -82,6 +83,7 @@ part 'reports_showcase_page.dart';
 part 'reviews_showcase_page.dart';
 part 'showcase_lorem_ext.dart';
 
+@RoutePage()
 class ShowcasePage extends StatelessWidget {
   const ShowcasePage({super.key});
 

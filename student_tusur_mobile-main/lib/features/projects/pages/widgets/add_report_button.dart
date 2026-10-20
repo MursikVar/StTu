@@ -60,7 +60,7 @@ class _AddReportButton extends StatelessWidget {
       final selected =
           availableProjectReports.firstWhereOrNull((e) => e.id == project.id);
 
-      context.pushRoute(AddReportRoute(
+      context.router.push(AddReportRoute(
         available: availableProjectReports,
         selectedProject: selected,
         onSaved: (report) => bloc.add(ProjectDetailsEvent.reportAdded(report)),

@@ -6,7 +6,7 @@ import 'semester_model.dart';
 part 'curriculum_model.freezed.dart';
 
 @freezed
-class CurriculumModel with _$CurriculumModel {
+abstract class CurriculumModel with _$CurriculumModel {
   const factory CurriculumModel({
     required List<SemesterCourseModel> semesters,
     required String curriculumUrl,

@@ -21,12 +21,14 @@ import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 import 'package:marketplace/widgets/tagged_text.dart';
+import 'package:auto_route/auto_route.dart';
 
 part 'widgets/project_select_sliver.dart';
 part 'widgets/report_info.dart';
 part 'widgets/reports_list_sliver.dart';
 part 'widgets/reports_no_content.dart';
 
+@RoutePage()
 class ReportsPage extends StatelessWidget {
   const ReportsPage({super.key});
 
@@ -99,7 +101,7 @@ class ReportsPage extends StatelessWidget {
   void _onAttachReport(BuildContext context) {
     final state = context.read<ReportsBloc>().state;
 
-    context.pushRoute(AddReportRoute(
+    context.router.push(AddReportRoute(
       available: state.availableToAddProjects,
       onSaved: (ReportModel report) {
         context.read<ReportsBloc>().add(ReportsEvent.added(report));

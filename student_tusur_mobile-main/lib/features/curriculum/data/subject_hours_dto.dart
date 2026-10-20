@@ -4,7 +4,7 @@ part 'subject_hours_dto.freezed.dart';
 part 'subject_hours_dto.g.dart';
 
 @Freezed(toJson: false)
-class SubjectHoursDto with _$SubjectHoursDto {
+abstract class SubjectHoursDto with _$SubjectHoursDto {
   const factory SubjectHoursDto({
     required String kind,
     required String title,

@@ -7,7 +7,7 @@ import 'employee.dart';
 part 'department_details.freezed.dart';
 
 @freezed
-class DepartmentDetailsModel with _$DepartmentDetailsModel {
+abstract class DepartmentDetailsModel with _$DepartmentDetailsModel {
   const factory DepartmentDetailsModel({
     required String id,
     required String title,

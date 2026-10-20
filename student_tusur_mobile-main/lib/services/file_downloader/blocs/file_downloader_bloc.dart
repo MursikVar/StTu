@@ -18,27 +18,30 @@ part 'file_downloader_bloc.freezed.dart';
 part 'file_downloader_event.dart';
 part 'file_downloader_state.dart';
 
+// Глобальная функция callback для flutter_downloader
+// Внимание: status передается как int из фонового изолята!
+@pragma('vm:entry-point')
+void downloadCallback(
+  String id,
+  int status,
+  int progress,
+) {
+  final sendPort = IsolateNameServer.lookupPortByName(FileDownloader.portName);
+  if (sendPort != null) {
+    sendPort.send([id, status, progress]);
+  }
+}
+
 @lazySingleton
 class FileDownloader extends Bloc<FileDownloaderEvent, FileDownloaderState> {
-  static const portName = 'downloader_send_port';
+  static const String portName = 'downloader_send_port';
   final ReceivePort _port = ReceivePort();
 
   static void dispose() => IsolateNameServer.removePortNameMapping(portName);
 
-  @pragma('vm:entry-point')
-  static void downloadCallback(
-    String id,
-    DownloadTaskStatus status,
-    int progress,
-  ) {
-    IsolateNameServer.lookupPortByName(portName)!.send([
-      id,
-      status,
-      progress,
-    ]);
-  }
-
   FileDownloader() : super(const FileDownloaderState({}, null)) {
+    // Безопасная перерегистрация порта
+    IsolateNameServer.removePortNameMapping(portName);
     IsolateNameServer.registerPortWithName(_port.sendPort, portName);
 
     if (Platform.isAndroid || Platform.isIOS) {
@@ -46,8 +49,16 @@ class FileDownloader extends Bloc<FileDownloaderEvent, FileDownloaderState> {
     }
 
     _port.listen((dynamic data) {
-      final event =
-          DownloadProgress(taskId: data[0], status: data[1], progress: data[2]);
+      final statusRaw = data[1];
+      final status = statusRaw is int 
+          ? DownloadTaskStatus.fromInt(statusRaw) 
+          : statusRaw as DownloadTaskStatus;
+
+      final event = DownloadProgress(
+        taskId: data[0] as String,
+        status: status,
+        progress: data[2] as int,
+      );
       add(FileDownloaderEvent.updated(event));
     });
 
@@ -66,8 +77,9 @@ class FileDownloader extends Bloc<FileDownloaderEvent, FileDownloaderState> {
     final links = Map.of(state.links);
     final DownloadProgress data = event.data;
 
-    final link =
-        links.entries.firstWhereOrNull((e) => e.value.taskId == data.taskId);
+    final link = links.entries.firstWhereOrNull(
+      (e) => e.value.taskId == data.taskId,
+    );
 
     if (link != null) {
       links[link.key] = link.value.copyWith(
@@ -99,20 +111,23 @@ class FileDownloader extends Bloc<FileDownloaderEvent, FileDownloaderState> {
       links.remove(url);
     }
 
-    final filename =
-        event.filename ?? Uri.decodeFull(url.split('/').lastOrElse(''));
+    final filename = event.filename ?? Uri.decodeFull(url.split('/').lastOrElse(''));
 
     final dir = await _getDownloadDir();
-    final accessToken =
-        inject<AuthenticationRepository>().currentSession?.accessToken;
-    final taskId = (await FlutterDownloader.enqueue(
+    final accessToken = inject<AuthenticationRepository>().currentSession?.accessToken;
+
+    final taskId = await FlutterDownloader.enqueue(
       url: url,
       savedDir: dir,
       fileName: filename,
       headers: {
-        HttpHeaders.authorizationHeader: 'Bearer ${accessToken}',
+        HttpHeaders.authorizationHeader: 'Bearer ${accessToken ?? ''}',
       },
-    ))!;
+    );
+
+    if (taskId == null) {
+      return;
+    }
 
     links[url] = DownloadProgress(
       taskId: taskId,
@@ -125,15 +140,20 @@ class FileDownloader extends Bloc<FileDownloaderEvent, FileDownloaderState> {
   }
 
   Future<String> _getDownloadDir() async {
-    final Directory directory = Platform.isAndroid
-        ? (await path.getExternalStorageDirectory())!
-        : await path.getApplicationDocumentsDirectory();
+    Directory? directory;
+    
+    if (Platform.isAndroid) {
+      directory = await path.getExternalStorageDirectory();
+    }
+    
+    // Безопасный фоллбек, если getExternalStorageDirectory вернул null
+    directory ??= await path.getApplicationDocumentsDirectory();
 
     final dirPath = '${directory.path}/Download';
     final savedDir = Directory(dirPath);
 
     if (!await savedDir.exists()) {
-      await savedDir.create();
+      await savedDir.create(recursive: true);
     }
 
     return savedDir.path;

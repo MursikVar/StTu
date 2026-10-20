@@ -47,7 +47,7 @@ class SubjectCard extends StatelessWidget {
     return BaseCard.shadow(
       padding: const EdgeInsets.all(24).sp,
       onPressed:
-          isLoading ? null : () => context.pushRoute(SubjectRoute(id: id)),
+          isLoading ? null : () => context.router.push(SubjectRoute(id: id)),
       child: Loader(
         isLoading: isLoading,
         child: Column(

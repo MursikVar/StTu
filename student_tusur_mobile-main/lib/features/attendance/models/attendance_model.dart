@@ -8,7 +8,7 @@ import 'missed_class_model.dart';
 part 'attendance_model.freezed.dart';
 
 @freezed
-class AttendanceModel with _$AttendanceModel {
+abstract class AttendanceModel with _$AttendanceModel {
   const factory AttendanceModel({
     required List<SemesterYearModel> semesters,
     required List<DayAttendanceModel> days,

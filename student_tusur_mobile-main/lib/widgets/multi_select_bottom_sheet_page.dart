@@ -36,31 +36,32 @@ class MultiSelectBottomSheetPage<T> extends StatefulWidget {
   });
 
   static void open<T>({
-    required BuildContext context,
-    required String title,
-    required String searchHintText,
-    required List<T> items,
-    required List<T> selectedItems,
-    required String Function(T item) itemName,
-    ValueChanged<List<T>>? onSave,
-    ValueChanged<List<T>>? onSelected,
-    String? saveButtonText,
-  }) {
-    Navigator.of(context, rootNavigator: true).push(
-      AppRouter.bottomSheetDraggable(
-        context,
-        MultiSelectBottomSheetPage<T>(
-          title: title,
-          searchHintText: searchHintText,
-          items: items,
-          saveButtonText: saveButtonText,
-          selectedItems: selectedItems,
-          itemName: itemName,
-          onSave: onSave,
-        ),
+  required BuildContext context,
+  required String title,
+  required String searchHintText,
+  required List<T> items,
+  required List<T> selectedItems,
+  required String Function(T item) itemName,
+  ValueChanged<List<T>>? onSave,
+  ValueChanged<List<T>>? onSelected,
+  String? saveButtonText,
+}) {
+  Navigator.of(context, rootNavigator: true).push(
+    AppRouter.bottomSheetDraggableShrink(
+      context,
+      MultiSelectBottomSheetPage<T>(
+        title: title,
+        searchHintText: searchHintText,
+        items: items,
+        saveButtonText: saveButtonText,
+        selectedItems: selectedItems,
+        itemName: itemName,
+        onSave: onSave,
       ),
-    );
-  }
+      const RouteSettings(name: 'multi_select_bottom_sheet'),
+    ),
+  );
+}
 
   @override
   State<MultiSelectBottomSheetPage<T>> createState() =>

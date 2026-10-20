@@ -18,6 +18,7 @@ import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 
+@RoutePage()
 class AcademicPerformancePage extends StatelessWidget {
   const AcademicPerformancePage({
     super.key,
@@ -39,7 +40,7 @@ class AcademicPerformancePage extends StatelessWidget {
                 state.maybeWhen<Widget>(
                   success: (_, __, average) => IconButton(
                     onPressed: () {
-                      context.pushRoute(AcademicPerformanceChartRoute(
+                      context.router.push(AcademicPerformanceChartRoute(
                           averageGrade: average.toString()));
                     },
                     icon: const Icon(AppIcons.chart),

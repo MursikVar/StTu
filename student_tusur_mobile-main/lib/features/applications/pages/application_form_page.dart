@@ -10,7 +10,9 @@ import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/app_snackbar.dart';
 import 'package:marketplace/widgets/select.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class ApplicationFormPage extends StatefulWidget {
   final List<ProjectRoleModel> availableRoles;
   final void Function() onSubmitted;

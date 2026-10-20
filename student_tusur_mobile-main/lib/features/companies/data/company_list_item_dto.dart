@@ -7,7 +7,7 @@ part 'company_list_item_dto.freezed.dart';
 part 'company_list_item_dto.g.dart';
 
 @freezed
-class CompanyListItemDto with _$CompanyListItemDto {
+abstract class CompanyListItemDto with _$CompanyListItemDto {
   const factory CompanyListItemDto({
     required int id,
     required String name,

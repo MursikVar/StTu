@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'student_report_dto.dart';
@@ -9,343 +9,363 @@ part of 'student_report_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-StudentReportDto _$StudentReportDtoFromJson(Map<String, dynamic> json) {
-  return _StudentReportDto.fromJson(json);
-}
 
 /// @nodoc
 mixin _$StudentReportDto {
-  int get id => throw _privateConstructorUsedError;
-  String get filename => throw _privateConstructorUsedError;
-  String get fileUrl => throw _privateConstructorUsedError;
-  bool get isAccepted => throw _privateConstructorUsedError;
-  DateTime get updatedAt => throw _privateConstructorUsedError;
-  ReportProjectDto? get project => throw _privateConstructorUsedError;
-  ReportPeriodDto? get projectReportPeriod =>
-      throw _privateConstructorUsedError;
-  ValueDto? get role => throw _privateConstructorUsedError;
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $StudentReportDtoCopyWith<StudentReportDto> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get id; String get filename; String get fileUrl; bool get isAccepted; DateTime get updatedAt; ReportProjectDto? get project; ReportPeriodDto? get projectReportPeriod; ValueDto? get role;
+/// Create a copy of StudentReportDto
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$StudentReportDtoCopyWith<StudentReportDto> get copyWith => _$StudentReportDtoCopyWithImpl<StudentReportDto>(this as StudentReportDto, _$identity);
+
+  /// Serializes this StudentReportDto to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is StudentReportDto&&(identical(other.id, id) || other.id == id)&&(identical(other.filename, filename) || other.filename == filename)&&(identical(other.fileUrl, fileUrl) || other.fileUrl == fileUrl)&&(identical(other.isAccepted, isAccepted) || other.isAccepted == isAccepted)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.project, project) || other.project == project)&&(identical(other.projectReportPeriod, projectReportPeriod) || other.projectReportPeriod == projectReportPeriod)&&(identical(other.role, role) || other.role == role));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,filename,fileUrl,isAccepted,updatedAt,project,projectReportPeriod,role);
+
+@override
+String toString() {
+  return 'StudentReportDto(id: $id, filename: $filename, fileUrl: $fileUrl, isAccepted: $isAccepted, updatedAt: $updatedAt, project: $project, projectReportPeriod: $projectReportPeriod, role: $role)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $StudentReportDtoCopyWith<$Res> {
-  factory $StudentReportDtoCopyWith(
-          StudentReportDto value, $Res Function(StudentReportDto) then) =
-      _$StudentReportDtoCopyWithImpl<$Res, StudentReportDto>;
-  @useResult
-  $Res call(
-      {int id,
-      String filename,
-      String fileUrl,
-      bool isAccepted,
-      DateTime updatedAt,
-      ReportProjectDto? project,
-      ReportPeriodDto? projectReportPeriod,
-      ValueDto? role});
+abstract mixin class $StudentReportDtoCopyWith<$Res>  {
+  factory $StudentReportDtoCopyWith(StudentReportDto value, $Res Function(StudentReportDto) _then) = _$StudentReportDtoCopyWithImpl;
+@useResult
+$Res call({
+ int id, String filename, String fileUrl, bool isAccepted, DateTime updatedAt, ReportProjectDto? project, ReportPeriodDto? projectReportPeriod, ValueDto? role
+});
 
-  $ReportProjectDtoCopyWith<$Res>? get project;
-  $ReportPeriodDtoCopyWith<$Res>? get projectReportPeriod;
-  $ValueDtoCopyWith<$Res>? get role;
+
+$ReportProjectDtoCopyWith<$Res>? get project;$ReportPeriodDtoCopyWith<$Res>? get projectReportPeriod;$ValueDtoCopyWith<$Res>? get role;
+
 }
-
 /// @nodoc
-class _$StudentReportDtoCopyWithImpl<$Res, $Val extends StudentReportDto>
+class _$StudentReportDtoCopyWithImpl<$Res>
     implements $StudentReportDtoCopyWith<$Res> {
-  _$StudentReportDtoCopyWithImpl(this._value, this._then);
+  _$StudentReportDtoCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final StudentReportDto _self;
+  final $Res Function(StudentReportDto) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? filename = null,
-    Object? fileUrl = null,
-    Object? isAccepted = null,
-    Object? updatedAt = null,
-    Object? project = freezed,
-    Object? projectReportPeriod = freezed,
-    Object? role = freezed,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      filename: null == filename
-          ? _value.filename
-          : filename // ignore: cast_nullable_to_non_nullable
-              as String,
-      fileUrl: null == fileUrl
-          ? _value.fileUrl
-          : fileUrl // ignore: cast_nullable_to_non_nullable
-              as String,
-      isAccepted: null == isAccepted
-          ? _value.isAccepted
-          : isAccepted // ignore: cast_nullable_to_non_nullable
-              as bool,
-      updatedAt: null == updatedAt
-          ? _value.updatedAt
-          : updatedAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      project: freezed == project
-          ? _value.project
-          : project // ignore: cast_nullable_to_non_nullable
-              as ReportProjectDto?,
-      projectReportPeriod: freezed == projectReportPeriod
-          ? _value.projectReportPeriod
-          : projectReportPeriod // ignore: cast_nullable_to_non_nullable
-              as ReportPeriodDto?,
-      role: freezed == role
-          ? _value.role
-          : role // ignore: cast_nullable_to_non_nullable
-              as ValueDto?,
-    ) as $Val);
+/// Create a copy of StudentReportDto
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? filename = null,Object? fileUrl = null,Object? isAccepted = null,Object? updatedAt = null,Object? project = freezed,Object? projectReportPeriod = freezed,Object? role = freezed,}) {
+  return _then(StudentReportDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,filename: null == filename ? _self.filename : filename // ignore: cast_nullable_to_non_nullable
+as String,fileUrl: null == fileUrl ? _self.fileUrl : fileUrl // ignore: cast_nullable_to_non_nullable
+as String,isAccepted: null == isAccepted ? _self.isAccepted : isAccepted // ignore: cast_nullable_to_non_nullable
+as bool,updatedAt: null == updatedAt ? _self.updatedAt : updatedAt // ignore: cast_nullable_to_non_nullable
+as DateTime,project: freezed == project ? _self.project : project // ignore: cast_nullable_to_non_nullable
+as ReportProjectDto?,projectReportPeriod: freezed == projectReportPeriod ? _self.projectReportPeriod : projectReportPeriod // ignore: cast_nullable_to_non_nullable
+as ReportPeriodDto?,role: freezed == role ? _self.role : role // ignore: cast_nullable_to_non_nullable
+as ValueDto?,
+  ));
+}
+/// Create a copy of StudentReportDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReportProjectDtoCopyWith<$Res>? get project {
+    if (_self.project == null) {
+    return null;
   }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $ReportProjectDtoCopyWith<$Res>? get project {
-    if (_value.project == null) {
-      return null;
-    }
-
-    return $ReportProjectDtoCopyWith<$Res>(_value.project!, (value) {
-      return _then(_value.copyWith(project: value) as $Val);
-    });
+  return $ReportProjectDtoCopyWith<$Res>(_self.project!, (value) {
+    return _then(_self.copyWith(project: value));
+  });
+}/// Create a copy of StudentReportDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReportPeriodDtoCopyWith<$Res>? get projectReportPeriod {
+    if (_self.projectReportPeriod == null) {
+    return null;
   }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $ReportPeriodDtoCopyWith<$Res>? get projectReportPeriod {
-    if (_value.projectReportPeriod == null) {
-      return null;
-    }
-
-    return $ReportPeriodDtoCopyWith<$Res>(_value.projectReportPeriod!, (value) {
-      return _then(_value.copyWith(projectReportPeriod: value) as $Val);
-    });
+  return $ReportPeriodDtoCopyWith<$Res>(_self.projectReportPeriod!, (value) {
+    return _then(_self.copyWith(projectReportPeriod: value));
+  });
+}/// Create a copy of StudentReportDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ValueDtoCopyWith<$Res>? get role {
+    if (_self.role == null) {
+    return null;
   }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $ValueDtoCopyWith<$Res>? get role {
-    if (_value.role == null) {
-      return null;
-    }
-
-    return $ValueDtoCopyWith<$Res>(_value.role!, (value) {
-      return _then(_value.copyWith(role: value) as $Val);
-    });
-  }
+  return $ValueDtoCopyWith<$Res>(_self.role!, (value) {
+    return _then(_self.copyWith(role: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$StudentReportDtoImplCopyWith<$Res>
-    implements $StudentReportDtoCopyWith<$Res> {
-  factory _$$StudentReportDtoImplCopyWith(_$StudentReportDtoImpl value,
-          $Res Function(_$StudentReportDtoImpl) then) =
-      __$$StudentReportDtoImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {int id,
-      String filename,
-      String fileUrl,
-      bool isAccepted,
-      DateTime updatedAt,
-      ReportProjectDto? project,
-      ReportPeriodDto? projectReportPeriod,
-      ValueDto? role});
 
-  @override
-  $ReportProjectDtoCopyWith<$Res>? get project;
-  @override
-  $ReportPeriodDtoCopyWith<$Res>? get projectReportPeriod;
-  @override
-  $ValueDtoCopyWith<$Res>? get role;
+/// Adds pattern-matching-related methods to [StudentReportDto].
+extension StudentReportDtoPatterns on StudentReportDto {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _StudentReportDto value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _StudentReportDto() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _StudentReportDto value)  $default,){
+final _that = this;
+switch (_that) {
+case _StudentReportDto():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _StudentReportDto value)?  $default,){
+final _that = this;
+switch (_that) {
+case _StudentReportDto() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String filename,  String fileUrl,  bool isAccepted,  DateTime updatedAt,  ReportProjectDto? project,  ReportPeriodDto? projectReportPeriod,  ValueDto? role)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _StudentReportDto() when $default != null:
+return $default(_that.id,_that.filename,_that.fileUrl,_that.isAccepted,_that.updatedAt,_that.project,_that.projectReportPeriod,_that.role);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String filename,  String fileUrl,  bool isAccepted,  DateTime updatedAt,  ReportProjectDto? project,  ReportPeriodDto? projectReportPeriod,  ValueDto? role)  $default,) {final _that = this;
+switch (_that) {
+case _StudentReportDto():
+return $default(_that.id,_that.filename,_that.fileUrl,_that.isAccepted,_that.updatedAt,_that.project,_that.projectReportPeriod,_that.role);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String filename,  String fileUrl,  bool isAccepted,  DateTime updatedAt,  ReportProjectDto? project,  ReportPeriodDto? projectReportPeriod,  ValueDto? role)?  $default,) {final _that = this;
+switch (_that) {
+case _StudentReportDto() when $default != null:
+return $default(_that.id,_that.filename,_that.fileUrl,_that.isAccepted,_that.updatedAt,_that.project,_that.projectReportPeriod,_that.role);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$StudentReportDtoImplCopyWithImpl<$Res>
-    extends _$StudentReportDtoCopyWithImpl<$Res, _$StudentReportDtoImpl>
-    implements _$$StudentReportDtoImplCopyWith<$Res> {
-  __$$StudentReportDtoImplCopyWithImpl(_$StudentReportDtoImpl _value,
-      $Res Function(_$StudentReportDtoImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? filename = null,
-    Object? fileUrl = null,
-    Object? isAccepted = null,
-    Object? updatedAt = null,
-    Object? project = freezed,
-    Object? projectReportPeriod = freezed,
-    Object? role = freezed,
-  }) {
-    return _then(_$StudentReportDtoImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      filename: null == filename
-          ? _value.filename
-          : filename // ignore: cast_nullable_to_non_nullable
-              as String,
-      fileUrl: null == fileUrl
-          ? _value.fileUrl
-          : fileUrl // ignore: cast_nullable_to_non_nullable
-              as String,
-      isAccepted: null == isAccepted
-          ? _value.isAccepted
-          : isAccepted // ignore: cast_nullable_to_non_nullable
-              as bool,
-      updatedAt: null == updatedAt
-          ? _value.updatedAt
-          : updatedAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      project: freezed == project
-          ? _value.project
-          : project // ignore: cast_nullable_to_non_nullable
-              as ReportProjectDto?,
-      projectReportPeriod: freezed == projectReportPeriod
-          ? _value.projectReportPeriod
-          : projectReportPeriod // ignore: cast_nullable_to_non_nullable
-              as ReportPeriodDto?,
-      role: freezed == role
-          ? _value.role
-          : role // ignore: cast_nullable_to_non_nullable
-              as ValueDto?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$StudentReportDtoImpl extends _StudentReportDto {
-  const _$StudentReportDtoImpl(
-      {required this.id,
-      required this.filename,
-      required this.fileUrl,
-      required this.isAccepted,
-      required this.updatedAt,
-      this.project,
-      this.projectReportPeriod,
-      this.role})
-      : super._();
 
-  factory _$StudentReportDtoImpl.fromJson(Map<String, dynamic> json) =>
-      _$$StudentReportDtoImplFromJson(json);
+class _StudentReportDto extends StudentReportDto {
+  const _StudentReportDto({required this.id, required this.filename, required this.fileUrl, required this.isAccepted, required this.updatedAt, this.project, this.projectReportPeriod, this.role}): super._();
+  factory _StudentReportDto.fromJson(Map<String, dynamic> json) => _$StudentReportDtoFromJson(json);
 
-  @override
-  final int id;
-  @override
-  final String filename;
-  @override
-  final String fileUrl;
-  @override
-  final bool isAccepted;
-  @override
-  final DateTime updatedAt;
-  @override
-  final ReportProjectDto? project;
-  @override
-  final ReportPeriodDto? projectReportPeriod;
-  @override
-  final ValueDto? role;
+@override final  int id;
+@override final  String filename;
+@override final  String fileUrl;
+@override final  bool isAccepted;
+@override final  DateTime updatedAt;
+@override final  ReportProjectDto? project;
+@override final  ReportPeriodDto? projectReportPeriod;
+@override final  ValueDto? role;
 
-  @override
-  String toString() {
-    return 'StudentReportDto(id: $id, filename: $filename, fileUrl: $fileUrl, isAccepted: $isAccepted, updatedAt: $updatedAt, project: $project, projectReportPeriod: $projectReportPeriod, role: $role)';
-  }
+/// Create a copy of StudentReportDto
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$StudentReportDtoCopyWith<_StudentReportDto> get copyWith => __$StudentReportDtoCopyWithImpl<_StudentReportDto>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$StudentReportDtoImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.filename, filename) ||
-                other.filename == filename) &&
-            (identical(other.fileUrl, fileUrl) || other.fileUrl == fileUrl) &&
-            (identical(other.isAccepted, isAccepted) ||
-                other.isAccepted == isAccepted) &&
-            (identical(other.updatedAt, updatedAt) ||
-                other.updatedAt == updatedAt) &&
-            (identical(other.project, project) || other.project == project) &&
-            (identical(other.projectReportPeriod, projectReportPeriod) ||
-                other.projectReportPeriod == projectReportPeriod) &&
-            (identical(other.role, role) || other.role == role));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(runtimeType, id, filename, fileUrl,
-      isAccepted, updatedAt, project, projectReportPeriod, role);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$StudentReportDtoImplCopyWith<_$StudentReportDtoImpl> get copyWith =>
-      __$$StudentReportDtoImplCopyWithImpl<_$StudentReportDtoImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$StudentReportDtoImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$StudentReportDtoToJson(this, );
 }
 
-abstract class _StudentReportDto extends StudentReportDto {
-  const factory _StudentReportDto(
-      {required final int id,
-      required final String filename,
-      required final String fileUrl,
-      required final bool isAccepted,
-      required final DateTime updatedAt,
-      final ReportProjectDto? project,
-      final ReportPeriodDto? projectReportPeriod,
-      final ValueDto? role}) = _$StudentReportDtoImpl;
-  const _StudentReportDto._() : super._();
-
-  factory _StudentReportDto.fromJson(Map<String, dynamic> json) =
-      _$StudentReportDtoImpl.fromJson;
-
-  @override
-  int get id;
-  @override
-  String get filename;
-  @override
-  String get fileUrl;
-  @override
-  bool get isAccepted;
-  @override
-  DateTime get updatedAt;
-  @override
-  ReportProjectDto? get project;
-  @override
-  ReportPeriodDto? get projectReportPeriod;
-  @override
-  ValueDto? get role;
-  @override
-  @JsonKey(ignore: true)
-  _$$StudentReportDtoImplCopyWith<_$StudentReportDtoImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _StudentReportDto&&(identical(other.id, id) || other.id == id)&&(identical(other.filename, filename) || other.filename == filename)&&(identical(other.fileUrl, fileUrl) || other.fileUrl == fileUrl)&&(identical(other.isAccepted, isAccepted) || other.isAccepted == isAccepted)&&(identical(other.updatedAt, updatedAt) || other.updatedAt == updatedAt)&&(identical(other.project, project) || other.project == project)&&(identical(other.projectReportPeriod, projectReportPeriod) || other.projectReportPeriod == projectReportPeriod)&&(identical(other.role, role) || other.role == role));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,filename,fileUrl,isAccepted,updatedAt,project,projectReportPeriod,role);
+
+@override
+String toString() {
+  return 'StudentReportDto(id: $id, filename: $filename, fileUrl: $fileUrl, isAccepted: $isAccepted, updatedAt: $updatedAt, project: $project, projectReportPeriod: $projectReportPeriod, role: $role)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$StudentReportDtoCopyWith<$Res> implements $StudentReportDtoCopyWith<$Res> {
+  factory _$StudentReportDtoCopyWith(_StudentReportDto value, $Res Function(_StudentReportDto) _then) = __$StudentReportDtoCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, String filename, String fileUrl, bool isAccepted, DateTime updatedAt, ReportProjectDto? project, ReportPeriodDto? projectReportPeriod, ValueDto? role
+});
+
+
+@override $ReportProjectDtoCopyWith<$Res>? get project;@override $ReportPeriodDtoCopyWith<$Res>? get projectReportPeriod;@override $ValueDtoCopyWith<$Res>? get role;
+
+}
+/// @nodoc
+class __$StudentReportDtoCopyWithImpl<$Res>
+    implements _$StudentReportDtoCopyWith<$Res> {
+  __$StudentReportDtoCopyWithImpl(this._self, this._then);
+
+  final _StudentReportDto _self;
+  final $Res Function(_StudentReportDto) _then;
+
+/// Create a copy of StudentReportDto
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? filename = null,Object? fileUrl = null,Object? isAccepted = null,Object? updatedAt = null,Object? project = freezed,Object? projectReportPeriod = freezed,Object? role = freezed,}) {
+  return _then(_StudentReportDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,filename: null == filename ? _self.filename : filename // ignore: cast_nullable_to_non_nullable
+as String,fileUrl: null == fileUrl ? _self.fileUrl : fileUrl // ignore: cast_nullable_to_non_nullable
+as String,isAccepted: null == isAccepted ? _self.isAccepted : isAccepted // ignore: cast_nullable_to_non_nullable
+as bool,updatedAt: null == updatedAt ? _self.updatedAt : updatedAt // ignore: cast_nullable_to_non_nullable
+as DateTime,project: freezed == project ? _self.project : project // ignore: cast_nullable_to_non_nullable
+as ReportProjectDto?,projectReportPeriod: freezed == projectReportPeriod ? _self.projectReportPeriod : projectReportPeriod // ignore: cast_nullable_to_non_nullable
+as ReportPeriodDto?,role: freezed == role ? _self.role : role // ignore: cast_nullable_to_non_nullable
+as ValueDto?,
+  ));
+}
+
+/// Create a copy of StudentReportDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReportProjectDtoCopyWith<$Res>? get project {
+    if (_self.project == null) {
+    return null;
+  }
+
+  return $ReportProjectDtoCopyWith<$Res>(_self.project!, (value) {
+    return _then(_self.copyWith(project: value));
+  });
+}/// Create a copy of StudentReportDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ReportPeriodDtoCopyWith<$Res>? get projectReportPeriod {
+    if (_self.projectReportPeriod == null) {
+    return null;
+  }
+
+  return $ReportPeriodDtoCopyWith<$Res>(_self.projectReportPeriod!, (value) {
+    return _then(_self.copyWith(projectReportPeriod: value));
+  });
+}/// Create a copy of StudentReportDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ValueDtoCopyWith<$Res>? get role {
+    if (_self.role == null) {
+    return null;
+  }
+
+  return $ValueDtoCopyWith<$Res>(_self.role!, (value) {
+    return _then(_self.copyWith(role: value));
+  });
+}
+}
+
+// dart format on

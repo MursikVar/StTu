@@ -1,7 +1,7 @@
 part of 'media_bloc.dart';
 
 @Freezed(makeCollectionsUnmodifiable: false)
-class MediaState extends InfiniteListState<MediaModel> with _$MediaState {
+abstract class MediaState extends InfiniteListState<MediaModel> with _$MediaState {
   const factory MediaState({
     @Default(0) int page,
     required List<MediaModel> items,

@@ -5,7 +5,9 @@ import 'package:marketplace/features/curriculum/pages/widgets/semester_summary.d
 import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class SubjectSizePage extends StatelessWidget {
   final List<SubjectRangeOfWorkModel> rangeOfWork;
 

@@ -4,8 +4,8 @@ import 'package:marketplace/shared/models/filter_item_model.dart';
 
 part 'invitation_filter_model.freezed.dart';
 
-@Freezed()
-class InvitationFilterModel with _$InvitationFilterModel {
+@freezed
+abstract class InvitationFilterModel with _$InvitationFilterModel {
   static const InvitationFilterModel empty = InvitationFilterModel();
 
   const factory InvitationFilterModel({

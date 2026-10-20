@@ -16,7 +16,9 @@ import 'package:marketplace/widgets/no_implicit_scroll_physics.dart';
 import 'package:marketplace/widgets/paginator.dart';
 import 'package:marketplace/widgets/search.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class CompaniesPage extends StatefulWidget {
   const CompaniesPage({super.key});
 
@@ -138,11 +140,12 @@ class _CompaniesPageState extends State<CompaniesPage> {
   }
 
   void _onFilter(BuildContext context) {
-    Navigator.of(context, rootNavigator: true).push(
-      AppRouter.bottomSheetDraggable(
-        context,
-        CompanyFilters(bloc: context.read()),
-      ),
-    );
-  }
+  Navigator.of(context, rootNavigator: true).push(
+    AppRouter.bottomSheetDraggableShrink(
+      context,
+      CompanyFilters(bloc: context.read()),
+      const RouteSettings(name: 'company_filters'),
+    ),
+  );
+}
 }

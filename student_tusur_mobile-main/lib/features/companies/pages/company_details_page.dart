@@ -17,6 +17,7 @@ import 'package:marketplace/widgets/error_placeholder.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 
+@RoutePage()
 class CompanyDetailsPage extends StatefulWidget {
   final String id;
 
@@ -170,7 +171,7 @@ class _CompanyDetailsPageState extends State<CompanyDetailsPage> {
                     padding: const EdgeInsets.symmetric(horizontal: 16).r,
                     child: Button(
                       theme: context.theme.buttonSecondaryLarge,
-                      onPressed: () => context.pushRoute(ProjectsRoute(
+                      onPressed: () => context.router.push(ProjectsRoute(
                         companyId: widget.id,
                         companyTitle: company.title,
                       )),

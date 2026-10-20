@@ -3,7 +3,7 @@ part of 'invitations_bloc.dart';
 const _kEmptyFilter = InvitationFilterModel.empty;
 
 @freezed
-class InvitationsState extends InfiniteListState<InvitationModel>
+abstract class InvitationsState extends InfiniteListState<InvitationModel>
     with _$InvitationsState {
   const InvitationsState._();
   const factory InvitationsState({

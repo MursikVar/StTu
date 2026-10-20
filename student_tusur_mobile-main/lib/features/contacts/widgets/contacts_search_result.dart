@@ -76,7 +76,7 @@ class ContactsSearchResultSliver extends StatelessWidget {
                   final contact = result[index];
                   return ContactCard(
                     contact: contact,
-                    onPressed: () => context.pushRoute(
+                    onPressed: () => context.router.push(
                       PersonRoute(id: contact.id),
                     ),
                   );

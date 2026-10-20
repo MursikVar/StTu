@@ -8,7 +8,7 @@ import 'subject_range_of_work_model.dart';
 part 'subject_model.freezed.dart';
 
 @freezed
-class SubjectModel with _$SubjectModel {
+abstract class SubjectModel with _$SubjectModel {
   const factory SubjectModel({
     required String title,
     required String planLink,

@@ -14,6 +14,7 @@ import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 
+@RoutePage()
 class MyCompetenciesPage extends StatelessWidget {
   const MyCompetenciesPage({super.key});
 
@@ -60,7 +61,7 @@ class MyCompetenciesPage extends StatelessWidget {
     return [
       Builder(builder: (context) {
         return IconButton(
-          onPressed: () => context.pushRoute(AddCompetencesRoute(
+          onPressed: () => context.router.push(AddCompetencesRoute(
             available: available,
             selected: selected ?? const CompetenciesResultModel(),
             onSaved: (result) => context

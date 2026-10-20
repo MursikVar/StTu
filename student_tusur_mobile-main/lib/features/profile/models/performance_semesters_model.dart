@@ -5,7 +5,7 @@ import 'package:marketplace/features/profile/models/performance_semester_model.d
 part 'performance_semesters_model.freezed.dart';
 
 @freezed
-class PerformanceSemestersModel with _$PerformanceSemestersModel {
+abstract class PerformanceSemestersModel with _$PerformanceSemestersModel {
   const factory PerformanceSemestersModel({
     required List<PerformanceSemesterModel> models,
     required double average,

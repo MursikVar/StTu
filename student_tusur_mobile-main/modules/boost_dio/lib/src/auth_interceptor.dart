@@ -9,7 +9,7 @@ typedef AuthTokenProvider = Future<String?> Function();
 
 /// A dio interceptor that automatically supplies each request with an
 /// authorization token and updates it if necessary.
-class AuthInterceptor extends QueuedInterceptor {
+class AuthInterceptor extends Interceptor {
   final Dio client;
   final String authenticationScheme;
   final AuthTokenProvider onProvideToken;
@@ -24,16 +24,15 @@ class AuthInterceptor extends QueuedInterceptor {
 
   @override
   void onRequest(
-    RequestOptions options,
-    RequestInterceptorHandler handler,
-  ) async {
+      RequestOptions options, RequestInterceptorHandler handler) async {
     final headers = options.headers;
     if (headers.containsKey(HttpHeaders.authorizationHeader)) {
-      return super.onRequest(options, handler);
+      handler.next(options);
+      return;
     }
     if (headers.containsKey(ExtendedHttpHeaders.ignoreAuthorizationHeader)) {
       headers.remove(ExtendedHttpHeaders.ignoreAuthorizationHeader);
-      super.onRequest(options, handler);
+      handler.next(options);
       return;
     }
 
@@ -45,9 +44,20 @@ class AuthInterceptor extends QueuedInterceptor {
       }
     } on DioError catch (e) {
       return handler.reject(e, true);
+    } catch (e, s) {
+      print('🔴 [AuthInterceptor] НЕ DioError ошибка: $e');
+      print('🔴 Stack: $s');
+      return handler.reject(DioError(requestOptions: options, error: e), true);
     }
 
-    super.onRequest(options, handler);
+    try {
+      print('🟡 [AuthInterceptor] вызываем handler.next');
+      handler.next(options);
+      print('🟡 [AuthInterceptor] handler.next выполнен');
+    } catch (e, s) {
+      print('🔴 [AuthInterceptor] ошибка в handler.next: $e');
+      print('🔴 Stack: $s');
+    }
   }
 
   @override

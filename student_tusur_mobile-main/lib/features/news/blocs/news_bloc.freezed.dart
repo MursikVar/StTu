@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'news_bloc.dart';
@@ -9,376 +9,474 @@ part of 'news_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$NewsEvent {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? fetched,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_NewsFetched value) fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_NewsFetched value)? fetched,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_NewsFetched value)? fetched,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NewsEvent);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'NewsEvent()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $NewsEventCopyWith<$Res> {
-  factory $NewsEventCopyWith(NewsEvent value, $Res Function(NewsEvent) then) =
-      _$NewsEventCopyWithImpl<$Res, NewsEvent>;
+class $NewsEventCopyWith<$Res>  {
+$NewsEventCopyWith(NewsEvent _, $Res Function(NewsEvent) __);
+}
+
+
+/// Adds pattern-matching-related methods to [NewsEvent].
+extension NewsEventPatterns on NewsEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _NewsFetched value)?  fetched,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _NewsFetched() when fetched != null:
+return fetched(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _NewsFetched value)  fetched,}){
+final _that = this;
+switch (_that) {
+case _NewsFetched():
+return fetched(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _NewsFetched value)?  fetched,}){
+final _that = this;
+switch (_that) {
+case _NewsFetched() when fetched != null:
+return fetched(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  fetched,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _NewsFetched() when fetched != null:
+return fetched();case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  fetched,}) {final _that = this;
+switch (_that) {
+case _NewsFetched():
+return fetched();case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  fetched,}) {final _that = this;
+switch (_that) {
+case _NewsFetched() when fetched != null:
+return fetched();case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-class _$NewsEventCopyWithImpl<$Res, $Val extends NewsEvent>
-    implements $NewsEventCopyWith<$Res> {
-  _$NewsEventCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+
+class _NewsFetched extends NewsEvent implements InfiniteListFetched {
+   _NewsFetched(): super._();
+  
+
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NewsFetched);
 }
 
-/// @nodoc
-abstract class _$$NewsFetchedImplCopyWith<$Res> {
-  factory _$$NewsFetchedImplCopyWith(
-          _$NewsFetchedImpl value, $Res Function(_$NewsFetchedImpl) then) =
-      __$$NewsFetchedImplCopyWithImpl<$Res>;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'NewsEvent.fetched()';
 }
 
-/// @nodoc
-class __$$NewsFetchedImplCopyWithImpl<$Res>
-    extends _$NewsEventCopyWithImpl<$Res, _$NewsFetchedImpl>
-    implements _$$NewsFetchedImplCopyWith<$Res> {
-  __$$NewsFetchedImplCopyWithImpl(
-      _$NewsFetchedImpl _value, $Res Function(_$NewsFetchedImpl) _then)
-      : super(_value, _then);
+
 }
 
-/// @nodoc
 
-class _$NewsFetchedImpl implements _NewsFetched {
-  const _$NewsFetchedImpl();
 
-  @override
-  String toString() {
-    return 'NewsEvent.fetched()';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$NewsFetchedImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() fetched,
-  }) {
-    return fetched();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? fetched,
-  }) {
-    return fetched?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? fetched,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_NewsFetched value) fetched,
-  }) {
-    return fetched(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_NewsFetched value)? fetched,
-  }) {
-    return fetched?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_NewsFetched value)? fetched,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _NewsFetched implements NewsEvent, InfiniteListFetched {
-  const factory _NewsFetched() = _$NewsFetchedImpl;
-}
 
 /// @nodoc
 mixin _$NewsState {
-  int get page => throw _privateConstructorUsedError;
-  List<NewsModel> get items => throw _privateConstructorUsedError;
-  ListStatus get status => throw _privateConstructorUsedError;
-  bool get hasReachedMax => throw _privateConstructorUsedError;
-  CancelToken get cancelToken => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $NewsStateCopyWith<NewsState> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get page; List<NewsModel> get items; ListStatus get status; bool get hasReachedMax; CancelToken get cancelToken;
+/// Create a copy of NewsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$NewsStateCopyWith<NewsState> get copyWith => _$NewsStateCopyWithImpl<NewsState>(this as NewsState, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NewsState&&(identical(other.page, page) || other.page == page)&&const DeepCollectionEquality().equals(other.items, items)&&(identical(other.status, status) || other.status == status)&&(identical(other.hasReachedMax, hasReachedMax) || other.hasReachedMax == hasReachedMax)&&(identical(other.cancelToken, cancelToken) || other.cancelToken == cancelToken));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,page,const DeepCollectionEquality().hash(items),status,hasReachedMax,cancelToken);
+
+@override
+String toString() {
+  return 'NewsState(page: $page, items: $items, status: $status, hasReachedMax: $hasReachedMax, cancelToken: $cancelToken)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $NewsStateCopyWith<$Res> {
-  factory $NewsStateCopyWith(NewsState value, $Res Function(NewsState) then) =
-      _$NewsStateCopyWithImpl<$Res, NewsState>;
-  @useResult
-  $Res call(
-      {int page,
-      List<NewsModel> items,
-      ListStatus status,
-      bool hasReachedMax,
-      CancelToken cancelToken});
-}
+abstract mixin class $NewsStateCopyWith<$Res>  {
+  factory $NewsStateCopyWith(NewsState value, $Res Function(NewsState) _then) = _$NewsStateCopyWithImpl;
+@useResult
+$Res call({
+ int page, List<NewsModel> items, ListStatus status, bool hasReachedMax, CancelToken cancelToken
+});
 
+
+
+
+}
 /// @nodoc
-class _$NewsStateCopyWithImpl<$Res, $Val extends NewsState>
+class _$NewsStateCopyWithImpl<$Res>
     implements $NewsStateCopyWith<$Res> {
-  _$NewsStateCopyWithImpl(this._value, this._then);
+  _$NewsStateCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final NewsState _self;
+  final $Res Function(NewsState) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? page = null,
-    Object? items = null,
-    Object? status = null,
-    Object? hasReachedMax = null,
-    Object? cancelToken = null,
-  }) {
-    return _then(_value.copyWith(
-      page: null == page
-          ? _value.page
-          : page // ignore: cast_nullable_to_non_nullable
-              as int,
-      items: null == items
-          ? _value.items
-          : items // ignore: cast_nullable_to_non_nullable
-              as List<NewsModel>,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ListStatus,
-      hasReachedMax: null == hasReachedMax
-          ? _value.hasReachedMax
-          : hasReachedMax // ignore: cast_nullable_to_non_nullable
-              as bool,
-      cancelToken: null == cancelToken
-          ? _value.cancelToken
-          : cancelToken // ignore: cast_nullable_to_non_nullable
-              as CancelToken,
-    ) as $Val);
-  }
+/// Create a copy of NewsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? page = null,Object? items = null,Object? status = null,Object? hasReachedMax = null,Object? cancelToken = null,}) {
+  return _then(NewsState(
+page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as int,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
+as List<NewsModel>,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ListStatus,hasReachedMax: null == hasReachedMax ? _self.hasReachedMax : hasReachedMax // ignore: cast_nullable_to_non_nullable
+as bool,cancelToken: null == cancelToken ? _self.cancelToken : cancelToken // ignore: cast_nullable_to_non_nullable
+as CancelToken,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [NewsState].
+extension NewsStatePatterns on NewsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _NewsState value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _NewsState() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _NewsState value)  $default,){
+final _that = this;
+switch (_that) {
+case _NewsState():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _NewsState value)?  $default,){
+final _that = this;
+switch (_that) {
+case _NewsState() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int page,  List<NewsModel> items,  ListStatus status,  bool hasReachedMax,  CancelToken cancelToken)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _NewsState() when $default != null:
+return $default(_that.page,_that.items,_that.status,_that.hasReachedMax,_that.cancelToken);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int page,  List<NewsModel> items,  ListStatus status,  bool hasReachedMax,  CancelToken cancelToken)  $default,) {final _that = this;
+switch (_that) {
+case _NewsState():
+return $default(_that.page,_that.items,_that.status,_that.hasReachedMax,_that.cancelToken);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int page,  List<NewsModel> items,  ListStatus status,  bool hasReachedMax,  CancelToken cancelToken)?  $default,) {final _that = this;
+switch (_that) {
+case _NewsState() when $default != null:
+return $default(_that.page,_that.items,_that.status,_that.hasReachedMax,_that.cancelToken);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$NewsStateImplCopyWith<$Res>
-    implements $NewsStateCopyWith<$Res> {
-  factory _$$NewsStateImplCopyWith(
-          _$NewsStateImpl value, $Res Function(_$NewsStateImpl) then) =
-      __$$NewsStateImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {int page,
-      List<NewsModel> items,
-      ListStatus status,
-      bool hasReachedMax,
-      CancelToken cancelToken});
+
+
+class _NewsState extends NewsState {
+  const _NewsState({this.page = 0, required  List<NewsModel> items, this.status = ListStatus.loading, this.hasReachedMax = false, required this.cancelToken}): _items = items,super._();
+  
+
+@override@JsonKey() final  int page;
+ final  List<NewsModel> _items;
+@override List<NewsModel> get items {
+  if (_items is EqualUnmodifiableListView) return _items;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_items);
+}
+
+@override@JsonKey() final  ListStatus status;
+@override@JsonKey() final  bool hasReachedMax;
+@override final  CancelToken cancelToken;
+
+/// Create a copy of NewsState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$NewsStateCopyWith<_NewsState> get copyWith => __$NewsStateCopyWithImpl<_NewsState>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NewsState&&(identical(other.page, page) || other.page == page)&&const DeepCollectionEquality().equals(other._items, _items)&&(identical(other.status, status) || other.status == status)&&(identical(other.hasReachedMax, hasReachedMax) || other.hasReachedMax == hasReachedMax)&&(identical(other.cancelToken, cancelToken) || other.cancelToken == cancelToken));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,page,const DeepCollectionEquality().hash(_items),status,hasReachedMax,cancelToken);
+
+@override
+String toString() {
+  return 'NewsState(page: $page, items: $items, status: $status, hasReachedMax: $hasReachedMax, cancelToken: $cancelToken)';
+}
+
+
 }
 
 /// @nodoc
-class __$$NewsStateImplCopyWithImpl<$Res>
-    extends _$NewsStateCopyWithImpl<$Res, _$NewsStateImpl>
-    implements _$$NewsStateImplCopyWith<$Res> {
-  __$$NewsStateImplCopyWithImpl(
-      _$NewsStateImpl _value, $Res Function(_$NewsStateImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$NewsStateCopyWith<$Res> implements $NewsStateCopyWith<$Res> {
+  factory _$NewsStateCopyWith(_NewsState value, $Res Function(_NewsState) _then) = __$NewsStateCopyWithImpl;
+@override @useResult
+$Res call({
+ int page, List<NewsModel> items, ListStatus status, bool hasReachedMax, CancelToken cancelToken
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? page = null,
-    Object? items = null,
-    Object? status = null,
-    Object? hasReachedMax = null,
-    Object? cancelToken = null,
-  }) {
-    return _then(_$NewsStateImpl(
-      page: null == page
-          ? _value.page
-          : page // ignore: cast_nullable_to_non_nullable
-              as int,
-      items: null == items
-          ? _value._items
-          : items // ignore: cast_nullable_to_non_nullable
-              as List<NewsModel>,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ListStatus,
-      hasReachedMax: null == hasReachedMax
-          ? _value.hasReachedMax
-          : hasReachedMax // ignore: cast_nullable_to_non_nullable
-              as bool,
-      cancelToken: null == cancelToken
-          ? _value.cancelToken
-          : cancelToken // ignore: cast_nullable_to_non_nullable
-              as CancelToken,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$NewsStateCopyWithImpl<$Res>
+    implements _$NewsStateCopyWith<$Res> {
+  __$NewsStateCopyWithImpl(this._self, this._then);
 
-class _$NewsStateImpl extends _NewsState {
-  const _$NewsStateImpl(
-      {this.page = 0,
-      required final List<NewsModel> items,
-      this.status = ListStatus.loading,
-      this.hasReachedMax = false,
-      required this.cancelToken})
-      : _items = items,
-        super._();
+  final _NewsState _self;
+  final $Res Function(_NewsState) _then;
 
-  @override
-  @JsonKey()
-  final int page;
-  final List<NewsModel> _items;
-  @override
-  List<NewsModel> get items {
-    if (_items is EqualUnmodifiableListView) return _items;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_items);
-  }
-
-  @override
-  @JsonKey()
-  final ListStatus status;
-  @override
-  @JsonKey()
-  final bool hasReachedMax;
-  @override
-  final CancelToken cancelToken;
-
-  @override
-  String toString() {
-    return 'NewsState(page: $page, items: $items, status: $status, hasReachedMax: $hasReachedMax, cancelToken: $cancelToken)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$NewsStateImpl &&
-            (identical(other.page, page) || other.page == page) &&
-            const DeepCollectionEquality().equals(other._items, _items) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.hasReachedMax, hasReachedMax) ||
-                other.hasReachedMax == hasReachedMax) &&
-            (identical(other.cancelToken, cancelToken) ||
-                other.cancelToken == cancelToken));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      page,
-      const DeepCollectionEquality().hash(_items),
-      status,
-      hasReachedMax,
-      cancelToken);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$NewsStateImplCopyWith<_$NewsStateImpl> get copyWith =>
-      __$$NewsStateImplCopyWithImpl<_$NewsStateImpl>(this, _$identity);
+/// Create a copy of NewsState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? page = null,Object? items = null,Object? status = null,Object? hasReachedMax = null,Object? cancelToken = null,}) {
+  return _then(_NewsState(
+page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as int,items: null == items ? _self._items : items // ignore: cast_nullable_to_non_nullable
+as List<NewsModel>,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ListStatus,hasReachedMax: null == hasReachedMax ? _self.hasReachedMax : hasReachedMax // ignore: cast_nullable_to_non_nullable
+as bool,cancelToken: null == cancelToken ? _self.cancelToken : cancelToken // ignore: cast_nullable_to_non_nullable
+as CancelToken,
+  ));
 }
 
-abstract class _NewsState extends NewsState {
-  const factory _NewsState(
-      {final int page,
-      required final List<NewsModel> items,
-      final ListStatus status,
-      final bool hasReachedMax,
-      required final CancelToken cancelToken}) = _$NewsStateImpl;
-  const _NewsState._() : super._();
 
-  @override
-  int get page;
-  @override
-  List<NewsModel> get items;
-  @override
-  ListStatus get status;
-  @override
-  bool get hasReachedMax;
-  @override
-  CancelToken get cancelToken;
-  @override
-  @JsonKey(ignore: true)
-  _$$NewsStateImplCopyWith<_$NewsStateImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
+
+// dart format on

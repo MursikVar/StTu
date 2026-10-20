@@ -89,7 +89,7 @@ class MediaCard extends StatelessWidget {
       onPressed: isLoading
           ? null
           : () {
-              context.pushRoute(MediaDetailsRoute(id: id, category: category));
+              context.router.push(MediaDetailsRoute(id: id, category: category));
             },
       child: Loader(
         isLoading: isLoading,

@@ -1,32 +1,21 @@
 part of 'login_bloc.dart';
 
-/// Класс описывающий возможные состояния класса [LoginBloc].
 @freezed
 class LoginState with _$LoginState {
+  const factory LoginState.initial() = _Initial;
+
+  const factory LoginState.authenticating() = _Authenticating;
+
+  const factory LoginState.codeSent({
+    required String email,
+    required String password,
+    required String token,
+  }) = _CodeSent;
+
+  const factory LoginState.fail({required String message}) = _Fail;
+
   const LoginState._();
 
-  /// Начальное состояние.
-  const factory LoginState.initial() = _LoginInitial;
-
-  /// Пользователь находится в процессе аутентификации.
-  const factory LoginState.authenticating() = _LoginAuthenticating;
-
-  /// Пользователь успешно прошел аутентификацию.
-  const factory LoginState.success() = _LoginSuccess;
-
-  const factory LoginState.codeSent(String email,  String password) = _LoginCodeSent;
-
-  /// Пользователь не прошел аутентификацию с причиной указанной в строке.
-  const factory LoginState.fail({
-    required String message,
-  }) = _LoginFail;
-
-  /// Возвращает true если состояние соответвует
-  /// значению [LoginState.authenticating]
-  bool get isAuthenticating {
-    return maybeWhen(
-      authenticating: () => true,
-      orElse: () => false,
-    );
-  }
+  bool get isAuthenticating =>
+      maybeWhen(authenticating: () => true, orElse: () => false);
 }

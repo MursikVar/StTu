@@ -9,7 +9,7 @@ part 'review_dto.freezed.dart';
 part 'review_dto.g.dart';
 
 @freezed
-class ReviewDto with _$ReviewDto {
+abstract class ReviewDto with _$ReviewDto {
   const factory ReviewDto({
     required int id,
     @Default('') String roleName,
@@ -50,7 +50,7 @@ class ReviewDto with _$ReviewDto {
 }
 
 @freezed
-class ProjectItemDto with _$ProjectItemDto {
+abstract class ProjectItemDto with _$ProjectItemDto {
   const factory ProjectItemDto({
     required int id,
     required String name,

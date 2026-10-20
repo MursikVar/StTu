@@ -15,7 +15,9 @@ import 'package:marketplace/utilities/extensions/sp_extension.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/tabs.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class MediaPage extends StatefulWidget {
   const MediaPage({super.key});
 
@@ -29,7 +31,7 @@ class _MediaPageState extends State<MediaPage> {
   @override
   Widget build(BuildContext context) {
     return BlocProvider<MediaBloc>(
-      create: (_) => inject()..add(const MediaEvent.fetched()),
+      create: (_) => inject()..add(MediaEvent.fetched()),
       child: BlocConsumer<MediaBloc, MediaState>(
         listenWhen: (previous, current) =>
             previous.category != current.category,

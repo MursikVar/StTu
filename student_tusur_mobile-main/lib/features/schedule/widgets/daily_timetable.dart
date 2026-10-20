@@ -71,13 +71,13 @@ class _DailyTimetableState extends State<DailyTimetable> {
         classroom: entry.classroom,
         teacherName: entry.lecturers.map((e) => e.shortName).join(', '),
         isCurrent: isCurrent,
-        onPressed: () => context.pushRoute(
+        onPressed: () => context.router.push(
           SubjectInfoRoute(
             entry: entry,
             date: date,
             interval: interval,
             onTapLecturer: (e) {
-              context.pushRoute(ScheduleRoute(lecturer: e.fullName));
+              context.router.push(ScheduleRoute(lecturer: e.fullName));
             },
           ),
         ),

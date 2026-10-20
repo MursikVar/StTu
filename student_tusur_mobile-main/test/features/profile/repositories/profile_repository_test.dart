@@ -1,6 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_flutter/hive_flutter.dart';
-import 'package:jiffy/jiffy.dart';
 import 'package:marketplace/features/profile/data/sources/profile_data_source.dart';
 import 'package:marketplace/features/profile/repositories/profile_repository.dart';
 import 'package:mocktail/mocktail.dart';
@@ -73,7 +72,8 @@ void main() {
     test(
       'shouldShowPersonalProfileHint() returns true if was hidden 6 months ago or earlier',
       () async {
-        final date = Jiffy(DateTime.now()).subtract(months: 6).dateTime;
+        // Используем Duration(days: 180) для приближения 6 месяцев
+        final date = DateTime.now().subtract(const Duration(days: 180));
         await localStorage.put(_kLastShowedPersonalProfileHintKey, date);
 
         final result = await profileRepository.shouldShowPersonalProfileHint();
@@ -84,7 +84,8 @@ void main() {
     test(
       'shouldShowPersonalProfileHint() returns false if was hidden less than 6 months ago',
       () async {
-        final date = Jiffy(DateTime.now()).subtract(months: 6).add(days: 1).dateTime;
+        // 179 дней – меньше 6 месяцев (приблизительно)
+        final date = DateTime.now().subtract(const Duration(days: 179));
         await localStorage.put(_kLastShowedPersonalProfileHintKey, date);
 
         final result = await profileRepository.shouldShowPersonalProfileHint();
@@ -103,7 +104,7 @@ void main() {
     test(
       'shouldShowPublicProfileHint() returns true if was hidden 6 months ago or earlier',
       () async {
-        final date = Jiffy(DateTime.now()).subtract(months: 6).dateTime;
+        final date = DateTime.now().subtract(const Duration(days: 180));
         await localStorage.put(_kLastShowedPublicProfileHintKey, date);
 
         final result = await profileRepository.shouldShowPublicProfileHint();
@@ -114,7 +115,7 @@ void main() {
     test(
       'shouldShowPublicProfileHint() returns false if was hidden less than 6 months ago',
       () async {
-        final date = Jiffy(DateTime.now()).subtract(months: 6).add(days: 1).dateTime;
+        final date = DateTime.now().subtract(const Duration(days: 179));
         await localStorage.put(_kLastShowedPublicProfileHintKey, date);
 
         final result = await profileRepository.shouldShowPublicProfileHint();

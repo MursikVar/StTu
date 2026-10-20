@@ -9,7 +9,9 @@ import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/download_button.dart';
 import 'package:photo_view/photo_view.dart';
 import 'package:photo_view/photo_view_gallery.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class MediaViewPage extends StatefulWidget {
   final List<String> images;
   final int index;

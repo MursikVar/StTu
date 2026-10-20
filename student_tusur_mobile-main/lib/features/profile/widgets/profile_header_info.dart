@@ -4,30 +4,28 @@ import 'package:marketplace/features/profile/models/profile_model.dart';
 import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/utilities/extensions/sp_extension.dart';
-import 'package:marketplace/widgets/avatar.dart';
 import 'package:marketplace/widgets/scrolled_under.dart';
 
+import '../../../widgets/profile_avatar.dart';
+
 class ProfileHeaderInfo extends StatelessWidget {
-  final String avatarUrl;
+  final int userId; // вместо avatarUrl
   final double? avatarSize;
   final String name;
   final String surname;
   final String courseInfo;
-  final bool isMale;
   final bool isDense;
   final Color nameColor;
   final Color courseColor;
   final OnScrollUnder? onScrolledUnder;
 
-  /// Отображает имя, фамилию, группу и аватар пользователя
   const ProfileHeaderInfo({
     super.key,
+    required this.userId,
     required this.name,
     required this.surname,
     required this.courseInfo,
-    required this.avatarUrl,
     this.avatarSize,
-    this.isMale = true,
     this.isDense = true,
     this.nameColor = AppColors.white100,
     this.courseColor = AppColors.whiteA50,
@@ -42,18 +40,20 @@ class ProfileHeaderInfo extends StatelessWidget {
     this.nameColor = AppColors.white100,
     this.courseColor = AppColors.whiteA50,
     this.onScrolledUnder,
-  })  : name = '${model.firstName} ${model.patronymic}'.trim(),
+  })  : userId = model.id,
+        name = '${model.firstName} ${model.patronymic}'.trim(),
         surname = model.lastName,
-        courseInfo = $.groupCourse(model.group, model.course),
-        avatarUrl = model.avatar,
-        isMale = model.isMale;
+        courseInfo = $.groupCourse(model.group, model.course);
 
   @override
   Widget build(BuildContext context) {
     Widget title = Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Avatar(avatarUrl: avatarUrl, isMale: isMale, size: avatarSize),
+        ProfileAvatar(
+          userId: userId,
+          size: avatarSize ?? 100.sp,
+        ),
         4.verticalSpace,
         Text(
           '$surname $name',

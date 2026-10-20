@@ -4,7 +4,7 @@ import 'package:marketplace/features/profile/models/performance_grade_model.dart
 part 'performance_subject_model.freezed.dart';
 
 @freezed
-class PerformanceSubjectModel with _$PerformanceSubjectModel {
+abstract class PerformanceSubjectModel with _$PerformanceSubjectModel {
   const factory PerformanceSubjectModel({
     required String shortName,
     required String fullName,

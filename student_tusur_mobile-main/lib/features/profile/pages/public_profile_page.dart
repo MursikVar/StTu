@@ -21,6 +21,7 @@ import 'package:marketplace/utilities/extensions/sp_extension.dart';
 import 'package:marketplace/widgets/error_placeholder.dart';
 import 'package:marketplace/widgets/spinner.dart';
 import 'package:marketplace/widgets/tabs.dart';
+import 'package:auto_route/auto_route.dart';
 
 enum _PublicProfileTab {
   personalData,
@@ -30,6 +31,7 @@ enum _PublicProfileTab {
   reviews,
 }
 
+@RoutePage()
 class PublicProfilePage extends StatefulWidget {
   final int id;
 

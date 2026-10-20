@@ -6,7 +6,7 @@ import 'publication.dart';
 part 'person.freezed.dart';
 
 @freezed
-class PersonModel with _$PersonModel {
+abstract class PersonModel with _$PersonModel {
   const factory PersonModel({
     required String id,
     required String avatarUrl,

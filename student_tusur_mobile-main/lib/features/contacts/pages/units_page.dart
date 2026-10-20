@@ -11,6 +11,7 @@ import 'package:marketplace/widgets/list_item.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 
+@RoutePage()
 class UnitsPage extends StatelessWidget {
   final List<DepartmentModel> units;
 
@@ -34,7 +35,7 @@ class UnitsPage extends StatelessWidget {
                     ListItem(
                       title: Text(e.title),
                       onTap: () {
-                        context.pushRoute(UnitDetailsRoute(unitId: e.id));
+                        context.router.push(UnitDetailsRoute(unitId: e.id));
                       },
                     ),
                 ]),

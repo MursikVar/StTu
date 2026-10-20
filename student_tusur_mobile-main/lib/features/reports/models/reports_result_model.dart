@@ -5,7 +5,7 @@ import 'package:marketplace/features/reports/models/report_project_model.dart';
 part 'reports_result_model.freezed.dart';
 
 @freezed
-class ReportsResultModel with _$ReportsResultModel {
+abstract class ReportsResultModel with _$ReportsResultModel {
   const factory ReportsResultModel({
     required List<ReportModel> reports,
 

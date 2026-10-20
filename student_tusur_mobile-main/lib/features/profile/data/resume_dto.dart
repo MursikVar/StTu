@@ -4,7 +4,7 @@ part 'resume_dto.freezed.dart';
 part 'resume_dto.g.dart';
 
 @freezed
-class ResumeDto with _$ResumeDto {
+abstract class ResumeDto with _$ResumeDto {
   const factory ResumeDto({
     @Default('') String about,
     required int contingentPersonId,

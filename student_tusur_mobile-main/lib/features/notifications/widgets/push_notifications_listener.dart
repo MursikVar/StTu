@@ -1,6 +1,6 @@
 import 'dart:async';
 import 'dart:collection';
-
+import 'package:auto_route/auto_route.dart';
 import 'package:bot_toast/bot_toast.dart';
 import 'package:flutter/material.dart';
 import 'package:marketplace/di/injector.dart';
@@ -22,7 +22,8 @@ class PushNotificationsListener extends StatefulWidget {
   State<PushNotificationsListener> createState() =>
       _PushNotificationsListenerState();
 
-  static Null Function()? onOpen(
+  static VoidCallback? onOpen(
+    BuildContext context,
     NotificationModel notification, {
     CancelFunc? dismiss,
     bool isInitial = false,
@@ -30,7 +31,7 @@ class PushNotificationsListener extends StatefulWidget {
     return switch (notification) {
       NotificationModel(:final String projectId, :final id) => () {
           WidgetsBinding.instance.addPostFrameCallback((_) {
-            inject<AppRouter>().push(ProjectDetailsRoute(id: projectId));
+            context.router.push(ProjectDetailsRoute(id: projectId));
           });
           inject<NotificationsRepository>().markAsRead(id);
           dismiss?.call();
@@ -52,6 +53,7 @@ class _PushNotificationsListenerState extends State<PushNotificationsListener> {
     _subscription = _repository.stream.listen(_showNotification);
     if (_repository.initial != null) {
       PushNotificationsListener.onOpen(
+        context,
         _repository.initial!,
         isInitial: true,
       )?.call();
@@ -75,7 +77,7 @@ class _PushNotificationsListenerState extends State<PushNotificationsListener> {
       _queue.add(value);
       _schedule(value);
     } else {
-      PushNotificationsListener.onOpen(value)?.call();
+      PushNotificationsListener.onOpen(context, value)?.call();
     }
   }
 
@@ -92,6 +94,7 @@ class _PushNotificationsListenerState extends State<PushNotificationsListener> {
           child: PushNotification.fromModel(
             notification,
             onTap: PushNotificationsListener.onOpen(
+              context,
               notification,
               dismiss: dismiss,
             ),

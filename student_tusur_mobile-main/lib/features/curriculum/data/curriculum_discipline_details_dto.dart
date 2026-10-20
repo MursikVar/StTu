@@ -11,7 +11,7 @@ part 'curriculum_discipline_details_dto.freezed.dart';
 part 'curriculum_discipline_details_dto.g.dart';
 
 @Freezed(toJson: false)
-class CurriculumDisciplineDetailsDto with _$CurriculumDisciplineDetailsDto {
+abstract class CurriculumDisciplineDetailsDto with _$CurriculumDisciplineDetailsDto {
   const factory CurriculumDisciplineDetailsDto({
     @Default([]) List<CurriculumCheckDto> checks,
     @Default([]) List<CompetencyDto> competencies,

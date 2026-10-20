@@ -8,7 +8,7 @@ part 'company_filters_dto.freezed.dart';
 part 'company_filters_dto.g.dart';
 
 @freezed
-class CompanyFiltersDto with _$CompanyFiltersDto {
+abstract class CompanyFiltersDto with _$CompanyFiltersDto {
   const factory CompanyFiltersDto({
     required List<ValueDto> projectStatuses,
     required List<ValueDto> typeActivities,

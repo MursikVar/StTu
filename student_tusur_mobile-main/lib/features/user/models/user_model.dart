@@ -4,7 +4,7 @@ part 'user_model.freezed.dart';
 
 /// Базовая сущность пользователя, представляющая аккаунт
 @freezed
-class UserModel with _$UserModel {
+abstract class UserModel with _$UserModel {
   const factory UserModel({
     required int id,
     required String lastName,

@@ -70,7 +70,7 @@ class NewsCard extends StatelessWidget {
       padding: EdgeInsets.zero,
       clipBehavior: Clip.antiAlias,
       onPressed:
-          isLoading ? null : () => context.pushRoute(NewsDetailsRoute(id: id)),
+          isLoading ? null : () => context.router.push(NewsDetailsRoute(id: id)),
       child: Loader(
         isLoading: isLoading,
         child: Column(

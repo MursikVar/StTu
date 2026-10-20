@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'session.dart';
@@ -9,199 +9,282 @@ part of 'session.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-Session _$SessionFromJson(Map<String, dynamic> json) {
-  return _Session.fromJson(json);
-}
 
 /// @nodoc
 mixin _$Session {
-  /// Дата и время экспирации данной сессии.
-  DateTime get expiresOn => throw _privateConstructorUsedError;
 
-  /// Токен используемый для аутентификации на сервере.
-  String get accessToken => throw _privateConstructorUsedError;
+/// Дата и время экспирации данной сессии.
+ DateTime get expiresOn;/// Токен используемый для аутентификации на сервере.
+ String get accessToken;/// Токен используемый для обновления [accessToken].
+ String get refreshToken;
+/// Create a copy of Session
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$SessionCopyWith<Session> get copyWith => _$SessionCopyWithImpl<Session>(this as Session, _$identity);
 
-  /// Токен используемый для обновления [accessToken].
-  String get refreshToken => throw _privateConstructorUsedError;
+  /// Serializes this Session to a JSON map.
+  Map<String, dynamic> toJson();
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $SessionCopyWith<Session> get copyWith => throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is Session&&(identical(other.expiresOn, expiresOn) || other.expiresOn == expiresOn)&&(identical(other.accessToken, accessToken) || other.accessToken == accessToken)&&(identical(other.refreshToken, refreshToken) || other.refreshToken == refreshToken));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,expiresOn,accessToken,refreshToken);
+
+@override
+String toString() {
+  return 'Session(expiresOn: $expiresOn, accessToken: $accessToken, refreshToken: $refreshToken)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $SessionCopyWith<$Res> {
-  factory $SessionCopyWith(Session value, $Res Function(Session) then) =
-      _$SessionCopyWithImpl<$Res, Session>;
-  @useResult
-  $Res call({DateTime expiresOn, String accessToken, String refreshToken});
-}
+abstract mixin class $SessionCopyWith<$Res>  {
+  factory $SessionCopyWith(Session value, $Res Function(Session) _then) = _$SessionCopyWithImpl;
+@useResult
+$Res call({
+ DateTime expiresOn, String accessToken, String refreshToken
+});
 
+
+
+
+}
 /// @nodoc
-class _$SessionCopyWithImpl<$Res, $Val extends Session>
+class _$SessionCopyWithImpl<$Res>
     implements $SessionCopyWith<$Res> {
-  _$SessionCopyWithImpl(this._value, this._then);
+  _$SessionCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final Session _self;
+  final $Res Function(Session) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? expiresOn = null,
-    Object? accessToken = null,
-    Object? refreshToken = null,
-  }) {
-    return _then(_value.copyWith(
-      expiresOn: null == expiresOn
-          ? _value.expiresOn
-          : expiresOn // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      accessToken: null == accessToken
-          ? _value.accessToken
-          : accessToken // ignore: cast_nullable_to_non_nullable
-              as String,
-      refreshToken: null == refreshToken
-          ? _value.refreshToken
-          : refreshToken // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of Session
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? expiresOn = null,Object? accessToken = null,Object? refreshToken = null,}) {
+  return _then(Session(
+expiresOn: null == expiresOn ? _self.expiresOn : expiresOn // ignore: cast_nullable_to_non_nullable
+as DateTime,accessToken: null == accessToken ? _self.accessToken : accessToken // ignore: cast_nullable_to_non_nullable
+as String,refreshToken: null == refreshToken ? _self.refreshToken : refreshToken // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-/// @nodoc
-abstract class _$$SessionImplCopyWith<$Res> implements $SessionCopyWith<$Res> {
-  factory _$$SessionImplCopyWith(
-          _$SessionImpl value, $Res Function(_$SessionImpl) then) =
-      __$$SessionImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({DateTime expiresOn, String accessToken, String refreshToken});
 }
 
-/// @nodoc
-class __$$SessionImplCopyWithImpl<$Res>
-    extends _$SessionCopyWithImpl<$Res, _$SessionImpl>
-    implements _$$SessionImplCopyWith<$Res> {
-  __$$SessionImplCopyWithImpl(
-      _$SessionImpl _value, $Res Function(_$SessionImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? expiresOn = null,
-    Object? accessToken = null,
-    Object? refreshToken = null,
-  }) {
-    return _then(_$SessionImpl(
-      expiresOn: null == expiresOn
-          ? _value.expiresOn
-          : expiresOn // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      accessToken: null == accessToken
-          ? _value.accessToken
-          : accessToken // ignore: cast_nullable_to_non_nullable
-              as String,
-      refreshToken: null == refreshToken
-          ? _value.refreshToken
-          : refreshToken // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+/// Adds pattern-matching-related methods to [Session].
+extension SessionPatterns on Session {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _Session value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _Session() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _Session value)  $default,){
+final _that = this;
+switch (_that) {
+case _Session():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _Session value)?  $default,){
+final _that = this;
+switch (_that) {
+case _Session() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( DateTime expiresOn,  String accessToken,  String refreshToken)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _Session() when $default != null:
+return $default(_that.expiresOn,_that.accessToken,_that.refreshToken);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( DateTime expiresOn,  String accessToken,  String refreshToken)  $default,) {final _that = this;
+switch (_that) {
+case _Session():
+return $default(_that.expiresOn,_that.accessToken,_that.refreshToken);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( DateTime expiresOn,  String accessToken,  String refreshToken)?  $default,) {final _that = this;
+switch (_that) {
+case _Session() when $default != null:
+return $default(_that.expiresOn,_that.accessToken,_that.refreshToken);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$SessionImpl extends _Session {
-  const _$SessionImpl(
-      {required this.expiresOn,
-      required this.accessToken,
-      required this.refreshToken})
-      : super._();
 
-  factory _$SessionImpl.fromJson(Map<String, dynamic> json) =>
-      _$$SessionImplFromJson(json);
+class _Session extends Session {
+  const _Session({required this.expiresOn, required this.accessToken, required this.refreshToken}): super._();
+  factory _Session.fromJson(Map<String, dynamic> json) => _$SessionFromJson(json);
 
-  /// Дата и время экспирации данной сессии.
-  @override
-  final DateTime expiresOn;
+/// Дата и время экспирации данной сессии.
+@override final  DateTime expiresOn;
+/// Токен используемый для аутентификации на сервере.
+@override final  String accessToken;
+/// Токен используемый для обновления [accessToken].
+@override final  String refreshToken;
 
-  /// Токен используемый для аутентификации на сервере.
-  @override
-  final String accessToken;
+/// Create a copy of Session
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$SessionCopyWith<_Session> get copyWith => __$SessionCopyWithImpl<_Session>(this, _$identity);
 
-  /// Токен используемый для обновления [accessToken].
-  @override
-  final String refreshToken;
-
-  @override
-  String toString() {
-    return 'Session(expiresOn: $expiresOn, accessToken: $accessToken, refreshToken: $refreshToken)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$SessionImpl &&
-            (identical(other.expiresOn, expiresOn) ||
-                other.expiresOn == expiresOn) &&
-            (identical(other.accessToken, accessToken) ||
-                other.accessToken == accessToken) &&
-            (identical(other.refreshToken, refreshToken) ||
-                other.refreshToken == refreshToken));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode =>
-      Object.hash(runtimeType, expiresOn, accessToken, refreshToken);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$SessionImplCopyWith<_$SessionImpl> get copyWith =>
-      __$$SessionImplCopyWithImpl<_$SessionImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$SessionImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$SessionToJson(this, );
 }
 
-abstract class _Session extends Session {
-  const factory _Session(
-      {required final DateTime expiresOn,
-      required final String accessToken,
-      required final String refreshToken}) = _$SessionImpl;
-  const _Session._() : super._();
-
-  factory _Session.fromJson(Map<String, dynamic> json) = _$SessionImpl.fromJson;
-
-  @override
-
-  /// Дата и время экспирации данной сессии.
-  DateTime get expiresOn;
-  @override
-
-  /// Токен используемый для аутентификации на сервере.
-  String get accessToken;
-  @override
-
-  /// Токен используемый для обновления [accessToken].
-  String get refreshToken;
-  @override
-  @JsonKey(ignore: true)
-  _$$SessionImplCopyWith<_$SessionImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _Session&&(identical(other.expiresOn, expiresOn) || other.expiresOn == expiresOn)&&(identical(other.accessToken, accessToken) || other.accessToken == accessToken)&&(identical(other.refreshToken, refreshToken) || other.refreshToken == refreshToken));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,expiresOn,accessToken,refreshToken);
+
+@override
+String toString() {
+  return 'Session(expiresOn: $expiresOn, accessToken: $accessToken, refreshToken: $refreshToken)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$SessionCopyWith<$Res> implements $SessionCopyWith<$Res> {
+  factory _$SessionCopyWith(_Session value, $Res Function(_Session) _then) = __$SessionCopyWithImpl;
+@override @useResult
+$Res call({
+ DateTime expiresOn, String accessToken, String refreshToken
+});
+
+
+
+
+}
+/// @nodoc
+class __$SessionCopyWithImpl<$Res>
+    implements _$SessionCopyWith<$Res> {
+  __$SessionCopyWithImpl(this._self, this._then);
+
+  final _Session _self;
+  final $Res Function(_Session) _then;
+
+/// Create a copy of Session
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? expiresOn = null,Object? accessToken = null,Object? refreshToken = null,}) {
+  return _then(_Session(
+expiresOn: null == expiresOn ? _self.expiresOn : expiresOn // ignore: cast_nullable_to_non_nullable
+as DateTime,accessToken: null == accessToken ? _self.accessToken : accessToken // ignore: cast_nullable_to_non_nullable
+as String,refreshToken: null == refreshToken ? _self.refreshToken : refreshToken // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+// dart format on

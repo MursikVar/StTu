@@ -52,7 +52,7 @@ class MediaShortList extends StatelessWidget {
           ),
           Button(
             theme: context.theme.buttonSecondaryMedium,
-            onPressed: () => context.pushRoute(const MediaRoute()),
+            onPressed: () => context.router.push(MediaRoute()),
             child: Text($.allMedia),
           ),
         ],

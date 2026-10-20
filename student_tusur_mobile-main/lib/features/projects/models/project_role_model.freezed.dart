@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'project_role_model.dart';
@@ -9,295 +9,300 @@ part of 'project_role_model.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$ProjectRoleModel {
-  String get id => throw _privateConstructorUsedError;
-  String get title => throw _privateConstructorUsedError;
-  String get imageUrl => throw _privateConstructorUsedError;
-  String get workLoad => throw _privateConstructorUsedError;
-  String get workFormat => throw _privateConstructorUsedError;
 
-  /// Необходимые компетенции
-  List<String> get requiredCompetencies => throw _privateConstructorUsedError;
+ String get id; String get title; String get imageUrl; String get workLoad; String get workFormat;/// Необходимые компетенции
+ List<String> get requiredCompetencies;/// Приобретаемые компетенции
+ List<String> get acquiredCompetencies;
+/// Create a copy of ProjectRoleModel
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ProjectRoleModelCopyWith<ProjectRoleModel> get copyWith => _$ProjectRoleModelCopyWithImpl<ProjectRoleModel>(this as ProjectRoleModel, _$identity);
 
-  /// Приобретаемые компетенции
-  List<String> get acquiredCompetencies => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $ProjectRoleModelCopyWith<ProjectRoleModel> get copyWith =>
-      throw _privateConstructorUsedError;
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProjectRoleModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.workLoad, workLoad) || other.workLoad == workLoad)&&(identical(other.workFormat, workFormat) || other.workFormat == workFormat)&&const DeepCollectionEquality().equals(other.requiredCompetencies, requiredCompetencies)&&const DeepCollectionEquality().equals(other.acquiredCompetencies, acquiredCompetencies));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,title,imageUrl,workLoad,workFormat,const DeepCollectionEquality().hash(requiredCompetencies),const DeepCollectionEquality().hash(acquiredCompetencies));
+
+@override
+String toString() {
+  return 'ProjectRoleModel(id: $id, title: $title, imageUrl: $imageUrl, workLoad: $workLoad, workFormat: $workFormat, requiredCompetencies: $requiredCompetencies, acquiredCompetencies: $acquiredCompetencies)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ProjectRoleModelCopyWith<$Res> {
-  factory $ProjectRoleModelCopyWith(
-          ProjectRoleModel value, $Res Function(ProjectRoleModel) then) =
-      _$ProjectRoleModelCopyWithImpl<$Res, ProjectRoleModel>;
-  @useResult
-  $Res call(
-      {String id,
-      String title,
-      String imageUrl,
-      String workLoad,
-      String workFormat,
-      List<String> requiredCompetencies,
-      List<String> acquiredCompetencies});
-}
+abstract mixin class $ProjectRoleModelCopyWith<$Res>  {
+  factory $ProjectRoleModelCopyWith(ProjectRoleModel value, $Res Function(ProjectRoleModel) _then) = _$ProjectRoleModelCopyWithImpl;
+@useResult
+$Res call({
+ String id, String title, String imageUrl, String workLoad, String workFormat, List<String> requiredCompetencies, List<String> acquiredCompetencies
+});
 
+
+
+
+}
 /// @nodoc
-class _$ProjectRoleModelCopyWithImpl<$Res, $Val extends ProjectRoleModel>
+class _$ProjectRoleModelCopyWithImpl<$Res>
     implements $ProjectRoleModelCopyWith<$Res> {
-  _$ProjectRoleModelCopyWithImpl(this._value, this._then);
+  _$ProjectRoleModelCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ProjectRoleModel _self;
+  final $Res Function(ProjectRoleModel) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? title = null,
-    Object? imageUrl = null,
-    Object? workLoad = null,
-    Object? workFormat = null,
-    Object? requiredCompetencies = null,
-    Object? acquiredCompetencies = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      title: null == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String,
-      imageUrl: null == imageUrl
-          ? _value.imageUrl
-          : imageUrl // ignore: cast_nullable_to_non_nullable
-              as String,
-      workLoad: null == workLoad
-          ? _value.workLoad
-          : workLoad // ignore: cast_nullable_to_non_nullable
-              as String,
-      workFormat: null == workFormat
-          ? _value.workFormat
-          : workFormat // ignore: cast_nullable_to_non_nullable
-              as String,
-      requiredCompetencies: null == requiredCompetencies
-          ? _value.requiredCompetencies
-          : requiredCompetencies // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      acquiredCompetencies: null == acquiredCompetencies
-          ? _value.acquiredCompetencies
-          : acquiredCompetencies // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-    ) as $Val);
-  }
+/// Create a copy of ProjectRoleModel
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? title = null,Object? imageUrl = null,Object? workLoad = null,Object? workFormat = null,Object? requiredCompetencies = null,Object? acquiredCompetencies = null,}) {
+  return _then(ProjectRoleModel(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,imageUrl: null == imageUrl ? _self.imageUrl : imageUrl // ignore: cast_nullable_to_non_nullable
+as String,workLoad: null == workLoad ? _self.workLoad : workLoad // ignore: cast_nullable_to_non_nullable
+as String,workFormat: null == workFormat ? _self.workFormat : workFormat // ignore: cast_nullable_to_non_nullable
+as String,requiredCompetencies: null == requiredCompetencies ? _self.requiredCompetencies : requiredCompetencies // ignore: cast_nullable_to_non_nullable
+as List<String>,acquiredCompetencies: null == acquiredCompetencies ? _self.acquiredCompetencies : acquiredCompetencies // ignore: cast_nullable_to_non_nullable
+as List<String>,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [ProjectRoleModel].
+extension ProjectRoleModelPatterns on ProjectRoleModel {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ProjectRoleModel value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ProjectRoleModel() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ProjectRoleModel value)  $default,){
+final _that = this;
+switch (_that) {
+case _ProjectRoleModel():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ProjectRoleModel value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ProjectRoleModel() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String title,  String imageUrl,  String workLoad,  String workFormat,  List<String> requiredCompetencies,  List<String> acquiredCompetencies)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ProjectRoleModel() when $default != null:
+return $default(_that.id,_that.title,_that.imageUrl,_that.workLoad,_that.workFormat,_that.requiredCompetencies,_that.acquiredCompetencies);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String title,  String imageUrl,  String workLoad,  String workFormat,  List<String> requiredCompetencies,  List<String> acquiredCompetencies)  $default,) {final _that = this;
+switch (_that) {
+case _ProjectRoleModel():
+return $default(_that.id,_that.title,_that.imageUrl,_that.workLoad,_that.workFormat,_that.requiredCompetencies,_that.acquiredCompetencies);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String title,  String imageUrl,  String workLoad,  String workFormat,  List<String> requiredCompetencies,  List<String> acquiredCompetencies)?  $default,) {final _that = this;
+switch (_that) {
+case _ProjectRoleModel() when $default != null:
+return $default(_that.id,_that.title,_that.imageUrl,_that.workLoad,_that.workFormat,_that.requiredCompetencies,_that.acquiredCompetencies);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$ProjectRoleModelImplCopyWith<$Res>
-    implements $ProjectRoleModelCopyWith<$Res> {
-  factory _$$ProjectRoleModelImplCopyWith(_$ProjectRoleModelImpl value,
-          $Res Function(_$ProjectRoleModelImpl) then) =
-      __$$ProjectRoleModelImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {String id,
-      String title,
-      String imageUrl,
-      String workLoad,
-      String workFormat,
-      List<String> requiredCompetencies,
-      List<String> acquiredCompetencies});
+
+
+class _ProjectRoleModel implements ProjectRoleModel {
+  const _ProjectRoleModel({required this.id, required this.title, this.imageUrl = '', required this.workLoad, required this.workFormat,  List<String> requiredCompetencies = const [],  List<String> acquiredCompetencies = const []}): _requiredCompetencies = requiredCompetencies,_acquiredCompetencies = acquiredCompetencies;
+  
+
+@override final  String id;
+@override final  String title;
+@override@JsonKey() final  String imageUrl;
+@override final  String workLoad;
+@override final  String workFormat;
+/// Необходимые компетенции
+ final  List<String> _requiredCompetencies;
+/// Необходимые компетенции
+@override@JsonKey() List<String> get requiredCompetencies {
+  if (_requiredCompetencies is EqualUnmodifiableListView) return _requiredCompetencies;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_requiredCompetencies);
+}
+
+/// Приобретаемые компетенции
+ final  List<String> _acquiredCompetencies;
+/// Приобретаемые компетенции
+@override@JsonKey() List<String> get acquiredCompetencies {
+  if (_acquiredCompetencies is EqualUnmodifiableListView) return _acquiredCompetencies;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_acquiredCompetencies);
+}
+
+
+/// Create a copy of ProjectRoleModel
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ProjectRoleModelCopyWith<_ProjectRoleModel> get copyWith => __$ProjectRoleModelCopyWithImpl<_ProjectRoleModel>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProjectRoleModel&&(identical(other.id, id) || other.id == id)&&(identical(other.title, title) || other.title == title)&&(identical(other.imageUrl, imageUrl) || other.imageUrl == imageUrl)&&(identical(other.workLoad, workLoad) || other.workLoad == workLoad)&&(identical(other.workFormat, workFormat) || other.workFormat == workFormat)&&const DeepCollectionEquality().equals(other._requiredCompetencies, _requiredCompetencies)&&const DeepCollectionEquality().equals(other._acquiredCompetencies, _acquiredCompetencies));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,title,imageUrl,workLoad,workFormat,const DeepCollectionEquality().hash(_requiredCompetencies),const DeepCollectionEquality().hash(_acquiredCompetencies));
+
+@override
+String toString() {
+  return 'ProjectRoleModel(id: $id, title: $title, imageUrl: $imageUrl, workLoad: $workLoad, workFormat: $workFormat, requiredCompetencies: $requiredCompetencies, acquiredCompetencies: $acquiredCompetencies)';
+}
+
+
 }
 
 /// @nodoc
-class __$$ProjectRoleModelImplCopyWithImpl<$Res>
-    extends _$ProjectRoleModelCopyWithImpl<$Res, _$ProjectRoleModelImpl>
-    implements _$$ProjectRoleModelImplCopyWith<$Res> {
-  __$$ProjectRoleModelImplCopyWithImpl(_$ProjectRoleModelImpl _value,
-      $Res Function(_$ProjectRoleModelImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$ProjectRoleModelCopyWith<$Res> implements $ProjectRoleModelCopyWith<$Res> {
+  factory _$ProjectRoleModelCopyWith(_ProjectRoleModel value, $Res Function(_ProjectRoleModel) _then) = __$ProjectRoleModelCopyWithImpl;
+@override @useResult
+$Res call({
+ String id, String title, String imageUrl, String workLoad, String workFormat, List<String> requiredCompetencies, List<String> acquiredCompetencies
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? title = null,
-    Object? imageUrl = null,
-    Object? workLoad = null,
-    Object? workFormat = null,
-    Object? requiredCompetencies = null,
-    Object? acquiredCompetencies = null,
-  }) {
-    return _then(_$ProjectRoleModelImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      title: null == title
-          ? _value.title
-          : title // ignore: cast_nullable_to_non_nullable
-              as String,
-      imageUrl: null == imageUrl
-          ? _value.imageUrl
-          : imageUrl // ignore: cast_nullable_to_non_nullable
-              as String,
-      workLoad: null == workLoad
-          ? _value.workLoad
-          : workLoad // ignore: cast_nullable_to_non_nullable
-              as String,
-      workFormat: null == workFormat
-          ? _value.workFormat
-          : workFormat // ignore: cast_nullable_to_non_nullable
-              as String,
-      requiredCompetencies: null == requiredCompetencies
-          ? _value._requiredCompetencies
-          : requiredCompetencies // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      acquiredCompetencies: null == acquiredCompetencies
-          ? _value._acquiredCompetencies
-          : acquiredCompetencies // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$ProjectRoleModelCopyWithImpl<$Res>
+    implements _$ProjectRoleModelCopyWith<$Res> {
+  __$ProjectRoleModelCopyWithImpl(this._self, this._then);
 
-class _$ProjectRoleModelImpl implements _ProjectRoleModel {
-  const _$ProjectRoleModelImpl(
-      {required this.id,
-      required this.title,
-      this.imageUrl = '',
-      required this.workLoad,
-      required this.workFormat,
-      final List<String> requiredCompetencies = const [],
-      final List<String> acquiredCompetencies = const []})
-      : _requiredCompetencies = requiredCompetencies,
-        _acquiredCompetencies = acquiredCompetencies;
+  final _ProjectRoleModel _self;
+  final $Res Function(_ProjectRoleModel) _then;
 
-  @override
-  final String id;
-  @override
-  final String title;
-  @override
-  @JsonKey()
-  final String imageUrl;
-  @override
-  final String workLoad;
-  @override
-  final String workFormat;
-
-  /// Необходимые компетенции
-  final List<String> _requiredCompetencies;
-
-  /// Необходимые компетенции
-  @override
-  @JsonKey()
-  List<String> get requiredCompetencies {
-    if (_requiredCompetencies is EqualUnmodifiableListView)
-      return _requiredCompetencies;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_requiredCompetencies);
-  }
-
-  /// Приобретаемые компетенции
-  final List<String> _acquiredCompetencies;
-
-  /// Приобретаемые компетенции
-  @override
-  @JsonKey()
-  List<String> get acquiredCompetencies {
-    if (_acquiredCompetencies is EqualUnmodifiableListView)
-      return _acquiredCompetencies;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_acquiredCompetencies);
-  }
-
-  @override
-  String toString() {
-    return 'ProjectRoleModel(id: $id, title: $title, imageUrl: $imageUrl, workLoad: $workLoad, workFormat: $workFormat, requiredCompetencies: $requiredCompetencies, acquiredCompetencies: $acquiredCompetencies)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ProjectRoleModelImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.title, title) || other.title == title) &&
-            (identical(other.imageUrl, imageUrl) ||
-                other.imageUrl == imageUrl) &&
-            (identical(other.workLoad, workLoad) ||
-                other.workLoad == workLoad) &&
-            (identical(other.workFormat, workFormat) ||
-                other.workFormat == workFormat) &&
-            const DeepCollectionEquality()
-                .equals(other._requiredCompetencies, _requiredCompetencies) &&
-            const DeepCollectionEquality()
-                .equals(other._acquiredCompetencies, _acquiredCompetencies));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      title,
-      imageUrl,
-      workLoad,
-      workFormat,
-      const DeepCollectionEquality().hash(_requiredCompetencies),
-      const DeepCollectionEquality().hash(_acquiredCompetencies));
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ProjectRoleModelImplCopyWith<_$ProjectRoleModelImpl> get copyWith =>
-      __$$ProjectRoleModelImplCopyWithImpl<_$ProjectRoleModelImpl>(
-          this, _$identity);
+/// Create a copy of ProjectRoleModel
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? title = null,Object? imageUrl = null,Object? workLoad = null,Object? workFormat = null,Object? requiredCompetencies = null,Object? acquiredCompetencies = null,}) {
+  return _then(_ProjectRoleModel(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,title: null == title ? _self.title : title // ignore: cast_nullable_to_non_nullable
+as String,imageUrl: null == imageUrl ? _self.imageUrl : imageUrl // ignore: cast_nullable_to_non_nullable
+as String,workLoad: null == workLoad ? _self.workLoad : workLoad // ignore: cast_nullable_to_non_nullable
+as String,workFormat: null == workFormat ? _self.workFormat : workFormat // ignore: cast_nullable_to_non_nullable
+as String,requiredCompetencies: null == requiredCompetencies ? _self._requiredCompetencies : requiredCompetencies // ignore: cast_nullable_to_non_nullable
+as List<String>,acquiredCompetencies: null == acquiredCompetencies ? _self._acquiredCompetencies : acquiredCompetencies // ignore: cast_nullable_to_non_nullable
+as List<String>,
+  ));
 }
 
-abstract class _ProjectRoleModel implements ProjectRoleModel {
-  const factory _ProjectRoleModel(
-      {required final String id,
-      required final String title,
-      final String imageUrl,
-      required final String workLoad,
-      required final String workFormat,
-      final List<String> requiredCompetencies,
-      final List<String> acquiredCompetencies}) = _$ProjectRoleModelImpl;
 
-  @override
-  String get id;
-  @override
-  String get title;
-  @override
-  String get imageUrl;
-  @override
-  String get workLoad;
-  @override
-  String get workFormat;
-  @override
-
-  /// Необходимые компетенции
-  List<String> get requiredCompetencies;
-  @override
-
-  /// Приобретаемые компетенции
-  List<String> get acquiredCompetencies;
-  @override
-  @JsonKey(ignore: true)
-  _$$ProjectRoleModelImplCopyWith<_$ProjectRoleModelImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
+
+// dart format on

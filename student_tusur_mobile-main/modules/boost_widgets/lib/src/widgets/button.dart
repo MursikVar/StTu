@@ -105,7 +105,7 @@ class Button extends StatelessWidget {
 
       var loaderSize = theme?.loaderSize ?? buttonTheme?.loaderSize;
       if (loaderSize == null) {
-        final textTheme = Theme.of(context).textTheme.button!;
+        final textTheme = Theme.of(context).textTheme.labelLarge!;
         if (textTheme.height != null) {
           loaderSize = textTheme.height! * textTheme.fontSize!;
         } else {

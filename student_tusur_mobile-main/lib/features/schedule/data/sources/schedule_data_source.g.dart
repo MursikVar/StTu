@@ -2,54 +2,57 @@
 
 part of 'schedule_data_source.dart';
 
+// dart format off
+
 // **************************************************************************
 // RetrofitGenerator
 // **************************************************************************
 
-// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers
+// ignore_for_file: unnecessary_brace_in_string_interps,no_leading_underscores_for_local_identifiers,unused_element,unnecessary_string_interpolations,unused_element_parameter,avoid_unused_constructor_parameters,unreachable_from_main,avoid_redundant_argument_values
 
 class _ScheduleDataSource implements ScheduleDataSource {
-  _ScheduleDataSource(
-    this._dio, {
-    this.baseUrl,
-  });
+  _ScheduleDataSource(this._dio, {this.baseUrl, this.errorLogger});
 
   final Dio _dio;
 
   String? baseUrl;
 
+  final ParseErrorLogger? errorLogger;
+
   @override
   Future<Result<List<WeekDto>>> getWeeks({required String group}) async {
-    const _extra = <String, dynamic>{};
+    final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{};
     final _headers = <String, dynamic>{};
-    final Map<String, dynamic>? _data = null;
-    final _result = await _dio.fetch<Map<String, dynamic>>(
-        _setStreamType<Result<List<WeekDto>>>(Options(
-      method: 'GET',
-      headers: _headers,
-      extra: _extra,
-    )
-            .compose(
-              _dio.options,
-              '/api/v1/timetable/weeks/${group}',
-              queryParameters: queryParameters,
-              data: _data,
-            )
-            .copyWith(
-                baseUrl: _combineBaseUrls(
-              _dio.options.baseUrl,
-              baseUrl,
-            ))));
-    final value = Result<List<WeekDto>>.fromJson(
-      _result.data!,
-      (json) => json is List<dynamic>
-          ? json
-              .map<WeekDto>((i) => WeekDto.fromJson(i as Map<String, dynamic>))
-              .toList()
-          : List.empty(),
+    const Map<String, dynamic>? _data = null;
+    final _options = _setStreamType<Result<List<WeekDto>>>(
+      Options(method: 'GET', headers: _headers, extra: _extra)
+          .compose(
+            _dio.options,
+            '/api/v1/timetable/weeks/${group}',
+            queryParameters: queryParameters,
+            data: _data,
+          )
+          .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
     );
-    return value;
+    final _result = await _dio.fetch<Map<String, dynamic>>(_options);
+    late Result<List<WeekDto>> _value;
+    try {
+      _value = Result<List<WeekDto>>.fromJson(
+        _result.data!,
+        (json) => json is List<dynamic>
+            ? json
+                  .map<WeekDto>(
+                    (i) => WeekDto.fromJson(i as Map<String, dynamic>),
+                  )
+                  .toList()
+            : List.empty(),
+      );
+    } on Object catch (e, s) {
+      errorLogger?.logError(e, s, _options, response: _result);
+      rethrow;
+    }
+    return _value;
   }
 
   @override
@@ -58,40 +61,38 @@ class _ScheduleDataSource implements ScheduleDataSource {
     required String from,
     required String to,
   }) async {
-    const _extra = <String, dynamic>{};
-    final queryParameters = <String, dynamic>{
-      r'dateFrom': from,
-      r'dateTo': to,
-    };
+    final _extra = <String, dynamic>{};
+    final queryParameters = <String, dynamic>{r'dateFrom': from, r'dateTo': to};
     final _headers = <String, dynamic>{};
-    final Map<String, dynamic>? _data = null;
-    final _result = await _dio.fetch<Map<String, dynamic>>(
-        _setStreamType<Result<List<TimesheetDto>>>(Options(
-      method: 'GET',
-      headers: _headers,
-      extra: _extra,
-    )
-            .compose(
-              _dio.options,
-              '/api/v1/timetable/lessons/${group}',
-              queryParameters: queryParameters,
-              data: _data,
-            )
-            .copyWith(
-                baseUrl: _combineBaseUrls(
-              _dio.options.baseUrl,
-              baseUrl,
-            ))));
-    final value = Result<List<TimesheetDto>>.fromJson(
-      _result.data!,
-      (json) => json is List<dynamic>
-          ? json
-              .map<TimesheetDto>(
-                  (i) => TimesheetDto.fromJson(i as Map<String, dynamic>))
-              .toList()
-          : List.empty(),
+    const Map<String, dynamic>? _data = null;
+    final _options = _setStreamType<Result<List<TimesheetDto>>>(
+      Options(method: 'GET', headers: _headers, extra: _extra)
+          .compose(
+            _dio.options,
+            '/api/v1/timetable/lessons/${group}',
+            queryParameters: queryParameters,
+            data: _data,
+          )
+          .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
     );
-    return value;
+    final _result = await _dio.fetch<Map<String, dynamic>>(_options);
+    late Result<List<TimesheetDto>> _value;
+    try {
+      _value = Result<List<TimesheetDto>>.fromJson(
+        _result.data!,
+        (json) => json is List<dynamic>
+            ? json
+                  .map<TimesheetDto>(
+                    (i) => TimesheetDto.fromJson(i as Map<String, dynamic>),
+                  )
+                  .toList()
+            : List.empty(),
+      );
+    } on Object catch (e, s) {
+      errorLogger?.logError(e, s, _options, response: _result);
+      rethrow;
+    }
+    return _value;
   }
 
   @override
@@ -100,41 +101,42 @@ class _ScheduleDataSource implements ScheduleDataSource {
     required String from,
     required String to,
   }) async {
-    const _extra = <String, dynamic>{};
+    final _extra = <String, dynamic>{};
     final queryParameters = <String, dynamic>{
       r'name': lecturer,
       r'dateFrom': from,
       r'dateTo': to,
     };
     final _headers = <String, dynamic>{};
-    final Map<String, dynamic>? _data = null;
-    final _result = await _dio.fetch<Map<String, dynamic>>(
-        _setStreamType<Result<List<TimesheetDto>>>(Options(
-      method: 'GET',
-      headers: _headers,
-      extra: _extra,
-    )
-            .compose(
-              _dio.options,
-              '/api/v1/timetable/lessons/lecturer',
-              queryParameters: queryParameters,
-              data: _data,
-            )
-            .copyWith(
-                baseUrl: _combineBaseUrls(
-              _dio.options.baseUrl,
-              baseUrl,
-            ))));
-    final value = Result<List<TimesheetDto>>.fromJson(
-      _result.data!,
-      (json) => json is List<dynamic>
-          ? json
-              .map<TimesheetDto>(
-                  (i) => TimesheetDto.fromJson(i as Map<String, dynamic>))
-              .toList()
-          : List.empty(),
+    const Map<String, dynamic>? _data = null;
+    final _options = _setStreamType<Result<List<TimesheetDto>>>(
+      Options(method: 'GET', headers: _headers, extra: _extra)
+          .compose(
+            _dio.options,
+            '/api/v1/timetable/lessons/lecturer',
+            queryParameters: queryParameters,
+            data: _data,
+          )
+          .copyWith(baseUrl: _combineBaseUrls(_dio.options.baseUrl, baseUrl)),
     );
-    return value;
+    final _result = await _dio.fetch<Map<String, dynamic>>(_options);
+    late Result<List<TimesheetDto>> _value;
+    try {
+      _value = Result<List<TimesheetDto>>.fromJson(
+        _result.data!,
+        (json) => json is List<dynamic>
+            ? json
+                  .map<TimesheetDto>(
+                    (i) => TimesheetDto.fromJson(i as Map<String, dynamic>),
+                  )
+                  .toList()
+            : List.empty(),
+      );
+    } on Object catch (e, s) {
+      errorLogger?.logError(e, s, _options, response: _result);
+      rethrow;
+    }
+    return _value;
   }
 
   RequestOptions _setStreamType<T>(RequestOptions requestOptions) {
@@ -150,10 +152,7 @@ class _ScheduleDataSource implements ScheduleDataSource {
     return requestOptions;
   }
 
-  String _combineBaseUrls(
-    String dioBaseUrl,
-    String? baseUrl,
-  ) {
+  String _combineBaseUrls(String dioBaseUrl, String? baseUrl) {
     if (baseUrl == null || baseUrl.trim().isEmpty) {
       return dioBaseUrl;
     }
@@ -167,3 +166,5 @@ class _ScheduleDataSource implements ScheduleDataSource {
     return Uri.parse(dioBaseUrl).resolveUri(url).toString();
   }
 }
+
+// dart format on

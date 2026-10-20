@@ -6,7 +6,7 @@ part 'portfolio_result_dto.freezed.dart';
 part 'portfolio_result_dto.g.dart';
 
 @freezed
-class PortfolioResultDto with _$PortfolioResultDto {
+abstract class PortfolioResultDto with _$PortfolioResultDto {
   const factory PortfolioResultDto({
     @Default([]) List<PortfolioDto> courseWorkList,
     @Default([]) List<PortfolioDto> practiceList,

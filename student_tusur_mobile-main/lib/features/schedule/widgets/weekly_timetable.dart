@@ -148,13 +148,13 @@ class _WeeklyTimetableState extends State<WeeklyTimetable> {
         type: entry.type,
         
         teacherName: entry.lecturers.map((e) => e.shortName).firstOrNull ?? '',
-        onPressed: () => context.pushRoute(
+        onPressed: () => context.router.push(
           SubjectInfoRoute(
             entry: entry,
             date: date,
             interval: interval,
             onTapLecturer: (e) {
-              context.pushRoute(ScheduleRoute(lecturer: e.fullName));
+              context.router.push(ScheduleRoute(lecturer: e.fullName));
             },
           ),
         ),

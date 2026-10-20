@@ -10,7 +10,9 @@ import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/app_snackbar.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class EditPersonalDataPage extends StatefulWidget {
   final String info;
   final void Function(String) onSave;

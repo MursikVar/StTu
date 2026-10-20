@@ -5,7 +5,7 @@ import 'package:marketplace/features/reports/models/report_project_model.dart';
 part 'report_model.freezed.dart';
 
 @freezed
-class ReportModel with _$ReportModel {
+abstract class ReportModel with _$ReportModel {
   const factory ReportModel({
     required String id,
     required DateTime publicationDate,

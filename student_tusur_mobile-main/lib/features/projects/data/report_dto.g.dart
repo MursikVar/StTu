@@ -6,16 +6,15 @@ part of 'report_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$ReportDtoImpl _$$ReportDtoImplFromJson(Map<String, dynamic> json) =>
-    _$ReportDtoImpl(
-      id: (json['id'] as num).toInt(),
-      name: json['name'] as String,
-      startDate: DateTime.parse(json['startDate'] as String),
-      finishDate: DateTime.parse(json['finishDate'] as String),
-      studentReports: json['studentReports'] as List<dynamic>? ?? const [],
-    );
+_ReportDto _$ReportDtoFromJson(Map<String, dynamic> json) => _ReportDto(
+  id: (json['id'] as num).toInt(),
+  name: json['name'] as String,
+  startDate: DateTime.parse(json['startDate'] as String),
+  finishDate: DateTime.parse(json['finishDate'] as String),
+  studentReports: json['studentReports'] as List<dynamic>? ?? const [],
+);
 
-Map<String, dynamic> _$$ReportDtoImplToJson(_$ReportDtoImpl instance) =>
+Map<String, dynamic> _$ReportDtoToJson(_ReportDto instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,

@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'curriculum_check_dto.dart';
@@ -9,166 +9,273 @@ part of 'curriculum_check_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-CurriculumCheckDto _$CurriculumCheckDtoFromJson(Map<String, dynamic> json) {
-  return _CurriculumCheckDto.fromJson(json);
-}
 
 /// @nodoc
 mixin _$CurriculumCheckDto {
-  String get content => throw _privateConstructorUsedError;
-  int get semesterNumber => throw _privateConstructorUsedError;
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $CurriculumCheckDtoCopyWith<CurriculumCheckDto> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get content; int get semesterNumber;
+/// Create a copy of CurriculumCheckDto
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CurriculumCheckDtoCopyWith<CurriculumCheckDto> get copyWith => _$CurriculumCheckDtoCopyWithImpl<CurriculumCheckDto>(this as CurriculumCheckDto, _$identity);
+
+  /// Serializes this CurriculumCheckDto to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CurriculumCheckDto&&(identical(other.content, content) || other.content == content)&&(identical(other.semesterNumber, semesterNumber) || other.semesterNumber == semesterNumber));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,content,semesterNumber);
+
+@override
+String toString() {
+  return 'CurriculumCheckDto(content: $content, semesterNumber: $semesterNumber)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CurriculumCheckDtoCopyWith<$Res> {
-  factory $CurriculumCheckDtoCopyWith(
-          CurriculumCheckDto value, $Res Function(CurriculumCheckDto) then) =
-      _$CurriculumCheckDtoCopyWithImpl<$Res, CurriculumCheckDto>;
-  @useResult
-  $Res call({String content, int semesterNumber});
-}
+abstract mixin class $CurriculumCheckDtoCopyWith<$Res>  {
+  factory $CurriculumCheckDtoCopyWith(CurriculumCheckDto value, $Res Function(CurriculumCheckDto) _then) = _$CurriculumCheckDtoCopyWithImpl;
+@useResult
+$Res call({
+ String content, int semesterNumber
+});
 
+
+
+
+}
 /// @nodoc
-class _$CurriculumCheckDtoCopyWithImpl<$Res, $Val extends CurriculumCheckDto>
+class _$CurriculumCheckDtoCopyWithImpl<$Res>
     implements $CurriculumCheckDtoCopyWith<$Res> {
-  _$CurriculumCheckDtoCopyWithImpl(this._value, this._then);
+  _$CurriculumCheckDtoCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final CurriculumCheckDto _self;
+  final $Res Function(CurriculumCheckDto) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? content = null,
-    Object? semesterNumber = null,
-  }) {
-    return _then(_value.copyWith(
-      content: null == content
-          ? _value.content
-          : content // ignore: cast_nullable_to_non_nullable
-              as String,
-      semesterNumber: null == semesterNumber
-          ? _value.semesterNumber
-          : semesterNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-    ) as $Val);
-  }
+/// Create a copy of CurriculumCheckDto
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? content = null,Object? semesterNumber = null,}) {
+  return _then(CurriculumCheckDto(
+content: null == content ? _self.content : content // ignore: cast_nullable_to_non_nullable
+as String,semesterNumber: null == semesterNumber ? _self.semesterNumber : semesterNumber // ignore: cast_nullable_to_non_nullable
+as int,
+  ));
 }
 
-/// @nodoc
-abstract class _$$CurriculumCheckDtoImplCopyWith<$Res>
-    implements $CurriculumCheckDtoCopyWith<$Res> {
-  factory _$$CurriculumCheckDtoImplCopyWith(_$CurriculumCheckDtoImpl value,
-          $Res Function(_$CurriculumCheckDtoImpl) then) =
-      __$$CurriculumCheckDtoImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String content, int semesterNumber});
 }
 
-/// @nodoc
-class __$$CurriculumCheckDtoImplCopyWithImpl<$Res>
-    extends _$CurriculumCheckDtoCopyWithImpl<$Res, _$CurriculumCheckDtoImpl>
-    implements _$$CurriculumCheckDtoImplCopyWith<$Res> {
-  __$$CurriculumCheckDtoImplCopyWithImpl(_$CurriculumCheckDtoImpl _value,
-      $Res Function(_$CurriculumCheckDtoImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? content = null,
-    Object? semesterNumber = null,
-  }) {
-    return _then(_$CurriculumCheckDtoImpl(
-      content: null == content
-          ? _value.content
-          : content // ignore: cast_nullable_to_non_nullable
-              as String,
-      semesterNumber: null == semesterNumber
-          ? _value.semesterNumber
-          : semesterNumber // ignore: cast_nullable_to_non_nullable
-              as int,
-    ));
-  }
+/// Adds pattern-matching-related methods to [CurriculumCheckDto].
+extension CurriculumCheckDtoPatterns on CurriculumCheckDto {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CurriculumCheckDto value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CurriculumCheckDto() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CurriculumCheckDto value)  $default,){
+final _that = this;
+switch (_that) {
+case _CurriculumCheckDto():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CurriculumCheckDto value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CurriculumCheckDto() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String content,  int semesterNumber)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CurriculumCheckDto() when $default != null:
+return $default(_that.content,_that.semesterNumber);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String content,  int semesterNumber)  $default,) {final _that = this;
+switch (_that) {
+case _CurriculumCheckDto():
+return $default(_that.content,_that.semesterNumber);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String content,  int semesterNumber)?  $default,) {final _that = this;
+switch (_that) {
+case _CurriculumCheckDto() when $default != null:
+return $default(_that.content,_that.semesterNumber);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$CurriculumCheckDtoImpl extends _CurriculumCheckDto {
-  const _$CurriculumCheckDtoImpl(
-      {required this.content, required this.semesterNumber})
-      : super._();
 
-  factory _$CurriculumCheckDtoImpl.fromJson(Map<String, dynamic> json) =>
-      _$$CurriculumCheckDtoImplFromJson(json);
+class _CurriculumCheckDto extends CurriculumCheckDto {
+  const _CurriculumCheckDto({required this.content, required this.semesterNumber}): super._();
+  factory _CurriculumCheckDto.fromJson(Map<String, dynamic> json) => _$CurriculumCheckDtoFromJson(json);
 
-  @override
-  final String content;
-  @override
-  final int semesterNumber;
+@override final  String content;
+@override final  int semesterNumber;
 
-  @override
-  String toString() {
-    return 'CurriculumCheckDto(content: $content, semesterNumber: $semesterNumber)';
-  }
+/// Create a copy of CurriculumCheckDto
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CurriculumCheckDtoCopyWith<_CurriculumCheckDto> get copyWith => __$CurriculumCheckDtoCopyWithImpl<_CurriculumCheckDto>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CurriculumCheckDtoImpl &&
-            (identical(other.content, content) || other.content == content) &&
-            (identical(other.semesterNumber, semesterNumber) ||
-                other.semesterNumber == semesterNumber));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(runtimeType, content, semesterNumber);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CurriculumCheckDtoImplCopyWith<_$CurriculumCheckDtoImpl> get copyWith =>
-      __$$CurriculumCheckDtoImplCopyWithImpl<_$CurriculumCheckDtoImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$CurriculumCheckDtoImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$CurriculumCheckDtoToJson(this, );
 }
 
-abstract class _CurriculumCheckDto extends CurriculumCheckDto {
-  const factory _CurriculumCheckDto(
-      {required final String content,
-      required final int semesterNumber}) = _$CurriculumCheckDtoImpl;
-  const _CurriculumCheckDto._() : super._();
-
-  factory _CurriculumCheckDto.fromJson(Map<String, dynamic> json) =
-      _$CurriculumCheckDtoImpl.fromJson;
-
-  @override
-  String get content;
-  @override
-  int get semesterNumber;
-  @override
-  @JsonKey(ignore: true)
-  _$$CurriculumCheckDtoImplCopyWith<_$CurriculumCheckDtoImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CurriculumCheckDto&&(identical(other.content, content) || other.content == content)&&(identical(other.semesterNumber, semesterNumber) || other.semesterNumber == semesterNumber));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,content,semesterNumber);
+
+@override
+String toString() {
+  return 'CurriculumCheckDto(content: $content, semesterNumber: $semesterNumber)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CurriculumCheckDtoCopyWith<$Res> implements $CurriculumCheckDtoCopyWith<$Res> {
+  factory _$CurriculumCheckDtoCopyWith(_CurriculumCheckDto value, $Res Function(_CurriculumCheckDto) _then) = __$CurriculumCheckDtoCopyWithImpl;
+@override @useResult
+$Res call({
+ String content, int semesterNumber
+});
+
+
+
+
+}
+/// @nodoc
+class __$CurriculumCheckDtoCopyWithImpl<$Res>
+    implements _$CurriculumCheckDtoCopyWith<$Res> {
+  __$CurriculumCheckDtoCopyWithImpl(this._self, this._then);
+
+  final _CurriculumCheckDto _self;
+  final $Res Function(_CurriculumCheckDto) _then;
+
+/// Create a copy of CurriculumCheckDto
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? content = null,Object? semesterNumber = null,}) {
+  return _then(_CurriculumCheckDto(
+content: null == content ? _self.content : content // ignore: cast_nullable_to_non_nullable
+as String,semesterNumber: null == semesterNumber ? _self.semesterNumber : semesterNumber // ignore: cast_nullable_to_non_nullable
+as int,
+  ));
+}
+
+
+}
+
+// dart format on

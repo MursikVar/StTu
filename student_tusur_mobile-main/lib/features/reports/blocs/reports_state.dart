@@ -1,7 +1,7 @@
 part of 'reports_bloc.dart';
 
 @freezed
-class ReportsState with _$ReportsState {
+abstract class ReportsState with _$ReportsState {
   const factory ReportsState({
     @Default(true) bool isLoading,
     Object? error,

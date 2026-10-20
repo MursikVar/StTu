@@ -3,8 +3,8 @@ import 'package:marketplace/shared/models/filter_item_model.dart';
 
 part 'application_filter_model.freezed.dart';
 
-@Freezed()
-class ApplicationFilterModel with _$ApplicationFilterModel {
+@freezed
+abstract class ApplicationFilterModel with _$ApplicationFilterModel {
   static const ApplicationFilterModel empty = ApplicationFilterModel();
 
   const ApplicationFilterModel._();

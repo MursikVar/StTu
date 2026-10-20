@@ -5,6 +5,8 @@ import 'package:marketplace/features/competencies/data/subject_areas_body_dto.da
 import 'package:marketplace/features/profile/data/value_dto.dart';
 import 'package:marketplace/shared/dto/result.dart';
 import 'package:retrofit/http.dart';
+import 'package:source_gen/source_gen.dart';
+import 'package:retrofit/retrofit.dart';
 
 part 'competencies_data_source.g.dart';
 

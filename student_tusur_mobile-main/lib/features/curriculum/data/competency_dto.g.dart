@@ -6,14 +6,11 @@ part of 'competency_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$CompetencyDtoImpl _$$CompetencyDtoImplFromJson(Map<String, dynamic> json) =>
-    _$CompetencyDtoImpl(
+_CompetencyDto _$CompetencyDtoFromJson(Map<String, dynamic> json) =>
+    _CompetencyDto(
       code: json['code'] as String,
       content: json['content'] as String,
     );
 
-Map<String, dynamic> _$$CompetencyDtoImplToJson(_$CompetencyDtoImpl instance) =>
-    <String, dynamic>{
-      'code': instance.code,
-      'content': instance.content,
-    };
+Map<String, dynamic> _$CompetencyDtoToJson(_CompetencyDto instance) =>
+    <String, dynamic>{'code': instance.code, 'content': instance.content};

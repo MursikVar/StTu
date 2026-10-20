@@ -4,7 +4,9 @@ import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/widgets/dotted_text.dart';
 import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class PersonSubjectsPage extends StatelessWidget {
   final List<String> subjects;
 

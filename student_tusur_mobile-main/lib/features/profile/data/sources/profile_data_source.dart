@@ -9,6 +9,8 @@ import 'package:marketplace/features/profile/data/resume_dto.dart';
 import 'package:marketplace/features/reviews/data/review_dto.dart';
 import 'package:marketplace/shared/dto/result.dart';
 import 'package:retrofit/http.dart';
+import 'package:source_gen/source_gen.dart';
+import 'package:retrofit/retrofit.dart';
 
 part 'profile_data_source.g.dart';
 

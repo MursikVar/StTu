@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'events_bloc.dart';
@@ -9,493 +9,512 @@ part of 'events_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$EventsEvent {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() fetched,
-    required TResult Function() refreshed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? fetched,
-    TResult? Function()? refreshed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? fetched,
-    TResult Function()? refreshed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EventsFetched value) fetched,
-    required TResult Function(_EventsRefreshed value) refreshed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EventsFetched value)? fetched,
-    TResult? Function(_EventsRefreshed value)? refreshed,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EventsFetched value)? fetched,
-    TResult Function(_EventsRefreshed value)? refreshed,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventsEvent);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EventsEvent()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $EventsEventCopyWith<$Res> {
-  factory $EventsEventCopyWith(
-          EventsEvent value, $Res Function(EventsEvent) then) =
-      _$EventsEventCopyWithImpl<$Res, EventsEvent>;
+class $EventsEventCopyWith<$Res>  {
+$EventsEventCopyWith(EventsEvent _, $Res Function(EventsEvent) __);
 }
 
-/// @nodoc
-class _$EventsEventCopyWithImpl<$Res, $Val extends EventsEvent>
-    implements $EventsEventCopyWith<$Res> {
-  _$EventsEventCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+/// Adds pattern-matching-related methods to [EventsEvent].
+extension EventsEventPatterns on EventsEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _EventsFetched value)?  fetched,TResult Function( _EventsRefreshed value)?  refreshed,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _EventsFetched() when fetched != null:
+return fetched(_that);case _EventsRefreshed() when refreshed != null:
+return refreshed(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _EventsFetched value)  fetched,required TResult Function( _EventsRefreshed value)  refreshed,}){
+final _that = this;
+switch (_that) {
+case _EventsFetched():
+return fetched(_that);case _EventsRefreshed():
+return refreshed(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _EventsFetched value)?  fetched,TResult? Function( _EventsRefreshed value)?  refreshed,}){
+final _that = this;
+switch (_that) {
+case _EventsFetched() when fetched != null:
+return fetched(_that);case _EventsRefreshed() when refreshed != null:
+return refreshed(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  fetched,TResult Function()?  refreshed,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _EventsFetched() when fetched != null:
+return fetched();case _EventsRefreshed() when refreshed != null:
+return refreshed();case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  fetched,required TResult Function()  refreshed,}) {final _that = this;
+switch (_that) {
+case _EventsFetched():
+return fetched();case _EventsRefreshed():
+return refreshed();case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  fetched,TResult? Function()?  refreshed,}) {final _that = this;
+switch (_that) {
+case _EventsFetched() when fetched != null:
+return fetched();case _EventsRefreshed() when refreshed != null:
+return refreshed();case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-abstract class _$$EventsFetchedImplCopyWith<$Res> {
-  factory _$$EventsFetchedImplCopyWith(
-          _$EventsFetchedImpl value, $Res Function(_$EventsFetchedImpl) then) =
-      __$$EventsFetchedImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$EventsFetchedImplCopyWithImpl<$Res>
-    extends _$EventsEventCopyWithImpl<$Res, _$EventsFetchedImpl>
-    implements _$$EventsFetchedImplCopyWith<$Res> {
-  __$$EventsFetchedImplCopyWithImpl(
-      _$EventsFetchedImpl _value, $Res Function(_$EventsFetchedImpl) _then)
-      : super(_value, _then);
-}
-
-/// @nodoc
-
-class _$EventsFetchedImpl implements _EventsFetched {
-  const _$EventsFetchedImpl();
-
-  @override
-  String toString() {
-    return 'EventsEvent.fetched()';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$EventsFetchedImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() fetched,
-    required TResult Function() refreshed,
-  }) {
-    return fetched();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? fetched,
-    TResult? Function()? refreshed,
-  }) {
-    return fetched?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? fetched,
-    TResult Function()? refreshed,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EventsFetched value) fetched,
-    required TResult Function(_EventsRefreshed value) refreshed,
-  }) {
-    return fetched(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EventsFetched value)? fetched,
-    TResult? Function(_EventsRefreshed value)? refreshed,
-  }) {
-    return fetched?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EventsFetched value)? fetched,
-    TResult Function(_EventsRefreshed value)? refreshed,
-    required TResult orElse(),
-  }) {
-    if (fetched != null) {
-      return fetched(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _EventsFetched implements EventsEvent, InfiniteListFetched {
-  const factory _EventsFetched() = _$EventsFetchedImpl;
-}
-
-/// @nodoc
-abstract class _$$EventsRefreshedImplCopyWith<$Res> {
-  factory _$$EventsRefreshedImplCopyWith(_$EventsRefreshedImpl value,
-          $Res Function(_$EventsRefreshedImpl) then) =
-      __$$EventsRefreshedImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$EventsRefreshedImplCopyWithImpl<$Res>
-    extends _$EventsEventCopyWithImpl<$Res, _$EventsRefreshedImpl>
-    implements _$$EventsRefreshedImplCopyWith<$Res> {
-  __$$EventsRefreshedImplCopyWithImpl(
-      _$EventsRefreshedImpl _value, $Res Function(_$EventsRefreshedImpl) _then)
-      : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$EventsRefreshedImpl implements _EventsRefreshed {
-  const _$EventsRefreshedImpl();
 
-  @override
-  String toString() {
-    return 'EventsEvent.refreshed()';
-  }
+class _EventsFetched extends EventsEvent implements InfiniteListFetched {
+   _EventsFetched(): super._();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$EventsRefreshedImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() fetched,
-    required TResult Function() refreshed,
-  }) {
-    return refreshed();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? fetched,
-    TResult? Function()? refreshed,
-  }) {
-    return refreshed?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? fetched,
-    TResult Function()? refreshed,
-    required TResult orElse(),
-  }) {
-    if (refreshed != null) {
-      return refreshed();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EventsFetched value) fetched,
-    required TResult Function(_EventsRefreshed value) refreshed,
-  }) {
-    return refreshed(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EventsFetched value)? fetched,
-    TResult? Function(_EventsRefreshed value)? refreshed,
-  }) {
-    return refreshed?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EventsFetched value)? fetched,
-    TResult Function(_EventsRefreshed value)? refreshed,
-    required TResult orElse(),
-  }) {
-    if (refreshed != null) {
-      return refreshed(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventsFetched);
 }
 
-abstract class _EventsRefreshed implements EventsEvent {
-  const factory _EventsRefreshed() = _$EventsRefreshedImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EventsEvent.fetched()';
 }
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class _EventsRefreshed extends EventsEvent {
+   _EventsRefreshed(): super._();
+  
+
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventsRefreshed);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EventsEvent.refreshed()';
+}
+
+
+}
+
+
+
 
 /// @nodoc
 mixin _$EventsState {
-  int get page => throw _privateConstructorUsedError;
-  List<EventModel> get items => throw _privateConstructorUsedError;
-  ListStatus get status => throw _privateConstructorUsedError;
-  bool get hasReachedMax => throw _privateConstructorUsedError;
-  String get error => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $EventsStateCopyWith<EventsState> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get page; List<EventModel> get items; ListStatus get status; bool get hasReachedMax; String get error;
+/// Create a copy of EventsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$EventsStateCopyWith<EventsState> get copyWith => _$EventsStateCopyWithImpl<EventsState>(this as EventsState, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventsState&&(identical(other.page, page) || other.page == page)&&const DeepCollectionEquality().equals(other.items, items)&&(identical(other.status, status) || other.status == status)&&(identical(other.hasReachedMax, hasReachedMax) || other.hasReachedMax == hasReachedMax)&&(identical(other.error, error) || other.error == error));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,page,const DeepCollectionEquality().hash(items),status,hasReachedMax,error);
+
+@override
+String toString() {
+  return 'EventsState(page: $page, items: $items, status: $status, hasReachedMax: $hasReachedMax, error: $error)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $EventsStateCopyWith<$Res> {
-  factory $EventsStateCopyWith(
-          EventsState value, $Res Function(EventsState) then) =
-      _$EventsStateCopyWithImpl<$Res, EventsState>;
-  @useResult
-  $Res call(
-      {int page,
-      List<EventModel> items,
-      ListStatus status,
-      bool hasReachedMax,
-      String error});
-}
+abstract mixin class $EventsStateCopyWith<$Res>  {
+  factory $EventsStateCopyWith(EventsState value, $Res Function(EventsState) _then) = _$EventsStateCopyWithImpl;
+@useResult
+$Res call({
+ int page, List<EventModel> items, ListStatus status, bool hasReachedMax, String error
+});
 
+
+
+
+}
 /// @nodoc
-class _$EventsStateCopyWithImpl<$Res, $Val extends EventsState>
+class _$EventsStateCopyWithImpl<$Res>
     implements $EventsStateCopyWith<$Res> {
-  _$EventsStateCopyWithImpl(this._value, this._then);
+  _$EventsStateCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final EventsState _self;
+  final $Res Function(EventsState) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? page = null,
-    Object? items = null,
-    Object? status = null,
-    Object? hasReachedMax = null,
-    Object? error = null,
-  }) {
-    return _then(_value.copyWith(
-      page: null == page
-          ? _value.page
-          : page // ignore: cast_nullable_to_non_nullable
-              as int,
-      items: null == items
-          ? _value.items
-          : items // ignore: cast_nullable_to_non_nullable
-              as List<EventModel>,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ListStatus,
-      hasReachedMax: null == hasReachedMax
-          ? _value.hasReachedMax
-          : hasReachedMax // ignore: cast_nullable_to_non_nullable
-              as bool,
-      error: null == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of EventsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? page = null,Object? items = null,Object? status = null,Object? hasReachedMax = null,Object? error = null,}) {
+  return _then(EventsState(
+page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as int,items: null == items ? _self.items : items // ignore: cast_nullable_to_non_nullable
+as List<EventModel>,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ListStatus,hasReachedMax: null == hasReachedMax ? _self.hasReachedMax : hasReachedMax // ignore: cast_nullable_to_non_nullable
+as bool,error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [EventsState].
+extension EventsStatePatterns on EventsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _EventsState value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _EventsState() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _EventsState value)  $default,){
+final _that = this;
+switch (_that) {
+case _EventsState():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _EventsState value)?  $default,){
+final _that = this;
+switch (_that) {
+case _EventsState() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int page,  List<EventModel> items,  ListStatus status,  bool hasReachedMax,  String error)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _EventsState() when $default != null:
+return $default(_that.page,_that.items,_that.status,_that.hasReachedMax,_that.error);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int page,  List<EventModel> items,  ListStatus status,  bool hasReachedMax,  String error)  $default,) {final _that = this;
+switch (_that) {
+case _EventsState():
+return $default(_that.page,_that.items,_that.status,_that.hasReachedMax,_that.error);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int page,  List<EventModel> items,  ListStatus status,  bool hasReachedMax,  String error)?  $default,) {final _that = this;
+switch (_that) {
+case _EventsState() when $default != null:
+return $default(_that.page,_that.items,_that.status,_that.hasReachedMax,_that.error);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$EventsStateImplCopyWith<$Res>
-    implements $EventsStateCopyWith<$Res> {
-  factory _$$EventsStateImplCopyWith(
-          _$EventsStateImpl value, $Res Function(_$EventsStateImpl) then) =
-      __$$EventsStateImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {int page,
-      List<EventModel> items,
-      ListStatus status,
-      bool hasReachedMax,
-      String error});
+
+
+class _EventsState extends EventsState {
+  const _EventsState({this.page = 0,  List<EventModel> items = const [], this.status = ListStatus.loading, this.hasReachedMax = false, this.error = ''}): _items = items,super._();
+  
+
+@override@JsonKey() final  int page;
+ final  List<EventModel> _items;
+@override@JsonKey() List<EventModel> get items {
+  if (_items is EqualUnmodifiableListView) return _items;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_items);
+}
+
+@override@JsonKey() final  ListStatus status;
+@override@JsonKey() final  bool hasReachedMax;
+@override@JsonKey() final  String error;
+
+/// Create a copy of EventsState
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$EventsStateCopyWith<_EventsState> get copyWith => __$EventsStateCopyWithImpl<_EventsState>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventsState&&(identical(other.page, page) || other.page == page)&&const DeepCollectionEquality().equals(other._items, _items)&&(identical(other.status, status) || other.status == status)&&(identical(other.hasReachedMax, hasReachedMax) || other.hasReachedMax == hasReachedMax)&&(identical(other.error, error) || other.error == error));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,page,const DeepCollectionEquality().hash(_items),status,hasReachedMax,error);
+
+@override
+String toString() {
+  return 'EventsState(page: $page, items: $items, status: $status, hasReachedMax: $hasReachedMax, error: $error)';
+}
+
+
 }
 
 /// @nodoc
-class __$$EventsStateImplCopyWithImpl<$Res>
-    extends _$EventsStateCopyWithImpl<$Res, _$EventsStateImpl>
-    implements _$$EventsStateImplCopyWith<$Res> {
-  __$$EventsStateImplCopyWithImpl(
-      _$EventsStateImpl _value, $Res Function(_$EventsStateImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$EventsStateCopyWith<$Res> implements $EventsStateCopyWith<$Res> {
+  factory _$EventsStateCopyWith(_EventsState value, $Res Function(_EventsState) _then) = __$EventsStateCopyWithImpl;
+@override @useResult
+$Res call({
+ int page, List<EventModel> items, ListStatus status, bool hasReachedMax, String error
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? page = null,
-    Object? items = null,
-    Object? status = null,
-    Object? hasReachedMax = null,
-    Object? error = null,
-  }) {
-    return _then(_$EventsStateImpl(
-      page: null == page
-          ? _value.page
-          : page // ignore: cast_nullable_to_non_nullable
-              as int,
-      items: null == items
-          ? _value._items
-          : items // ignore: cast_nullable_to_non_nullable
-              as List<EventModel>,
-      status: null == status
-          ? _value.status
-          : status // ignore: cast_nullable_to_non_nullable
-              as ListStatus,
-      hasReachedMax: null == hasReachedMax
-          ? _value.hasReachedMax
-          : hasReachedMax // ignore: cast_nullable_to_non_nullable
-              as bool,
-      error: null == error
-          ? _value.error
-          : error // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$EventsStateCopyWithImpl<$Res>
+    implements _$EventsStateCopyWith<$Res> {
+  __$EventsStateCopyWithImpl(this._self, this._then);
 
-class _$EventsStateImpl extends _EventsState {
-  const _$EventsStateImpl(
-      {this.page = 0,
-      final List<EventModel> items = const [],
-      this.status = ListStatus.loading,
-      this.hasReachedMax = false,
-      this.error = ''})
-      : _items = items,
-        super._();
+  final _EventsState _self;
+  final $Res Function(_EventsState) _then;
 
-  @override
-  @JsonKey()
-  final int page;
-  final List<EventModel> _items;
-  @override
-  @JsonKey()
-  List<EventModel> get items {
-    if (_items is EqualUnmodifiableListView) return _items;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_items);
-  }
-
-  @override
-  @JsonKey()
-  final ListStatus status;
-  @override
-  @JsonKey()
-  final bool hasReachedMax;
-  @override
-  @JsonKey()
-  final String error;
-
-  @override
-  String toString() {
-    return 'EventsState(page: $page, items: $items, status: $status, hasReachedMax: $hasReachedMax, error: $error)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EventsStateImpl &&
-            (identical(other.page, page) || other.page == page) &&
-            const DeepCollectionEquality().equals(other._items, _items) &&
-            (identical(other.status, status) || other.status == status) &&
-            (identical(other.hasReachedMax, hasReachedMax) ||
-                other.hasReachedMax == hasReachedMax) &&
-            (identical(other.error, error) || other.error == error));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      page,
-      const DeepCollectionEquality().hash(_items),
-      status,
-      hasReachedMax,
-      error);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$EventsStateImplCopyWith<_$EventsStateImpl> get copyWith =>
-      __$$EventsStateImplCopyWithImpl<_$EventsStateImpl>(this, _$identity);
+/// Create a copy of EventsState
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? page = null,Object? items = null,Object? status = null,Object? hasReachedMax = null,Object? error = null,}) {
+  return _then(_EventsState(
+page: null == page ? _self.page : page // ignore: cast_nullable_to_non_nullable
+as int,items: null == items ? _self._items : items // ignore: cast_nullable_to_non_nullable
+as List<EventModel>,status: null == status ? _self.status : status // ignore: cast_nullable_to_non_nullable
+as ListStatus,hasReachedMax: null == hasReachedMax ? _self.hasReachedMax : hasReachedMax // ignore: cast_nullable_to_non_nullable
+as bool,error: null == error ? _self.error : error // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-abstract class _EventsState extends EventsState {
-  const factory _EventsState(
-      {final int page,
-      final List<EventModel> items,
-      final ListStatus status,
-      final bool hasReachedMax,
-      final String error}) = _$EventsStateImpl;
-  const _EventsState._() : super._();
 
-  @override
-  int get page;
-  @override
-  List<EventModel> get items;
-  @override
-  ListStatus get status;
-  @override
-  bool get hasReachedMax;
-  @override
-  String get error;
-  @override
-  @JsonKey(ignore: true)
-  _$$EventsStateImplCopyWith<_$EventsStateImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
+
+// dart format on

@@ -16,7 +16,9 @@ import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 import 'package:marketplace/widgets/two_column_text.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class SubjectPage extends StatelessWidget {
   final String id;
 
@@ -117,25 +119,25 @@ class SubjectPage extends StatelessWidget {
           8.verticalSpace,
           ListItem(
             title: Text($.literature),
-            onTap: () => context.pushRoute(
+            onTap: () => context.router.push(
               LiteratureListRoute(literature: subject.literature),
             ),
           ),
           ListItem(
             title: Text($.evaluationOfTraining),
-            onTap: () => context.pushRoute(
+            onTap: () => context.router.push(
               SubjectGradeRoute(grades: subject.grades),
             ),
           ),
           ListItem(
             title: Text($.teachingMethodsAndRangeOfWork),
-            onTap: () => context.pushRoute(
+            onTap: () => context.router.push(
               SubjectSizeRoute(rangeOfWork: subject.rangeOfWork),
             ),
           ),
           ListItem(
             title: Text($.acquiredCompetences),
-            onTap: () => context.pushRoute(
+            onTap: () => context.router.push(
               SubjectCompetenciesRoute(competencies: subject.competencies),
             ),
           ),

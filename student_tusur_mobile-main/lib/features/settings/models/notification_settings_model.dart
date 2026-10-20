@@ -4,7 +4,7 @@ part 'notification_settings_model.freezed.dart';
 part 'notification_settings_model.g.dart';
 
 @freezed
-class NotificationSettingsModel with _$NotificationSettingsModel {
+abstract class NotificationSettingsModel with _$NotificationSettingsModel {
   const factory NotificationSettingsModel({
     @Default(true) bool enablePush,
     @Default(true) bool enableEmail,

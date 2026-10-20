@@ -4,7 +4,7 @@ part 'page_info.freezed.dart';
 
 /// Класс описывающий страницу с данными в постраничном разбиении.
 @freezed
-class PageInfo<T> with _$PageInfo<T> {
+abstract class PageInfo<T> with _$PageInfo<T> {
   const PageInfo._();
   const factory PageInfo({
     /// Общее количество страниц.

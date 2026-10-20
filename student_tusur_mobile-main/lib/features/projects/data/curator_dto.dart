@@ -6,7 +6,7 @@ part 'curator_dto.freezed.dart';
 part 'curator_dto.g.dart';
 
 @freezed
-class CuratorDto with _$CuratorDto {
+abstract class CuratorDto with _$CuratorDto {
   const factory CuratorDto({
     required String userId,
     required String firstName,

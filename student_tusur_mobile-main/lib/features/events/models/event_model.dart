@@ -4,7 +4,7 @@ part 'event_model.freezed.dart';
 
 /// Класс описывающий мероприятие.
 @freezed
-class EventModel with _$EventModel {
+abstract class EventModel with _$EventModel {
   const factory EventModel({
     /// Уникальный идентификатор мероприятия.
     required String id,

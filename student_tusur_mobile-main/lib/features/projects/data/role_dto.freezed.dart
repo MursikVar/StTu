@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'role_dto.dart';
@@ -9,646 +9,898 @@ part of 'role_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-RoleDto _$RoleDtoFromJson(Map<String, dynamic> json) {
-  return _RoleDto.fromJson(json);
-}
 
 /// @nodoc
 mixin _$RoleDto {
-  int get id => throw _privateConstructorUsedError;
-  RoleValueDto get role => throw _privateConstructorUsedError;
-  String get workload => throw _privateConstructorUsedError;
-  ValueDto? get workFormat => throw _privateConstructorUsedError;
-  List<ValueDto> get needCompetencies => throw _privateConstructorUsedError;
-  List<ValueDto> get willCompetencies => throw _privateConstructorUsedError;
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $RoleDtoCopyWith<RoleDto> get copyWith => throw _privateConstructorUsedError;
+ int get id; RoleValueDto get role; String get workload; ValueDto? get workFormat; List<ValueDto> get needCompetencies; List<ValueDto> get willCompetencies;
+/// Create a copy of RoleDto
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$RoleDtoCopyWith<RoleDto> get copyWith => _$RoleDtoCopyWithImpl<RoleDto>(this as RoleDto, _$identity);
+
+  /// Serializes this RoleDto to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RoleDto&&(identical(other.id, id) || other.id == id)&&(identical(other.role, role) || other.role == role)&&(identical(other.workload, workload) || other.workload == workload)&&(identical(other.workFormat, workFormat) || other.workFormat == workFormat)&&const DeepCollectionEquality().equals(other.needCompetencies, needCompetencies)&&const DeepCollectionEquality().equals(other.willCompetencies, willCompetencies));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,role,workload,workFormat,const DeepCollectionEquality().hash(needCompetencies),const DeepCollectionEquality().hash(willCompetencies));
+
+@override
+String toString() {
+  return 'RoleDto(id: $id, role: $role, workload: $workload, workFormat: $workFormat, needCompetencies: $needCompetencies, willCompetencies: $willCompetencies)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $RoleDtoCopyWith<$Res> {
-  factory $RoleDtoCopyWith(RoleDto value, $Res Function(RoleDto) then) =
-      _$RoleDtoCopyWithImpl<$Res, RoleDto>;
-  @useResult
-  $Res call(
-      {int id,
-      RoleValueDto role,
-      String workload,
-      ValueDto? workFormat,
-      List<ValueDto> needCompetencies,
-      List<ValueDto> willCompetencies});
+abstract mixin class $RoleDtoCopyWith<$Res>  {
+  factory $RoleDtoCopyWith(RoleDto value, $Res Function(RoleDto) _then) = _$RoleDtoCopyWithImpl;
+@useResult
+$Res call({
+ int id, RoleValueDto role, String workload, ValueDto? workFormat, List<ValueDto> needCompetencies, List<ValueDto> willCompetencies
+});
 
-  $RoleValueDtoCopyWith<$Res> get role;
-  $ValueDtoCopyWith<$Res>? get workFormat;
+
+$RoleValueDtoCopyWith<$Res> get role;$ValueDtoCopyWith<$Res>? get workFormat;
+
 }
-
 /// @nodoc
-class _$RoleDtoCopyWithImpl<$Res, $Val extends RoleDto>
+class _$RoleDtoCopyWithImpl<$Res>
     implements $RoleDtoCopyWith<$Res> {
-  _$RoleDtoCopyWithImpl(this._value, this._then);
+  _$RoleDtoCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final RoleDto _self;
+  final $Res Function(RoleDto) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? role = null,
-    Object? workload = null,
-    Object? workFormat = freezed,
-    Object? needCompetencies = null,
-    Object? willCompetencies = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      role: null == role
-          ? _value.role
-          : role // ignore: cast_nullable_to_non_nullable
-              as RoleValueDto,
-      workload: null == workload
-          ? _value.workload
-          : workload // ignore: cast_nullable_to_non_nullable
-              as String,
-      workFormat: freezed == workFormat
-          ? _value.workFormat
-          : workFormat // ignore: cast_nullable_to_non_nullable
-              as ValueDto?,
-      needCompetencies: null == needCompetencies
-          ? _value.needCompetencies
-          : needCompetencies // ignore: cast_nullable_to_non_nullable
-              as List<ValueDto>,
-      willCompetencies: null == willCompetencies
-          ? _value.willCompetencies
-          : willCompetencies // ignore: cast_nullable_to_non_nullable
-              as List<ValueDto>,
-    ) as $Val);
+/// Create a copy of RoleDto
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? role = null,Object? workload = null,Object? workFormat = freezed,Object? needCompetencies = null,Object? willCompetencies = null,}) {
+  return _then(RoleDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,role: null == role ? _self.role : role // ignore: cast_nullable_to_non_nullable
+as RoleValueDto,workload: null == workload ? _self.workload : workload // ignore: cast_nullable_to_non_nullable
+as String,workFormat: freezed == workFormat ? _self.workFormat : workFormat // ignore: cast_nullable_to_non_nullable
+as ValueDto?,needCompetencies: null == needCompetencies ? _self.needCompetencies : needCompetencies // ignore: cast_nullable_to_non_nullable
+as List<ValueDto>,willCompetencies: null == willCompetencies ? _self.willCompetencies : willCompetencies // ignore: cast_nullable_to_non_nullable
+as List<ValueDto>,
+  ));
+}
+/// Create a copy of RoleDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$RoleValueDtoCopyWith<$Res> get role {
+  
+  return $RoleValueDtoCopyWith<$Res>(_self.role, (value) {
+    return _then(_self.copyWith(role: value));
+  });
+}/// Create a copy of RoleDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ValueDtoCopyWith<$Res>? get workFormat {
+    if (_self.workFormat == null) {
+    return null;
   }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $RoleValueDtoCopyWith<$Res> get role {
-    return $RoleValueDtoCopyWith<$Res>(_value.role, (value) {
-      return _then(_value.copyWith(role: value) as $Val);
-    });
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $ValueDtoCopyWith<$Res>? get workFormat {
-    if (_value.workFormat == null) {
-      return null;
-    }
-
-    return $ValueDtoCopyWith<$Res>(_value.workFormat!, (value) {
-      return _then(_value.copyWith(workFormat: value) as $Val);
-    });
-  }
+  return $ValueDtoCopyWith<$Res>(_self.workFormat!, (value) {
+    return _then(_self.copyWith(workFormat: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$RoleDtoImplCopyWith<$Res> implements $RoleDtoCopyWith<$Res> {
-  factory _$$RoleDtoImplCopyWith(
-          _$RoleDtoImpl value, $Res Function(_$RoleDtoImpl) then) =
-      __$$RoleDtoImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {int id,
-      RoleValueDto role,
-      String workload,
-      ValueDto? workFormat,
-      List<ValueDto> needCompetencies,
-      List<ValueDto> willCompetencies});
 
-  @override
-  $RoleValueDtoCopyWith<$Res> get role;
-  @override
-  $ValueDtoCopyWith<$Res>? get workFormat;
+/// Adds pattern-matching-related methods to [RoleDto].
+extension RoleDtoPatterns on RoleDto {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _RoleDto value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _RoleDto() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _RoleDto value)  $default,){
+final _that = this;
+switch (_that) {
+case _RoleDto():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _RoleDto value)?  $default,){
+final _that = this;
+switch (_that) {
+case _RoleDto() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  RoleValueDto role,  String workload,  ValueDto? workFormat,  List<ValueDto> needCompetencies,  List<ValueDto> willCompetencies)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _RoleDto() when $default != null:
+return $default(_that.id,_that.role,_that.workload,_that.workFormat,_that.needCompetencies,_that.willCompetencies);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  RoleValueDto role,  String workload,  ValueDto? workFormat,  List<ValueDto> needCompetencies,  List<ValueDto> willCompetencies)  $default,) {final _that = this;
+switch (_that) {
+case _RoleDto():
+return $default(_that.id,_that.role,_that.workload,_that.workFormat,_that.needCompetencies,_that.willCompetencies);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  RoleValueDto role,  String workload,  ValueDto? workFormat,  List<ValueDto> needCompetencies,  List<ValueDto> willCompetencies)?  $default,) {final _that = this;
+switch (_that) {
+case _RoleDto() when $default != null:
+return $default(_that.id,_that.role,_that.workload,_that.workFormat,_that.needCompetencies,_that.willCompetencies);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$RoleDtoImplCopyWithImpl<$Res>
-    extends _$RoleDtoCopyWithImpl<$Res, _$RoleDtoImpl>
-    implements _$$RoleDtoImplCopyWith<$Res> {
-  __$$RoleDtoImplCopyWithImpl(
-      _$RoleDtoImpl _value, $Res Function(_$RoleDtoImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? role = null,
-    Object? workload = null,
-    Object? workFormat = freezed,
-    Object? needCompetencies = null,
-    Object? willCompetencies = null,
-  }) {
-    return _then(_$RoleDtoImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      role: null == role
-          ? _value.role
-          : role // ignore: cast_nullable_to_non_nullable
-              as RoleValueDto,
-      workload: null == workload
-          ? _value.workload
-          : workload // ignore: cast_nullable_to_non_nullable
-              as String,
-      workFormat: freezed == workFormat
-          ? _value.workFormat
-          : workFormat // ignore: cast_nullable_to_non_nullable
-              as ValueDto?,
-      needCompetencies: null == needCompetencies
-          ? _value._needCompetencies
-          : needCompetencies // ignore: cast_nullable_to_non_nullable
-              as List<ValueDto>,
-      willCompetencies: null == willCompetencies
-          ? _value._willCompetencies
-          : willCompetencies // ignore: cast_nullable_to_non_nullable
-              as List<ValueDto>,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$RoleDtoImpl extends _RoleDto {
-  const _$RoleDtoImpl(
-      {required this.id,
-      required this.role,
-      this.workload = '',
-      this.workFormat,
-      final List<ValueDto> needCompetencies = const [],
-      final List<ValueDto> willCompetencies = const []})
-      : _needCompetencies = needCompetencies,
-        _willCompetencies = willCompetencies,
-        super._();
 
-  factory _$RoleDtoImpl.fromJson(Map<String, dynamic> json) =>
-      _$$RoleDtoImplFromJson(json);
+class _RoleDto extends RoleDto {
+  const _RoleDto({required this.id, required this.role, this.workload = '', this.workFormat,  List<ValueDto> needCompetencies = const [],  List<ValueDto> willCompetencies = const []}): _needCompetencies = needCompetencies,_willCompetencies = willCompetencies,super._();
+  factory _RoleDto.fromJson(Map<String, dynamic> json) => _$RoleDtoFromJson(json);
 
-  @override
-  final int id;
-  @override
-  final RoleValueDto role;
-  @override
-  @JsonKey()
-  final String workload;
-  @override
-  final ValueDto? workFormat;
-  final List<ValueDto> _needCompetencies;
-  @override
-  @JsonKey()
-  List<ValueDto> get needCompetencies {
-    if (_needCompetencies is EqualUnmodifiableListView)
-      return _needCompetencies;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_needCompetencies);
-  }
-
-  final List<ValueDto> _willCompetencies;
-  @override
-  @JsonKey()
-  List<ValueDto> get willCompetencies {
-    if (_willCompetencies is EqualUnmodifiableListView)
-      return _willCompetencies;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_willCompetencies);
-  }
-
-  @override
-  String toString() {
-    return 'RoleDto(id: $id, role: $role, workload: $workload, workFormat: $workFormat, needCompetencies: $needCompetencies, willCompetencies: $willCompetencies)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$RoleDtoImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.role, role) || other.role == role) &&
-            (identical(other.workload, workload) ||
-                other.workload == workload) &&
-            (identical(other.workFormat, workFormat) ||
-                other.workFormat == workFormat) &&
-            const DeepCollectionEquality()
-                .equals(other._needCompetencies, _needCompetencies) &&
-            const DeepCollectionEquality()
-                .equals(other._willCompetencies, _willCompetencies));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      role,
-      workload,
-      workFormat,
-      const DeepCollectionEquality().hash(_needCompetencies),
-      const DeepCollectionEquality().hash(_willCompetencies));
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$RoleDtoImplCopyWith<_$RoleDtoImpl> get copyWith =>
-      __$$RoleDtoImplCopyWithImpl<_$RoleDtoImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$RoleDtoImplToJson(
-      this,
-    );
-  }
+@override final  int id;
+@override final  RoleValueDto role;
+@override@JsonKey() final  String workload;
+@override final  ValueDto? workFormat;
+ final  List<ValueDto> _needCompetencies;
+@override@JsonKey() List<ValueDto> get needCompetencies {
+  if (_needCompetencies is EqualUnmodifiableListView) return _needCompetencies;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_needCompetencies);
 }
 
-abstract class _RoleDto extends RoleDto {
-  const factory _RoleDto(
-      {required final int id,
-      required final RoleValueDto role,
-      final String workload,
-      final ValueDto? workFormat,
-      final List<ValueDto> needCompetencies,
-      final List<ValueDto> willCompetencies}) = _$RoleDtoImpl;
-  const _RoleDto._() : super._();
-
-  factory _RoleDto.fromJson(Map<String, dynamic> json) = _$RoleDtoImpl.fromJson;
-
-  @override
-  int get id;
-  @override
-  RoleValueDto get role;
-  @override
-  String get workload;
-  @override
-  ValueDto? get workFormat;
-  @override
-  List<ValueDto> get needCompetencies;
-  @override
-  List<ValueDto> get willCompetencies;
-  @override
-  @JsonKey(ignore: true)
-  _$$RoleDtoImplCopyWith<_$RoleDtoImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<ValueDto> _willCompetencies;
+@override@JsonKey() List<ValueDto> get willCompetencies {
+  if (_willCompetencies is EqualUnmodifiableListView) return _willCompetencies;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_willCompetencies);
 }
 
-RoleValueDto _$RoleValueDtoFromJson(Map<String, dynamic> json) {
-  return _RoleValueDto.fromJson(json);
+
+/// Create a copy of RoleDto
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$RoleDtoCopyWith<_RoleDto> get copyWith => __$RoleDtoCopyWithImpl<_RoleDto>(this, _$identity);
+
+@override
+Map<String, dynamic> toJson() {
+  return _$RoleDtoToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RoleDto&&(identical(other.id, id) || other.id == id)&&(identical(other.role, role) || other.role == role)&&(identical(other.workload, workload) || other.workload == workload)&&(identical(other.workFormat, workFormat) || other.workFormat == workFormat)&&const DeepCollectionEquality().equals(other._needCompetencies, _needCompetencies)&&const DeepCollectionEquality().equals(other._willCompetencies, _willCompetencies));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,role,workload,workFormat,const DeepCollectionEquality().hash(_needCompetencies),const DeepCollectionEquality().hash(_willCompetencies));
+
+@override
+String toString() {
+  return 'RoleDto(id: $id, role: $role, workload: $workload, workFormat: $workFormat, needCompetencies: $needCompetencies, willCompetencies: $willCompetencies)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$RoleDtoCopyWith<$Res> implements $RoleDtoCopyWith<$Res> {
+  factory _$RoleDtoCopyWith(_RoleDto value, $Res Function(_RoleDto) _then) = __$RoleDtoCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, RoleValueDto role, String workload, ValueDto? workFormat, List<ValueDto> needCompetencies, List<ValueDto> willCompetencies
+});
+
+
+@override $RoleValueDtoCopyWith<$Res> get role;@override $ValueDtoCopyWith<$Res>? get workFormat;
+
+}
+/// @nodoc
+class __$RoleDtoCopyWithImpl<$Res>
+    implements _$RoleDtoCopyWith<$Res> {
+  __$RoleDtoCopyWithImpl(this._self, this._then);
+
+  final _RoleDto _self;
+  final $Res Function(_RoleDto) _then;
+
+/// Create a copy of RoleDto
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? role = null,Object? workload = null,Object? workFormat = freezed,Object? needCompetencies = null,Object? willCompetencies = null,}) {
+  return _then(_RoleDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,role: null == role ? _self.role : role // ignore: cast_nullable_to_non_nullable
+as RoleValueDto,workload: null == workload ? _self.workload : workload // ignore: cast_nullable_to_non_nullable
+as String,workFormat: freezed == workFormat ? _self.workFormat : workFormat // ignore: cast_nullable_to_non_nullable
+as ValueDto?,needCompetencies: null == needCompetencies ? _self._needCompetencies : needCompetencies // ignore: cast_nullable_to_non_nullable
+as List<ValueDto>,willCompetencies: null == willCompetencies ? _self._willCompetencies : willCompetencies // ignore: cast_nullable_to_non_nullable
+as List<ValueDto>,
+  ));
+}
+
+/// Create a copy of RoleDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$RoleValueDtoCopyWith<$Res> get role {
+  
+  return $RoleValueDtoCopyWith<$Res>(_self.role, (value) {
+    return _then(_self.copyWith(role: value));
+  });
+}/// Create a copy of RoleDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ValueDtoCopyWith<$Res>? get workFormat {
+    if (_self.workFormat == null) {
+    return null;
+  }
+
+  return $ValueDtoCopyWith<$Res>(_self.workFormat!, (value) {
+    return _then(_self.copyWith(workFormat: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$RoleValueDto {
-  int get id => throw _privateConstructorUsedError;
-  String get name => throw _privateConstructorUsedError;
-  RoleIcon? get icon => throw _privateConstructorUsedError;
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $RoleValueDtoCopyWith<RoleValueDto> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get id; String get name; RoleIcon? get icon;
+/// Create a copy of RoleValueDto
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$RoleValueDtoCopyWith<RoleValueDto> get copyWith => _$RoleValueDtoCopyWithImpl<RoleValueDto>(this as RoleValueDto, _$identity);
+
+  /// Serializes this RoleValueDto to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RoleValueDto&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.icon, icon) || other.icon == icon));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,name,icon);
+
+@override
+String toString() {
+  return 'RoleValueDto(id: $id, name: $name, icon: $icon)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $RoleValueDtoCopyWith<$Res> {
-  factory $RoleValueDtoCopyWith(
-          RoleValueDto value, $Res Function(RoleValueDto) then) =
-      _$RoleValueDtoCopyWithImpl<$Res, RoleValueDto>;
-  @useResult
-  $Res call({int id, String name, RoleIcon? icon});
+abstract mixin class $RoleValueDtoCopyWith<$Res>  {
+  factory $RoleValueDtoCopyWith(RoleValueDto value, $Res Function(RoleValueDto) _then) = _$RoleValueDtoCopyWithImpl;
+@useResult
+$Res call({
+ int id, String name, RoleIcon? icon
+});
 
-  $RoleIconCopyWith<$Res>? get icon;
+
+$RoleIconCopyWith<$Res>? get icon;
+
 }
-
 /// @nodoc
-class _$RoleValueDtoCopyWithImpl<$Res, $Val extends RoleValueDto>
+class _$RoleValueDtoCopyWithImpl<$Res>
     implements $RoleValueDtoCopyWith<$Res> {
-  _$RoleValueDtoCopyWithImpl(this._value, this._then);
+  _$RoleValueDtoCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final RoleValueDto _self;
+  final $Res Function(RoleValueDto) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? name = null,
-    Object? icon = freezed,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      icon: freezed == icon
-          ? _value.icon
-          : icon // ignore: cast_nullable_to_non_nullable
-              as RoleIcon?,
-    ) as $Val);
+/// Create a copy of RoleValueDto
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? icon = freezed,}) {
+  return _then(RoleValueDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,icon: freezed == icon ? _self.icon : icon // ignore: cast_nullable_to_non_nullable
+as RoleIcon?,
+  ));
+}
+/// Create a copy of RoleValueDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$RoleIconCopyWith<$Res>? get icon {
+    if (_self.icon == null) {
+    return null;
   }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $RoleIconCopyWith<$Res>? get icon {
-    if (_value.icon == null) {
-      return null;
-    }
-
-    return $RoleIconCopyWith<$Res>(_value.icon!, (value) {
-      return _then(_value.copyWith(icon: value) as $Val);
-    });
-  }
+  return $RoleIconCopyWith<$Res>(_self.icon!, (value) {
+    return _then(_self.copyWith(icon: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$RoleValueDtoImplCopyWith<$Res>
-    implements $RoleValueDtoCopyWith<$Res> {
-  factory _$$RoleValueDtoImplCopyWith(
-          _$RoleValueDtoImpl value, $Res Function(_$RoleValueDtoImpl) then) =
-      __$$RoleValueDtoImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({int id, String name, RoleIcon? icon});
 
-  @override
-  $RoleIconCopyWith<$Res>? get icon;
+/// Adds pattern-matching-related methods to [RoleValueDto].
+extension RoleValueDtoPatterns on RoleValueDto {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _RoleValueDto value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _RoleValueDto() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _RoleValueDto value)  $default,){
+final _that = this;
+switch (_that) {
+case _RoleValueDto():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _RoleValueDto value)?  $default,){
+final _that = this;
+switch (_that) {
+case _RoleValueDto() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String name,  RoleIcon? icon)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _RoleValueDto() when $default != null:
+return $default(_that.id,_that.name,_that.icon);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String name,  RoleIcon? icon)  $default,) {final _that = this;
+switch (_that) {
+case _RoleValueDto():
+return $default(_that.id,_that.name,_that.icon);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String name,  RoleIcon? icon)?  $default,) {final _that = this;
+switch (_that) {
+case _RoleValueDto() when $default != null:
+return $default(_that.id,_that.name,_that.icon);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$RoleValueDtoImplCopyWithImpl<$Res>
-    extends _$RoleValueDtoCopyWithImpl<$Res, _$RoleValueDtoImpl>
-    implements _$$RoleValueDtoImplCopyWith<$Res> {
-  __$$RoleValueDtoImplCopyWithImpl(
-      _$RoleValueDtoImpl _value, $Res Function(_$RoleValueDtoImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? name = null,
-    Object? icon = freezed,
-  }) {
-    return _then(_$RoleValueDtoImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      icon: freezed == icon
-          ? _value.icon
-          : icon // ignore: cast_nullable_to_non_nullable
-              as RoleIcon?,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$RoleValueDtoImpl implements _RoleValueDto {
-  const _$RoleValueDtoImpl({required this.id, required this.name, this.icon});
 
-  factory _$RoleValueDtoImpl.fromJson(Map<String, dynamic> json) =>
-      _$$RoleValueDtoImplFromJson(json);
+class _RoleValueDto implements RoleValueDto {
+  const _RoleValueDto({required this.id, required this.name, this.icon});
+  factory _RoleValueDto.fromJson(Map<String, dynamic> json) => _$RoleValueDtoFromJson(json);
 
-  @override
-  final int id;
-  @override
-  final String name;
-  @override
-  final RoleIcon? icon;
+@override final  int id;
+@override final  String name;
+@override final  RoleIcon? icon;
 
-  @override
-  String toString() {
-    return 'RoleValueDto(id: $id, name: $name, icon: $icon)';
-  }
+/// Create a copy of RoleValueDto
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$RoleValueDtoCopyWith<_RoleValueDto> get copyWith => __$RoleValueDtoCopyWithImpl<_RoleValueDto>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$RoleValueDtoImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.icon, icon) || other.icon == icon));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(runtimeType, id, name, icon);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$RoleValueDtoImplCopyWith<_$RoleValueDtoImpl> get copyWith =>
-      __$$RoleValueDtoImplCopyWithImpl<_$RoleValueDtoImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$RoleValueDtoImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$RoleValueDtoToJson(this, );
 }
 
-abstract class _RoleValueDto implements RoleValueDto {
-  const factory _RoleValueDto(
-      {required final int id,
-      required final String name,
-      final RoleIcon? icon}) = _$RoleValueDtoImpl;
-
-  factory _RoleValueDto.fromJson(Map<String, dynamic> json) =
-      _$RoleValueDtoImpl.fromJson;
-
-  @override
-  int get id;
-  @override
-  String get name;
-  @override
-  RoleIcon? get icon;
-  @override
-  @JsonKey(ignore: true)
-  _$$RoleValueDtoImplCopyWith<_$RoleValueDtoImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RoleValueDto&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.icon, icon) || other.icon == icon));
 }
 
-RoleIcon _$RoleIconFromJson(Map<String, dynamic> json) {
-  return _RoleIcon.fromJson(json);
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,name,icon);
+
+@override
+String toString() {
+  return 'RoleValueDto(id: $id, name: $name, icon: $icon)';
 }
+
+
+}
+
+/// @nodoc
+abstract mixin class _$RoleValueDtoCopyWith<$Res> implements $RoleValueDtoCopyWith<$Res> {
+  factory _$RoleValueDtoCopyWith(_RoleValueDto value, $Res Function(_RoleValueDto) _then) = __$RoleValueDtoCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, String name, RoleIcon? icon
+});
+
+
+@override $RoleIconCopyWith<$Res>? get icon;
+
+}
+/// @nodoc
+class __$RoleValueDtoCopyWithImpl<$Res>
+    implements _$RoleValueDtoCopyWith<$Res> {
+  __$RoleValueDtoCopyWithImpl(this._self, this._then);
+
+  final _RoleValueDto _self;
+  final $Res Function(_RoleValueDto) _then;
+
+/// Create a copy of RoleValueDto
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? name = null,Object? icon = freezed,}) {
+  return _then(_RoleValueDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,icon: freezed == icon ? _self.icon : icon // ignore: cast_nullable_to_non_nullable
+as RoleIcon?,
+  ));
+}
+
+/// Create a copy of RoleValueDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$RoleIconCopyWith<$Res>? get icon {
+    if (_self.icon == null) {
+    return null;
+  }
+
+  return $RoleIconCopyWith<$Res>(_self.icon!, (value) {
+    return _then(_self.copyWith(icon: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$RoleIcon {
-  int get id => throw _privateConstructorUsedError;
-  @ImagePathConverter()
-  String? get url => throw _privateConstructorUsedError;
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $RoleIconCopyWith<RoleIcon> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get id;@ImagePathConverter() String? get url;
+/// Create a copy of RoleIcon
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$RoleIconCopyWith<RoleIcon> get copyWith => _$RoleIconCopyWithImpl<RoleIcon>(this as RoleIcon, _$identity);
+
+  /// Serializes this RoleIcon to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is RoleIcon&&(identical(other.id, id) || other.id == id)&&(identical(other.url, url) || other.url == url));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,url);
+
+@override
+String toString() {
+  return 'RoleIcon(id: $id, url: $url)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $RoleIconCopyWith<$Res> {
-  factory $RoleIconCopyWith(RoleIcon value, $Res Function(RoleIcon) then) =
-      _$RoleIconCopyWithImpl<$Res, RoleIcon>;
-  @useResult
-  $Res call({int id, @ImagePathConverter() String? url});
-}
+abstract mixin class $RoleIconCopyWith<$Res>  {
+  factory $RoleIconCopyWith(RoleIcon value, $Res Function(RoleIcon) _then) = _$RoleIconCopyWithImpl;
+@useResult
+$Res call({
+ int id,@ImagePathConverter() String? url
+});
 
+
+
+
+}
 /// @nodoc
-class _$RoleIconCopyWithImpl<$Res, $Val extends RoleIcon>
+class _$RoleIconCopyWithImpl<$Res>
     implements $RoleIconCopyWith<$Res> {
-  _$RoleIconCopyWithImpl(this._value, this._then);
+  _$RoleIconCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final RoleIcon _self;
+  final $Res Function(RoleIcon) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? url = freezed,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      url: freezed == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ) as $Val);
-  }
+/// Create a copy of RoleIcon
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? url = freezed,}) {
+  return _then(RoleIcon(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,url: freezed == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
 }
 
-/// @nodoc
-abstract class _$$RoleIconImplCopyWith<$Res>
-    implements $RoleIconCopyWith<$Res> {
-  factory _$$RoleIconImplCopyWith(
-          _$RoleIconImpl value, $Res Function(_$RoleIconImpl) then) =
-      __$$RoleIconImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({int id, @ImagePathConverter() String? url});
 }
 
-/// @nodoc
-class __$$RoleIconImplCopyWithImpl<$Res>
-    extends _$RoleIconCopyWithImpl<$Res, _$RoleIconImpl>
-    implements _$$RoleIconImplCopyWith<$Res> {
-  __$$RoleIconImplCopyWithImpl(
-      _$RoleIconImpl _value, $Res Function(_$RoleIconImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? url = freezed,
-  }) {
-    return _then(_$RoleIconImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      url: freezed == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as String?,
-    ));
-  }
+/// Adds pattern-matching-related methods to [RoleIcon].
+extension RoleIconPatterns on RoleIcon {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _RoleIcon value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _RoleIcon() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _RoleIcon value)  $default,){
+final _that = this;
+switch (_that) {
+case _RoleIcon():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _RoleIcon value)?  $default,){
+final _that = this;
+switch (_that) {
+case _RoleIcon() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id, @ImagePathConverter()  String? url)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _RoleIcon() when $default != null:
+return $default(_that.id,_that.url);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id, @ImagePathConverter()  String? url)  $default,) {final _that = this;
+switch (_that) {
+case _RoleIcon():
+return $default(_that.id,_that.url);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id, @ImagePathConverter()  String? url)?  $default,) {final _that = this;
+switch (_that) {
+case _RoleIcon() when $default != null:
+return $default(_that.id,_that.url);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$RoleIconImpl implements _RoleIcon {
-  const _$RoleIconImpl({required this.id, @ImagePathConverter() this.url});
 
-  factory _$RoleIconImpl.fromJson(Map<String, dynamic> json) =>
-      _$$RoleIconImplFromJson(json);
+class _RoleIcon implements RoleIcon {
+  const _RoleIcon({required this.id, @ImagePathConverter() this.url});
+  factory _RoleIcon.fromJson(Map<String, dynamic> json) => _$RoleIconFromJson(json);
 
-  @override
-  final int id;
-  @override
-  @ImagePathConverter()
-  final String? url;
+@override final  int id;
+@override@ImagePathConverter() final  String? url;
 
-  @override
-  String toString() {
-    return 'RoleIcon(id: $id, url: $url)';
-  }
+/// Create a copy of RoleIcon
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$RoleIconCopyWith<_RoleIcon> get copyWith => __$RoleIconCopyWithImpl<_RoleIcon>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$RoleIconImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.url, url) || other.url == url));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(runtimeType, id, url);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$RoleIconImplCopyWith<_$RoleIconImpl> get copyWith =>
-      __$$RoleIconImplCopyWithImpl<_$RoleIconImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$RoleIconImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$RoleIconToJson(this, );
 }
 
-abstract class _RoleIcon implements RoleIcon {
-  const factory _RoleIcon(
-      {required final int id,
-      @ImagePathConverter() final String? url}) = _$RoleIconImpl;
-
-  factory _RoleIcon.fromJson(Map<String, dynamic> json) =
-      _$RoleIconImpl.fromJson;
-
-  @override
-  int get id;
-  @override
-  @ImagePathConverter()
-  String? get url;
-  @override
-  @JsonKey(ignore: true)
-  _$$RoleIconImplCopyWith<_$RoleIconImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _RoleIcon&&(identical(other.id, id) || other.id == id)&&(identical(other.url, url) || other.url == url));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,url);
+
+@override
+String toString() {
+  return 'RoleIcon(id: $id, url: $url)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$RoleIconCopyWith<$Res> implements $RoleIconCopyWith<$Res> {
+  factory _$RoleIconCopyWith(_RoleIcon value, $Res Function(_RoleIcon) _then) = __$RoleIconCopyWithImpl;
+@override @useResult
+$Res call({
+ int id,@ImagePathConverter() String? url
+});
+
+
+
+
+}
+/// @nodoc
+class __$RoleIconCopyWithImpl<$Res>
+    implements _$RoleIconCopyWith<$Res> {
+  __$RoleIconCopyWithImpl(this._self, this._then);
+
+  final _RoleIcon _self;
+  final $Res Function(_RoleIcon) _then;
+
+/// Create a copy of RoleIcon
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? url = freezed,}) {
+  return _then(_RoleIcon(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,url: freezed == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String?,
+  ));
+}
+
+
+}
+
+// dart format on

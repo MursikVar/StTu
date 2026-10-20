@@ -4,7 +4,7 @@ import 'package:marketplace/features/invitations/models/invitation_status.dart';
 part 'invitation_model.freezed.dart';
 
 @freezed
-class InvitationModel with _$InvitationModel {
+abstract class InvitationModel with _$InvitationModel {
   const factory InvitationModel({
     required String id,
     required String title,

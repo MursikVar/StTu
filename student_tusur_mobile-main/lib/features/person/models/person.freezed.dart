@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'person.dart';
@@ -9,464 +9,336 @@ part of 'person.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$PersonModel {
-  String get id => throw _privateConstructorUsedError;
-  String get avatarUrl => throw _privateConstructorUsedError;
-  String get name => throw _privateConstructorUsedError;
-  String get degree => throw _privateConstructorUsedError;
-  String get position => throw _privateConstructorUsedError;
-  String get faculty => throw _privateConstructorUsedError;
-  String get facultyId => throw _privateConstructorUsedError;
-  String get address => throw _privateConstructorUsedError;
-  List<String> get phones => throw _privateConstructorUsedError;
-  List<String> get emails => throw _privateConstructorUsedError;
-  String get bio => throw _privateConstructorUsedError;
-  String get innerPhoneCode => throw _privateConstructorUsedError;
-  List<String> get subjects => throw _privateConstructorUsedError;
-  List<PublicationModel> get publications => throw _privateConstructorUsedError;
-  List<PositionModel> get positions => throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $PersonModelCopyWith<PersonModel> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get id; String get avatarUrl; String get name; String get degree; String get position; String get faculty; String get facultyId; String get address; List<String> get phones; List<String> get emails; String get bio; String get innerPhoneCode; List<String> get subjects; List<PublicationModel> get publications; List<PositionModel> get positions;
+/// Create a copy of PersonModel
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$PersonModelCopyWith<PersonModel> get copyWith => _$PersonModelCopyWithImpl<PersonModel>(this as PersonModel, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is PersonModel&&(identical(other.id, id) || other.id == id)&&(identical(other.avatarUrl, avatarUrl) || other.avatarUrl == avatarUrl)&&(identical(other.name, name) || other.name == name)&&(identical(other.degree, degree) || other.degree == degree)&&(identical(other.position, position) || other.position == position)&&(identical(other.faculty, faculty) || other.faculty == faculty)&&(identical(other.facultyId, facultyId) || other.facultyId == facultyId)&&(identical(other.address, address) || other.address == address)&&const DeepCollectionEquality().equals(other.phones, phones)&&const DeepCollectionEquality().equals(other.emails, emails)&&(identical(other.bio, bio) || other.bio == bio)&&(identical(other.innerPhoneCode, innerPhoneCode) || other.innerPhoneCode == innerPhoneCode)&&const DeepCollectionEquality().equals(other.subjects, subjects)&&const DeepCollectionEquality().equals(other.publications, publications)&&const DeepCollectionEquality().equals(other.positions, positions));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,avatarUrl,name,degree,position,faculty,facultyId,address,const DeepCollectionEquality().hash(phones),const DeepCollectionEquality().hash(emails),bio,innerPhoneCode,const DeepCollectionEquality().hash(subjects),const DeepCollectionEquality().hash(publications),const DeepCollectionEquality().hash(positions));
+
+@override
+String toString() {
+  return 'PersonModel(id: $id, avatarUrl: $avatarUrl, name: $name, degree: $degree, position: $position, faculty: $faculty, facultyId: $facultyId, address: $address, phones: $phones, emails: $emails, bio: $bio, innerPhoneCode: $innerPhoneCode, subjects: $subjects, publications: $publications, positions: $positions)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $PersonModelCopyWith<$Res> {
-  factory $PersonModelCopyWith(
-          PersonModel value, $Res Function(PersonModel) then) =
-      _$PersonModelCopyWithImpl<$Res, PersonModel>;
-  @useResult
-  $Res call(
-      {String id,
-      String avatarUrl,
-      String name,
-      String degree,
-      String position,
-      String faculty,
-      String facultyId,
-      String address,
-      List<String> phones,
-      List<String> emails,
-      String bio,
-      String innerPhoneCode,
-      List<String> subjects,
-      List<PublicationModel> publications,
-      List<PositionModel> positions});
-}
+abstract mixin class $PersonModelCopyWith<$Res>  {
+  factory $PersonModelCopyWith(PersonModel value, $Res Function(PersonModel) _then) = _$PersonModelCopyWithImpl;
+@useResult
+$Res call({
+ String id, String avatarUrl, String name, String degree, String position, String faculty, String facultyId, String address, List<String> phones, List<String> emails, String bio, String innerPhoneCode, List<String> subjects, List<PublicationModel> publications, List<PositionModel> positions
+});
 
+
+
+
+}
 /// @nodoc
-class _$PersonModelCopyWithImpl<$Res, $Val extends PersonModel>
+class _$PersonModelCopyWithImpl<$Res>
     implements $PersonModelCopyWith<$Res> {
-  _$PersonModelCopyWithImpl(this._value, this._then);
+  _$PersonModelCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final PersonModel _self;
+  final $Res Function(PersonModel) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? avatarUrl = null,
-    Object? name = null,
-    Object? degree = null,
-    Object? position = null,
-    Object? faculty = null,
-    Object? facultyId = null,
-    Object? address = null,
-    Object? phones = null,
-    Object? emails = null,
-    Object? bio = null,
-    Object? innerPhoneCode = null,
-    Object? subjects = null,
-    Object? publications = null,
-    Object? positions = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      avatarUrl: null == avatarUrl
-          ? _value.avatarUrl
-          : avatarUrl // ignore: cast_nullable_to_non_nullable
-              as String,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      degree: null == degree
-          ? _value.degree
-          : degree // ignore: cast_nullable_to_non_nullable
-              as String,
-      position: null == position
-          ? _value.position
-          : position // ignore: cast_nullable_to_non_nullable
-              as String,
-      faculty: null == faculty
-          ? _value.faculty
-          : faculty // ignore: cast_nullable_to_non_nullable
-              as String,
-      facultyId: null == facultyId
-          ? _value.facultyId
-          : facultyId // ignore: cast_nullable_to_non_nullable
-              as String,
-      address: null == address
-          ? _value.address
-          : address // ignore: cast_nullable_to_non_nullable
-              as String,
-      phones: null == phones
-          ? _value.phones
-          : phones // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      emails: null == emails
-          ? _value.emails
-          : emails // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      bio: null == bio
-          ? _value.bio
-          : bio // ignore: cast_nullable_to_non_nullable
-              as String,
-      innerPhoneCode: null == innerPhoneCode
-          ? _value.innerPhoneCode
-          : innerPhoneCode // ignore: cast_nullable_to_non_nullable
-              as String,
-      subjects: null == subjects
-          ? _value.subjects
-          : subjects // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      publications: null == publications
-          ? _value.publications
-          : publications // ignore: cast_nullable_to_non_nullable
-              as List<PublicationModel>,
-      positions: null == positions
-          ? _value.positions
-          : positions // ignore: cast_nullable_to_non_nullable
-              as List<PositionModel>,
-    ) as $Val);
-  }
+/// Create a copy of PersonModel
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? avatarUrl = null,Object? name = null,Object? degree = null,Object? position = null,Object? faculty = null,Object? facultyId = null,Object? address = null,Object? phones = null,Object? emails = null,Object? bio = null,Object? innerPhoneCode = null,Object? subjects = null,Object? publications = null,Object? positions = null,}) {
+  return _then(PersonModel(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,avatarUrl: null == avatarUrl ? _self.avatarUrl : avatarUrl // ignore: cast_nullable_to_non_nullable
+as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,degree: null == degree ? _self.degree : degree // ignore: cast_nullable_to_non_nullable
+as String,position: null == position ? _self.position : position // ignore: cast_nullable_to_non_nullable
+as String,faculty: null == faculty ? _self.faculty : faculty // ignore: cast_nullable_to_non_nullable
+as String,facultyId: null == facultyId ? _self.facultyId : facultyId // ignore: cast_nullable_to_non_nullable
+as String,address: null == address ? _self.address : address // ignore: cast_nullable_to_non_nullable
+as String,phones: null == phones ? _self.phones : phones // ignore: cast_nullable_to_non_nullable
+as List<String>,emails: null == emails ? _self.emails : emails // ignore: cast_nullable_to_non_nullable
+as List<String>,bio: null == bio ? _self.bio : bio // ignore: cast_nullable_to_non_nullable
+as String,innerPhoneCode: null == innerPhoneCode ? _self.innerPhoneCode : innerPhoneCode // ignore: cast_nullable_to_non_nullable
+as String,subjects: null == subjects ? _self.subjects : subjects // ignore: cast_nullable_to_non_nullable
+as List<String>,publications: null == publications ? _self.publications : publications // ignore: cast_nullable_to_non_nullable
+as List<PublicationModel>,positions: null == positions ? _self.positions : positions // ignore: cast_nullable_to_non_nullable
+as List<PositionModel>,
+  ));
 }
 
-/// @nodoc
-abstract class _$$PersonModelImplCopyWith<$Res>
-    implements $PersonModelCopyWith<$Res> {
-  factory _$$PersonModelImplCopyWith(
-          _$PersonModelImpl value, $Res Function(_$PersonModelImpl) then) =
-      __$$PersonModelImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {String id,
-      String avatarUrl,
-      String name,
-      String degree,
-      String position,
-      String faculty,
-      String facultyId,
-      String address,
-      List<String> phones,
-      List<String> emails,
-      String bio,
-      String innerPhoneCode,
-      List<String> subjects,
-      List<PublicationModel> publications,
-      List<PositionModel> positions});
 }
 
-/// @nodoc
-class __$$PersonModelImplCopyWithImpl<$Res>
-    extends _$PersonModelCopyWithImpl<$Res, _$PersonModelImpl>
-    implements _$$PersonModelImplCopyWith<$Res> {
-  __$$PersonModelImplCopyWithImpl(
-      _$PersonModelImpl _value, $Res Function(_$PersonModelImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? avatarUrl = null,
-    Object? name = null,
-    Object? degree = null,
-    Object? position = null,
-    Object? faculty = null,
-    Object? facultyId = null,
-    Object? address = null,
-    Object? phones = null,
-    Object? emails = null,
-    Object? bio = null,
-    Object? innerPhoneCode = null,
-    Object? subjects = null,
-    Object? publications = null,
-    Object? positions = null,
-  }) {
-    return _then(_$PersonModelImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-      avatarUrl: null == avatarUrl
-          ? _value.avatarUrl
-          : avatarUrl // ignore: cast_nullable_to_non_nullable
-              as String,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      degree: null == degree
-          ? _value.degree
-          : degree // ignore: cast_nullable_to_non_nullable
-              as String,
-      position: null == position
-          ? _value.position
-          : position // ignore: cast_nullable_to_non_nullable
-              as String,
-      faculty: null == faculty
-          ? _value.faculty
-          : faculty // ignore: cast_nullable_to_non_nullable
-              as String,
-      facultyId: null == facultyId
-          ? _value.facultyId
-          : facultyId // ignore: cast_nullable_to_non_nullable
-              as String,
-      address: null == address
-          ? _value.address
-          : address // ignore: cast_nullable_to_non_nullable
-              as String,
-      phones: null == phones
-          ? _value._phones
-          : phones // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      emails: null == emails
-          ? _value._emails
-          : emails // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      bio: null == bio
-          ? _value.bio
-          : bio // ignore: cast_nullable_to_non_nullable
-              as String,
-      innerPhoneCode: null == innerPhoneCode
-          ? _value.innerPhoneCode
-          : innerPhoneCode // ignore: cast_nullable_to_non_nullable
-              as String,
-      subjects: null == subjects
-          ? _value._subjects
-          : subjects // ignore: cast_nullable_to_non_nullable
-              as List<String>,
-      publications: null == publications
-          ? _value._publications
-          : publications // ignore: cast_nullable_to_non_nullable
-              as List<PublicationModel>,
-      positions: null == positions
-          ? _value._positions
-          : positions // ignore: cast_nullable_to_non_nullable
-              as List<PositionModel>,
-    ));
-  }
+/// Adds pattern-matching-related methods to [PersonModel].
+extension PersonModelPatterns on PersonModel {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _PersonModel value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _PersonModel() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _PersonModel value)  $default,){
+final _that = this;
+switch (_that) {
+case _PersonModel():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _PersonModel value)?  $default,){
+final _that = this;
+switch (_that) {
+case _PersonModel() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String id,  String avatarUrl,  String name,  String degree,  String position,  String faculty,  String facultyId,  String address,  List<String> phones,  List<String> emails,  String bio,  String innerPhoneCode,  List<String> subjects,  List<PublicationModel> publications,  List<PositionModel> positions)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _PersonModel() when $default != null:
+return $default(_that.id,_that.avatarUrl,_that.name,_that.degree,_that.position,_that.faculty,_that.facultyId,_that.address,_that.phones,_that.emails,_that.bio,_that.innerPhoneCode,_that.subjects,_that.publications,_that.positions);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String id,  String avatarUrl,  String name,  String degree,  String position,  String faculty,  String facultyId,  String address,  List<String> phones,  List<String> emails,  String bio,  String innerPhoneCode,  List<String> subjects,  List<PublicationModel> publications,  List<PositionModel> positions)  $default,) {final _that = this;
+switch (_that) {
+case _PersonModel():
+return $default(_that.id,_that.avatarUrl,_that.name,_that.degree,_that.position,_that.faculty,_that.facultyId,_that.address,_that.phones,_that.emails,_that.bio,_that.innerPhoneCode,_that.subjects,_that.publications,_that.positions);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String id,  String avatarUrl,  String name,  String degree,  String position,  String faculty,  String facultyId,  String address,  List<String> phones,  List<String> emails,  String bio,  String innerPhoneCode,  List<String> subjects,  List<PublicationModel> publications,  List<PositionModel> positions)?  $default,) {final _that = this;
+switch (_that) {
+case _PersonModel() when $default != null:
+return $default(_that.id,_that.avatarUrl,_that.name,_that.degree,_that.position,_that.faculty,_that.facultyId,_that.address,_that.phones,_that.emails,_that.bio,_that.innerPhoneCode,_that.subjects,_that.publications,_that.positions);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 
-class _$PersonModelImpl implements _PersonModel {
-  const _$PersonModelImpl(
-      {required this.id,
-      required this.avatarUrl,
-      required this.name,
-      required this.degree,
-      required this.position,
-      required this.faculty,
-      required this.facultyId,
-      required this.address,
-      required final List<String> phones,
-      required final List<String> emails,
-      required this.bio,
-      required this.innerPhoneCode,
-      required final List<String> subjects,
-      required final List<PublicationModel> publications,
-      required final List<PositionModel> positions})
-      : _phones = phones,
-        _emails = emails,
-        _subjects = subjects,
-        _publications = publications,
-        _positions = positions;
 
-  @override
-  final String id;
-  @override
-  final String avatarUrl;
-  @override
-  final String name;
-  @override
-  final String degree;
-  @override
-  final String position;
-  @override
-  final String faculty;
-  @override
-  final String facultyId;
-  @override
-  final String address;
-  final List<String> _phones;
-  @override
-  List<String> get phones {
-    if (_phones is EqualUnmodifiableListView) return _phones;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_phones);
-  }
+class _PersonModel implements PersonModel {
+  const _PersonModel({required this.id, required this.avatarUrl, required this.name, required this.degree, required this.position, required this.faculty, required this.facultyId, required this.address, required  List<String> phones, required  List<String> emails, required this.bio, required this.innerPhoneCode, required  List<String> subjects, required  List<PublicationModel> publications, required  List<PositionModel> positions}): _phones = phones,_emails = emails,_subjects = subjects,_publications = publications,_positions = positions;
+  
 
-  final List<String> _emails;
-  @override
-  List<String> get emails {
-    if (_emails is EqualUnmodifiableListView) return _emails;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_emails);
-  }
-
-  @override
-  final String bio;
-  @override
-  final String innerPhoneCode;
-  final List<String> _subjects;
-  @override
-  List<String> get subjects {
-    if (_subjects is EqualUnmodifiableListView) return _subjects;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_subjects);
-  }
-
-  final List<PublicationModel> _publications;
-  @override
-  List<PublicationModel> get publications {
-    if (_publications is EqualUnmodifiableListView) return _publications;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_publications);
-  }
-
-  final List<PositionModel> _positions;
-  @override
-  List<PositionModel> get positions {
-    if (_positions is EqualUnmodifiableListView) return _positions;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_positions);
-  }
-
-  @override
-  String toString() {
-    return 'PersonModel(id: $id, avatarUrl: $avatarUrl, name: $name, degree: $degree, position: $position, faculty: $faculty, facultyId: $facultyId, address: $address, phones: $phones, emails: $emails, bio: $bio, innerPhoneCode: $innerPhoneCode, subjects: $subjects, publications: $publications, positions: $positions)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$PersonModelImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.avatarUrl, avatarUrl) ||
-                other.avatarUrl == avatarUrl) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.degree, degree) || other.degree == degree) &&
-            (identical(other.position, position) ||
-                other.position == position) &&
-            (identical(other.faculty, faculty) || other.faculty == faculty) &&
-            (identical(other.facultyId, facultyId) ||
-                other.facultyId == facultyId) &&
-            (identical(other.address, address) || other.address == address) &&
-            const DeepCollectionEquality().equals(other._phones, _phones) &&
-            const DeepCollectionEquality().equals(other._emails, _emails) &&
-            (identical(other.bio, bio) || other.bio == bio) &&
-            (identical(other.innerPhoneCode, innerPhoneCode) ||
-                other.innerPhoneCode == innerPhoneCode) &&
-            const DeepCollectionEquality().equals(other._subjects, _subjects) &&
-            const DeepCollectionEquality()
-                .equals(other._publications, _publications) &&
-            const DeepCollectionEquality()
-                .equals(other._positions, _positions));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      avatarUrl,
-      name,
-      degree,
-      position,
-      faculty,
-      facultyId,
-      address,
-      const DeepCollectionEquality().hash(_phones),
-      const DeepCollectionEquality().hash(_emails),
-      bio,
-      innerPhoneCode,
-      const DeepCollectionEquality().hash(_subjects),
-      const DeepCollectionEquality().hash(_publications),
-      const DeepCollectionEquality().hash(_positions));
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$PersonModelImplCopyWith<_$PersonModelImpl> get copyWith =>
-      __$$PersonModelImplCopyWithImpl<_$PersonModelImpl>(this, _$identity);
+@override final  String id;
+@override final  String avatarUrl;
+@override final  String name;
+@override final  String degree;
+@override final  String position;
+@override final  String faculty;
+@override final  String facultyId;
+@override final  String address;
+ final  List<String> _phones;
+@override List<String> get phones {
+  if (_phones is EqualUnmodifiableListView) return _phones;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_phones);
 }
 
-abstract class _PersonModel implements PersonModel {
-  const factory _PersonModel(
-      {required final String id,
-      required final String avatarUrl,
-      required final String name,
-      required final String degree,
-      required final String position,
-      required final String faculty,
-      required final String facultyId,
-      required final String address,
-      required final List<String> phones,
-      required final List<String> emails,
-      required final String bio,
-      required final String innerPhoneCode,
-      required final List<String> subjects,
-      required final List<PublicationModel> publications,
-      required final List<PositionModel> positions}) = _$PersonModelImpl;
-
-  @override
-  String get id;
-  @override
-  String get avatarUrl;
-  @override
-  String get name;
-  @override
-  String get degree;
-  @override
-  String get position;
-  @override
-  String get faculty;
-  @override
-  String get facultyId;
-  @override
-  String get address;
-  @override
-  List<String> get phones;
-  @override
-  List<String> get emails;
-  @override
-  String get bio;
-  @override
-  String get innerPhoneCode;
-  @override
-  List<String> get subjects;
-  @override
-  List<PublicationModel> get publications;
-  @override
-  List<PositionModel> get positions;
-  @override
-  @JsonKey(ignore: true)
-  _$$PersonModelImplCopyWith<_$PersonModelImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+ final  List<String> _emails;
+@override List<String> get emails {
+  if (_emails is EqualUnmodifiableListView) return _emails;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_emails);
 }
+
+@override final  String bio;
+@override final  String innerPhoneCode;
+ final  List<String> _subjects;
+@override List<String> get subjects {
+  if (_subjects is EqualUnmodifiableListView) return _subjects;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_subjects);
+}
+
+ final  List<PublicationModel> _publications;
+@override List<PublicationModel> get publications {
+  if (_publications is EqualUnmodifiableListView) return _publications;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_publications);
+}
+
+ final  List<PositionModel> _positions;
+@override List<PositionModel> get positions {
+  if (_positions is EqualUnmodifiableListView) return _positions;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_positions);
+}
+
+
+/// Create a copy of PersonModel
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$PersonModelCopyWith<_PersonModel> get copyWith => __$PersonModelCopyWithImpl<_PersonModel>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _PersonModel&&(identical(other.id, id) || other.id == id)&&(identical(other.avatarUrl, avatarUrl) || other.avatarUrl == avatarUrl)&&(identical(other.name, name) || other.name == name)&&(identical(other.degree, degree) || other.degree == degree)&&(identical(other.position, position) || other.position == position)&&(identical(other.faculty, faculty) || other.faculty == faculty)&&(identical(other.facultyId, facultyId) || other.facultyId == facultyId)&&(identical(other.address, address) || other.address == address)&&const DeepCollectionEquality().equals(other._phones, _phones)&&const DeepCollectionEquality().equals(other._emails, _emails)&&(identical(other.bio, bio) || other.bio == bio)&&(identical(other.innerPhoneCode, innerPhoneCode) || other.innerPhoneCode == innerPhoneCode)&&const DeepCollectionEquality().equals(other._subjects, _subjects)&&const DeepCollectionEquality().equals(other._publications, _publications)&&const DeepCollectionEquality().equals(other._positions, _positions));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id,avatarUrl,name,degree,position,faculty,facultyId,address,const DeepCollectionEquality().hash(_phones),const DeepCollectionEquality().hash(_emails),bio,innerPhoneCode,const DeepCollectionEquality().hash(_subjects),const DeepCollectionEquality().hash(_publications),const DeepCollectionEquality().hash(_positions));
+
+@override
+String toString() {
+  return 'PersonModel(id: $id, avatarUrl: $avatarUrl, name: $name, degree: $degree, position: $position, faculty: $faculty, facultyId: $facultyId, address: $address, phones: $phones, emails: $emails, bio: $bio, innerPhoneCode: $innerPhoneCode, subjects: $subjects, publications: $publications, positions: $positions)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$PersonModelCopyWith<$Res> implements $PersonModelCopyWith<$Res> {
+  factory _$PersonModelCopyWith(_PersonModel value, $Res Function(_PersonModel) _then) = __$PersonModelCopyWithImpl;
+@override @useResult
+$Res call({
+ String id, String avatarUrl, String name, String degree, String position, String faculty, String facultyId, String address, List<String> phones, List<String> emails, String bio, String innerPhoneCode, List<String> subjects, List<PublicationModel> publications, List<PositionModel> positions
+});
+
+
+
+
+}
+/// @nodoc
+class __$PersonModelCopyWithImpl<$Res>
+    implements _$PersonModelCopyWith<$Res> {
+  __$PersonModelCopyWithImpl(this._self, this._then);
+
+  final _PersonModel _self;
+  final $Res Function(_PersonModel) _then;
+
+/// Create a copy of PersonModel
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? avatarUrl = null,Object? name = null,Object? degree = null,Object? position = null,Object? faculty = null,Object? facultyId = null,Object? address = null,Object? phones = null,Object? emails = null,Object? bio = null,Object? innerPhoneCode = null,Object? subjects = null,Object? publications = null,Object? positions = null,}) {
+  return _then(_PersonModel(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,avatarUrl: null == avatarUrl ? _self.avatarUrl : avatarUrl // ignore: cast_nullable_to_non_nullable
+as String,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,degree: null == degree ? _self.degree : degree // ignore: cast_nullable_to_non_nullable
+as String,position: null == position ? _self.position : position // ignore: cast_nullable_to_non_nullable
+as String,faculty: null == faculty ? _self.faculty : faculty // ignore: cast_nullable_to_non_nullable
+as String,facultyId: null == facultyId ? _self.facultyId : facultyId // ignore: cast_nullable_to_non_nullable
+as String,address: null == address ? _self.address : address // ignore: cast_nullable_to_non_nullable
+as String,phones: null == phones ? _self._phones : phones // ignore: cast_nullable_to_non_nullable
+as List<String>,emails: null == emails ? _self._emails : emails // ignore: cast_nullable_to_non_nullable
+as List<String>,bio: null == bio ? _self.bio : bio // ignore: cast_nullable_to_non_nullable
+as String,innerPhoneCode: null == innerPhoneCode ? _self.innerPhoneCode : innerPhoneCode // ignore: cast_nullable_to_non_nullable
+as String,subjects: null == subjects ? _self._subjects : subjects // ignore: cast_nullable_to_non_nullable
+as List<String>,publications: null == publications ? _self._publications : publications // ignore: cast_nullable_to_non_nullable
+as List<PublicationModel>,positions: null == positions ? _self._positions : positions // ignore: cast_nullable_to_non_nullable
+as List<PositionModel>,
+  ));
+}
+
+
+}
+
+// dart format on

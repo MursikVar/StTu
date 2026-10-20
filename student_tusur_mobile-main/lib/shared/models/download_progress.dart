@@ -4,7 +4,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'download_progress.freezed.dart';
 
 @freezed
-class DownloadProgress with _$DownloadProgress {
+abstract class DownloadProgress with _$DownloadProgress {
   factory DownloadProgress({
     required String taskId,
     required DownloadTaskStatus status,

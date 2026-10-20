@@ -4,7 +4,7 @@ part 'report_dto.freezed.dart';
 part 'report_dto.g.dart';
 
 @freezed
-class ReportDto with _$ReportDto {
+abstract class ReportDto with _$ReportDto {
   const factory ReportDto({
     required int id,
     required String name,

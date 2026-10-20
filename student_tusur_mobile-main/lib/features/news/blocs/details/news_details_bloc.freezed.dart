@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'news_details_bloc.dart';
@@ -9,646 +9,575 @@ part of 'news_details_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$NewsDetailsEvent {
-  String get id => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? loaded,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_NewsDetailsLoaded value) loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_NewsDetailsLoaded value)? loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_NewsDetailsLoaded value)? loaded,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $NewsDetailsEventCopyWith<NewsDetailsEvent> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get id;
+/// Create a copy of NewsDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$NewsDetailsEventCopyWith<NewsDetailsEvent> get copyWith => _$NewsDetailsEventCopyWithImpl<NewsDetailsEvent>(this as NewsDetailsEvent, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NewsDetailsEvent&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'NewsDetailsEvent(id: $id)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $NewsDetailsEventCopyWith<$Res> {
-  factory $NewsDetailsEventCopyWith(
-          NewsDetailsEvent value, $Res Function(NewsDetailsEvent) then) =
-      _$NewsDetailsEventCopyWithImpl<$Res, NewsDetailsEvent>;
-  @useResult
-  $Res call({String id});
-}
+abstract mixin class $NewsDetailsEventCopyWith<$Res>  {
+  factory $NewsDetailsEventCopyWith(NewsDetailsEvent value, $Res Function(NewsDetailsEvent) _then) = _$NewsDetailsEventCopyWithImpl;
+@useResult
+$Res call({
+ String id
+});
 
+
+
+
+}
 /// @nodoc
-class _$NewsDetailsEventCopyWithImpl<$Res, $Val extends NewsDetailsEvent>
+class _$NewsDetailsEventCopyWithImpl<$Res>
     implements $NewsDetailsEventCopyWith<$Res> {
-  _$NewsDetailsEventCopyWithImpl(this._value, this._then);
+  _$NewsDetailsEventCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final NewsDetailsEvent _self;
+  final $Res Function(NewsDetailsEvent) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of NewsDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,}) {
+  return _then(NewsDetailsEvent.loaded(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [NewsDetailsEvent].
+extension NewsDetailsEventPatterns on NewsDetailsEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _NewsDetailsLoaded value)?  loaded,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _NewsDetailsLoaded() when loaded != null:
+return loaded(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _NewsDetailsLoaded value)  loaded,}){
+final _that = this;
+switch (_that) {
+case _NewsDetailsLoaded():
+return loaded(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _NewsDetailsLoaded value)?  loaded,}){
+final _that = this;
+switch (_that) {
+case _NewsDetailsLoaded() when loaded != null:
+return loaded(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String id)?  loaded,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _NewsDetailsLoaded() when loaded != null:
+return loaded(_that.id);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String id)  loaded,}) {final _that = this;
+switch (_that) {
+case _NewsDetailsLoaded():
+return loaded(_that.id);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String id)?  loaded,}) {final _that = this;
+switch (_that) {
+case _NewsDetailsLoaded() when loaded != null:
+return loaded(_that.id);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$NewsDetailsLoadedImplCopyWith<$Res>
-    implements $NewsDetailsEventCopyWith<$Res> {
-  factory _$$NewsDetailsLoadedImplCopyWith(_$NewsDetailsLoadedImpl value,
-          $Res Function(_$NewsDetailsLoadedImpl) then) =
-      __$$NewsDetailsLoadedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String id});
+
+
+class _NewsDetailsLoaded implements NewsDetailsEvent {
+  const _NewsDetailsLoaded(this.id);
+  
+
+@override final  String id;
+
+/// Create a copy of NewsDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$NewsDetailsLoadedCopyWith<_NewsDetailsLoaded> get copyWith => __$NewsDetailsLoadedCopyWithImpl<_NewsDetailsLoaded>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NewsDetailsLoaded&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'NewsDetailsEvent.loaded(id: $id)';
+}
+
+
 }
 
 /// @nodoc
-class __$$NewsDetailsLoadedImplCopyWithImpl<$Res>
-    extends _$NewsDetailsEventCopyWithImpl<$Res, _$NewsDetailsLoadedImpl>
-    implements _$$NewsDetailsLoadedImplCopyWith<$Res> {
-  __$$NewsDetailsLoadedImplCopyWithImpl(_$NewsDetailsLoadedImpl _value,
-      $Res Function(_$NewsDetailsLoadedImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$NewsDetailsLoadedCopyWith<$Res> implements $NewsDetailsEventCopyWith<$Res> {
+  factory _$NewsDetailsLoadedCopyWith(_NewsDetailsLoaded value, $Res Function(_NewsDetailsLoaded) _then) = __$NewsDetailsLoadedCopyWithImpl;
+@override @useResult
+$Res call({
+ String id
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_$NewsDetailsLoadedImpl(
-      null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$NewsDetailsLoadedCopyWithImpl<$Res>
+    implements _$NewsDetailsLoadedCopyWith<$Res> {
+  __$NewsDetailsLoadedCopyWithImpl(this._self, this._then);
 
-class _$NewsDetailsLoadedImpl implements _NewsDetailsLoaded {
-  const _$NewsDetailsLoadedImpl(this.id);
+  final _NewsDetailsLoaded _self;
+  final $Res Function(_NewsDetailsLoaded) _then;
 
-  @override
-  final String id;
-
-  @override
-  String toString() {
-    return 'NewsDetailsEvent.loaded(id: $id)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$NewsDetailsLoadedImpl &&
-            (identical(other.id, id) || other.id == id));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, id);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$NewsDetailsLoadedImplCopyWith<_$NewsDetailsLoadedImpl> get copyWith =>
-      __$$NewsDetailsLoadedImplCopyWithImpl<_$NewsDetailsLoadedImpl>(
-          this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) loaded,
-  }) {
-    return loaded(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? loaded,
-  }) {
-    return loaded?.call(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? loaded,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(id);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_NewsDetailsLoaded value) loaded,
-  }) {
-    return loaded(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_NewsDetailsLoaded value)? loaded,
-  }) {
-    return loaded?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_NewsDetailsLoaded value)? loaded,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(this);
-    }
-    return orElse();
-  }
+/// Create a copy of NewsDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,}) {
+  return _then(_NewsDetailsLoaded(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-abstract class _NewsDetailsLoaded implements NewsDetailsEvent {
-  const factory _NewsDetailsLoaded(final String id) = _$NewsDetailsLoadedImpl;
 
-  @override
-  String get id;
-  @override
-  @JsonKey(ignore: true)
-  _$$NewsDetailsLoadedImplCopyWith<_$NewsDetailsLoadedImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 mixin _$NewsDetailsState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function(NewsModel model) success,
-    required TResult Function() error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function(NewsModel model)? success,
-    TResult? Function()? error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function(NewsModel model)? success,
-    TResult Function()? error,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_NewsDetailsLoading value) loading,
-    required TResult Function(NewsDetailsSuccess value) success,
-    required TResult Function(_NewsDetailsError value) error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_NewsDetailsLoading value)? loading,
-    TResult? Function(NewsDetailsSuccess value)? success,
-    TResult? Function(_NewsDetailsError value)? error,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_NewsDetailsLoading value)? loading,
-    TResult Function(NewsDetailsSuccess value)? success,
-    TResult Function(_NewsDetailsError value)? error,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NewsDetailsState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'NewsDetailsState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $NewsDetailsStateCopyWith<$Res> {
-  factory $NewsDetailsStateCopyWith(
-          NewsDetailsState value, $Res Function(NewsDetailsState) then) =
-      _$NewsDetailsStateCopyWithImpl<$Res, NewsDetailsState>;
+class $NewsDetailsStateCopyWith<$Res>  {
+$NewsDetailsStateCopyWith(NewsDetailsState _, $Res Function(NewsDetailsState) __);
 }
 
-/// @nodoc
-class _$NewsDetailsStateCopyWithImpl<$Res, $Val extends NewsDetailsState>
-    implements $NewsDetailsStateCopyWith<$Res> {
-  _$NewsDetailsStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+/// Adds pattern-matching-related methods to [NewsDetailsState].
+extension NewsDetailsStatePatterns on NewsDetailsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _NewsDetailsLoading value)?  loading,TResult Function( NewsDetailsSuccess value)?  success,TResult Function( _NewsDetailsError value)?  error,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _NewsDetailsLoading() when loading != null:
+return loading(_that);case NewsDetailsSuccess() when success != null:
+return success(_that);case _NewsDetailsError() when error != null:
+return error(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _NewsDetailsLoading value)  loading,required TResult Function( NewsDetailsSuccess value)  success,required TResult Function( _NewsDetailsError value)  error,}){
+final _that = this;
+switch (_that) {
+case _NewsDetailsLoading():
+return loading(_that);case NewsDetailsSuccess():
+return success(_that);case _NewsDetailsError():
+return error(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _NewsDetailsLoading value)?  loading,TResult? Function( NewsDetailsSuccess value)?  success,TResult? Function( _NewsDetailsError value)?  error,}){
+final _that = this;
+switch (_that) {
+case _NewsDetailsLoading() when loading != null:
+return loading(_that);case NewsDetailsSuccess() when success != null:
+return success(_that);case _NewsDetailsError() when error != null:
+return error(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  loading,TResult Function( NewsModel model)?  success,TResult Function()?  error,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _NewsDetailsLoading() when loading != null:
+return loading();case NewsDetailsSuccess() when success != null:
+return success(_that.model);case _NewsDetailsError() when error != null:
+return error();case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  loading,required TResult Function( NewsModel model)  success,required TResult Function()  error,}) {final _that = this;
+switch (_that) {
+case _NewsDetailsLoading():
+return loading();case NewsDetailsSuccess():
+return success(_that.model);case _NewsDetailsError():
+return error();case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  loading,TResult? Function( NewsModel model)?  success,TResult? Function()?  error,}) {final _that = this;
+switch (_that) {
+case _NewsDetailsLoading() when loading != null:
+return loading();case NewsDetailsSuccess() when success != null:
+return success(_that.model);case _NewsDetailsError() when error != null:
+return error();case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-abstract class _$$NewsDetailsLoadingImplCopyWith<$Res> {
-  factory _$$NewsDetailsLoadingImplCopyWith(_$NewsDetailsLoadingImpl value,
-          $Res Function(_$NewsDetailsLoadingImpl) then) =
-      __$$NewsDetailsLoadingImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$NewsDetailsLoadingImplCopyWithImpl<$Res>
-    extends _$NewsDetailsStateCopyWithImpl<$Res, _$NewsDetailsLoadingImpl>
-    implements _$$NewsDetailsLoadingImplCopyWith<$Res> {
-  __$$NewsDetailsLoadingImplCopyWithImpl(_$NewsDetailsLoadingImpl _value,
-      $Res Function(_$NewsDetailsLoadingImpl) _then)
-      : super(_value, _then);
-}
-
-/// @nodoc
-
-class _$NewsDetailsLoadingImpl implements _NewsDetailsLoading {
-  const _$NewsDetailsLoadingImpl();
-
-  @override
-  String toString() {
-    return 'NewsDetailsState.loading()';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$NewsDetailsLoadingImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function(NewsModel model) success,
-    required TResult Function() error,
-  }) {
-    return loading();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function(NewsModel model)? success,
-    TResult? Function()? error,
-  }) {
-    return loading?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function(NewsModel model)? success,
-    TResult Function()? error,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_NewsDetailsLoading value) loading,
-    required TResult Function(NewsDetailsSuccess value) success,
-    required TResult Function(_NewsDetailsError value) error,
-  }) {
-    return loading(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_NewsDetailsLoading value)? loading,
-    TResult? Function(NewsDetailsSuccess value)? success,
-    TResult? Function(_NewsDetailsError value)? error,
-  }) {
-    return loading?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_NewsDetailsLoading value)? loading,
-    TResult Function(NewsDetailsSuccess value)? success,
-    TResult Function(_NewsDetailsError value)? error,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _NewsDetailsLoading implements NewsDetailsState {
-  const factory _NewsDetailsLoading() = _$NewsDetailsLoadingImpl;
-}
-
-/// @nodoc
-abstract class _$$NewsDetailsSuccessImplCopyWith<$Res> {
-  factory _$$NewsDetailsSuccessImplCopyWith(_$NewsDetailsSuccessImpl value,
-          $Res Function(_$NewsDetailsSuccessImpl) then) =
-      __$$NewsDetailsSuccessImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({NewsModel model});
-
-  $NewsModelCopyWith<$Res> get model;
-}
-
-/// @nodoc
-class __$$NewsDetailsSuccessImplCopyWithImpl<$Res>
-    extends _$NewsDetailsStateCopyWithImpl<$Res, _$NewsDetailsSuccessImpl>
-    implements _$$NewsDetailsSuccessImplCopyWith<$Res> {
-  __$$NewsDetailsSuccessImplCopyWithImpl(_$NewsDetailsSuccessImpl _value,
-      $Res Function(_$NewsDetailsSuccessImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? model = null,
-  }) {
-    return _then(_$NewsDetailsSuccessImpl(
-      null == model
-          ? _value.model
-          : model // ignore: cast_nullable_to_non_nullable
-              as NewsModel,
-    ));
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $NewsModelCopyWith<$Res> get model {
-    return $NewsModelCopyWith<$Res>(_value.model, (value) {
-      return _then(_value.copyWith(model: value));
-    });
-  }
 }
 
 /// @nodoc
 
-class _$NewsDetailsSuccessImpl implements NewsDetailsSuccess {
-  const _$NewsDetailsSuccessImpl(this.model);
 
-  @override
-  final NewsModel model;
+class _NewsDetailsLoading implements NewsDetailsState {
+  const _NewsDetailsLoading();
+  
 
-  @override
-  String toString() {
-    return 'NewsDetailsState.success(model: $model)';
-  }
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$NewsDetailsSuccessImpl &&
-            (identical(other.model, model) || other.model == model));
-  }
 
-  @override
-  int get hashCode => Object.hash(runtimeType, model);
 
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$NewsDetailsSuccessImplCopyWith<_$NewsDetailsSuccessImpl> get copyWith =>
-      __$$NewsDetailsSuccessImplCopyWithImpl<_$NewsDetailsSuccessImpl>(
-          this, _$identity);
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function(NewsModel model) success,
-    required TResult Function() error,
-  }) {
-    return success(model);
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function(NewsModel model)? success,
-    TResult? Function()? error,
-  }) {
-    return success?.call(model);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function(NewsModel model)? success,
-    TResult Function()? error,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(model);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_NewsDetailsLoading value) loading,
-    required TResult Function(NewsDetailsSuccess value) success,
-    required TResult Function(_NewsDetailsError value) error,
-  }) {
-    return success(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_NewsDetailsLoading value)? loading,
-    TResult? Function(NewsDetailsSuccess value)? success,
-    TResult? Function(_NewsDetailsError value)? error,
-  }) {
-    return success?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_NewsDetailsLoading value)? loading,
-    TResult Function(NewsDetailsSuccess value)? success,
-    TResult Function(_NewsDetailsError value)? error,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NewsDetailsLoading);
 }
 
-abstract class NewsDetailsSuccess implements NewsDetailsState {
-  const factory NewsDetailsSuccess(final NewsModel model) =
-      _$NewsDetailsSuccessImpl;
 
-  NewsModel get model;
-  @JsonKey(ignore: true)
-  _$$NewsDetailsSuccessImplCopyWith<_$NewsDetailsSuccessImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'NewsDetailsState.loading()';
+}
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class NewsDetailsSuccess implements NewsDetailsState {
+  const NewsDetailsSuccess(this.model);
+  
+
+ final  NewsModel model;
+
+/// Create a copy of NewsDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$NewsDetailsSuccessCopyWith<NewsDetailsSuccess> get copyWith => _$NewsDetailsSuccessCopyWithImpl<NewsDetailsSuccess>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is NewsDetailsSuccess&&(identical(other.model, model) || other.model == model));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,model);
+
+@override
+String toString() {
+  return 'NewsDetailsState.success(model: $model)';
+}
+
+
 }
 
 /// @nodoc
-abstract class _$$NewsDetailsErrorImplCopyWith<$Res> {
-  factory _$$NewsDetailsErrorImplCopyWith(_$NewsDetailsErrorImpl value,
-          $Res Function(_$NewsDetailsErrorImpl) then) =
-      __$$NewsDetailsErrorImplCopyWithImpl<$Res>;
+abstract mixin class $NewsDetailsSuccessCopyWith<$Res> implements $NewsDetailsStateCopyWith<$Res> {
+  factory $NewsDetailsSuccessCopyWith(NewsDetailsSuccess value, $Res Function(NewsDetailsSuccess) _then) = _$NewsDetailsSuccessCopyWithImpl;
+@useResult
+$Res call({
+ NewsModel model
+});
+
+
+$NewsModelCopyWith<$Res> get model;
+
+}
+/// @nodoc
+class _$NewsDetailsSuccessCopyWithImpl<$Res>
+    implements $NewsDetailsSuccessCopyWith<$Res> {
+  _$NewsDetailsSuccessCopyWithImpl(this._self, this._then);
+
+  final NewsDetailsSuccess _self;
+  final $Res Function(NewsDetailsSuccess) _then;
+
+/// Create a copy of NewsDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? model = null,}) {
+  return _then(NewsDetailsSuccess(
+null == model ? _self.model : model // ignore: cast_nullable_to_non_nullable
+as NewsModel,
+  ));
 }
 
-/// @nodoc
-class __$$NewsDetailsErrorImplCopyWithImpl<$Res>
-    extends _$NewsDetailsStateCopyWithImpl<$Res, _$NewsDetailsErrorImpl>
-    implements _$$NewsDetailsErrorImplCopyWith<$Res> {
-  __$$NewsDetailsErrorImplCopyWithImpl(_$NewsDetailsErrorImpl _value,
-      $Res Function(_$NewsDetailsErrorImpl) _then)
-      : super(_value, _then);
+/// Create a copy of NewsDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$NewsModelCopyWith<$Res> get model {
+  
+  return $NewsModelCopyWith<$Res>(_self.model, (value) {
+    return _then(_self.copyWith(model: value));
+  });
+}
 }
 
 /// @nodoc
 
-class _$NewsDetailsErrorImpl implements _NewsDetailsError {
-  const _$NewsDetailsErrorImpl();
 
-  @override
-  String toString() {
-    return 'NewsDetailsState.error()';
-  }
+class _NewsDetailsError implements NewsDetailsState {
+  const _NewsDetailsError();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$NewsDetailsErrorImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() loading,
-    required TResult Function(NewsModel model) success,
-    required TResult Function() error,
-  }) {
-    return error();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? loading,
-    TResult? Function(NewsModel model)? success,
-    TResult? Function()? error,
-  }) {
-    return error?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? loading,
-    TResult Function(NewsModel model)? success,
-    TResult Function()? error,
-    required TResult orElse(),
-  }) {
-    if (error != null) {
-      return error();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_NewsDetailsLoading value) loading,
-    required TResult Function(NewsDetailsSuccess value) success,
-    required TResult Function(_NewsDetailsError value) error,
-  }) {
-    return error(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_NewsDetailsLoading value)? loading,
-    TResult? Function(NewsDetailsSuccess value)? success,
-    TResult? Function(_NewsDetailsError value)? error,
-  }) {
-    return error?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_NewsDetailsLoading value)? loading,
-    TResult Function(NewsDetailsSuccess value)? success,
-    TResult Function(_NewsDetailsError value)? error,
-    required TResult orElse(),
-  }) {
-    if (error != null) {
-      return error(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _NewsDetailsError);
 }
 
-abstract class _NewsDetailsError implements NewsDetailsState {
-  const factory _NewsDetailsError() = _$NewsDetailsErrorImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'NewsDetailsState.error()';
 }
+
+
+}
+
+
+
+
+// dart format on

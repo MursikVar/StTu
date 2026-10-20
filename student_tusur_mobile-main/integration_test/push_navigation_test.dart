@@ -19,7 +19,6 @@ import 'package:marketplace/features/projects/pages/project_details_page.dart';
 import 'package:marketplace/features/schedule/pages/schedule_page.dart';
 import 'package:marketplace/features/user/repositories/user_repository.dart';
 import 'package:marketplace/main.dart';
-import 'package:marketplace/screens/marketplace_tab/marketplace_page.dart';
 import 'package:patrol/patrol.dart';
 
 import '../test/loc.dart';
@@ -41,7 +40,7 @@ void main() {
 
   patrolTest(
     'Should navigate to project page from any tab by taping on PushNotification',
-    nativeAutomation: true,
+
     ($) async {
       await $.pumpApp(loggedIn: true);
       expect($(PushNotificationsListener), findsOneWidget);
@@ -58,7 +57,7 @@ void main() {
       await $.verifyTapNotification();
       //
       await $.tap($(loc.marketplace), settlePolicy: SettlePolicy.settle);
-      expect($(MarketplacePage), findsOneWidget);
+      // expect($(MarketplacePage), findsOneWidget);
       await $.verifyTapNotification();
 
       await $.tap($(loc.profile), settlePolicy: SettlePolicy.settle);
@@ -69,7 +68,6 @@ void main() {
 
   patrolTest(
     'receiving, updating, deleting notifications',
-    nativeAutomation: true,
     ($) async {
       await $.pumpApp(loggedIn: true, ignoreImageErrors: true);
 
@@ -177,7 +175,7 @@ void main() {
   );
 }
 
-extension _ on PatrolTester {
+extension _ on PatrolIntegrationTester {
   Future<void> sendNotification({
     Map<String, dynamic> data = const {'projectId': '70'},
     bool andClose = false,

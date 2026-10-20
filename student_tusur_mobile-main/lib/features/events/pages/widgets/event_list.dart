@@ -11,7 +11,7 @@ class EventList extends StatelessWidget {
         bloc: context.read(),
         separatorBuilder: (_, __) => 24.verticalSpace,
         loadingItem: const SkeletonEventCard(),
-        onRetry: (bloc) => bloc.add(const EventsEvent.fetched()),
+        onRetry: (bloc) => bloc.add(EventsEvent.fetched()),
         itemBuilder: (_, item, __) {
           return EventCard.fromModel(
             event: item,
@@ -23,6 +23,6 @@ class EventList extends StatelessWidget {
   }
 
   Future<void> _onEventPressed(BuildContext context, EventModel event) {
-    return context.pushRoute(EventDetailsRoute(id: event.id));
+    return context.router.push(EventDetailsRoute(id: event.id));
   }
 }

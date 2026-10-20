@@ -15,7 +15,7 @@ class MainView extends StatelessWidget {
           actions: [
             IconButton(
               key: const Key('notifications'),
-              onPressed: () => context.pushRoute(const NotificationsRoute()),
+              onPressed: () => context.router.push(NotificationsRoute()),
               icon: CircleAvatar(
                 backgroundColor: AppColors.violet100,
                 child: ValueListenableBuilder(
@@ -52,7 +52,7 @@ class MainView extends StatelessWidget {
                 child: ListItem(
                   leading: SvgPicture.asset(AppImages.phone),
                   title: Text($.contactsTusur),
-                  onTap: () => context.pushRoute(const ContactsRoute()),
+                  onTap: () => context.router.push(ContactsRoute()),
                 ),
               ),
             ),
@@ -64,7 +64,7 @@ class MainView extends StatelessWidget {
                 items: state.items,
                 hasError: state.isFailure,
                 onRetry: () => context.read<EventsBloc>().add(
-                      const EventsEvent.refreshed(),
+                      EventsEvent.refreshed(),
                     ),
               ),
             ),
@@ -96,7 +96,7 @@ class MainView extends StatelessWidget {
                   isLoading: state.isLoading,
                   hasError: state.isFailure,
                   onRetry: () => context.read<MediaBloc>().add(
-                        const MediaEvent.refreshed(),
+                        MediaEvent.refreshed(),
                       ),
                 ),
               ),
@@ -114,7 +114,7 @@ class MainView extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           ElevatedButton(
-            onPressed: () => context.pushRoute(const ShowcaseRoute()),
+            onPressed: () => context.router.push(ShowcaseRoute()),
             child: const Text('Showcase'),
           ),
         ],
@@ -124,15 +124,15 @@ class MainView extends StatelessWidget {
 
   Future<void> _onRefresh(BuildContext context) {
     final schedulerBloc = context.read<SchedulerBloc>()
-      ..add(const SchedulerEvent.loaded());
+      ..add(SchedulerEvent.loaded());
 
     final eventsBloc = context.read<EventsBloc>()
-      ..add(const EventsEvent.refreshed());
+      ..add( EventsEvent.refreshed());
 
-    final newsBloc = context.read<NewsBloc>()..add(const NewsEvent.fetched());
+    final newsBloc = context.read<NewsBloc>()..add(NewsEvent.fetched());
 
     final mediaBloc = context.read<MediaBloc>()
-      ..add(const MediaEvent.refreshed());
+      ..add(MediaEvent.refreshed());
 
     return Future.wait([
       schedulerBloc.stream.firstWhere((s) => !s.isLoading),

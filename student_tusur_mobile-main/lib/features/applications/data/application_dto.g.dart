@@ -14,8 +14,9 @@ ApplicationDto _$ApplicationDtoFromJson(Map<String, dynamic> json) =>
       projectDescription: json['projectDescription'] as String,
       roleName: json['roleName'] as String,
       createdAt: json['createdAt'] as String,
-      status:
-          ApplicationStatusDto.fromJson(json['status'] as Map<String, dynamic>),
+      status: ApplicationStatusDto.fromJson(
+        json['status'] as Map<String, dynamic>,
+      ),
       company: CompanyDto.fromJson(json['company'] as Map<String, dynamic>),
     );
 

@@ -4,7 +4,7 @@ import 'package:marketplace/features/media/data/media_dto.dart';
 part 'media_model.freezed.dart';
 
 @freezed
-class MediaModel with _$MediaModel {
+abstract class MediaModel with _$MediaModel {
   const factory MediaModel({
     required String id,
     required String title,

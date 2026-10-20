@@ -1,3 +1,4 @@
+import 'package:auto_route/auto_route.dart';
 import 'package:boost_widgets/boost_widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -18,6 +19,7 @@ import 'package:marketplace/widgets/error_placeholder.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 
+@RoutePage()
 class ApplicationDetailsPage extends StatefulWidget {
   final String id;
 

@@ -4,7 +4,7 @@ part 'project_range_model.freezed.dart';
 part 'project_range_model.g.dart';
 
 @freezed
-class ProjectRangeModel with _$ProjectRangeModel {
+abstract class ProjectRangeModel with _$ProjectRangeModel {
   const factory ProjectRangeModel({
     @Default(1) int from,
     @Default(24) int to,

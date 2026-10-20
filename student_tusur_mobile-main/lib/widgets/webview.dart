@@ -23,7 +23,7 @@ class WebView extends StatelessWidget {
     return InAppWebView(
       initialData: InAppWebViewInitialData(
         data: html,
-        baseUrl: Uri.parse(inject<WebServer>().uri!),
+        baseUrl: WebUri(inject<WebServer>().uri!),
       ),
       initialOptions: InAppWebViewGroupOptions(
         ios: IOSInAppWebViewOptions(

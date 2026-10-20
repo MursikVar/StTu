@@ -26,7 +26,6 @@ void main() {
 
   patrolTest(
     'Test company login',
-    nativeAutomation: true,
     ($) async {
       await $.pumpApp();
       await $.logIn(login: 'testfortusur@gmail.com', password: 'test1234!');
@@ -39,7 +38,6 @@ void main() {
 
   patrolTest(
     'Test login with incorrect data',
-    nativeAutomation: true,
     ($) async {
       await $.pumpApp();
       await $.logIn(
@@ -55,8 +53,7 @@ void main() {
 
   patrolTest(
     'Test student login with incorrect password',
-    nativeAutomation: true,
-        ($) async {
+    ($) async {
       await $.pumpApp();
       await $.logIn(password: 'any_wrong_password');
 
@@ -68,7 +65,6 @@ void main() {
 
   patrolTest(
     'Test student login',
-    nativeAutomation: true,
     ($) async {
       await $.pumpApp();
       await $.logIn();

@@ -4,7 +4,7 @@ import 'package:marketplace/shared/models/filter_item_model.dart';
 part 'company_filters_model.freezed.dart';
 
 @freezed
-class CompanyFiltersModel with _$CompanyFiltersModel {
+abstract class CompanyFiltersModel with _$CompanyFiltersModel {
   const factory CompanyFiltersModel({
     @Default([]) List<FilterItemModel> activityTypes,
     @Default(false) bool underRecruitment,

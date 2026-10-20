@@ -7,7 +7,6 @@ import 'package:marketplace/features/applications/models/application_model.dart'
 import 'package:marketplace/features/applications/models/application_status.dart';
 import 'package:marketplace/features/applications/pages/widgets/application_status_view.dart';
 import 'package:marketplace/l10n/localizations.dart';
-import 'package:marketplace/routing/router.dart';
 import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/utilities/extensions/sp_extension.dart';
 import 'package:marketplace/utilities/helpers/date_formatter.dart';
@@ -59,9 +58,7 @@ class ApplicationCard extends StatelessWidget {
         companyTitle = model.companyTitle,
         companyLogoUrl = model.companyLogoUrl,
         onArchive = model.isArchived ? null : (() {}),
-        onTap = ((context) {
-          context.pushRoute(ApplicationDetailsRoute(id: model.id));
-        }),
+        onTap = null,
         isLoading = false;
 
   @override

@@ -152,14 +152,15 @@ class ProjectDetailsContent extends StatelessWidget {
   }
 
   void _onTapRole(BuildContext context, ProjectRoleModel role) {
-    Navigator.of(context, rootNavigator: true).push(
-      AppRouter.bottomSheetDraggableShrink(
-        context,
-        RoleDetails(
-          role: role,
-          padding: const EdgeInsets.symmetric(horizontal: 16).r,
-        ),
+  Navigator.of(context, rootNavigator: true).push(
+    AppRouter.bottomSheetDraggableShrink(
+      context,
+      RoleDetails(
+        role: role,
+        padding: const EdgeInsets.symmetric(horizontal: 16).r,
       ),
-    );
-  }
+      const RouteSettings(name: 'role_details'),
+    ),
+  );
+}
 }

@@ -19,13 +19,14 @@ import 'package:marketplace/widgets/sliver_scaffold.dart';
 part 'widgets/event_card.dart';
 part 'widgets/event_list.dart';
 
+@RoutePage()
 class EventsPage extends StatelessWidget {
   const EventsPage({super.key});
 
   @override
   Widget build(BuildContext context) {
     return BlocProvider<EventsBloc>(
-      create: (_) => inject()..add(const EventsEvent.fetched()),
+      create: (_) => inject()..add(EventsEvent.fetched()),
       child: SliverScaffold(
         appBar: CollapsibleSliverAppBar(
           title: $.events,

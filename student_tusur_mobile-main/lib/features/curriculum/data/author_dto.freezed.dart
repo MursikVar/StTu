@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'author_dto.dart';
@@ -9,202 +9,271 @@ part of 'author_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-AuthorDto _$AuthorDtoFromJson(Map<String, dynamic> json) {
-  return _AuthorDto.fromJson(json);
-}
 
 /// @nodoc
 mixin _$AuthorDto {
-  int get id => throw _privateConstructorUsedError;
-  String get firstName => throw _privateConstructorUsedError;
-  String get secondName => throw _privateConstructorUsedError;
-  String get lastName => throw _privateConstructorUsedError;
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $AuthorDtoCopyWith<AuthorDto> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get id; String get firstName; String get secondName; String get lastName;
+/// Create a copy of AuthorDto
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AuthorDtoCopyWith<AuthorDto> get copyWith => _$AuthorDtoCopyWithImpl<AuthorDto>(this as AuthorDto, _$identity);
+
+  /// Serializes this AuthorDto to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AuthorDto&&(identical(other.id, id) || other.id == id)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.secondName, secondName) || other.secondName == secondName)&&(identical(other.lastName, lastName) || other.lastName == lastName));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,firstName,secondName,lastName);
+
+
+
 }
 
 /// @nodoc
-abstract class $AuthorDtoCopyWith<$Res> {
-  factory $AuthorDtoCopyWith(AuthorDto value, $Res Function(AuthorDto) then) =
-      _$AuthorDtoCopyWithImpl<$Res, AuthorDto>;
-  @useResult
-  $Res call({int id, String firstName, String secondName, String lastName});
-}
+abstract mixin class $AuthorDtoCopyWith<$Res>  {
+  factory $AuthorDtoCopyWith(AuthorDto value, $Res Function(AuthorDto) _then) = _$AuthorDtoCopyWithImpl;
+@useResult
+$Res call({
+ int id, String firstName, String secondName, String lastName
+});
 
+
+
+
+}
 /// @nodoc
-class _$AuthorDtoCopyWithImpl<$Res, $Val extends AuthorDto>
+class _$AuthorDtoCopyWithImpl<$Res>
     implements $AuthorDtoCopyWith<$Res> {
-  _$AuthorDtoCopyWithImpl(this._value, this._then);
+  _$AuthorDtoCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final AuthorDto _self;
+  final $Res Function(AuthorDto) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? firstName = null,
-    Object? secondName = null,
-    Object? lastName = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      firstName: null == firstName
-          ? _value.firstName
-          : firstName // ignore: cast_nullable_to_non_nullable
-              as String,
-      secondName: null == secondName
-          ? _value.secondName
-          : secondName // ignore: cast_nullable_to_non_nullable
-              as String,
-      lastName: null == lastName
-          ? _value.lastName
-          : lastName // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of AuthorDto
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? firstName = null,Object? secondName = null,Object? lastName = null,}) {
+  return _then(AuthorDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,firstName: null == firstName ? _self.firstName : firstName // ignore: cast_nullable_to_non_nullable
+as String,secondName: null == secondName ? _self.secondName : secondName // ignore: cast_nullable_to_non_nullable
+as String,lastName: null == lastName ? _self.lastName : lastName // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-/// @nodoc
-abstract class _$$AuthorDtoImplCopyWith<$Res>
-    implements $AuthorDtoCopyWith<$Res> {
-  factory _$$AuthorDtoImplCopyWith(
-          _$AuthorDtoImpl value, $Res Function(_$AuthorDtoImpl) then) =
-      __$$AuthorDtoImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({int id, String firstName, String secondName, String lastName});
 }
 
-/// @nodoc
-class __$$AuthorDtoImplCopyWithImpl<$Res>
-    extends _$AuthorDtoCopyWithImpl<$Res, _$AuthorDtoImpl>
-    implements _$$AuthorDtoImplCopyWith<$Res> {
-  __$$AuthorDtoImplCopyWithImpl(
-      _$AuthorDtoImpl _value, $Res Function(_$AuthorDtoImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? firstName = null,
-    Object? secondName = null,
-    Object? lastName = null,
-  }) {
-    return _then(_$AuthorDtoImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      firstName: null == firstName
-          ? _value.firstName
-          : firstName // ignore: cast_nullable_to_non_nullable
-              as String,
-      secondName: null == secondName
-          ? _value.secondName
-          : secondName // ignore: cast_nullable_to_non_nullable
-              as String,
-      lastName: null == lastName
-          ? _value.lastName
-          : lastName // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+/// Adds pattern-matching-related methods to [AuthorDto].
+extension AuthorDtoPatterns on AuthorDto {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _AuthorDto value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _AuthorDto() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _AuthorDto value)  $default,){
+final _that = this;
+switch (_that) {
+case _AuthorDto():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _AuthorDto value)?  $default,){
+final _that = this;
+switch (_that) {
+case _AuthorDto() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String firstName,  String secondName,  String lastName)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _AuthorDto() when $default != null:
+return $default(_that.id,_that.firstName,_that.secondName,_that.lastName);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String firstName,  String secondName,  String lastName)  $default,) {final _that = this;
+switch (_that) {
+case _AuthorDto():
+return $default(_that.id,_that.firstName,_that.secondName,_that.lastName);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String firstName,  String secondName,  String lastName)?  $default,) {final _that = this;
+switch (_that) {
+case _AuthorDto() when $default != null:
+return $default(_that.id,_that.firstName,_that.secondName,_that.lastName);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$AuthorDtoImpl extends _AuthorDto {
-  const _$AuthorDtoImpl(
-      {required this.id,
-      this.firstName = '',
-      this.secondName = '',
-      this.lastName = ''})
-      : super._();
 
-  factory _$AuthorDtoImpl.fromJson(Map<String, dynamic> json) =>
-      _$$AuthorDtoImplFromJson(json);
+class _AuthorDto extends AuthorDto {
+  const _AuthorDto({required this.id, this.firstName = '', this.secondName = '', this.lastName = ''}): super._();
+  factory _AuthorDto.fromJson(Map<String, dynamic> json) => _$AuthorDtoFromJson(json);
 
-  @override
-  final int id;
-  @override
-  @JsonKey()
-  final String firstName;
-  @override
-  @JsonKey()
-  final String secondName;
-  @override
-  @JsonKey()
-  final String lastName;
+@override final  int id;
+@override@JsonKey() final  String firstName;
+@override@JsonKey() final  String secondName;
+@override@JsonKey() final  String lastName;
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AuthorDtoImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.firstName, firstName) ||
-                other.firstName == firstName) &&
-            (identical(other.secondName, secondName) ||
-                other.secondName == secondName) &&
-            (identical(other.lastName, lastName) ||
-                other.lastName == lastName));
-  }
+/// Create a copy of AuthorDto
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$AuthorDtoCopyWith<_AuthorDto> get copyWith => __$AuthorDtoCopyWithImpl<_AuthorDto>(this, _$identity);
 
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode =>
-      Object.hash(runtimeType, id, firstName, secondName, lastName);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AuthorDtoImplCopyWith<_$AuthorDtoImpl> get copyWith =>
-      __$$AuthorDtoImplCopyWithImpl<_$AuthorDtoImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$AuthorDtoImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$AuthorDtoToJson(this, );
 }
 
-abstract class _AuthorDto extends AuthorDto {
-  const factory _AuthorDto(
-      {required final int id,
-      final String firstName,
-      final String secondName,
-      final String lastName}) = _$AuthorDtoImpl;
-  const _AuthorDto._() : super._();
-
-  factory _AuthorDto.fromJson(Map<String, dynamic> json) =
-      _$AuthorDtoImpl.fromJson;
-
-  @override
-  int get id;
-  @override
-  String get firstName;
-  @override
-  String get secondName;
-  @override
-  String get lastName;
-  @override
-  @JsonKey(ignore: true)
-  _$$AuthorDtoImplCopyWith<_$AuthorDtoImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AuthorDto&&(identical(other.id, id) || other.id == id)&&(identical(other.firstName, firstName) || other.firstName == firstName)&&(identical(other.secondName, secondName) || other.secondName == secondName)&&(identical(other.lastName, lastName) || other.lastName == lastName));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,firstName,secondName,lastName);
+
+
+
+}
+
+/// @nodoc
+abstract mixin class _$AuthorDtoCopyWith<$Res> implements $AuthorDtoCopyWith<$Res> {
+  factory _$AuthorDtoCopyWith(_AuthorDto value, $Res Function(_AuthorDto) _then) = __$AuthorDtoCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, String firstName, String secondName, String lastName
+});
+
+
+
+
+}
+/// @nodoc
+class __$AuthorDtoCopyWithImpl<$Res>
+    implements _$AuthorDtoCopyWith<$Res> {
+  __$AuthorDtoCopyWithImpl(this._self, this._then);
+
+  final _AuthorDto _self;
+  final $Res Function(_AuthorDto) _then;
+
+/// Create a copy of AuthorDto
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? firstName = null,Object? secondName = null,Object? lastName = null,}) {
+  return _then(_AuthorDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,firstName: null == firstName ? _self.firstName : firstName // ignore: cast_nullable_to_non_nullable
+as String,secondName: null == secondName ? _self.secondName : secondName // ignore: cast_nullable_to_non_nullable
+as String,lastName: null == lastName ? _self.lastName : lastName // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+
+}
+
+// dart format on

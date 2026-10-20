@@ -1,12 +1,14 @@
+import 'package:auto_route/auto_route.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:marketplace/features/authentication/pages/widgets/contacts.dart';
 import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/tagged_text.dart';
-import 'package:open_mail_app/open_mail_app.dart';
+import 'package:open_mail/open_mail.dart'; // <-- изменён импорт
 
 /// Отображает информацию о том, что письмо было отправлено
+@RoutePage()
 class RecoverAccessInfoPage extends StatelessWidget {
   final String email;
 
@@ -37,7 +39,7 @@ class RecoverAccessInfoPage extends StatelessWidget {
         builder: (tag) {
           return Tag(
             style: context.typography.bodyBold + AppColors.violet100,
-            onTap: (_) => OpenMailApp.openMailApp(),
+            onTap: (_) => OpenMail.openMailApp(), // <-- изменён вызов
           );
         },
         textStyle: context.typography.body + AppColors.black100,

@@ -8,7 +8,7 @@ part 'company_details_dto.freezed.dart';
 part 'company_details_dto.g.dart';
 
 @freezed
-class CompanyDetailsDto with _$CompanyDetailsDto {
+abstract class CompanyDetailsDto with _$CompanyDetailsDto {
   const factory CompanyDetailsDto({
     required int id,
     required String name,
@@ -47,7 +47,7 @@ class CompanyDetailsDto with _$CompanyDetailsDto {
 }
 
 @freezed
-class CompanyProjectsCountDto with _$CompanyProjectsCountDto {
+abstract class CompanyProjectsCountDto with _$CompanyProjectsCountDto {
   const factory CompanyProjectsCountDto({required int count}) =
       _CompanyProjectsCountDto;
 

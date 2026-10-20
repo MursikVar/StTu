@@ -10,6 +10,7 @@ import 'package:marketplace/routing/router.dart';
 import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/badge.dart';
 import 'package:marketplace/widgets/search.dart';
+// import 'package:auto_route/auto_route.dart';
 
 class ProjectsHeader extends StatelessWidget {
   final String? companyId;
@@ -92,20 +93,22 @@ class ProjectsHeader extends StatelessWidget {
   }
 
   void _onSort(BuildContext context) {
-    Navigator.of(context, rootNavigator: true).push(
-      AppRouter.bottomSheetDraggableShrink(
-        context,
-        CatalogProjectsSort(bloc: context.read()),
-      ),
-    );
-  }
+  Navigator.of(context, rootNavigator: true).push(
+    AppRouter.bottomSheetDraggableShrink(
+      context,
+      CatalogProjectsSort(bloc: context.read()),
+      const RouteSettings(name: 'projects_sort'),
+    ),
+  );
+}
 
-  void _onFilter(BuildContext context) {
-    Navigator.of(context, rootNavigator: true).push(
-      AppRouter.bottomSheetDraggable(
-        context,
-        CatalogProjectsFilters(bloc: context.read()),
-      ),
-    );
-  }
+void _onFilter(BuildContext context) {
+  Navigator.of(context, rootNavigator: true).push(
+    AppRouter.bottomSheetDraggableShrink(
+      context,
+      CatalogProjectsFilters(bloc: context.read()),
+      const RouteSettings(name: 'projects_filters'),
+    ),
+  );
+}
 }

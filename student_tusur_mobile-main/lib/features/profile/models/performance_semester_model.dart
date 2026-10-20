@@ -6,7 +6,7 @@ import 'performance_subject_model.dart';
 part 'performance_semester_model.freezed.dart';
 
 @Freezed(makeCollectionsUnmodifiable: false)
-class PerformanceSemesterModel with _$PerformanceSemesterModel {
+abstract class PerformanceSemesterModel with _$PerformanceSemesterModel {
   const factory PerformanceSemesterModel({
     required SemesterCourseModel semester,
     required List<PerformanceSubjectModel> subjects,

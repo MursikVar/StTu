@@ -3,7 +3,7 @@ import 'package:freezed_annotation/freezed_annotation.dart';
 part 'project_member_model.freezed.dart';
 
 @freezed
-class ProjectMemberModel with _$ProjectMemberModel {
+abstract class ProjectMemberModel with _$ProjectMemberModel {
   const factory ProjectMemberModel.student({
     required int id,
     required String name,

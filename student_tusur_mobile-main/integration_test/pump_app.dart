@@ -16,7 +16,7 @@ import 'package:patrol/patrol.dart';
 
 import '../test/loc.dart';
 
-extension PumpApp on PatrolTester {
+extension PumpApp on PatrolIntegrationTester {
   Future<void> pumpApp({
     Type? initialPage,
     bool loggedIn = false,

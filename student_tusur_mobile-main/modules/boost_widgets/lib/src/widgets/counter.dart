@@ -149,7 +149,7 @@ class Counter extends StatelessWidget {
 
   CounterTheme defaultThemeOf(BuildContext context) {
     final theme = Theme.of(context);
-    final textTheme = theme.textTheme.button!;
+    final textTheme = theme.textTheme.labelLarge!;
     return CounterTheme(
       labelSpacing: 0,
       loaderColor: theme.colorScheme.onPrimary,

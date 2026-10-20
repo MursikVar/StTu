@@ -2,7 +2,7 @@ part of 'events_bloc.dart';
 
 /// Класс описывающий возможные состояния класса [EventsBloc].
 @freezed
-class EventsState extends InfiniteListState<EventModel> with _$EventsState {
+abstract class EventsState extends InfiniteListState<EventModel> with _$EventsState {
   const EventsState._();
   const factory EventsState({
     @Default(0) int page,

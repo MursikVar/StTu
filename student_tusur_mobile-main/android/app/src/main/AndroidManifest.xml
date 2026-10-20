@@ -1,5 +1,5 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="ru.tusur.marketplace">
+    package="ru.tusur.sttu">
 
     <uses-permission android:name="android.permission.INTERNET"/>
     <uses-permission android:name="android.permission.WRITE_CALENDAR" />
@@ -15,7 +15,7 @@
     </queries>
 
    <application
-        android:label="Студент ТУСУР"
+        android:label="StTu"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher"
         android:requestLegacyExternalStorage="true"

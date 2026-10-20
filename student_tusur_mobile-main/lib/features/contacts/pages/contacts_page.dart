@@ -16,6 +16,7 @@ import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/spinner.dart';
 
+@RoutePage()
 class ContactsPage extends StatefulWidget {
   const ContactsPage({super.key});
 
@@ -125,9 +126,7 @@ class _ContactsPageState extends State<ContactsPage> {
                 return ListItem(
                   title: Text(department.title),
                   onTap: () {
-                    context.pushRoute(
-                      DepartmentRoute(departmentId: department.id),
-                    );
+                    context.router.push(DepartmentRoute(departmentId: department.id)); // ← исправлено
                   },
                 );
               },

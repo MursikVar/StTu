@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'review_dto.dart';
@@ -9,573 +9,611 @@ part of 'review_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-ReviewDto _$ReviewDtoFromJson(Map<String, dynamic> json) {
-  return _ReviewDto.fromJson(json);
-}
 
 /// @nodoc
 mixin _$ReviewDto {
-  int get id => throw _privateConstructorUsedError;
-  String get roleName => throw _privateConstructorUsedError;
-  DateTime get startDate => throw _privateConstructorUsedError;
-  DateTime get finishDate => throw _privateConstructorUsedError;
-  int get hours => throw _privateConstructorUsedError;
-  dynamic get score => throw _privateConstructorUsedError;
-  DateTime get createdAt => throw _privateConstructorUsedError;
-  CompanyDto get company => throw _privateConstructorUsedError;
-  ProjectItemDto get project => throw _privateConstructorUsedError;
-  List<ValueDto> get competencies => throw _privateConstructorUsedError;
-  String get text => throw _privateConstructorUsedError;
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $ReviewDtoCopyWith<ReviewDto> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get id; String get roleName; DateTime get startDate; DateTime get finishDate; int get hours; dynamic get score; DateTime get createdAt; CompanyDto get company; ProjectItemDto get project; List<ValueDto> get competencies; String get text;
+/// Create a copy of ReviewDto
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ReviewDtoCopyWith<ReviewDto> get copyWith => _$ReviewDtoCopyWithImpl<ReviewDto>(this as ReviewDto, _$identity);
+
+  /// Serializes this ReviewDto to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ReviewDto&&(identical(other.id, id) || other.id == id)&&(identical(other.roleName, roleName) || other.roleName == roleName)&&(identical(other.startDate, startDate) || other.startDate == startDate)&&(identical(other.finishDate, finishDate) || other.finishDate == finishDate)&&(identical(other.hours, hours) || other.hours == hours)&&const DeepCollectionEquality().equals(other.score, score)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.company, company) || other.company == company)&&(identical(other.project, project) || other.project == project)&&const DeepCollectionEquality().equals(other.competencies, competencies)&&(identical(other.text, text) || other.text == text));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,roleName,startDate,finishDate,hours,const DeepCollectionEquality().hash(score),createdAt,company,project,const DeepCollectionEquality().hash(competencies),text);
+
+@override
+String toString() {
+  return 'ReviewDto(id: $id, roleName: $roleName, startDate: $startDate, finishDate: $finishDate, hours: $hours, score: $score, createdAt: $createdAt, company: $company, project: $project, competencies: $competencies, text: $text)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ReviewDtoCopyWith<$Res> {
-  factory $ReviewDtoCopyWith(ReviewDto value, $Res Function(ReviewDto) then) =
-      _$ReviewDtoCopyWithImpl<$Res, ReviewDto>;
-  @useResult
-  $Res call(
-      {int id,
-      String roleName,
-      DateTime startDate,
-      DateTime finishDate,
-      int hours,
-      dynamic score,
-      DateTime createdAt,
-      CompanyDto company,
-      ProjectItemDto project,
-      List<ValueDto> competencies,
-      String text});
+abstract mixin class $ReviewDtoCopyWith<$Res>  {
+  factory $ReviewDtoCopyWith(ReviewDto value, $Res Function(ReviewDto) _then) = _$ReviewDtoCopyWithImpl;
+@useResult
+$Res call({
+ int id, String roleName, DateTime startDate, DateTime finishDate, int hours, dynamic score, DateTime createdAt, CompanyDto company, ProjectItemDto project, List<ValueDto> competencies, String text
+});
 
-  $CompanyDtoCopyWith<$Res> get company;
-  $ProjectItemDtoCopyWith<$Res> get project;
+
+$CompanyDtoCopyWith<$Res> get company;$ProjectItemDtoCopyWith<$Res> get project;
+
 }
-
 /// @nodoc
-class _$ReviewDtoCopyWithImpl<$Res, $Val extends ReviewDto>
+class _$ReviewDtoCopyWithImpl<$Res>
     implements $ReviewDtoCopyWith<$Res> {
-  _$ReviewDtoCopyWithImpl(this._value, this._then);
+  _$ReviewDtoCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ReviewDto _self;
+  final $Res Function(ReviewDto) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? roleName = null,
-    Object? startDate = null,
-    Object? finishDate = null,
-    Object? hours = null,
-    Object? score = freezed,
-    Object? createdAt = null,
-    Object? company = null,
-    Object? project = null,
-    Object? competencies = null,
-    Object? text = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      roleName: null == roleName
-          ? _value.roleName
-          : roleName // ignore: cast_nullable_to_non_nullable
-              as String,
-      startDate: null == startDate
-          ? _value.startDate
-          : startDate // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      finishDate: null == finishDate
-          ? _value.finishDate
-          : finishDate // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      hours: null == hours
-          ? _value.hours
-          : hours // ignore: cast_nullable_to_non_nullable
-              as int,
-      score: freezed == score
-          ? _value.score
-          : score // ignore: cast_nullable_to_non_nullable
-              as dynamic,
-      createdAt: null == createdAt
-          ? _value.createdAt
-          : createdAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      company: null == company
-          ? _value.company
-          : company // ignore: cast_nullable_to_non_nullable
-              as CompanyDto,
-      project: null == project
-          ? _value.project
-          : project // ignore: cast_nullable_to_non_nullable
-              as ProjectItemDto,
-      competencies: null == competencies
-          ? _value.competencies
-          : competencies // ignore: cast_nullable_to_non_nullable
-              as List<ValueDto>,
-      text: null == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $CompanyDtoCopyWith<$Res> get company {
-    return $CompanyDtoCopyWith<$Res>(_value.company, (value) {
-      return _then(_value.copyWith(company: value) as $Val);
-    });
-  }
-
-  @override
-  @pragma('vm:prefer-inline')
-  $ProjectItemDtoCopyWith<$Res> get project {
-    return $ProjectItemDtoCopyWith<$Res>(_value.project, (value) {
-      return _then(_value.copyWith(project: value) as $Val);
-    });
-  }
+/// Create a copy of ReviewDto
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? roleName = null,Object? startDate = null,Object? finishDate = null,Object? hours = null,Object? score = freezed,Object? createdAt = null,Object? company = null,Object? project = null,Object? competencies = null,Object? text = null,}) {
+  return _then(ReviewDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,roleName: null == roleName ? _self.roleName : roleName // ignore: cast_nullable_to_non_nullable
+as String,startDate: null == startDate ? _self.startDate : startDate // ignore: cast_nullable_to_non_nullable
+as DateTime,finishDate: null == finishDate ? _self.finishDate : finishDate // ignore: cast_nullable_to_non_nullable
+as DateTime,hours: null == hours ? _self.hours : hours // ignore: cast_nullable_to_non_nullable
+as int,score: freezed == score ? _self.score : score // ignore: cast_nullable_to_non_nullable
+as dynamic,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
+as DateTime,company: null == company ? _self.company : company // ignore: cast_nullable_to_non_nullable
+as CompanyDto,project: null == project ? _self.project : project // ignore: cast_nullable_to_non_nullable
+as ProjectItemDto,competencies: null == competencies ? _self.competencies : competencies // ignore: cast_nullable_to_non_nullable
+as List<ValueDto>,text: null == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+/// Create a copy of ReviewDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CompanyDtoCopyWith<$Res> get company {
+  
+  return $CompanyDtoCopyWith<$Res>(_self.company, (value) {
+    return _then(_self.copyWith(company: value));
+  });
+}/// Create a copy of ReviewDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ProjectItemDtoCopyWith<$Res> get project {
+  
+  return $ProjectItemDtoCopyWith<$Res>(_self.project, (value) {
+    return _then(_self.copyWith(project: value));
+  });
+}
 }
 
-/// @nodoc
-abstract class _$$ReviewDtoImplCopyWith<$Res>
-    implements $ReviewDtoCopyWith<$Res> {
-  factory _$$ReviewDtoImplCopyWith(
-          _$ReviewDtoImpl value, $Res Function(_$ReviewDtoImpl) then) =
-      __$$ReviewDtoImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {int id,
-      String roleName,
-      DateTime startDate,
-      DateTime finishDate,
-      int hours,
-      dynamic score,
-      DateTime createdAt,
-      CompanyDto company,
-      ProjectItemDto project,
-      List<ValueDto> competencies,
-      String text});
 
-  @override
-  $CompanyDtoCopyWith<$Res> get company;
-  @override
-  $ProjectItemDtoCopyWith<$Res> get project;
+/// Adds pattern-matching-related methods to [ReviewDto].
+extension ReviewDtoPatterns on ReviewDto {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ReviewDto value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ReviewDto() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ReviewDto value)  $default,){
+final _that = this;
+switch (_that) {
+case _ReviewDto():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ReviewDto value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ReviewDto() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String roleName,  DateTime startDate,  DateTime finishDate,  int hours,  dynamic score,  DateTime createdAt,  CompanyDto company,  ProjectItemDto project,  List<ValueDto> competencies,  String text)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ReviewDto() when $default != null:
+return $default(_that.id,_that.roleName,_that.startDate,_that.finishDate,_that.hours,_that.score,_that.createdAt,_that.company,_that.project,_that.competencies,_that.text);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String roleName,  DateTime startDate,  DateTime finishDate,  int hours,  dynamic score,  DateTime createdAt,  CompanyDto company,  ProjectItemDto project,  List<ValueDto> competencies,  String text)  $default,) {final _that = this;
+switch (_that) {
+case _ReviewDto():
+return $default(_that.id,_that.roleName,_that.startDate,_that.finishDate,_that.hours,_that.score,_that.createdAt,_that.company,_that.project,_that.competencies,_that.text);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String roleName,  DateTime startDate,  DateTime finishDate,  int hours,  dynamic score,  DateTime createdAt,  CompanyDto company,  ProjectItemDto project,  List<ValueDto> competencies,  String text)?  $default,) {final _that = this;
+switch (_that) {
+case _ReviewDto() when $default != null:
+return $default(_that.id,_that.roleName,_that.startDate,_that.finishDate,_that.hours,_that.score,_that.createdAt,_that.company,_that.project,_that.competencies,_that.text);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-class __$$ReviewDtoImplCopyWithImpl<$Res>
-    extends _$ReviewDtoCopyWithImpl<$Res, _$ReviewDtoImpl>
-    implements _$$ReviewDtoImplCopyWith<$Res> {
-  __$$ReviewDtoImplCopyWithImpl(
-      _$ReviewDtoImpl _value, $Res Function(_$ReviewDtoImpl) _then)
-      : super(_value, _then);
-
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? roleName = null,
-    Object? startDate = null,
-    Object? finishDate = null,
-    Object? hours = null,
-    Object? score = freezed,
-    Object? createdAt = null,
-    Object? company = null,
-    Object? project = null,
-    Object? competencies = null,
-    Object? text = null,
-  }) {
-    return _then(_$ReviewDtoImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      roleName: null == roleName
-          ? _value.roleName
-          : roleName // ignore: cast_nullable_to_non_nullable
-              as String,
-      startDate: null == startDate
-          ? _value.startDate
-          : startDate // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      finishDate: null == finishDate
-          ? _value.finishDate
-          : finishDate // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      hours: null == hours
-          ? _value.hours
-          : hours // ignore: cast_nullable_to_non_nullable
-              as int,
-      score: freezed == score
-          ? _value.score
-          : score // ignore: cast_nullable_to_non_nullable
-              as dynamic,
-      createdAt: null == createdAt
-          ? _value.createdAt
-          : createdAt // ignore: cast_nullable_to_non_nullable
-              as DateTime,
-      company: null == company
-          ? _value.company
-          : company // ignore: cast_nullable_to_non_nullable
-              as CompanyDto,
-      project: null == project
-          ? _value.project
-          : project // ignore: cast_nullable_to_non_nullable
-              as ProjectItemDto,
-      competencies: null == competencies
-          ? _value._competencies
-          : competencies // ignore: cast_nullable_to_non_nullable
-              as List<ValueDto>,
-      text: null == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ReviewDtoImpl extends _ReviewDto {
-  const _$ReviewDtoImpl(
-      {required this.id,
-      this.roleName = '',
-      required this.startDate,
-      required this.finishDate,
-      required this.hours,
-      required this.score,
-      required this.createdAt,
-      required this.company,
-      required this.project,
-      final List<ValueDto> competencies = const [],
-      this.text = ''})
-      : _competencies = competencies,
-        super._();
 
-  factory _$ReviewDtoImpl.fromJson(Map<String, dynamic> json) =>
-      _$$ReviewDtoImplFromJson(json);
+class _ReviewDto extends ReviewDto {
+  const _ReviewDto({required this.id, this.roleName = '', required this.startDate, required this.finishDate, required this.hours, required this.score, required this.createdAt, required this.company, required this.project,  List<ValueDto> competencies = const [], this.text = ''}): _competencies = competencies,super._();
+  factory _ReviewDto.fromJson(Map<String, dynamic> json) => _$ReviewDtoFromJson(json);
 
-  @override
-  final int id;
-  @override
-  @JsonKey()
-  final String roleName;
-  @override
-  final DateTime startDate;
-  @override
-  final DateTime finishDate;
-  @override
-  final int hours;
-  @override
-  final dynamic score;
-  @override
-  final DateTime createdAt;
-  @override
-  final CompanyDto company;
-  @override
-  final ProjectItemDto project;
-  final List<ValueDto> _competencies;
-  @override
-  @JsonKey()
-  List<ValueDto> get competencies {
-    if (_competencies is EqualUnmodifiableListView) return _competencies;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_competencies);
-  }
-
-  @override
-  @JsonKey()
-  final String text;
-
-  @override
-  String toString() {
-    return 'ReviewDto(id: $id, roleName: $roleName, startDate: $startDate, finishDate: $finishDate, hours: $hours, score: $score, createdAt: $createdAt, company: $company, project: $project, competencies: $competencies, text: $text)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ReviewDtoImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.roleName, roleName) ||
-                other.roleName == roleName) &&
-            (identical(other.startDate, startDate) ||
-                other.startDate == startDate) &&
-            (identical(other.finishDate, finishDate) ||
-                other.finishDate == finishDate) &&
-            (identical(other.hours, hours) || other.hours == hours) &&
-            const DeepCollectionEquality().equals(other.score, score) &&
-            (identical(other.createdAt, createdAt) ||
-                other.createdAt == createdAt) &&
-            (identical(other.company, company) || other.company == company) &&
-            (identical(other.project, project) || other.project == project) &&
-            const DeepCollectionEquality()
-                .equals(other._competencies, _competencies) &&
-            (identical(other.text, text) || other.text == text));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      id,
-      roleName,
-      startDate,
-      finishDate,
-      hours,
-      const DeepCollectionEquality().hash(score),
-      createdAt,
-      company,
-      project,
-      const DeepCollectionEquality().hash(_competencies),
-      text);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ReviewDtoImplCopyWith<_$ReviewDtoImpl> get copyWith =>
-      __$$ReviewDtoImplCopyWithImpl<_$ReviewDtoImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ReviewDtoImplToJson(
-      this,
-    );
-  }
+@override final  int id;
+@override@JsonKey() final  String roleName;
+@override final  DateTime startDate;
+@override final  DateTime finishDate;
+@override final  int hours;
+@override final  dynamic score;
+@override final  DateTime createdAt;
+@override final  CompanyDto company;
+@override final  ProjectItemDto project;
+ final  List<ValueDto> _competencies;
+@override@JsonKey() List<ValueDto> get competencies {
+  if (_competencies is EqualUnmodifiableListView) return _competencies;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_competencies);
 }
 
-abstract class _ReviewDto extends ReviewDto {
-  const factory _ReviewDto(
-      {required final int id,
-      final String roleName,
-      required final DateTime startDate,
-      required final DateTime finishDate,
-      required final int hours,
-      required final dynamic score,
-      required final DateTime createdAt,
-      required final CompanyDto company,
-      required final ProjectItemDto project,
-      final List<ValueDto> competencies,
-      final String text}) = _$ReviewDtoImpl;
-  const _ReviewDto._() : super._();
+@override@JsonKey() final  String text;
 
-  factory _ReviewDto.fromJson(Map<String, dynamic> json) =
-      _$ReviewDtoImpl.fromJson;
+/// Create a copy of ReviewDto
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ReviewDtoCopyWith<_ReviewDto> get copyWith => __$ReviewDtoCopyWithImpl<_ReviewDto>(this, _$identity);
 
-  @override
-  int get id;
-  @override
-  String get roleName;
-  @override
-  DateTime get startDate;
-  @override
-  DateTime get finishDate;
-  @override
-  int get hours;
-  @override
-  dynamic get score;
-  @override
-  DateTime get createdAt;
-  @override
-  CompanyDto get company;
-  @override
-  ProjectItemDto get project;
-  @override
-  List<ValueDto> get competencies;
-  @override
-  String get text;
-  @override
-  @JsonKey(ignore: true)
-  _$$ReviewDtoImplCopyWith<_$ReviewDtoImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+Map<String, dynamic> toJson() {
+  return _$ReviewDtoToJson(this, );
 }
 
-ProjectItemDto _$ProjectItemDtoFromJson(Map<String, dynamic> json) {
-  return _ProjectItemDto.fromJson(json);
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ReviewDto&&(identical(other.id, id) || other.id == id)&&(identical(other.roleName, roleName) || other.roleName == roleName)&&(identical(other.startDate, startDate) || other.startDate == startDate)&&(identical(other.finishDate, finishDate) || other.finishDate == finishDate)&&(identical(other.hours, hours) || other.hours == hours)&&const DeepCollectionEquality().equals(other.score, score)&&(identical(other.createdAt, createdAt) || other.createdAt == createdAt)&&(identical(other.company, company) || other.company == company)&&(identical(other.project, project) || other.project == project)&&const DeepCollectionEquality().equals(other._competencies, _competencies)&&(identical(other.text, text) || other.text == text));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,roleName,startDate,finishDate,hours,const DeepCollectionEquality().hash(score),createdAt,company,project,const DeepCollectionEquality().hash(_competencies),text);
+
+@override
+String toString() {
+  return 'ReviewDto(id: $id, roleName: $roleName, startDate: $startDate, finishDate: $finishDate, hours: $hours, score: $score, createdAt: $createdAt, company: $company, project: $project, competencies: $competencies, text: $text)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ReviewDtoCopyWith<$Res> implements $ReviewDtoCopyWith<$Res> {
+  factory _$ReviewDtoCopyWith(_ReviewDto value, $Res Function(_ReviewDto) _then) = __$ReviewDtoCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, String roleName, DateTime startDate, DateTime finishDate, int hours, dynamic score, DateTime createdAt, CompanyDto company, ProjectItemDto project, List<ValueDto> competencies, String text
+});
+
+
+@override $CompanyDtoCopyWith<$Res> get company;@override $ProjectItemDtoCopyWith<$Res> get project;
+
+}
+/// @nodoc
+class __$ReviewDtoCopyWithImpl<$Res>
+    implements _$ReviewDtoCopyWith<$Res> {
+  __$ReviewDtoCopyWithImpl(this._self, this._then);
+
+  final _ReviewDto _self;
+  final $Res Function(_ReviewDto) _then;
+
+/// Create a copy of ReviewDto
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? roleName = null,Object? startDate = null,Object? finishDate = null,Object? hours = null,Object? score = freezed,Object? createdAt = null,Object? company = null,Object? project = null,Object? competencies = null,Object? text = null,}) {
+  return _then(_ReviewDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,roleName: null == roleName ? _self.roleName : roleName // ignore: cast_nullable_to_non_nullable
+as String,startDate: null == startDate ? _self.startDate : startDate // ignore: cast_nullable_to_non_nullable
+as DateTime,finishDate: null == finishDate ? _self.finishDate : finishDate // ignore: cast_nullable_to_non_nullable
+as DateTime,hours: null == hours ? _self.hours : hours // ignore: cast_nullable_to_non_nullable
+as int,score: freezed == score ? _self.score : score // ignore: cast_nullable_to_non_nullable
+as dynamic,createdAt: null == createdAt ? _self.createdAt : createdAt // ignore: cast_nullable_to_non_nullable
+as DateTime,company: null == company ? _self.company : company // ignore: cast_nullable_to_non_nullable
+as CompanyDto,project: null == project ? _self.project : project // ignore: cast_nullable_to_non_nullable
+as ProjectItemDto,competencies: null == competencies ? _self._competencies : competencies // ignore: cast_nullable_to_non_nullable
+as List<ValueDto>,text: null == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+/// Create a copy of ReviewDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$CompanyDtoCopyWith<$Res> get company {
+  
+  return $CompanyDtoCopyWith<$Res>(_self.company, (value) {
+    return _then(_self.copyWith(company: value));
+  });
+}/// Create a copy of ReviewDto
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$ProjectItemDtoCopyWith<$Res> get project {
+  
+  return $ProjectItemDtoCopyWith<$Res>(_self.project, (value) {
+    return _then(_self.copyWith(project: value));
+  });
+}
+}
+
 
 /// @nodoc
 mixin _$ProjectItemDto {
-  int get id => throw _privateConstructorUsedError;
-  String get name => throw _privateConstructorUsedError;
-  bool get isVisible => throw _privateConstructorUsedError;
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $ProjectItemDtoCopyWith<ProjectItemDto> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get id; String get name; bool get isVisible;
+/// Create a copy of ProjectItemDto
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$ProjectItemDtoCopyWith<ProjectItemDto> get copyWith => _$ProjectItemDtoCopyWithImpl<ProjectItemDto>(this as ProjectItemDto, _$identity);
+
+  /// Serializes this ProjectItemDto to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is ProjectItemDto&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.isVisible, isVisible) || other.isVisible == isVisible));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,name,isVisible);
+
+@override
+String toString() {
+  return 'ProjectItemDto(id: $id, name: $name, isVisible: $isVisible)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $ProjectItemDtoCopyWith<$Res> {
-  factory $ProjectItemDtoCopyWith(
-          ProjectItemDto value, $Res Function(ProjectItemDto) then) =
-      _$ProjectItemDtoCopyWithImpl<$Res, ProjectItemDto>;
-  @useResult
-  $Res call({int id, String name, bool isVisible});
-}
+abstract mixin class $ProjectItemDtoCopyWith<$Res>  {
+  factory $ProjectItemDtoCopyWith(ProjectItemDto value, $Res Function(ProjectItemDto) _then) = _$ProjectItemDtoCopyWithImpl;
+@useResult
+$Res call({
+ int id, String name, bool isVisible
+});
 
+
+
+
+}
 /// @nodoc
-class _$ProjectItemDtoCopyWithImpl<$Res, $Val extends ProjectItemDto>
+class _$ProjectItemDtoCopyWithImpl<$Res>
     implements $ProjectItemDtoCopyWith<$Res> {
-  _$ProjectItemDtoCopyWithImpl(this._value, this._then);
+  _$ProjectItemDtoCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final ProjectItemDto _self;
+  final $Res Function(ProjectItemDto) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? name = null,
-    Object? isVisible = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      isVisible: null == isVisible
-          ? _value.isVisible
-          : isVisible // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ) as $Val);
-  }
+/// Create a copy of ProjectItemDto
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,Object? name = null,Object? isVisible = null,}) {
+  return _then(ProjectItemDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,isVisible: null == isVisible ? _self.isVisible : isVisible // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
 }
 
-/// @nodoc
-abstract class _$$ProjectItemDtoImplCopyWith<$Res>
-    implements $ProjectItemDtoCopyWith<$Res> {
-  factory _$$ProjectItemDtoImplCopyWith(_$ProjectItemDtoImpl value,
-          $Res Function(_$ProjectItemDtoImpl) then) =
-      __$$ProjectItemDtoImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({int id, String name, bool isVisible});
 }
 
-/// @nodoc
-class __$$ProjectItemDtoImplCopyWithImpl<$Res>
-    extends _$ProjectItemDtoCopyWithImpl<$Res, _$ProjectItemDtoImpl>
-    implements _$$ProjectItemDtoImplCopyWith<$Res> {
-  __$$ProjectItemDtoImplCopyWithImpl(
-      _$ProjectItemDtoImpl _value, $Res Function(_$ProjectItemDtoImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-    Object? name = null,
-    Object? isVisible = null,
-  }) {
-    return _then(_$ProjectItemDtoImpl(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as int,
-      name: null == name
-          ? _value.name
-          : name // ignore: cast_nullable_to_non_nullable
-              as String,
-      isVisible: null == isVisible
-          ? _value.isVisible
-          : isVisible // ignore: cast_nullable_to_non_nullable
-              as bool,
-    ));
-  }
+/// Adds pattern-matching-related methods to [ProjectItemDto].
+extension ProjectItemDtoPatterns on ProjectItemDto {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _ProjectItemDto value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _ProjectItemDto() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _ProjectItemDto value)  $default,){
+final _that = this;
+switch (_that) {
+case _ProjectItemDto():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _ProjectItemDto value)?  $default,){
+final _that = this;
+switch (_that) {
+case _ProjectItemDto() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( int id,  String name,  bool isVisible)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _ProjectItemDto() when $default != null:
+return $default(_that.id,_that.name,_that.isVisible);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( int id,  String name,  bool isVisible)  $default,) {final _that = this;
+switch (_that) {
+case _ProjectItemDto():
+return $default(_that.id,_that.name,_that.isVisible);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( int id,  String name,  bool isVisible)?  $default,) {final _that = this;
+switch (_that) {
+case _ProjectItemDto() when $default != null:
+return $default(_that.id,_that.name,_that.isVisible);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$ProjectItemDtoImpl implements _ProjectItemDto {
-  const _$ProjectItemDtoImpl(
-      {required this.id, required this.name, required this.isVisible});
 
-  factory _$ProjectItemDtoImpl.fromJson(Map<String, dynamic> json) =>
-      _$$ProjectItemDtoImplFromJson(json);
+class _ProjectItemDto implements ProjectItemDto {
+  const _ProjectItemDto({required this.id, required this.name, required this.isVisible});
+  factory _ProjectItemDto.fromJson(Map<String, dynamic> json) => _$ProjectItemDtoFromJson(json);
 
-  @override
-  final int id;
-  @override
-  final String name;
-  @override
-  final bool isVisible;
+@override final  int id;
+@override final  String name;
+@override final  bool isVisible;
 
-  @override
-  String toString() {
-    return 'ProjectItemDto(id: $id, name: $name, isVisible: $isVisible)';
-  }
+/// Create a copy of ProjectItemDto
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$ProjectItemDtoCopyWith<_ProjectItemDto> get copyWith => __$ProjectItemDtoCopyWithImpl<_ProjectItemDto>(this, _$identity);
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$ProjectItemDtoImpl &&
-            (identical(other.id, id) || other.id == id) &&
-            (identical(other.name, name) || other.name == name) &&
-            (identical(other.isVisible, isVisible) ||
-                other.isVisible == isVisible));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(runtimeType, id, name, isVisible);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$ProjectItemDtoImplCopyWith<_$ProjectItemDtoImpl> get copyWith =>
-      __$$ProjectItemDtoImplCopyWithImpl<_$ProjectItemDtoImpl>(
-          this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$ProjectItemDtoImplToJson(
-      this,
-    );
-  }
+@override
+Map<String, dynamic> toJson() {
+  return _$ProjectItemDtoToJson(this, );
 }
 
-abstract class _ProjectItemDto implements ProjectItemDto {
-  const factory _ProjectItemDto(
-      {required final int id,
-      required final String name,
-      required final bool isVisible}) = _$ProjectItemDtoImpl;
-
-  factory _ProjectItemDto.fromJson(Map<String, dynamic> json) =
-      _$ProjectItemDtoImpl.fromJson;
-
-  @override
-  int get id;
-  @override
-  String get name;
-  @override
-  bool get isVisible;
-  @override
-  @JsonKey(ignore: true)
-  _$$ProjectItemDtoImplCopyWith<_$ProjectItemDtoImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _ProjectItemDto&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name)&&(identical(other.isVisible, isVisible) || other.isVisible == isVisible));
 }
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,id,name,isVisible);
+
+@override
+String toString() {
+  return 'ProjectItemDto(id: $id, name: $name, isVisible: $isVisible)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$ProjectItemDtoCopyWith<$Res> implements $ProjectItemDtoCopyWith<$Res> {
+  factory _$ProjectItemDtoCopyWith(_ProjectItemDto value, $Res Function(_ProjectItemDto) _then) = __$ProjectItemDtoCopyWithImpl;
+@override @useResult
+$Res call({
+ int id, String name, bool isVisible
+});
+
+
+
+
+}
+/// @nodoc
+class __$ProjectItemDtoCopyWithImpl<$Res>
+    implements _$ProjectItemDtoCopyWith<$Res> {
+  __$ProjectItemDtoCopyWithImpl(this._self, this._then);
+
+  final _ProjectItemDto _self;
+  final $Res Function(_ProjectItemDto) _then;
+
+/// Create a copy of ProjectItemDto
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,Object? name = null,Object? isVisible = null,}) {
+  return _then(_ProjectItemDto(
+id: null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as int,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String,isVisible: null == isVisible ? _self.isVisible : isVisible // ignore: cast_nullable_to_non_nullable
+as bool,
+  ));
+}
+
+
+}
+
+// dart format on

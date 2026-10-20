@@ -12,6 +12,7 @@ import 'package:marketplace/widgets/app_snackbar.dart';
 import 'package:marketplace/widgets/email_input.dart';
 
 /// Страница восстановления пароля
+@RoutePage()
 class RecoverPasswordPage extends StatefulWidget {
   const RecoverPasswordPage({super.key});
 
@@ -69,7 +70,7 @@ class _RecoverPasswordPageState extends State<RecoverPasswordPage> {
           ),
           16.verticalSpace,
           Button(
-            onPressed: () => context.pushRoute(const RecoverEmailRoute()),
+            onPressed: () => context.router.push(const RecoverEmailRoute()),
             theme: context.theme.buttonSecondaryLarge,
             child: Text($.dontRememberEmail),
           ),
@@ -84,7 +85,7 @@ class _RecoverPasswordPageState extends State<RecoverPasswordPage> {
         ScaffoldMessenger.of(context).showSnackBar(AppSnackBar.error());
       },
       success: (email) {
-        context.replaceRoute(RecoverAccessInfoRoute(email: email));
+        context.router.replace(RecoverAccessInfoRoute(email: email));
       },
     );
   }

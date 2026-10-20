@@ -5,7 +5,7 @@ part 'loadings_dto.freezed.dart';
 part 'loadings_dto.g.dart';
 
 @Freezed(toJson: false)
-class LoadingsDto with _$LoadingsDto {
+abstract class LoadingsDto with _$LoadingsDto {
   const factory LoadingsDto({
     @Default([]) List<LoadingsSemesterDto> semesters,
     required LoadingsSemesterDto total,

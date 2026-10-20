@@ -2,13 +2,14 @@ part of 'applications_bloc.dart';
 
 @freezed
 class ApplicationsEvent extends InfiniteListEvent with _$ApplicationsEvent {
+  ApplicationsEvent._();
+
   @Implements<InfiniteListFetched>()
-  const factory ApplicationsEvent.fetched() = _ApplicationsFetched;
-  const factory ApplicationsEvent.refreshed() = _ApplicationsRefreshed;
-  const factory ApplicationsEvent.categoryChanged(
+   factory ApplicationsEvent.fetched() = _ApplicationsFetched;
+   factory ApplicationsEvent.refreshed() = _ApplicationsRefreshed;
+   factory ApplicationsEvent.categoryChanged(
     ApplicationCategory category,
   ) = _ApplicationsCategoryChanged;
-  const factory ApplicationsEvent.filterChanged(
-    ApplicationFilterModel filter,
-  ) = _ApplicationsFilterChanged;
+   factory ApplicationsEvent.filterChanged(ApplicationFilterModel filter) =
+      _ApplicationsFilterChanged;
 }

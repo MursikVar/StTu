@@ -6,9 +6,8 @@ part of 'project_details_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$ProjectDetailsDtoImpl _$$ProjectDetailsDtoImplFromJson(
-        Map<String, dynamic> json) =>
-    _$ProjectDetailsDtoImpl(
+_ProjectDetailsDto _$ProjectDetailsDtoFromJson(Map<String, dynamic> json) =>
+    _ProjectDetailsDto(
       id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       applicationDate: DateTime.parse(json['applicationDate'] as String),
@@ -18,7 +17,8 @@ _$ProjectDetailsDtoImpl _$$ProjectDetailsDtoImplFromJson(
       finishDate: json['finishDate'] == null
           ? null
           : DateTime.parse(json['finishDate'] as String),
-      subjectAreas: (json['subjectAreas'] as List<dynamic>?)
+      subjectAreas:
+          (json['subjectAreas'] as List<dynamic>?)
               ?.map((e) => ValueDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           const [],
@@ -42,31 +42,36 @@ _$ProjectDetailsDtoImpl _$$ProjectDetailsDtoImplFromJson(
       total: json['total'] as String? ?? '',
       report: json['report'] as String? ?? '',
       reportUrl: _$JsonConverterFromJson<String, String?>(
-          json['reportUrl'], const FilePathConverter().fromJson),
+        json['reportUrl'],
+        const FilePathConverter().fromJson,
+      ),
       company: json['company'] == null
           ? null
           : CompanyDto.fromJson(json['company'] as Map<String, dynamic>),
-      partners: (json['partners'] as List<dynamic>?)
+      partners:
+          (json['partners'] as List<dynamic>?)
               ?.map((e) => CompanyDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           const [],
-      roles: (json['roles'] as List<dynamic>?)
+      roles:
+          (json['roles'] as List<dynamic>?)
               ?.map((e) => RoleDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           const [],
-      stages: (json['stages'] as List<dynamic>?)
+      stages:
+          (json['stages'] as List<dynamic>?)
               ?.map((e) => StageDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           const [],
       team: TeamDto.fromJson(json['team'] as Map<String, dynamic>),
-      reports: (json['reports'] as List<dynamic>?)
+      reports:
+          (json['reports'] as List<dynamic>?)
               ?.map((e) => ReportDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           const [],
     );
 
-Map<String, dynamic> _$$ProjectDetailsDtoImplToJson(
-        _$ProjectDetailsDtoImpl instance) =>
+Map<String, dynamic> _$ProjectDetailsDtoToJson(_ProjectDetailsDto instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,
@@ -99,5 +104,4 @@ Map<String, dynamic> _$$ProjectDetailsDtoImplToJson(
 Value? _$JsonConverterFromJson<Json, Value>(
   Object? json,
   Value? Function(Json json) fromJson,
-) =>
-    json == null ? null : fromJson(json as Json);
+) => json == null ? null : fromJson(json as Json);

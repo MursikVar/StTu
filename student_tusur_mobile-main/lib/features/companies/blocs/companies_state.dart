@@ -1,7 +1,7 @@
 part of 'companies_bloc.dart';
 
 @freezed
-class CompaniesState extends InfiniteListState<CompanyModel>
+abstract class CompaniesState extends InfiniteListState<CompanyModel>
     with _$CompaniesState {
   const factory CompaniesState({
     @Default(1) int page,

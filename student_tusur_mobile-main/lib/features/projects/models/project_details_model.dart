@@ -9,7 +9,7 @@ import 'package:marketplace/features/projects/models/project_status.dart';
 part 'project_details_model.freezed.dart';
 
 @freezed
-class ProjectDetailsModel with _$ProjectDetailsModel {
+abstract class ProjectDetailsModel with _$ProjectDetailsModel {
   const factory ProjectDetailsModel({
     required String id,
     required ProjectStatus status,

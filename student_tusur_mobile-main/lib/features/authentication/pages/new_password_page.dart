@@ -11,6 +11,8 @@ import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/app_snackbar.dart';
 import 'package:marketplace/widgets/password_input.dart';
 
+
+@RoutePage()
 class NewPasswordPage extends StatefulWidget {
   final String recoveryLink;
 

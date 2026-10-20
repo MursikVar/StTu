@@ -1,5 +1,7 @@
+
 part of 'settings_page.dart';
 
+@RoutePage()
 class ReviewsSettingsPage extends StatelessWidget {
   final SettingsBloc bloc;
 

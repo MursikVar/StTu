@@ -1,7 +1,7 @@
 part of 'curriculum_bloc.dart';
 
 @freezed
-class CurriculumState with _$CurriculumState {
+abstract class CurriculumState with _$CurriculumState {
   const factory CurriculumState.loading({
     SemesterCourseModel? selectedSemester,
   }) = _CurriculumLoading;

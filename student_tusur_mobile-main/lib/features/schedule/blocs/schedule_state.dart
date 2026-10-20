@@ -7,7 +7,7 @@ enum ScheduleStatus {
 }
 
 @freezed
-class ScheduleState with _$ScheduleState {
+abstract class ScheduleState with _$ScheduleState {
   const ScheduleState._();
   const factory ScheduleState({
     String? lecturer,

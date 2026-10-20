@@ -6,15 +6,13 @@ part of 'curriculum_check_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$CurriculumCheckDtoImpl _$$CurriculumCheckDtoImplFromJson(
-        Map<String, dynamic> json) =>
-    _$CurriculumCheckDtoImpl(
+_CurriculumCheckDto _$CurriculumCheckDtoFromJson(Map<String, dynamic> json) =>
+    _CurriculumCheckDto(
       content: json['content'] as String,
       semesterNumber: (json['semesterNumber'] as num).toInt(),
     );
 
-Map<String, dynamic> _$$CurriculumCheckDtoImplToJson(
-        _$CurriculumCheckDtoImpl instance) =>
+Map<String, dynamic> _$CurriculumCheckDtoToJson(_CurriculumCheckDto instance) =>
     <String, dynamic>{
       'content': instance.content,
       'semesterNumber': instance.semesterNumber,

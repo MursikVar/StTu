@@ -7,7 +7,7 @@ import 'project_status.dart';
 part 'project_model.freezed.dart';
 
 @freezed
-class ProjectModel with _$ProjectModel {
+abstract class ProjectModel with _$ProjectModel {
   const factory ProjectModel({
     required String id,
     required ProjectStatus status,

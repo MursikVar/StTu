@@ -1,13 +1,14 @@
 part of 'media_bloc.dart';
 
 @freezed
-class MediaEvent extends InfiniteListEvent with _$MediaEvent {
+abstract class MediaEvent extends InfiniteListEvent with _$MediaEvent {
+  MediaEvent._();
   @Implements<InfiniteListFetched>()
-  const factory MediaEvent.fetched([
+   factory MediaEvent.fetched([
     @Default(MediaCategory.photo) MediaCategory category,
   ]) = _MediaFetched;
 
-  const factory MediaEvent.refreshed([
+   factory MediaEvent.refreshed([
     @Default(MediaCategory.photo) MediaCategory category,
   ]) = _MediaRefreshed;
 }

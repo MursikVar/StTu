@@ -4,7 +4,7 @@ part 'competences_body_dto.freezed.dart';
 part 'competences_body_dto.g.dart';
 
 @Freezed(toJson: true)
-class CompetencesBodyDto with _$CompetencesBodyDto {
+abstract class CompetencesBodyDto with _$CompetencesBodyDto {
 
   @JsonSerializable(explicitToJson: true)
   const factory CompetencesBodyDto({

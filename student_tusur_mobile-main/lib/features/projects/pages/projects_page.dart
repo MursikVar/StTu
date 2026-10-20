@@ -12,7 +12,9 @@ import 'package:marketplace/theme/app_theme.dart';
 import 'package:marketplace/widgets/no_implicit_scroll_physics.dart';
 import 'package:marketplace/widgets/paginator.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class ProjectsPage extends StatefulWidget {
   final String? companyId;
   final String? companyTitle;
@@ -76,7 +78,7 @@ class _ProjectsPageState extends State<ProjectsPage> {
                 bloc: context.read(),
                 separatorBuilder: (_, __) => 24.verticalSpace,
                 onRetry: (bloc) =>
-                    bloc.add(const ProjectsEvent.fetchedNewPage()),
+                    bloc.add(ProjectsEvent.fetchedNewPage()),
                 itemBuilder: (_, item, __) => ProjectCard.fromModel(item),
                 loadingItem: ProjectCard.loading(),
                 emptyBuilder: (_) => EmptySearchResults(
@@ -93,13 +95,13 @@ class _ProjectsPageState extends State<ProjectsPage> {
   }
 
   void _onResetFilters(BuildContext context) {
-    context.read<ProjectsBloc>().add(const ProjectsEvent.reset());
+    context.read<ProjectsBloc>().add(ProjectsEvent.reset());
   }
 
   Future<bool> _onResetSearch(BuildContext context) async {
     if (_textController.text.isEmpty) return true;
     _textController.clear();
-    context.read<ProjectsBloc>().add(const ProjectsEvent.queried(''));
+    context.read<ProjectsBloc>().add(ProjectsEvent.queried(''));
     return false;
   }
 }

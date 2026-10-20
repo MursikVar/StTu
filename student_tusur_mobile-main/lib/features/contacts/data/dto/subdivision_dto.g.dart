@@ -10,15 +10,18 @@ SubdivisionDto _$SubdivisionDtoFromJson(Map<String, dynamic> json) =>
     SubdivisionDto(
       id: (json['id'] as num).toInt(),
       title: json['title'] as String,
-      employees: (json['employees'] as List<dynamic>?)
+      employees:
+          (json['employees'] as List<dynamic>?)
               ?.map((e) => SearchResultDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           [],
       responsible: json['responsible'] == null
           ? null
           : SubdivisionResponsibleDto.fromJson(
-              json['responsible'] as Map<String, dynamic>),
-      subdivisions: (json['subdivisions'] as List<dynamic>?)
+              json['responsible'] as Map<String, dynamic>,
+            ),
+      subdivisions:
+          (json['subdivisions'] as List<dynamic>?)
               ?.map((e) => DivisionDto.fromJson(e as Map<String, dynamic>))
               .toList() ??
           [],
@@ -38,20 +41,19 @@ Map<String, dynamic> _$SubdivisionDtoToJson(SubdivisionDto instance) =>
     };
 
 SubdivisionResponsibleDto _$SubdivisionResponsibleDtoFromJson(
-        Map<String, dynamic> json) =>
-    SubdivisionResponsibleDto(
-      id: (json['id'] as num).toInt(),
-      emails: (json['emails'] as List<dynamic>?)
-              ?.map((e) => e as String)
-              .toList() ??
-          const [],
-      fullName: json['fullName'] as String,
-    );
+  Map<String, dynamic> json,
+) => SubdivisionResponsibleDto(
+  id: (json['id'] as num).toInt(),
+  emails:
+      (json['emails'] as List<dynamic>?)?.map((e) => e as String).toList() ??
+      const [],
+  fullName: json['fullName'] as String,
+);
 
 Map<String, dynamic> _$SubdivisionResponsibleDtoToJson(
-        SubdivisionResponsibleDto instance) =>
-    <String, dynamic>{
-      'fullName': instance.fullName,
-      'id': instance.id,
-      'emails': instance.emails,
-    };
+  SubdivisionResponsibleDto instance,
+) => <String, dynamic>{
+  'fullName': instance.fullName,
+  'id': instance.id,
+  'emails': instance.emails,
+};

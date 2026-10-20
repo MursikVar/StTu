@@ -46,7 +46,7 @@ class LiteratureCard extends StatelessWidget {
         downloadLink = model.downloadLink,
         availableCount = model.availableCount,
         onTap = model.hasFullView
-            ? ((context) => context.pushRoute(LiteratureRoute(item: model)))
+            ? ((context) => context.router.push(LiteratureRoute(item: model)))
             : null;
 
   void _onShare() => Share.share(url, subject: title);

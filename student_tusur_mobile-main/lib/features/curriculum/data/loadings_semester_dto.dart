@@ -8,7 +8,7 @@ part 'loadings_semester_dto.freezed.dart';
 part 'loadings_semester_dto.g.dart';
 
 @Freezed(toJson: false)
-class LoadingsSemesterDto with _$LoadingsSemesterDto {
+abstract class LoadingsSemesterDto with _$LoadingsSemesterDto {
   const factory LoadingsSemesterDto({
     int? semesterNumber,
     @Default([]) List<SubjectHoursDto> list,

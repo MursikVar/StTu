@@ -31,8 +31,8 @@ class _DeadlineProjectReportInfo extends StatelessWidget {
               if (tag != 'a') return null;
 
               return Tag(
-                onTap: (_) => context
-                    .pushRoute(ProjectDetailsRoute(id: deadlineProject.id)),
+                onTap: (_) => context.router
+                    .push(ProjectDetailsRoute(id: deadlineProject.id)),
                 style: const TextStyle(
                   color: AppColors.violet100,
                   decoration: TextDecoration.underline,

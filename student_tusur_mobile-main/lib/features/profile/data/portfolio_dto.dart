@@ -5,7 +5,7 @@ part 'portfolio_dto.freezed.dart';
 part 'portfolio_dto.g.dart';
 
 @freezed
-class PortfolioDto with _$PortfolioDto {
+abstract class PortfolioDto with _$PortfolioDto {
   const factory PortfolioDto({
     required String title,
     required String link,

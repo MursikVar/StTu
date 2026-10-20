@@ -7,7 +7,7 @@ part 'literature_list_dto.freezed.dart';
 part 'literature_list_dto.g.dart';
 
 @freezed
-class LiteratureResultDto with _$LiteratureResultDto {
+abstract class LiteratureResultDto with _$LiteratureResultDto {
   const factory LiteratureResultDto({
     @Default([]) List<LiteratureDto> main,
     @Default([]) List<LiteratureDto> additional,

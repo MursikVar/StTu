@@ -10,7 +10,9 @@ import 'package:marketplace/widgets/sliver_appbar.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 import 'package:marketplace/widgets/two_column_text.dart';
 import 'package:share_plus/share_plus.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class LiteraturePage extends StatelessWidget {
   final LiteratureModel item;
 

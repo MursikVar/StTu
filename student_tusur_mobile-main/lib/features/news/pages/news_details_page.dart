@@ -10,7 +10,9 @@ import 'package:marketplace/widgets/error_placeholder.dart';
 import 'package:marketplace/widgets/share.dart';
 import 'package:marketplace/widgets/spinner.dart';
 import 'package:marketplace/widgets/webview.dart';
+import 'package:auto_route/auto_route.dart';
 
+@RoutePage()
 class NewsDetailsPage extends StatelessWidget {
   final String id;
 

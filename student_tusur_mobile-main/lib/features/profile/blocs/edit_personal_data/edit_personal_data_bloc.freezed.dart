@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'edit_personal_data_bloc.dart';
@@ -9,781 +9,573 @@ part of 'edit_personal_data_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$EditPersonalDataEvent {
-  int get profileId => throw _privateConstructorUsedError;
-  String get text => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(int profileId, String text) updated,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(int profileId, String text)? updated,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(int profileId, String text)? updated,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EditPersonalDataUpdated value) updated,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EditPersonalDataUpdated value)? updated,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EditPersonalDataUpdated value)? updated,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $EditPersonalDataEventCopyWith<EditPersonalDataEvent> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get profileId; String get text;
+/// Create a copy of EditPersonalDataEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$EditPersonalDataEventCopyWith<EditPersonalDataEvent> get copyWith => _$EditPersonalDataEventCopyWithImpl<EditPersonalDataEvent>(this as EditPersonalDataEvent, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EditPersonalDataEvent&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.text, text) || other.text == text));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,profileId,text);
+
+@override
+String toString() {
+  return 'EditPersonalDataEvent(profileId: $profileId, text: $text)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $EditPersonalDataEventCopyWith<$Res> {
-  factory $EditPersonalDataEventCopyWith(EditPersonalDataEvent value,
-          $Res Function(EditPersonalDataEvent) then) =
-      _$EditPersonalDataEventCopyWithImpl<$Res, EditPersonalDataEvent>;
-  @useResult
-  $Res call({int profileId, String text});
-}
+abstract mixin class $EditPersonalDataEventCopyWith<$Res>  {
+  factory $EditPersonalDataEventCopyWith(EditPersonalDataEvent value, $Res Function(EditPersonalDataEvent) _then) = _$EditPersonalDataEventCopyWithImpl;
+@useResult
+$Res call({
+ int profileId, String text
+});
 
+
+
+
+}
 /// @nodoc
-class _$EditPersonalDataEventCopyWithImpl<$Res,
-        $Val extends EditPersonalDataEvent>
+class _$EditPersonalDataEventCopyWithImpl<$Res>
     implements $EditPersonalDataEventCopyWith<$Res> {
-  _$EditPersonalDataEventCopyWithImpl(this._value, this._then);
+  _$EditPersonalDataEventCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final EditPersonalDataEvent _self;
+  final $Res Function(EditPersonalDataEvent) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? profileId = null,
-    Object? text = null,
-  }) {
-    return _then(_value.copyWith(
-      profileId: null == profileId
-          ? _value.profileId
-          : profileId // ignore: cast_nullable_to_non_nullable
-              as int,
-      text: null == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of EditPersonalDataEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? profileId = null,Object? text = null,}) {
+  return _then(EditPersonalDataEvent.updated(
+profileId: null == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
+as int,text: null == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [EditPersonalDataEvent].
+extension EditPersonalDataEventPatterns on EditPersonalDataEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _EditPersonalDataUpdated value)?  updated,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _EditPersonalDataUpdated() when updated != null:
+return updated(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _EditPersonalDataUpdated value)  updated,}){
+final _that = this;
+switch (_that) {
+case _EditPersonalDataUpdated():
+return updated(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _EditPersonalDataUpdated value)?  updated,}){
+final _that = this;
+switch (_that) {
+case _EditPersonalDataUpdated() when updated != null:
+return updated(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( int profileId,  String text)?  updated,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _EditPersonalDataUpdated() when updated != null:
+return updated(_that.profileId,_that.text);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( int profileId,  String text)  updated,}) {final _that = this;
+switch (_that) {
+case _EditPersonalDataUpdated():
+return updated(_that.profileId,_that.text);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( int profileId,  String text)?  updated,}) {final _that = this;
+switch (_that) {
+case _EditPersonalDataUpdated() when updated != null:
+return updated(_that.profileId,_that.text);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$EditPersonalDataUpdatedImplCopyWith<$Res>
-    implements $EditPersonalDataEventCopyWith<$Res> {
-  factory _$$EditPersonalDataUpdatedImplCopyWith(
-          _$EditPersonalDataUpdatedImpl value,
-          $Res Function(_$EditPersonalDataUpdatedImpl) then) =
-      __$$EditPersonalDataUpdatedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({int profileId, String text});
+
+
+class _EditPersonalDataUpdated implements EditPersonalDataEvent {
+  const _EditPersonalDataUpdated({required this.profileId, required this.text});
+  
+
+@override final  int profileId;
+@override final  String text;
+
+/// Create a copy of EditPersonalDataEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$EditPersonalDataUpdatedCopyWith<_EditPersonalDataUpdated> get copyWith => __$EditPersonalDataUpdatedCopyWithImpl<_EditPersonalDataUpdated>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EditPersonalDataUpdated&&(identical(other.profileId, profileId) || other.profileId == profileId)&&(identical(other.text, text) || other.text == text));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,profileId,text);
+
+@override
+String toString() {
+  return 'EditPersonalDataEvent.updated(profileId: $profileId, text: $text)';
+}
+
+
 }
 
 /// @nodoc
-class __$$EditPersonalDataUpdatedImplCopyWithImpl<$Res>
-    extends _$EditPersonalDataEventCopyWithImpl<$Res,
-        _$EditPersonalDataUpdatedImpl>
-    implements _$$EditPersonalDataUpdatedImplCopyWith<$Res> {
-  __$$EditPersonalDataUpdatedImplCopyWithImpl(
-      _$EditPersonalDataUpdatedImpl _value,
-      $Res Function(_$EditPersonalDataUpdatedImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$EditPersonalDataUpdatedCopyWith<$Res> implements $EditPersonalDataEventCopyWith<$Res> {
+  factory _$EditPersonalDataUpdatedCopyWith(_EditPersonalDataUpdated value, $Res Function(_EditPersonalDataUpdated) _then) = __$EditPersonalDataUpdatedCopyWithImpl;
+@override @useResult
+$Res call({
+ int profileId, String text
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? profileId = null,
-    Object? text = null,
-  }) {
-    return _then(_$EditPersonalDataUpdatedImpl(
-      profileId: null == profileId
-          ? _value.profileId
-          : profileId // ignore: cast_nullable_to_non_nullable
-              as int,
-      text: null == text
-          ? _value.text
-          : text // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$EditPersonalDataUpdatedCopyWithImpl<$Res>
+    implements _$EditPersonalDataUpdatedCopyWith<$Res> {
+  __$EditPersonalDataUpdatedCopyWithImpl(this._self, this._then);
 
-class _$EditPersonalDataUpdatedImpl implements _EditPersonalDataUpdated {
-  const _$EditPersonalDataUpdatedImpl(
-      {required this.profileId, required this.text});
+  final _EditPersonalDataUpdated _self;
+  final $Res Function(_EditPersonalDataUpdated) _then;
 
-  @override
-  final int profileId;
-  @override
-  final String text;
-
-  @override
-  String toString() {
-    return 'EditPersonalDataEvent.updated(profileId: $profileId, text: $text)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EditPersonalDataUpdatedImpl &&
-            (identical(other.profileId, profileId) ||
-                other.profileId == profileId) &&
-            (identical(other.text, text) || other.text == text));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, profileId, text);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$EditPersonalDataUpdatedImplCopyWith<_$EditPersonalDataUpdatedImpl>
-      get copyWith => __$$EditPersonalDataUpdatedImplCopyWithImpl<
-          _$EditPersonalDataUpdatedImpl>(this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(int profileId, String text) updated,
-  }) {
-    return updated(profileId, text);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(int profileId, String text)? updated,
-  }) {
-    return updated?.call(profileId, text);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(int profileId, String text)? updated,
-    required TResult orElse(),
-  }) {
-    if (updated != null) {
-      return updated(profileId, text);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EditPersonalDataUpdated value) updated,
-  }) {
-    return updated(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EditPersonalDataUpdated value)? updated,
-  }) {
-    return updated?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EditPersonalDataUpdated value)? updated,
-    required TResult orElse(),
-  }) {
-    if (updated != null) {
-      return updated(this);
-    }
-    return orElse();
-  }
+/// Create a copy of EditPersonalDataEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? profileId = null,Object? text = null,}) {
+  return _then(_EditPersonalDataUpdated(
+profileId: null == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
+as int,text: null == text ? _self.text : text // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-abstract class _EditPersonalDataUpdated implements EditPersonalDataEvent {
-  const factory _EditPersonalDataUpdated(
-      {required final int profileId,
-      required final String text}) = _$EditPersonalDataUpdatedImpl;
 
-  @override
-  int get profileId;
-  @override
-  String get text;
-  @override
-  @JsonKey(ignore: true)
-  _$$EditPersonalDataUpdatedImplCopyWith<_$EditPersonalDataUpdatedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 mixin _$EditPersonalDataState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() success,
-    required TResult Function() failure,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? success,
-    TResult? Function()? failure,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? success,
-    TResult Function()? failure,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EditPersonalDataInitial value) initial,
-    required TResult Function(_EditPersonalDataLoading value) loading,
-    required TResult Function(_EditPersonalDataSuccess value) success,
-    required TResult Function(_EditPersonalDataError value) failure,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EditPersonalDataInitial value)? initial,
-    TResult? Function(_EditPersonalDataLoading value)? loading,
-    TResult? Function(_EditPersonalDataSuccess value)? success,
-    TResult? Function(_EditPersonalDataError value)? failure,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EditPersonalDataInitial value)? initial,
-    TResult Function(_EditPersonalDataLoading value)? loading,
-    TResult Function(_EditPersonalDataSuccess value)? success,
-    TResult Function(_EditPersonalDataError value)? failure,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EditPersonalDataState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EditPersonalDataState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $EditPersonalDataStateCopyWith<$Res> {
-  factory $EditPersonalDataStateCopyWith(EditPersonalDataState value,
-          $Res Function(EditPersonalDataState) then) =
-      _$EditPersonalDataStateCopyWithImpl<$Res, EditPersonalDataState>;
+class $EditPersonalDataStateCopyWith<$Res>  {
+$EditPersonalDataStateCopyWith(EditPersonalDataState _, $Res Function(EditPersonalDataState) __);
 }
 
-/// @nodoc
-class _$EditPersonalDataStateCopyWithImpl<$Res,
-        $Val extends EditPersonalDataState>
-    implements $EditPersonalDataStateCopyWith<$Res> {
-  _$EditPersonalDataStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+/// Adds pattern-matching-related methods to [EditPersonalDataState].
+extension EditPersonalDataStatePatterns on EditPersonalDataState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _EditPersonalDataInitial value)?  initial,TResult Function( _EditPersonalDataLoading value)?  loading,TResult Function( _EditPersonalDataSuccess value)?  success,TResult Function( _EditPersonalDataError value)?  failure,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _EditPersonalDataInitial() when initial != null:
+return initial(_that);case _EditPersonalDataLoading() when loading != null:
+return loading(_that);case _EditPersonalDataSuccess() when success != null:
+return success(_that);case _EditPersonalDataError() when failure != null:
+return failure(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _EditPersonalDataInitial value)  initial,required TResult Function( _EditPersonalDataLoading value)  loading,required TResult Function( _EditPersonalDataSuccess value)  success,required TResult Function( _EditPersonalDataError value)  failure,}){
+final _that = this;
+switch (_that) {
+case _EditPersonalDataInitial():
+return initial(_that);case _EditPersonalDataLoading():
+return loading(_that);case _EditPersonalDataSuccess():
+return success(_that);case _EditPersonalDataError():
+return failure(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _EditPersonalDataInitial value)?  initial,TResult? Function( _EditPersonalDataLoading value)?  loading,TResult? Function( _EditPersonalDataSuccess value)?  success,TResult? Function( _EditPersonalDataError value)?  failure,}){
+final _that = this;
+switch (_that) {
+case _EditPersonalDataInitial() when initial != null:
+return initial(_that);case _EditPersonalDataLoading() when loading != null:
+return loading(_that);case _EditPersonalDataSuccess() when success != null:
+return success(_that);case _EditPersonalDataError() when failure != null:
+return failure(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  initial,TResult Function()?  loading,TResult Function()?  success,TResult Function()?  failure,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _EditPersonalDataInitial() when initial != null:
+return initial();case _EditPersonalDataLoading() when loading != null:
+return loading();case _EditPersonalDataSuccess() when success != null:
+return success();case _EditPersonalDataError() when failure != null:
+return failure();case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  initial,required TResult Function()  loading,required TResult Function()  success,required TResult Function()  failure,}) {final _that = this;
+switch (_that) {
+case _EditPersonalDataInitial():
+return initial();case _EditPersonalDataLoading():
+return loading();case _EditPersonalDataSuccess():
+return success();case _EditPersonalDataError():
+return failure();case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  initial,TResult? Function()?  loading,TResult? Function()?  success,TResult? Function()?  failure,}) {final _that = this;
+switch (_that) {
+case _EditPersonalDataInitial() when initial != null:
+return initial();case _EditPersonalDataLoading() when loading != null:
+return loading();case _EditPersonalDataSuccess() when success != null:
+return success();case _EditPersonalDataError() when failure != null:
+return failure();case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-abstract class _$$EditPersonalDataInitialImplCopyWith<$Res> {
-  factory _$$EditPersonalDataInitialImplCopyWith(
-          _$EditPersonalDataInitialImpl value,
-          $Res Function(_$EditPersonalDataInitialImpl) then) =
-      __$$EditPersonalDataInitialImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$EditPersonalDataInitialImplCopyWithImpl<$Res>
-    extends _$EditPersonalDataStateCopyWithImpl<$Res,
-        _$EditPersonalDataInitialImpl>
-    implements _$$EditPersonalDataInitialImplCopyWith<$Res> {
-  __$$EditPersonalDataInitialImplCopyWithImpl(
-      _$EditPersonalDataInitialImpl _value,
-      $Res Function(_$EditPersonalDataInitialImpl) _then)
-      : super(_value, _then);
-}
-
-/// @nodoc
-
-class _$EditPersonalDataInitialImpl implements _EditPersonalDataInitial {
-  const _$EditPersonalDataInitialImpl();
-
-  @override
-  String toString() {
-    return 'EditPersonalDataState.initial()';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EditPersonalDataInitialImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() success,
-    required TResult Function() failure,
-  }) {
-    return initial();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? success,
-    TResult? Function()? failure,
-  }) {
-    return initial?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? success,
-    TResult Function()? failure,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EditPersonalDataInitial value) initial,
-    required TResult Function(_EditPersonalDataLoading value) loading,
-    required TResult Function(_EditPersonalDataSuccess value) success,
-    required TResult Function(_EditPersonalDataError value) failure,
-  }) {
-    return initial(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EditPersonalDataInitial value)? initial,
-    TResult? Function(_EditPersonalDataLoading value)? loading,
-    TResult? Function(_EditPersonalDataSuccess value)? success,
-    TResult? Function(_EditPersonalDataError value)? failure,
-  }) {
-    return initial?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EditPersonalDataInitial value)? initial,
-    TResult Function(_EditPersonalDataLoading value)? loading,
-    TResult Function(_EditPersonalDataSuccess value)? success,
-    TResult Function(_EditPersonalDataError value)? failure,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _EditPersonalDataInitial implements EditPersonalDataState {
-  const factory _EditPersonalDataInitial() = _$EditPersonalDataInitialImpl;
-}
-
-/// @nodoc
-abstract class _$$EditPersonalDataLoadingImplCopyWith<$Res> {
-  factory _$$EditPersonalDataLoadingImplCopyWith(
-          _$EditPersonalDataLoadingImpl value,
-          $Res Function(_$EditPersonalDataLoadingImpl) then) =
-      __$$EditPersonalDataLoadingImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$EditPersonalDataLoadingImplCopyWithImpl<$Res>
-    extends _$EditPersonalDataStateCopyWithImpl<$Res,
-        _$EditPersonalDataLoadingImpl>
-    implements _$$EditPersonalDataLoadingImplCopyWith<$Res> {
-  __$$EditPersonalDataLoadingImplCopyWithImpl(
-      _$EditPersonalDataLoadingImpl _value,
-      $Res Function(_$EditPersonalDataLoadingImpl) _then)
-      : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$EditPersonalDataLoadingImpl implements _EditPersonalDataLoading {
-  const _$EditPersonalDataLoadingImpl();
 
-  @override
-  String toString() {
-    return 'EditPersonalDataState.loading()';
-  }
+class _EditPersonalDataInitial implements EditPersonalDataState {
+  const _EditPersonalDataInitial();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EditPersonalDataLoadingImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() success,
-    required TResult Function() failure,
-  }) {
-    return loading();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? success,
-    TResult? Function()? failure,
-  }) {
-    return loading?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? success,
-    TResult Function()? failure,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EditPersonalDataInitial value) initial,
-    required TResult Function(_EditPersonalDataLoading value) loading,
-    required TResult Function(_EditPersonalDataSuccess value) success,
-    required TResult Function(_EditPersonalDataError value) failure,
-  }) {
-    return loading(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EditPersonalDataInitial value)? initial,
-    TResult? Function(_EditPersonalDataLoading value)? loading,
-    TResult? Function(_EditPersonalDataSuccess value)? success,
-    TResult? Function(_EditPersonalDataError value)? failure,
-  }) {
-    return loading?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EditPersonalDataInitial value)? initial,
-    TResult Function(_EditPersonalDataLoading value)? loading,
-    TResult Function(_EditPersonalDataSuccess value)? success,
-    TResult Function(_EditPersonalDataError value)? failure,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EditPersonalDataInitial);
 }
 
-abstract class _EditPersonalDataLoading implements EditPersonalDataState {
-  const factory _EditPersonalDataLoading() = _$EditPersonalDataLoadingImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EditPersonalDataState.initial()';
 }
 
-/// @nodoc
-abstract class _$$EditPersonalDataSuccessImplCopyWith<$Res> {
-  factory _$$EditPersonalDataSuccessImplCopyWith(
-          _$EditPersonalDataSuccessImpl value,
-          $Res Function(_$EditPersonalDataSuccessImpl) then) =
-      __$$EditPersonalDataSuccessImplCopyWithImpl<$Res>;
+
 }
 
-/// @nodoc
-class __$$EditPersonalDataSuccessImplCopyWithImpl<$Res>
-    extends _$EditPersonalDataStateCopyWithImpl<$Res,
-        _$EditPersonalDataSuccessImpl>
-    implements _$$EditPersonalDataSuccessImplCopyWith<$Res> {
-  __$$EditPersonalDataSuccessImplCopyWithImpl(
-      _$EditPersonalDataSuccessImpl _value,
-      $Res Function(_$EditPersonalDataSuccessImpl) _then)
-      : super(_value, _then);
-}
+
+
 
 /// @nodoc
 
-class _$EditPersonalDataSuccessImpl implements _EditPersonalDataSuccess {
-  const _$EditPersonalDataSuccessImpl();
 
-  @override
-  String toString() {
-    return 'EditPersonalDataState.success()';
-  }
+class _EditPersonalDataLoading implements EditPersonalDataState {
+  const _EditPersonalDataLoading();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EditPersonalDataSuccessImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() success,
-    required TResult Function() failure,
-  }) {
-    return success();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? success,
-    TResult? Function()? failure,
-  }) {
-    return success?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? success,
-    TResult Function()? failure,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EditPersonalDataInitial value) initial,
-    required TResult Function(_EditPersonalDataLoading value) loading,
-    required TResult Function(_EditPersonalDataSuccess value) success,
-    required TResult Function(_EditPersonalDataError value) failure,
-  }) {
-    return success(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EditPersonalDataInitial value)? initial,
-    TResult? Function(_EditPersonalDataLoading value)? loading,
-    TResult? Function(_EditPersonalDataSuccess value)? success,
-    TResult? Function(_EditPersonalDataError value)? failure,
-  }) {
-    return success?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EditPersonalDataInitial value)? initial,
-    TResult Function(_EditPersonalDataLoading value)? loading,
-    TResult Function(_EditPersonalDataSuccess value)? success,
-    TResult Function(_EditPersonalDataError value)? failure,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EditPersonalDataLoading);
 }
 
-abstract class _EditPersonalDataSuccess implements EditPersonalDataState {
-  const factory _EditPersonalDataSuccess() = _$EditPersonalDataSuccessImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EditPersonalDataState.loading()';
 }
 
-/// @nodoc
-abstract class _$$EditPersonalDataErrorImplCopyWith<$Res> {
-  factory _$$EditPersonalDataErrorImplCopyWith(
-          _$EditPersonalDataErrorImpl value,
-          $Res Function(_$EditPersonalDataErrorImpl) then) =
-      __$$EditPersonalDataErrorImplCopyWithImpl<$Res>;
+
 }
 
-/// @nodoc
-class __$$EditPersonalDataErrorImplCopyWithImpl<$Res>
-    extends _$EditPersonalDataStateCopyWithImpl<$Res,
-        _$EditPersonalDataErrorImpl>
-    implements _$$EditPersonalDataErrorImplCopyWith<$Res> {
-  __$$EditPersonalDataErrorImplCopyWithImpl(_$EditPersonalDataErrorImpl _value,
-      $Res Function(_$EditPersonalDataErrorImpl) _then)
-      : super(_value, _then);
-}
+
+
 
 /// @nodoc
 
-class _$EditPersonalDataErrorImpl implements _EditPersonalDataError {
-  const _$EditPersonalDataErrorImpl();
 
-  @override
-  String toString() {
-    return 'EditPersonalDataState.failure()';
-  }
+class _EditPersonalDataSuccess implements EditPersonalDataState {
+  const _EditPersonalDataSuccess();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EditPersonalDataErrorImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() success,
-    required TResult Function() failure,
-  }) {
-    return failure();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? success,
-    TResult? Function()? failure,
-  }) {
-    return failure?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? success,
-    TResult Function()? failure,
-    required TResult orElse(),
-  }) {
-    if (failure != null) {
-      return failure();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EditPersonalDataInitial value) initial,
-    required TResult Function(_EditPersonalDataLoading value) loading,
-    required TResult Function(_EditPersonalDataSuccess value) success,
-    required TResult Function(_EditPersonalDataError value) failure,
-  }) {
-    return failure(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EditPersonalDataInitial value)? initial,
-    TResult? Function(_EditPersonalDataLoading value)? loading,
-    TResult? Function(_EditPersonalDataSuccess value)? success,
-    TResult? Function(_EditPersonalDataError value)? failure,
-  }) {
-    return failure?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EditPersonalDataInitial value)? initial,
-    TResult Function(_EditPersonalDataLoading value)? loading,
-    TResult Function(_EditPersonalDataSuccess value)? success,
-    TResult Function(_EditPersonalDataError value)? failure,
-    required TResult orElse(),
-  }) {
-    if (failure != null) {
-      return failure(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EditPersonalDataSuccess);
 }
 
-abstract class _EditPersonalDataError implements EditPersonalDataState {
-  const factory _EditPersonalDataError() = _$EditPersonalDataErrorImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EditPersonalDataState.success()';
 }
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class _EditPersonalDataError implements EditPersonalDataState {
+  const _EditPersonalDataError();
+  
+
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EditPersonalDataError);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EditPersonalDataState.failure()';
+}
+
+
+}
+
+
+
+
+// dart format on

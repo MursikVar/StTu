@@ -5,7 +5,7 @@ part 'curriculum_check_dto.freezed.dart';
 part 'curriculum_check_dto.g.dart';
 
 @freezed
-class CurriculumCheckDto with _$CurriculumCheckDto {
+abstract class CurriculumCheckDto with _$CurriculumCheckDto {
   const factory CurriculumCheckDto({
     required String content,
     required int semesterNumber,

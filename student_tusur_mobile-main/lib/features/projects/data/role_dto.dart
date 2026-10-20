@@ -8,7 +8,7 @@ part 'role_dto.freezed.dart';
 part 'role_dto.g.dart';
 
 @freezed
-class RoleDto with _$RoleDto {
+abstract class RoleDto with _$RoleDto {
   const factory RoleDto({
     required int id,
     required RoleValueDto role,
@@ -37,7 +37,7 @@ class RoleDto with _$RoleDto {
 }
 
 @freezed
-class RoleValueDto with _$RoleValueDto {
+abstract class RoleValueDto with _$RoleValueDto {
   const factory RoleValueDto({
     required int id,
     required String name,
@@ -49,7 +49,7 @@ class RoleValueDto with _$RoleValueDto {
 }
 
 @freezed
-class RoleIcon with _$RoleIcon {
+abstract class RoleIcon with _$RoleIcon {
   const factory RoleIcon({
     required int id,
     @ImagePathConverter() String? url,

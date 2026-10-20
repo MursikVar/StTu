@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'add_competencies_bloc.dart';
@@ -9,836 +9,588 @@ part of 'add_competencies_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$AddCompetenciesEvent {
-  int get profileId => throw _privateConstructorUsedError;
-  List<CompetencyModel> get skills => throw _privateConstructorUsedError;
-  List<CompetencyModel> get subjectAreas => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(int profileId, List<CompetencyModel> skills,
-            List<CompetencyModel> subjectAreas)
-        saved,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(int profileId, List<CompetencyModel> skills,
-            List<CompetencyModel> subjectAreas)?
-        saved,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(int profileId, List<CompetencyModel> skills,
-            List<CompetencyModel> subjectAreas)?
-        saved,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_AddCompetenciesSaved value) saved,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_AddCompetenciesSaved value)? saved,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_AddCompetenciesSaved value)? saved,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $AddCompetenciesEventCopyWith<AddCompetenciesEvent> get copyWith =>
-      throw _privateConstructorUsedError;
+ int get profileId; List<CompetencyModel> get skills; List<CompetencyModel> get subjectAreas;
+/// Create a copy of AddCompetenciesEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$AddCompetenciesEventCopyWith<AddCompetenciesEvent> get copyWith => _$AddCompetenciesEventCopyWithImpl<AddCompetenciesEvent>(this as AddCompetenciesEvent, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AddCompetenciesEvent&&(identical(other.profileId, profileId) || other.profileId == profileId)&&const DeepCollectionEquality().equals(other.skills, skills)&&const DeepCollectionEquality().equals(other.subjectAreas, subjectAreas));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,profileId,const DeepCollectionEquality().hash(skills),const DeepCollectionEquality().hash(subjectAreas));
+
+@override
+String toString() {
+  return 'AddCompetenciesEvent(profileId: $profileId, skills: $skills, subjectAreas: $subjectAreas)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $AddCompetenciesEventCopyWith<$Res> {
-  factory $AddCompetenciesEventCopyWith(AddCompetenciesEvent value,
-          $Res Function(AddCompetenciesEvent) then) =
-      _$AddCompetenciesEventCopyWithImpl<$Res, AddCompetenciesEvent>;
-  @useResult
-  $Res call(
-      {int profileId,
-      List<CompetencyModel> skills,
-      List<CompetencyModel> subjectAreas});
-}
+abstract mixin class $AddCompetenciesEventCopyWith<$Res>  {
+  factory $AddCompetenciesEventCopyWith(AddCompetenciesEvent value, $Res Function(AddCompetenciesEvent) _then) = _$AddCompetenciesEventCopyWithImpl;
+@useResult
+$Res call({
+ int profileId, List<CompetencyModel> skills, List<CompetencyModel> subjectAreas
+});
 
+
+
+
+}
 /// @nodoc
-class _$AddCompetenciesEventCopyWithImpl<$Res,
-        $Val extends AddCompetenciesEvent>
+class _$AddCompetenciesEventCopyWithImpl<$Res>
     implements $AddCompetenciesEventCopyWith<$Res> {
-  _$AddCompetenciesEventCopyWithImpl(this._value, this._then);
+  _$AddCompetenciesEventCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final AddCompetenciesEvent _self;
+  final $Res Function(AddCompetenciesEvent) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? profileId = null,
-    Object? skills = null,
-    Object? subjectAreas = null,
-  }) {
-    return _then(_value.copyWith(
-      profileId: null == profileId
-          ? _value.profileId
-          : profileId // ignore: cast_nullable_to_non_nullable
-              as int,
-      skills: null == skills
-          ? _value.skills
-          : skills // ignore: cast_nullable_to_non_nullable
-              as List<CompetencyModel>,
-      subjectAreas: null == subjectAreas
-          ? _value.subjectAreas
-          : subjectAreas // ignore: cast_nullable_to_non_nullable
-              as List<CompetencyModel>,
-    ) as $Val);
-  }
+/// Create a copy of AddCompetenciesEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? profileId = null,Object? skills = null,Object? subjectAreas = null,}) {
+  return _then(AddCompetenciesEvent.saved(
+profileId: null == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
+as int,skills: null == skills ? _self.skills : skills // ignore: cast_nullable_to_non_nullable
+as List<CompetencyModel>,subjectAreas: null == subjectAreas ? _self.subjectAreas : subjectAreas // ignore: cast_nullable_to_non_nullable
+as List<CompetencyModel>,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [AddCompetenciesEvent].
+extension AddCompetenciesEventPatterns on AddCompetenciesEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _AddCompetenciesSaved value)?  saved,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _AddCompetenciesSaved() when saved != null:
+return saved(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _AddCompetenciesSaved value)  saved,}){
+final _that = this;
+switch (_that) {
+case _AddCompetenciesSaved():
+return saved(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _AddCompetenciesSaved value)?  saved,}){
+final _that = this;
+switch (_that) {
+case _AddCompetenciesSaved() when saved != null:
+return saved(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( int profileId,  List<CompetencyModel> skills,  List<CompetencyModel> subjectAreas)?  saved,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _AddCompetenciesSaved() when saved != null:
+return saved(_that.profileId,_that.skills,_that.subjectAreas);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( int profileId,  List<CompetencyModel> skills,  List<CompetencyModel> subjectAreas)  saved,}) {final _that = this;
+switch (_that) {
+case _AddCompetenciesSaved():
+return saved(_that.profileId,_that.skills,_that.subjectAreas);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( int profileId,  List<CompetencyModel> skills,  List<CompetencyModel> subjectAreas)?  saved,}) {final _that = this;
+switch (_that) {
+case _AddCompetenciesSaved() when saved != null:
+return saved(_that.profileId,_that.skills,_that.subjectAreas);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$AddCompetenciesSavedImplCopyWith<$Res>
-    implements $AddCompetenciesEventCopyWith<$Res> {
-  factory _$$AddCompetenciesSavedImplCopyWith(_$AddCompetenciesSavedImpl value,
-          $Res Function(_$AddCompetenciesSavedImpl) then) =
-      __$$AddCompetenciesSavedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call(
-      {int profileId,
-      List<CompetencyModel> skills,
-      List<CompetencyModel> subjectAreas});
+
+
+class _AddCompetenciesSaved implements AddCompetenciesEvent {
+  const _AddCompetenciesSaved({required this.profileId, required  List<CompetencyModel> skills, required  List<CompetencyModel> subjectAreas}): _skills = skills,_subjectAreas = subjectAreas;
+  
+
+@override final  int profileId;
+ final  List<CompetencyModel> _skills;
+@override List<CompetencyModel> get skills {
+  if (_skills is EqualUnmodifiableListView) return _skills;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_skills);
+}
+
+ final  List<CompetencyModel> _subjectAreas;
+@override List<CompetencyModel> get subjectAreas {
+  if (_subjectAreas is EqualUnmodifiableListView) return _subjectAreas;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_subjectAreas);
+}
+
+
+/// Create a copy of AddCompetenciesEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$AddCompetenciesSavedCopyWith<_AddCompetenciesSaved> get copyWith => __$AddCompetenciesSavedCopyWithImpl<_AddCompetenciesSaved>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AddCompetenciesSaved&&(identical(other.profileId, profileId) || other.profileId == profileId)&&const DeepCollectionEquality().equals(other._skills, _skills)&&const DeepCollectionEquality().equals(other._subjectAreas, _subjectAreas));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,profileId,const DeepCollectionEquality().hash(_skills),const DeepCollectionEquality().hash(_subjectAreas));
+
+@override
+String toString() {
+  return 'AddCompetenciesEvent.saved(profileId: $profileId, skills: $skills, subjectAreas: $subjectAreas)';
+}
+
+
 }
 
 /// @nodoc
-class __$$AddCompetenciesSavedImplCopyWithImpl<$Res>
-    extends _$AddCompetenciesEventCopyWithImpl<$Res, _$AddCompetenciesSavedImpl>
-    implements _$$AddCompetenciesSavedImplCopyWith<$Res> {
-  __$$AddCompetenciesSavedImplCopyWithImpl(_$AddCompetenciesSavedImpl _value,
-      $Res Function(_$AddCompetenciesSavedImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$AddCompetenciesSavedCopyWith<$Res> implements $AddCompetenciesEventCopyWith<$Res> {
+  factory _$AddCompetenciesSavedCopyWith(_AddCompetenciesSaved value, $Res Function(_AddCompetenciesSaved) _then) = __$AddCompetenciesSavedCopyWithImpl;
+@override @useResult
+$Res call({
+ int profileId, List<CompetencyModel> skills, List<CompetencyModel> subjectAreas
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? profileId = null,
-    Object? skills = null,
-    Object? subjectAreas = null,
-  }) {
-    return _then(_$AddCompetenciesSavedImpl(
-      profileId: null == profileId
-          ? _value.profileId
-          : profileId // ignore: cast_nullable_to_non_nullable
-              as int,
-      skills: null == skills
-          ? _value._skills
-          : skills // ignore: cast_nullable_to_non_nullable
-              as List<CompetencyModel>,
-      subjectAreas: null == subjectAreas
-          ? _value._subjectAreas
-          : subjectAreas // ignore: cast_nullable_to_non_nullable
-              as List<CompetencyModel>,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$AddCompetenciesSavedCopyWithImpl<$Res>
+    implements _$AddCompetenciesSavedCopyWith<$Res> {
+  __$AddCompetenciesSavedCopyWithImpl(this._self, this._then);
 
-class _$AddCompetenciesSavedImpl implements _AddCompetenciesSaved {
-  const _$AddCompetenciesSavedImpl(
-      {required this.profileId,
-      required final List<CompetencyModel> skills,
-      required final List<CompetencyModel> subjectAreas})
-      : _skills = skills,
-        _subjectAreas = subjectAreas;
+  final _AddCompetenciesSaved _self;
+  final $Res Function(_AddCompetenciesSaved) _then;
 
-  @override
-  final int profileId;
-  final List<CompetencyModel> _skills;
-  @override
-  List<CompetencyModel> get skills {
-    if (_skills is EqualUnmodifiableListView) return _skills;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_skills);
-  }
-
-  final List<CompetencyModel> _subjectAreas;
-  @override
-  List<CompetencyModel> get subjectAreas {
-    if (_subjectAreas is EqualUnmodifiableListView) return _subjectAreas;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_subjectAreas);
-  }
-
-  @override
-  String toString() {
-    return 'AddCompetenciesEvent.saved(profileId: $profileId, skills: $skills, subjectAreas: $subjectAreas)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AddCompetenciesSavedImpl &&
-            (identical(other.profileId, profileId) ||
-                other.profileId == profileId) &&
-            const DeepCollectionEquality().equals(other._skills, _skills) &&
-            const DeepCollectionEquality()
-                .equals(other._subjectAreas, _subjectAreas));
-  }
-
-  @override
-  int get hashCode => Object.hash(
-      runtimeType,
-      profileId,
-      const DeepCollectionEquality().hash(_skills),
-      const DeepCollectionEquality().hash(_subjectAreas));
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$AddCompetenciesSavedImplCopyWith<_$AddCompetenciesSavedImpl>
-      get copyWith =>
-          __$$AddCompetenciesSavedImplCopyWithImpl<_$AddCompetenciesSavedImpl>(
-              this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(int profileId, List<CompetencyModel> skills,
-            List<CompetencyModel> subjectAreas)
-        saved,
-  }) {
-    return saved(profileId, skills, subjectAreas);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(int profileId, List<CompetencyModel> skills,
-            List<CompetencyModel> subjectAreas)?
-        saved,
-  }) {
-    return saved?.call(profileId, skills, subjectAreas);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(int profileId, List<CompetencyModel> skills,
-            List<CompetencyModel> subjectAreas)?
-        saved,
-    required TResult orElse(),
-  }) {
-    if (saved != null) {
-      return saved(profileId, skills, subjectAreas);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_AddCompetenciesSaved value) saved,
-  }) {
-    return saved(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_AddCompetenciesSaved value)? saved,
-  }) {
-    return saved?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_AddCompetenciesSaved value)? saved,
-    required TResult orElse(),
-  }) {
-    if (saved != null) {
-      return saved(this);
-    }
-    return orElse();
-  }
+/// Create a copy of AddCompetenciesEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? profileId = null,Object? skills = null,Object? subjectAreas = null,}) {
+  return _then(_AddCompetenciesSaved(
+profileId: null == profileId ? _self.profileId : profileId // ignore: cast_nullable_to_non_nullable
+as int,skills: null == skills ? _self._skills : skills // ignore: cast_nullable_to_non_nullable
+as List<CompetencyModel>,subjectAreas: null == subjectAreas ? _self._subjectAreas : subjectAreas // ignore: cast_nullable_to_non_nullable
+as List<CompetencyModel>,
+  ));
 }
 
-abstract class _AddCompetenciesSaved implements AddCompetenciesEvent {
-  const factory _AddCompetenciesSaved(
-          {required final int profileId,
-          required final List<CompetencyModel> skills,
-          required final List<CompetencyModel> subjectAreas}) =
-      _$AddCompetenciesSavedImpl;
 
-  @override
-  int get profileId;
-  @override
-  List<CompetencyModel> get skills;
-  @override
-  List<CompetencyModel> get subjectAreas;
-  @override
-  @JsonKey(ignore: true)
-  _$$AddCompetenciesSavedImplCopyWith<_$AddCompetenciesSavedImpl>
-      get copyWith => throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 mixin _$AddCompetenciesState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function() success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function()? success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function()? success,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_AddCompetenciesInitial value) initial,
-    required TResult Function(AddCompetenciesLoading value) loading,
-    required TResult Function(_AddCompetenciesFailure value) failure,
-    required TResult Function(_AddCompetenciesSuccess value) success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_AddCompetenciesInitial value)? initial,
-    TResult? Function(AddCompetenciesLoading value)? loading,
-    TResult? Function(_AddCompetenciesFailure value)? failure,
-    TResult? Function(_AddCompetenciesSuccess value)? success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_AddCompetenciesInitial value)? initial,
-    TResult Function(AddCompetenciesLoading value)? loading,
-    TResult Function(_AddCompetenciesFailure value)? failure,
-    TResult Function(_AddCompetenciesSuccess value)? success,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AddCompetenciesState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'AddCompetenciesState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $AddCompetenciesStateCopyWith<$Res> {
-  factory $AddCompetenciesStateCopyWith(AddCompetenciesState value,
-          $Res Function(AddCompetenciesState) then) =
-      _$AddCompetenciesStateCopyWithImpl<$Res, AddCompetenciesState>;
+class $AddCompetenciesStateCopyWith<$Res>  {
+$AddCompetenciesStateCopyWith(AddCompetenciesState _, $Res Function(AddCompetenciesState) __);
 }
 
-/// @nodoc
-class _$AddCompetenciesStateCopyWithImpl<$Res,
-        $Val extends AddCompetenciesState>
-    implements $AddCompetenciesStateCopyWith<$Res> {
-  _$AddCompetenciesStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+/// Adds pattern-matching-related methods to [AddCompetenciesState].
+extension AddCompetenciesStatePatterns on AddCompetenciesState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _AddCompetenciesInitial value)?  initial,TResult Function( AddCompetenciesLoading value)?  loading,TResult Function( _AddCompetenciesFailure value)?  failure,TResult Function( _AddCompetenciesSuccess value)?  success,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _AddCompetenciesInitial() when initial != null:
+return initial(_that);case AddCompetenciesLoading() when loading != null:
+return loading(_that);case _AddCompetenciesFailure() when failure != null:
+return failure(_that);case _AddCompetenciesSuccess() when success != null:
+return success(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _AddCompetenciesInitial value)  initial,required TResult Function( AddCompetenciesLoading value)  loading,required TResult Function( _AddCompetenciesFailure value)  failure,required TResult Function( _AddCompetenciesSuccess value)  success,}){
+final _that = this;
+switch (_that) {
+case _AddCompetenciesInitial():
+return initial(_that);case AddCompetenciesLoading():
+return loading(_that);case _AddCompetenciesFailure():
+return failure(_that);case _AddCompetenciesSuccess():
+return success(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _AddCompetenciesInitial value)?  initial,TResult? Function( AddCompetenciesLoading value)?  loading,TResult? Function( _AddCompetenciesFailure value)?  failure,TResult? Function( _AddCompetenciesSuccess value)?  success,}){
+final _that = this;
+switch (_that) {
+case _AddCompetenciesInitial() when initial != null:
+return initial(_that);case AddCompetenciesLoading() when loading != null:
+return loading(_that);case _AddCompetenciesFailure() when failure != null:
+return failure(_that);case _AddCompetenciesSuccess() when success != null:
+return success(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  initial,TResult Function()?  loading,TResult Function()?  failure,TResult Function()?  success,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _AddCompetenciesInitial() when initial != null:
+return initial();case AddCompetenciesLoading() when loading != null:
+return loading();case _AddCompetenciesFailure() when failure != null:
+return failure();case _AddCompetenciesSuccess() when success != null:
+return success();case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  initial,required TResult Function()  loading,required TResult Function()  failure,required TResult Function()  success,}) {final _that = this;
+switch (_that) {
+case _AddCompetenciesInitial():
+return initial();case AddCompetenciesLoading():
+return loading();case _AddCompetenciesFailure():
+return failure();case _AddCompetenciesSuccess():
+return success();case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  initial,TResult? Function()?  loading,TResult? Function()?  failure,TResult? Function()?  success,}) {final _that = this;
+switch (_that) {
+case _AddCompetenciesInitial() when initial != null:
+return initial();case AddCompetenciesLoading() when loading != null:
+return loading();case _AddCompetenciesFailure() when failure != null:
+return failure();case _AddCompetenciesSuccess() when success != null:
+return success();case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-abstract class _$$AddCompetenciesInitialImplCopyWith<$Res> {
-  factory _$$AddCompetenciesInitialImplCopyWith(
-          _$AddCompetenciesInitialImpl value,
-          $Res Function(_$AddCompetenciesInitialImpl) then) =
-      __$$AddCompetenciesInitialImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$AddCompetenciesInitialImplCopyWithImpl<$Res>
-    extends _$AddCompetenciesStateCopyWithImpl<$Res,
-        _$AddCompetenciesInitialImpl>
-    implements _$$AddCompetenciesInitialImplCopyWith<$Res> {
-  __$$AddCompetenciesInitialImplCopyWithImpl(
-      _$AddCompetenciesInitialImpl _value,
-      $Res Function(_$AddCompetenciesInitialImpl) _then)
-      : super(_value, _then);
-}
-
-/// @nodoc
-
-class _$AddCompetenciesInitialImpl implements _AddCompetenciesInitial {
-  const _$AddCompetenciesInitialImpl();
-
-  @override
-  String toString() {
-    return 'AddCompetenciesState.initial()';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AddCompetenciesInitialImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function() success,
-  }) {
-    return initial();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function()? success,
-  }) {
-    return initial?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function()? success,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_AddCompetenciesInitial value) initial,
-    required TResult Function(AddCompetenciesLoading value) loading,
-    required TResult Function(_AddCompetenciesFailure value) failure,
-    required TResult Function(_AddCompetenciesSuccess value) success,
-  }) {
-    return initial(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_AddCompetenciesInitial value)? initial,
-    TResult? Function(AddCompetenciesLoading value)? loading,
-    TResult? Function(_AddCompetenciesFailure value)? failure,
-    TResult? Function(_AddCompetenciesSuccess value)? success,
-  }) {
-    return initial?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_AddCompetenciesInitial value)? initial,
-    TResult Function(AddCompetenciesLoading value)? loading,
-    TResult Function(_AddCompetenciesFailure value)? failure,
-    TResult Function(_AddCompetenciesSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _AddCompetenciesInitial implements AddCompetenciesState {
-  const factory _AddCompetenciesInitial() = _$AddCompetenciesInitialImpl;
-}
-
-/// @nodoc
-abstract class _$$AddCompetenciesLoadingImplCopyWith<$Res> {
-  factory _$$AddCompetenciesLoadingImplCopyWith(
-          _$AddCompetenciesLoadingImpl value,
-          $Res Function(_$AddCompetenciesLoadingImpl) then) =
-      __$$AddCompetenciesLoadingImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$AddCompetenciesLoadingImplCopyWithImpl<$Res>
-    extends _$AddCompetenciesStateCopyWithImpl<$Res,
-        _$AddCompetenciesLoadingImpl>
-    implements _$$AddCompetenciesLoadingImplCopyWith<$Res> {
-  __$$AddCompetenciesLoadingImplCopyWithImpl(
-      _$AddCompetenciesLoadingImpl _value,
-      $Res Function(_$AddCompetenciesLoadingImpl) _then)
-      : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$AddCompetenciesLoadingImpl implements AddCompetenciesLoading {
-  const _$AddCompetenciesLoadingImpl();
 
-  @override
-  String toString() {
-    return 'AddCompetenciesState.loading()';
-  }
+class _AddCompetenciesInitial implements AddCompetenciesState {
+  const _AddCompetenciesInitial();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AddCompetenciesLoadingImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function() success,
-  }) {
-    return loading();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function()? success,
-  }) {
-    return loading?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function()? success,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_AddCompetenciesInitial value) initial,
-    required TResult Function(AddCompetenciesLoading value) loading,
-    required TResult Function(_AddCompetenciesFailure value) failure,
-    required TResult Function(_AddCompetenciesSuccess value) success,
-  }) {
-    return loading(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_AddCompetenciesInitial value)? initial,
-    TResult? Function(AddCompetenciesLoading value)? loading,
-    TResult? Function(_AddCompetenciesFailure value)? failure,
-    TResult? Function(_AddCompetenciesSuccess value)? success,
-  }) {
-    return loading?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_AddCompetenciesInitial value)? initial,
-    TResult Function(AddCompetenciesLoading value)? loading,
-    TResult Function(_AddCompetenciesFailure value)? failure,
-    TResult Function(_AddCompetenciesSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AddCompetenciesInitial);
 }
 
-abstract class AddCompetenciesLoading implements AddCompetenciesState {
-  const factory AddCompetenciesLoading() = _$AddCompetenciesLoadingImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'AddCompetenciesState.initial()';
 }
 
-/// @nodoc
-abstract class _$$AddCompetenciesFailureImplCopyWith<$Res> {
-  factory _$$AddCompetenciesFailureImplCopyWith(
-          _$AddCompetenciesFailureImpl value,
-          $Res Function(_$AddCompetenciesFailureImpl) then) =
-      __$$AddCompetenciesFailureImplCopyWithImpl<$Res>;
+
 }
 
-/// @nodoc
-class __$$AddCompetenciesFailureImplCopyWithImpl<$Res>
-    extends _$AddCompetenciesStateCopyWithImpl<$Res,
-        _$AddCompetenciesFailureImpl>
-    implements _$$AddCompetenciesFailureImplCopyWith<$Res> {
-  __$$AddCompetenciesFailureImplCopyWithImpl(
-      _$AddCompetenciesFailureImpl _value,
-      $Res Function(_$AddCompetenciesFailureImpl) _then)
-      : super(_value, _then);
-}
+
+
 
 /// @nodoc
 
-class _$AddCompetenciesFailureImpl implements _AddCompetenciesFailure {
-  const _$AddCompetenciesFailureImpl();
 
-  @override
-  String toString() {
-    return 'AddCompetenciesState.failure()';
-  }
+class AddCompetenciesLoading implements AddCompetenciesState {
+  const AddCompetenciesLoading();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AddCompetenciesFailureImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function() success,
-  }) {
-    return failure();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function()? success,
-  }) {
-    return failure?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function()? success,
-    required TResult orElse(),
-  }) {
-    if (failure != null) {
-      return failure();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_AddCompetenciesInitial value) initial,
-    required TResult Function(AddCompetenciesLoading value) loading,
-    required TResult Function(_AddCompetenciesFailure value) failure,
-    required TResult Function(_AddCompetenciesSuccess value) success,
-  }) {
-    return failure(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_AddCompetenciesInitial value)? initial,
-    TResult? Function(AddCompetenciesLoading value)? loading,
-    TResult? Function(_AddCompetenciesFailure value)? failure,
-    TResult? Function(_AddCompetenciesSuccess value)? success,
-  }) {
-    return failure?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_AddCompetenciesInitial value)? initial,
-    TResult Function(AddCompetenciesLoading value)? loading,
-    TResult Function(_AddCompetenciesFailure value)? failure,
-    TResult Function(_AddCompetenciesSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (failure != null) {
-      return failure(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is AddCompetenciesLoading);
 }
 
-abstract class _AddCompetenciesFailure implements AddCompetenciesState {
-  const factory _AddCompetenciesFailure() = _$AddCompetenciesFailureImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'AddCompetenciesState.loading()';
 }
 
-/// @nodoc
-abstract class _$$AddCompetenciesSuccessImplCopyWith<$Res> {
-  factory _$$AddCompetenciesSuccessImplCopyWith(
-          _$AddCompetenciesSuccessImpl value,
-          $Res Function(_$AddCompetenciesSuccessImpl) then) =
-      __$$AddCompetenciesSuccessImplCopyWithImpl<$Res>;
+
 }
 
-/// @nodoc
-class __$$AddCompetenciesSuccessImplCopyWithImpl<$Res>
-    extends _$AddCompetenciesStateCopyWithImpl<$Res,
-        _$AddCompetenciesSuccessImpl>
-    implements _$$AddCompetenciesSuccessImplCopyWith<$Res> {
-  __$$AddCompetenciesSuccessImplCopyWithImpl(
-      _$AddCompetenciesSuccessImpl _value,
-      $Res Function(_$AddCompetenciesSuccessImpl) _then)
-      : super(_value, _then);
-}
+
+
 
 /// @nodoc
 
-class _$AddCompetenciesSuccessImpl implements _AddCompetenciesSuccess {
-  const _$AddCompetenciesSuccessImpl();
 
-  @override
-  String toString() {
-    return 'AddCompetenciesState.success()';
-  }
+class _AddCompetenciesFailure implements AddCompetenciesState {
+  const _AddCompetenciesFailure();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$AddCompetenciesSuccessImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() failure,
-    required TResult Function() success,
-  }) {
-    return success();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? failure,
-    TResult? Function()? success,
-  }) {
-    return success?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? failure,
-    TResult Function()? success,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_AddCompetenciesInitial value) initial,
-    required TResult Function(AddCompetenciesLoading value) loading,
-    required TResult Function(_AddCompetenciesFailure value) failure,
-    required TResult Function(_AddCompetenciesSuccess value) success,
-  }) {
-    return success(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_AddCompetenciesInitial value)? initial,
-    TResult? Function(AddCompetenciesLoading value)? loading,
-    TResult? Function(_AddCompetenciesFailure value)? failure,
-    TResult? Function(_AddCompetenciesSuccess value)? success,
-  }) {
-    return success?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_AddCompetenciesInitial value)? initial,
-    TResult Function(AddCompetenciesLoading value)? loading,
-    TResult Function(_AddCompetenciesFailure value)? failure,
-    TResult Function(_AddCompetenciesSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AddCompetenciesFailure);
 }
 
-abstract class _AddCompetenciesSuccess implements AddCompetenciesState {
-  const factory _AddCompetenciesSuccess() = _$AddCompetenciesSuccessImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'AddCompetenciesState.failure()';
 }
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class _AddCompetenciesSuccess implements AddCompetenciesState {
+  const _AddCompetenciesSuccess();
+  
+
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _AddCompetenciesSuccess);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'AddCompetenciesState.success()';
+}
+
+
+}
+
+
+
+
+// dart format on

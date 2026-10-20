@@ -7,6 +7,8 @@ import 'package:marketplace/l10n/localizations.dart';
 import 'package:marketplace/routing/router.dart';
 import 'package:marketplace/theme/app_theme.dart';
 
+
+@RoutePage()
 class RootPage extends StatelessWidget {
   const RootPage({super.key});
 
@@ -22,11 +24,10 @@ class RootPage extends StatelessWidget {
         child: AutoTabsScaffold(
           homeIndex: 0,
           navigatorObservers: () => [HeroController()],
-          routes: const [
-            MainRouter(),
-            ScheduleRouter(),
-            MarketplaceRouter(),
-            ProfileRouter(),
+          routes: [
+            MainRoute(),
+            ScheduleRoute(),
+            ProfileRoute(),
           ],
           bottomNavigationBuilder: (context, tabsRouter) {
             return Container(
@@ -45,10 +46,6 @@ class RootPage extends StatelessWidget {
                   BottomNavigationBarItem(
                     icon: const Icon(AppIcons.calendar),
                     label: $.schedule,
-                  ),
-                  BottomNavigationBarItem(
-                    icon: const Icon(AppIcons.marketplace),
-                    label: $.marketplace,
                   ),
                   BottomNavigationBarItem(
                     icon: const Icon(AppIcons.profile),

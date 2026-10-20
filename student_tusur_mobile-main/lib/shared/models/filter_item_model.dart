@@ -4,7 +4,7 @@ part 'filter_item_model.freezed.dart';
 part 'filter_item_model.g.dart';
 
 @freezed
-class FilterItemModel with _$FilterItemModel {
+abstract class FilterItemModel with _$FilterItemModel {
   const factory FilterItemModel({
     required String id,
     required String title,

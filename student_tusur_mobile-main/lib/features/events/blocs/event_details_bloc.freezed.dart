@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'event_details_bloc.dart';
@@ -9,786 +9,613 @@ part of 'event_details_bloc.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
 /// @nodoc
 mixin _$EventDetailsEvent {
-  String get id => throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? loaded,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EventDetailsLoaded value) loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EventDetailsLoaded value)? loaded,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EventDetailsLoaded value)? loaded,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
 
-  @JsonKey(ignore: true)
-  $EventDetailsEventCopyWith<EventDetailsEvent> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get id;
+/// Create a copy of EventDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$EventDetailsEventCopyWith<EventDetailsEvent> get copyWith => _$EventDetailsEventCopyWithImpl<EventDetailsEvent>(this as EventDetailsEvent, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventDetailsEvent&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'EventDetailsEvent(id: $id)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $EventDetailsEventCopyWith<$Res> {
-  factory $EventDetailsEventCopyWith(
-          EventDetailsEvent value, $Res Function(EventDetailsEvent) then) =
-      _$EventDetailsEventCopyWithImpl<$Res, EventDetailsEvent>;
-  @useResult
-  $Res call({String id});
-}
+abstract mixin class $EventDetailsEventCopyWith<$Res>  {
+  factory $EventDetailsEventCopyWith(EventDetailsEvent value, $Res Function(EventDetailsEvent) _then) = _$EventDetailsEventCopyWithImpl;
+@useResult
+$Res call({
+ String id
+});
 
+
+
+
+}
 /// @nodoc
-class _$EventDetailsEventCopyWithImpl<$Res, $Val extends EventDetailsEvent>
+class _$EventDetailsEventCopyWithImpl<$Res>
     implements $EventDetailsEventCopyWith<$Res> {
-  _$EventDetailsEventCopyWithImpl(this._value, this._then);
+  _$EventDetailsEventCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final EventDetailsEvent _self;
+  final $Res Function(EventDetailsEvent) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_value.copyWith(
-      id: null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ) as $Val);
-  }
+/// Create a copy of EventDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? id = null,}) {
+  return _then(EventDetailsEvent.loaded(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
+}
+
+}
+
+
+/// Adds pattern-matching-related methods to [EventDetailsEvent].
+extension EventDetailsEventPatterns on EventDetailsEvent {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _EventDetailsLoaded value)?  loaded,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _EventDetailsLoaded() when loaded != null:
+return loaded(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _EventDetailsLoaded value)  loaded,}){
+final _that = this;
+switch (_that) {
+case _EventDetailsLoaded():
+return loaded(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _EventDetailsLoaded value)?  loaded,}){
+final _that = this;
+switch (_that) {
+case _EventDetailsLoaded() when loaded != null:
+return loaded(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function( String id)?  loaded,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _EventDetailsLoaded() when loaded != null:
+return loaded(_that.id);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function( String id)  loaded,}) {final _that = this;
+switch (_that) {
+case _EventDetailsLoaded():
+return loaded(_that.id);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function( String id)?  loaded,}) {final _that = this;
+switch (_that) {
+case _EventDetailsLoaded() when loaded != null:
+return loaded(_that.id);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
-abstract class _$$EventDetailsLoadedImplCopyWith<$Res>
-    implements $EventDetailsEventCopyWith<$Res> {
-  factory _$$EventDetailsLoadedImplCopyWith(_$EventDetailsLoadedImpl value,
-          $Res Function(_$EventDetailsLoadedImpl) then) =
-      __$$EventDetailsLoadedImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String id});
+
+
+class _EventDetailsLoaded implements EventDetailsEvent {
+  const _EventDetailsLoaded(this.id);
+  
+
+@override final  String id;
+
+/// Create a copy of EventDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$EventDetailsLoadedCopyWith<_EventDetailsLoaded> get copyWith => __$EventDetailsLoadedCopyWithImpl<_EventDetailsLoaded>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventDetailsLoaded&&(identical(other.id, id) || other.id == id));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,id);
+
+@override
+String toString() {
+  return 'EventDetailsEvent.loaded(id: $id)';
+}
+
+
 }
 
 /// @nodoc
-class __$$EventDetailsLoadedImplCopyWithImpl<$Res>
-    extends _$EventDetailsEventCopyWithImpl<$Res, _$EventDetailsLoadedImpl>
-    implements _$$EventDetailsLoadedImplCopyWith<$Res> {
-  __$$EventDetailsLoadedImplCopyWithImpl(_$EventDetailsLoadedImpl _value,
-      $Res Function(_$EventDetailsLoadedImpl) _then)
-      : super(_value, _then);
+abstract mixin class _$EventDetailsLoadedCopyWith<$Res> implements $EventDetailsEventCopyWith<$Res> {
+  factory _$EventDetailsLoadedCopyWith(_EventDetailsLoaded value, $Res Function(_EventDetailsLoaded) _then) = __$EventDetailsLoadedCopyWithImpl;
+@override @useResult
+$Res call({
+ String id
+});
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? id = null,
-  }) {
-    return _then(_$EventDetailsLoadedImpl(
-      null == id
-          ? _value.id
-          : id // ignore: cast_nullable_to_non_nullable
-              as String,
-    ));
-  }
+
+
+
 }
-
 /// @nodoc
+class __$EventDetailsLoadedCopyWithImpl<$Res>
+    implements _$EventDetailsLoadedCopyWith<$Res> {
+  __$EventDetailsLoadedCopyWithImpl(this._self, this._then);
 
-class _$EventDetailsLoadedImpl implements _EventDetailsLoaded {
-  const _$EventDetailsLoadedImpl(this.id);
+  final _EventDetailsLoaded _self;
+  final $Res Function(_EventDetailsLoaded) _then;
 
-  @override
-  final String id;
-
-  @override
-  String toString() {
-    return 'EventDetailsEvent.loaded(id: $id)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EventDetailsLoadedImpl &&
-            (identical(other.id, id) || other.id == id));
-  }
-
-  @override
-  int get hashCode => Object.hash(runtimeType, id);
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$EventDetailsLoadedImplCopyWith<_$EventDetailsLoadedImpl> get copyWith =>
-      __$$EventDetailsLoadedImplCopyWithImpl<_$EventDetailsLoadedImpl>(
-          this, _$identity);
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function(String id) loaded,
-  }) {
-    return loaded(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function(String id)? loaded,
-  }) {
-    return loaded?.call(id);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function(String id)? loaded,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(id);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EventDetailsLoaded value) loaded,
-  }) {
-    return loaded(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EventDetailsLoaded value)? loaded,
-  }) {
-    return loaded?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EventDetailsLoaded value)? loaded,
-    required TResult orElse(),
-  }) {
-    if (loaded != null) {
-      return loaded(this);
-    }
-    return orElse();
-  }
+/// Create a copy of EventDetailsEvent
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? id = null,}) {
+  return _then(_EventDetailsLoaded(
+null == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
+as String,
+  ));
 }
 
-abstract class _EventDetailsLoaded implements EventDetailsEvent {
-  const factory _EventDetailsLoaded(final String id) = _$EventDetailsLoadedImpl;
 
-  @override
-  String get id;
-  @override
-  @JsonKey(ignore: true)
-  _$$EventDetailsLoadedImplCopyWith<_$EventDetailsLoadedImpl> get copyWith =>
-      throw _privateConstructorUsedError;
 }
 
 /// @nodoc
 mixin _$EventDetailsState {
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() error,
-    required TResult Function(EventModel event) success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? error,
-    TResult? Function(EventModel event)? success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? error,
-    TResult Function(EventModel event)? success,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EventDetailsInitial value) initial,
-    required TResult Function(_EventDetailsLoading value) loading,
-    required TResult Function(_EventDetailsError value) error,
-    required TResult Function(_EventDetailsSuccess value) success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EventDetailsInitial value)? initial,
-    TResult? Function(_EventDetailsLoading value)? loading,
-    TResult? Function(_EventDetailsError value)? error,
-    TResult? Function(_EventDetailsSuccess value)? success,
-  }) =>
-      throw _privateConstructorUsedError;
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EventDetailsInitial value)? initial,
-    TResult Function(_EventDetailsLoading value)? loading,
-    TResult Function(_EventDetailsError value)? error,
-    TResult Function(_EventDetailsSuccess value)? success,
-    required TResult orElse(),
-  }) =>
-      throw _privateConstructorUsedError;
+
+
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is EventDetailsState);
+}
+
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EventDetailsState()';
+}
+
+
 }
 
 /// @nodoc
-abstract class $EventDetailsStateCopyWith<$Res> {
-  factory $EventDetailsStateCopyWith(
-          EventDetailsState value, $Res Function(EventDetailsState) then) =
-      _$EventDetailsStateCopyWithImpl<$Res, EventDetailsState>;
+class $EventDetailsStateCopyWith<$Res>  {
+$EventDetailsStateCopyWith(EventDetailsState _, $Res Function(EventDetailsState) __);
 }
 
-/// @nodoc
-class _$EventDetailsStateCopyWithImpl<$Res, $Val extends EventDetailsState>
-    implements $EventDetailsStateCopyWith<$Res> {
-  _$EventDetailsStateCopyWithImpl(this._value, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+/// Adds pattern-matching-related methods to [EventDetailsState].
+extension EventDetailsStatePatterns on EventDetailsState {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>({TResult Function( _EventDetailsInitial value)?  initial,TResult Function( _EventDetailsLoading value)?  loading,TResult Function( _EventDetailsError value)?  error,TResult Function( _EventDetailsSuccess value)?  success,required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _EventDetailsInitial() when initial != null:
+return initial(_that);case _EventDetailsLoading() when loading != null:
+return loading(_that);case _EventDetailsError() when error != null:
+return error(_that);case _EventDetailsSuccess() when success != null:
+return success(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>({required TResult Function( _EventDetailsInitial value)  initial,required TResult Function( _EventDetailsLoading value)  loading,required TResult Function( _EventDetailsError value)  error,required TResult Function( _EventDetailsSuccess value)  success,}){
+final _that = this;
+switch (_that) {
+case _EventDetailsInitial():
+return initial(_that);case _EventDetailsLoading():
+return loading(_that);case _EventDetailsError():
+return error(_that);case _EventDetailsSuccess():
+return success(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>({TResult? Function( _EventDetailsInitial value)?  initial,TResult? Function( _EventDetailsLoading value)?  loading,TResult? Function( _EventDetailsError value)?  error,TResult? Function( _EventDetailsSuccess value)?  success,}){
+final _that = this;
+switch (_that) {
+case _EventDetailsInitial() when initial != null:
+return initial(_that);case _EventDetailsLoading() when loading != null:
+return loading(_that);case _EventDetailsError() when error != null:
+return error(_that);case _EventDetailsSuccess() when success != null:
+return success(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>({TResult Function()?  initial,TResult Function()?  loading,TResult Function()?  error,TResult Function( EventModel event)?  success,required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _EventDetailsInitial() when initial != null:
+return initial();case _EventDetailsLoading() when loading != null:
+return loading();case _EventDetailsError() when error != null:
+return error();case _EventDetailsSuccess() when success != null:
+return success(_that.event);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>({required TResult Function()  initial,required TResult Function()  loading,required TResult Function()  error,required TResult Function( EventModel event)  success,}) {final _that = this;
+switch (_that) {
+case _EventDetailsInitial():
+return initial();case _EventDetailsLoading():
+return loading();case _EventDetailsError():
+return error();case _EventDetailsSuccess():
+return success(_that.event);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>({TResult? Function()?  initial,TResult? Function()?  loading,TResult? Function()?  error,TResult? Function( EventModel event)?  success,}) {final _that = this;
+switch (_that) {
+case _EventDetailsInitial() when initial != null:
+return initial();case _EventDetailsLoading() when loading != null:
+return loading();case _EventDetailsError() when error != null:
+return error();case _EventDetailsSuccess() when success != null:
+return success(_that.event);case _:
+  return null;
+
+}
 }
 
-/// @nodoc
-abstract class _$$EventDetailsInitialImplCopyWith<$Res> {
-  factory _$$EventDetailsInitialImplCopyWith(_$EventDetailsInitialImpl value,
-          $Res Function(_$EventDetailsInitialImpl) then) =
-      __$$EventDetailsInitialImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$EventDetailsInitialImplCopyWithImpl<$Res>
-    extends _$EventDetailsStateCopyWithImpl<$Res, _$EventDetailsInitialImpl>
-    implements _$$EventDetailsInitialImplCopyWith<$Res> {
-  __$$EventDetailsInitialImplCopyWithImpl(_$EventDetailsInitialImpl _value,
-      $Res Function(_$EventDetailsInitialImpl) _then)
-      : super(_value, _then);
-}
-
-/// @nodoc
-
-class _$EventDetailsInitialImpl implements _EventDetailsInitial {
-  const _$EventDetailsInitialImpl();
-
-  @override
-  String toString() {
-    return 'EventDetailsState.initial()';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EventDetailsInitialImpl);
-  }
-
-  @override
-  int get hashCode => runtimeType.hashCode;
-
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() error,
-    required TResult Function(EventModel event) success,
-  }) {
-    return initial();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? error,
-    TResult? Function(EventModel event)? success,
-  }) {
-    return initial?.call();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? error,
-    TResult Function(EventModel event)? success,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial();
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EventDetailsInitial value) initial,
-    required TResult Function(_EventDetailsLoading value) loading,
-    required TResult Function(_EventDetailsError value) error,
-    required TResult Function(_EventDetailsSuccess value) success,
-  }) {
-    return initial(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EventDetailsInitial value)? initial,
-    TResult? Function(_EventDetailsLoading value)? loading,
-    TResult? Function(_EventDetailsError value)? error,
-    TResult? Function(_EventDetailsSuccess value)? success,
-  }) {
-    return initial?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EventDetailsInitial value)? initial,
-    TResult Function(_EventDetailsLoading value)? loading,
-    TResult Function(_EventDetailsError value)? error,
-    TResult Function(_EventDetailsSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (initial != null) {
-      return initial(this);
-    }
-    return orElse();
-  }
-}
-
-abstract class _EventDetailsInitial implements EventDetailsState {
-  const factory _EventDetailsInitial() = _$EventDetailsInitialImpl;
-}
-
-/// @nodoc
-abstract class _$$EventDetailsLoadingImplCopyWith<$Res> {
-  factory _$$EventDetailsLoadingImplCopyWith(_$EventDetailsLoadingImpl value,
-          $Res Function(_$EventDetailsLoadingImpl) then) =
-      __$$EventDetailsLoadingImplCopyWithImpl<$Res>;
-}
-
-/// @nodoc
-class __$$EventDetailsLoadingImplCopyWithImpl<$Res>
-    extends _$EventDetailsStateCopyWithImpl<$Res, _$EventDetailsLoadingImpl>
-    implements _$$EventDetailsLoadingImplCopyWith<$Res> {
-  __$$EventDetailsLoadingImplCopyWithImpl(_$EventDetailsLoadingImpl _value,
-      $Res Function(_$EventDetailsLoadingImpl) _then)
-      : super(_value, _then);
 }
 
 /// @nodoc
 
-class _$EventDetailsLoadingImpl implements _EventDetailsLoading {
-  const _$EventDetailsLoadingImpl();
 
-  @override
-  String toString() {
-    return 'EventDetailsState.loading()';
-  }
+class _EventDetailsInitial implements EventDetailsState {
+  const _EventDetailsInitial();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EventDetailsLoadingImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() error,
-    required TResult Function(EventModel event) success,
-  }) {
-    return loading();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? error,
-    TResult? Function(EventModel event)? success,
-  }) {
-    return loading?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? error,
-    TResult Function(EventModel event)? success,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EventDetailsInitial value) initial,
-    required TResult Function(_EventDetailsLoading value) loading,
-    required TResult Function(_EventDetailsError value) error,
-    required TResult Function(_EventDetailsSuccess value) success,
-  }) {
-    return loading(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EventDetailsInitial value)? initial,
-    TResult? Function(_EventDetailsLoading value)? loading,
-    TResult? Function(_EventDetailsError value)? error,
-    TResult? Function(_EventDetailsSuccess value)? success,
-  }) {
-    return loading?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EventDetailsInitial value)? initial,
-    TResult Function(_EventDetailsLoading value)? loading,
-    TResult Function(_EventDetailsError value)? error,
-    TResult Function(_EventDetailsSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (loading != null) {
-      return loading(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventDetailsInitial);
 }
 
-abstract class _EventDetailsLoading implements EventDetailsState {
-  const factory _EventDetailsLoading() = _$EventDetailsLoadingImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EventDetailsState.initial()';
 }
 
-/// @nodoc
-abstract class _$$EventDetailsErrorImplCopyWith<$Res> {
-  factory _$$EventDetailsErrorImplCopyWith(_$EventDetailsErrorImpl value,
-          $Res Function(_$EventDetailsErrorImpl) then) =
-      __$$EventDetailsErrorImplCopyWithImpl<$Res>;
+
 }
 
-/// @nodoc
-class __$$EventDetailsErrorImplCopyWithImpl<$Res>
-    extends _$EventDetailsStateCopyWithImpl<$Res, _$EventDetailsErrorImpl>
-    implements _$$EventDetailsErrorImplCopyWith<$Res> {
-  __$$EventDetailsErrorImplCopyWithImpl(_$EventDetailsErrorImpl _value,
-      $Res Function(_$EventDetailsErrorImpl) _then)
-      : super(_value, _then);
-}
+
+
 
 /// @nodoc
 
-class _$EventDetailsErrorImpl implements _EventDetailsError {
-  const _$EventDetailsErrorImpl();
 
-  @override
-  String toString() {
-    return 'EventDetailsState.error()';
-  }
+class _EventDetailsLoading implements EventDetailsState {
+  const _EventDetailsLoading();
+  
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType && other is _$EventDetailsErrorImpl);
-  }
 
-  @override
-  int get hashCode => runtimeType.hashCode;
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() error,
-    required TResult Function(EventModel event) success,
-  }) {
-    return error();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? error,
-    TResult? Function(EventModel event)? success,
-  }) {
-    return error?.call();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? error,
-    TResult Function(EventModel event)? success,
-    required TResult orElse(),
-  }) {
-    if (error != null) {
-      return error();
-    }
-    return orElse();
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EventDetailsInitial value) initial,
-    required TResult Function(_EventDetailsLoading value) loading,
-    required TResult Function(_EventDetailsError value) error,
-    required TResult Function(_EventDetailsSuccess value) success,
-  }) {
-    return error(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EventDetailsInitial value)? initial,
-    TResult? Function(_EventDetailsLoading value)? loading,
-    TResult? Function(_EventDetailsError value)? error,
-    TResult? Function(_EventDetailsSuccess value)? success,
-  }) {
-    return error?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EventDetailsInitial value)? initial,
-    TResult Function(_EventDetailsLoading value)? loading,
-    TResult Function(_EventDetailsError value)? error,
-    TResult Function(_EventDetailsSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (error != null) {
-      return error(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventDetailsLoading);
 }
 
-abstract class _EventDetailsError implements EventDetailsState {
-  const factory _EventDetailsError() = _$EventDetailsErrorImpl;
+
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EventDetailsState.loading()';
 }
 
-/// @nodoc
-abstract class _$$EventDetailsSuccessImplCopyWith<$Res> {
-  factory _$$EventDetailsSuccessImplCopyWith(_$EventDetailsSuccessImpl value,
-          $Res Function(_$EventDetailsSuccessImpl) then) =
-      __$$EventDetailsSuccessImplCopyWithImpl<$Res>;
-  @useResult
-  $Res call({EventModel event});
 
-  $EventModelCopyWith<$Res> get event;
 }
 
-/// @nodoc
-class __$$EventDetailsSuccessImplCopyWithImpl<$Res>
-    extends _$EventDetailsStateCopyWithImpl<$Res, _$EventDetailsSuccessImpl>
-    implements _$$EventDetailsSuccessImplCopyWith<$Res> {
-  __$$EventDetailsSuccessImplCopyWithImpl(_$EventDetailsSuccessImpl _value,
-      $Res Function(_$EventDetailsSuccessImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? event = null,
-  }) {
-    return _then(_$EventDetailsSuccessImpl(
-      null == event
-          ? _value.event
-          : event // ignore: cast_nullable_to_non_nullable
-              as EventModel,
-    ));
-  }
 
-  @override
-  @pragma('vm:prefer-inline')
-  $EventModelCopyWith<$Res> get event {
-    return $EventModelCopyWith<$Res>(_value.event, (value) {
-      return _then(_value.copyWith(event: value));
-    });
-  }
-}
 
 /// @nodoc
 
-class _$EventDetailsSuccessImpl implements _EventDetailsSuccess {
-  const _$EventDetailsSuccessImpl(this.event);
 
-  @override
-  final EventModel event;
+class _EventDetailsError implements EventDetailsState {
+  const _EventDetailsError();
+  
 
-  @override
-  String toString() {
-    return 'EventDetailsState.success(event: $event)';
-  }
 
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$EventDetailsSuccessImpl &&
-            (identical(other.event, event) || other.event == event));
-  }
 
-  @override
-  int get hashCode => Object.hash(runtimeType, event);
 
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$EventDetailsSuccessImplCopyWith<_$EventDetailsSuccessImpl> get copyWith =>
-      __$$EventDetailsSuccessImplCopyWithImpl<_$EventDetailsSuccessImpl>(
-          this, _$identity);
 
-  @override
-  @optionalTypeArgs
-  TResult when<TResult extends Object?>({
-    required TResult Function() initial,
-    required TResult Function() loading,
-    required TResult Function() error,
-    required TResult Function(EventModel event) success,
-  }) {
-    return success(event);
-  }
 
-  @override
-  @optionalTypeArgs
-  TResult? whenOrNull<TResult extends Object?>({
-    TResult? Function()? initial,
-    TResult? Function()? loading,
-    TResult? Function()? error,
-    TResult? Function(EventModel event)? success,
-  }) {
-    return success?.call(event);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeWhen<TResult extends Object?>({
-    TResult Function()? initial,
-    TResult Function()? loading,
-    TResult Function()? error,
-    TResult Function(EventModel event)? success,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(event);
-    }
-    return orElse();
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult map<TResult extends Object?>({
-    required TResult Function(_EventDetailsInitial value) initial,
-    required TResult Function(_EventDetailsLoading value) loading,
-    required TResult Function(_EventDetailsError value) error,
-    required TResult Function(_EventDetailsSuccess value) success,
-  }) {
-    return success(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult? mapOrNull<TResult extends Object?>({
-    TResult? Function(_EventDetailsInitial value)? initial,
-    TResult? Function(_EventDetailsLoading value)? loading,
-    TResult? Function(_EventDetailsError value)? error,
-    TResult? Function(_EventDetailsSuccess value)? success,
-  }) {
-    return success?.call(this);
-  }
-
-  @override
-  @optionalTypeArgs
-  TResult maybeMap<TResult extends Object?>({
-    TResult Function(_EventDetailsInitial value)? initial,
-    TResult Function(_EventDetailsLoading value)? loading,
-    TResult Function(_EventDetailsError value)? error,
-    TResult Function(_EventDetailsSuccess value)? success,
-    required TResult orElse(),
-  }) {
-    if (success != null) {
-      return success(this);
-    }
-    return orElse();
-  }
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventDetailsError);
 }
 
-abstract class _EventDetailsSuccess implements EventDetailsState {
-  const factory _EventDetailsSuccess(final EventModel event) =
-      _$EventDetailsSuccessImpl;
 
-  EventModel get event;
-  @JsonKey(ignore: true)
-  _$$EventDetailsSuccessImplCopyWith<_$EventDetailsSuccessImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+int get hashCode => runtimeType.hashCode;
+
+@override
+String toString() {
+  return 'EventDetailsState.error()';
 }
+
+
+}
+
+
+
+
+/// @nodoc
+
+
+class _EventDetailsSuccess implements EventDetailsState {
+  const _EventDetailsSuccess(this.event);
+  
+
+ final  EventModel event;
+
+/// Create a copy of EventDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$EventDetailsSuccessCopyWith<_EventDetailsSuccess> get copyWith => __$EventDetailsSuccessCopyWithImpl<_EventDetailsSuccess>(this, _$identity);
+
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _EventDetailsSuccess&&(identical(other.event, event) || other.event == event));
+}
+
+
+@override
+int get hashCode => Object.hash(runtimeType,event);
+
+@override
+String toString() {
+  return 'EventDetailsState.success(event: $event)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$EventDetailsSuccessCopyWith<$Res> implements $EventDetailsStateCopyWith<$Res> {
+  factory _$EventDetailsSuccessCopyWith(_EventDetailsSuccess value, $Res Function(_EventDetailsSuccess) _then) = __$EventDetailsSuccessCopyWithImpl;
+@useResult
+$Res call({
+ EventModel event
+});
+
+
+$EventModelCopyWith<$Res> get event;
+
+}
+/// @nodoc
+class __$EventDetailsSuccessCopyWithImpl<$Res>
+    implements _$EventDetailsSuccessCopyWith<$Res> {
+  __$EventDetailsSuccessCopyWithImpl(this._self, this._then);
+
+  final _EventDetailsSuccess _self;
+  final $Res Function(_EventDetailsSuccess) _then;
+
+/// Create a copy of EventDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') $Res call({Object? event = null,}) {
+  return _then(_EventDetailsSuccess(
+null == event ? _self.event : event // ignore: cast_nullable_to_non_nullable
+as EventModel,
+  ));
+}
+
+/// Create a copy of EventDetailsState
+/// with the given fields replaced by the non-null parameter values.
+@override
+@pragma('vm:prefer-inline')
+$EventModelCopyWith<$Res> get event {
+  
+  return $EventModelCopyWith<$Res>(_self.event, (value) {
+    return _then(_self.copyWith(event: value));
+  });
+}
+}
+
+// dart format on

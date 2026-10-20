@@ -51,7 +51,7 @@ class NewsShortList extends StatelessWidget {
             ),
           Button(
             theme: context.theme.buttonSecondaryMedium,
-            onPressed: () => context.pushRoute(const NewsRoute()),
+            onPressed: () => context.router.push(NewsRoute()),
             child: Text($.seeAll),
           ),
         ],
@@ -76,6 +76,6 @@ class NewsShortList extends StatelessWidget {
   }
 
   void _onTabChanged(BuildContext context) {
-    context.read<NewsBloc>().add(const NewsEvent.fetched());
+    context.read<NewsBloc>().add(NewsEvent.fetched());
   }
 }

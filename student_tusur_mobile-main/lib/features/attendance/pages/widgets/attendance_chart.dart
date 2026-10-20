@@ -32,8 +32,10 @@ class _AttendanceChartState extends State<AttendanceChart> {
   final _minY = -15.0;
 
   /// Определяет какой день будет отображён первым на графике
-  late int _firstDayIndex =
-      widget.firstDayIndex.clamp(0, _data.length - _showingDays);
+  late int _firstDayIndex = widget.firstDayIndex.clamp(
+    0,
+    _data.length - _showingDays,
+  );
 
   /// Показывает tooltip для выбранной точки
   int _tooltipSpotIndex = -1;
@@ -162,32 +164,32 @@ class _AttendanceChartState extends State<AttendanceChart> {
   }
 
   LineTouchTooltipData get _tooltips {
-    return LineTouchTooltipData(
-      fitInsideVertically: true,
-      fitInsideHorizontally: true,
-      maxContentWidth: 220.sp,
-      tooltipBgColor: AppColors.black70,
-      tooltipRoundedRadius: 8.sp,
-      tooltipPadding: const EdgeInsets.symmetric(
-        horizontal: 12,
-        vertical: 10,
-      ).sp,
-      getTooltipItems: (touchedSpots) {
-        return touchedSpots.map((e) {
-          final item = _data[e.spotIndex];
+  return LineTouchTooltipData(
+    fitInsideVertically: true,
+    fitInsideHorizontally: true,
+    maxContentWidth: 220.sp,
+    getTooltipColor :(spot) => AppColors.black70,
+    tooltipBorderRadius: BorderRadius.circular(8.r),
+    tooltipPadding: const EdgeInsets.symmetric(
+      horizontal: 12,
+      vertical: 10,
+    ).sp,
+    getTooltipItems: (touchedSpots) {
+      return touchedSpots.map((e) {
+        final item = _data[e.spotIndex];
 
-          return LineTooltipItem(
-            $.dateAttendancePercent(
-              DateFormatter.formatWeekDayAndDate(item.dateTime),
-              item.percent.round(),
-            ),
-            context.typography.subHeadline + AppColors.white100,
-            textAlign: TextAlign.left,
-          );
-        }).toList();
-      },
-    );
-  }
+        return LineTooltipItem(
+          $.dateAttendancePercent(
+            DateFormatter.formatWeekDayAndDate(item.dateTime),
+            item.percent.round(),
+          ),
+          context.typography.subHeadline + AppColors.white100,
+          textAlign: TextAlign.left,
+        );
+      }).toList();
+    },
+  );
+}
 
   AxisTitles get _leftAxisTitles {
     final textSize = 36.sp;

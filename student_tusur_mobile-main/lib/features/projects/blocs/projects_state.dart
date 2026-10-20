@@ -1,7 +1,7 @@
 part of 'projects_bloc.dart';
 
 @freezed
-class ProjectsState extends InfiniteListState<ProjectModel>
+abstract class ProjectsState extends InfiniteListState<ProjectModel>
     with _$ProjectsState {
   const factory ProjectsState({
     @Default(0) int page,

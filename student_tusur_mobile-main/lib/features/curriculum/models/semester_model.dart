@@ -5,7 +5,7 @@ part 'semester_model.freezed.dart';
 enum SemesterType { autumn, spring }
 
 @freezed
-class SemesterCourseModel with _$SemesterCourseModel {
+abstract class SemesterCourseModel with _$SemesterCourseModel {
   const factory SemesterCourseModel({
     required int courseNumber,
     required SemesterType type,
@@ -20,7 +20,7 @@ class SemesterCourseModel with _$SemesterCourseModel {
 }
 
 @freezed
-class SemesterYearModel with _$SemesterYearModel {
+abstract class SemesterYearModel with _$SemesterYearModel {
   const factory SemesterYearModel({
     required int year,
     required SemesterType type,

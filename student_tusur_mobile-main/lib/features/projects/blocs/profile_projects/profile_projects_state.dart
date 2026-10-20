@@ -1,7 +1,7 @@
 part of 'profile_projects_bloc.dart';
 
 @freezed
-class ProfileProjectsState extends InfiniteListState<ProjectModel>
+abstract class ProfileProjectsState extends InfiniteListState<ProjectModel>
     with _$ProfileProjectsState {
   const factory ProfileProjectsState({
     required List<ProjectModel> items,

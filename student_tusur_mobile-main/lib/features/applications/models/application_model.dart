@@ -4,7 +4,7 @@ import 'package:marketplace/features/applications/models/application_status.dart
 part 'application_model.freezed.dart';
 
 @freezed
-class ApplicationModel with _$ApplicationModel {
+abstract class ApplicationModel with _$ApplicationModel {
   const factory ApplicationModel({
     required String id,
     required String title,

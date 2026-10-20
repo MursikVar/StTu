@@ -1,0 +1,8 @@
+targets:
+  $default:
+    builders:
+      retrofit_generator:
+        options:
+          imports:
+            - 'package:source_gen/source_gen.dart'
+            

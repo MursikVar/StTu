@@ -1,5 +1,4 @@
 import 'package:auto_route/auto_route.dart';
-import 'package:auto_route/empty_router_widgets.dart';
 import 'package:flutter/material.dart';
 import 'package:marketplace/features/applications/pages/application_details_page.dart';
 import 'package:marketplace/features/applications/pages/application_form_page.dart';
@@ -84,212 +83,209 @@ import 'package:marketplace/features/user/pages/account_page.dart';
 import 'package:marketplace/features/user/pages/change_email_page.dart';
 import 'package:marketplace/features/user/pages/change_password_page.dart';
 import 'package:marketplace/screens/cross_tab/team_page.dart';
-import 'package:marketplace/screens/marketplace_tab/marketplace_page.dart';
 import 'package:marketplace/screens/root_page.dart';
 import 'package:marketplace/widgets/bottom_sheet_container.dart';
 import 'package:modal_bottom_sheet/modal_bottom_sheet.dart';
-
 import 'package:marketplace/features/authentication/pages/email_totp_page.dart';
-
+import 'package:collection/collection.dart';
+import 'package:injectable/injectable.dart';
+// Импорт сгенерированного файла
 part 'router.gr.dart';
 
-const _projectRoute = AutoRoute(path: 'projects/:id', page: ProjectDetailsPage);
-
-const _shared = [
-  AutoRoute(path: 'companies/:id', page: CompanyDetailsPage),
-  AutoRoute(path: 'projects', page: ProjectsPage),
-  _projectRoute,
-  AutoRoute(path: 'user/:id', page: PublicProfilePage),
-  AutoRoute(path: 'team/:id', page: TeamPage),
+// Общие маршруты, как и было
+final _sharedRoutes = [
+  AutoRoute(path: 'companies/:id', page: CompanyDetailsRoute.page),
+  AutoRoute(path: 'projects', page: ProjectsRoute.page),
+  AutoRoute(path: 'projects/:id', page: ProjectDetailsRoute.page),
+  // AutoRoute(path: 'user/:id', page: PublicProfileRoute.page),
+  AutoRoute(path: 'team/:id', page: TeamRoute.page),
 ];
 
-@AdaptiveAutoRouter(
+// 1. Новая аннотация @AutoRouterConfig
+@singleton
+@AutoRouterConfig(
+  // replaceInRouteName работает так же
   replaceInRouteName: 'Page,Route',
-  routes: [
-    AutoRoute(
-      path: '/',
-      page: RootPage,
-      guards: [AuthenticationGuard],
-      children: <AutoRoute>[
-        AutoRoute(
-          path: 'main',
-          page: EmptyRouterPage,
-          name: 'MainRouter',
-          children: [
-            AutoRoute(path: '', page: MainPage),
-            AutoRoute(path: 'events', page: EventsPage),
-            AutoRoute(path: 'event/:id', page: EventDetailsPage),
-            AutoRoute(path: 'news', page: NewsPage),
-            AutoRoute(path: 'news/:id', page: NewsDetailsPage),
-            AutoRoute(path: 'media', page: MediaPage),
-            AutoRoute(path: 'media/:id', page: MediaDetailsPage),
-            AutoRoute(path: 'notifications', page: NotificationsPage),
-            AutoRoute(path: 'contacts', page: ContactsPage),
-            AutoRoute(path: 'contacts/department/:id', page: DepartmentPage),
-            AutoRoute(path: 'contacts/units', page: UnitsPage),
-            AutoRoute(path: 'contacts/units/:id', page: UnitDetailsPage),
-            AutoRoute(path: 'contacts/employees', page: EmployeesPage),
-            AutoRoute(
-              path: 'contacts/employees/:personId',
-              page: PersonPage,
-            ),
-            AutoRoute(
-              name: 'PersonScheduleRoute',
-              path: 'contacts/employees/:id/schedule',
-              page: SchedulePage,
-            ),
-            AutoRoute(
-                path: 'contacts/employees/:id/subjects',
-                page: PersonSubjectsPage),
-            AutoRoute(
-              path: 'contacts/employees/:id/positions',
-              page: PersonPositionsPage,
-            ),
-            AutoRoute(
-              path: 'contacts/employees/:id/biography',
-              page: PersonBiographyPage,
-            ),
-            AutoRoute(
-              path: 'contacts/employees/:id/publications',
-              page: PersonPublicationsPage,
-            ),
-            ..._shared,
-          ],
-        ),
-        AutoRoute(
-          path: 'schedule',
-          name: 'ScheduleRouter',
-          page: EmptyRouterPage,
-          children: [
-            AutoRoute(path: '', page: SchedulePage),
-            _projectRoute,
-          ],
-        ),
-        AutoRoute(
-          path: 'marketplace',
-          name: 'MarketplaceRouter',
-          page: EmptyRouterPage,
-          children: [
-            AutoRoute(path: '', page: MarketplacePage),
-            AutoRoute(path: 'companies', page: CompaniesPage),
-            AutoRoute(path: 'applications', page: ApplicationsPage),
-            AutoRoute(path: 'applications/:id', page: ApplicationDetailsPage),
-            AutoRoute(path: 'invitations', page: InvitationsPage),
-            AutoRoute(path: 'invitations/:id', page: InvitationDetailsPage),
-            AutoRoute(path: 'my_projects', page: MyProjectsPage),
-            AutoRoute(path: 'reports', page: ReportsPage),
-            AutoRoute(path: 'reviews', page: ReviewsPage),
-            ..._shared,
-          ],
-        ),
-        AutoRoute(
-          name: 'ProfileRouter',
-          path: 'profile',
-          page: EmptyRouterPage,
-          children: [
-            AutoRoute(path: '', page: ProfilePage),
-            AutoRoute(path: 'curriculum', page: CurriculumPage),
-            AutoRoute(path: 'curriculum/subject', page: SubjectPage),
-            AutoRoute(
-              path: 'curriculum/subject/literature',
-              page: LiteratureListPage,
-            ),
-            AutoRoute(
-              path: 'curriculum/subject/literature/:id',
-              page: LiteraturePage,
-            ),
-            AutoRoute(path: 'curriculum/subject/grade', page: SubjectGradePage),
-            AutoRoute(path: 'curriculum/subject/size', page: SubjectSizePage),
-            AutoRoute(
-                path: 'curriculum/subject/competencies',
-                page: SubjectCompetenciesPage),
-            AutoRoute(
-              path: 'academic_performance',
-              page: AcademicPerformancePage,
-            ),
-            AutoRoute(
-              path: 'academic_performance/chart',
-              page: AcademicPerformanceChartPage,
-            ),
-            AutoRoute(path: 'attendance', page: AttendancePage),
-            AutoRoute(path: 'competencies', page: MyCompetenciesPage),
-            AutoRoute(path: 'personal_data', page: PersonalDataPage),
-            AutoRoute(path: 'personal_data/edit', page: EditPersonalDataPage),
-            AutoRoute(
-              path: 'personal_data/public',
-              page: PublicProfilePage,
-              name: 'MyProfilePublicRoute',
-            ),
-            AutoRoute(path: 'portfolio', page: PortfolioPage),
-            AutoRoute(path: 'settings', page: SettingsPage),
-            AutoRoute(path: 'settings/account', page: AccountPage),
-            CustomRoute(
-              path: 'settings/account/password',
-              page: ChangePasswordPage,
-              customRouteBuilder: AppRouter.bottomSheet,
-            ),
-            CustomRoute(
-              path: 'settings/account/email',
-              page: ChangeEmailPage,
-              customRouteBuilder: AppRouter.bottomSheet,
-            ),
-            AutoRoute(
-              path: 'settings/notifications',
-              page: NotificationSettingsPage,
-            ),
-            AutoRoute(path: 'settings/reviews', page: ReviewsSettingsPage),
-            ..._shared,
-          ],
-        ),
-      ],
-    ),
-    CustomRoute(
-      path: 'media/:id/view',
-      page: MediaViewPage,
-      opaque: false,
-      customRouteBuilder: AppRouter.mediaRoute,
-      barrierColor: 0x00000000, // Colors.transparent
-    ),
-    AutoRoute(path: '/auth', page: LoginPage),
-    AutoRoute(path: '/recover/password', page: RecoverPasswordPage),
-    AutoRoute(path: '/recover/info', page: RecoverAccessInfoPage),
-    AutoRoute(path: '/recover/email', page: RecoverEmailPage),
-    AutoRoute(path: '/recover/password/new', page: NewPasswordPage),
-    AutoRoute(path: '/auth/email-totp', page: EmailTotpPage),
-    AutoRoute(path: 'competencies/add', page: AddCompetencesPage),
-
-    CustomRoute(
-      path: '/review',
-      page: ReviewDetailsPage,
-      customRouteBuilder: AppRouter.bottomSheetDraggable,
-    ),
-    CustomRoute(
-      path: '/subject/:id',
-      page: SubjectInfoPage,
-      customRouteBuilder: AppRouter.bottomSheetDraggableShrink,
-    ),
-    CustomRoute(
-      path: '/reports/add',
-      page: AddReportPage,
-      customRouteBuilder: AppRouter.bottomSheetDraggableShrink,
-    ),
-    CustomRoute(
-      path: '/applications/add',
-      page: ApplicationFormPage,
-      customRouteBuilder: AppRouter.bottomSheetDraggableShrink,
-    ),
-    AutoRoute(page: ShowcasePage),
-  ],
 )
-class AppRouter extends _$AppRouter {
+// 2. Класс теперь расширяет RootStackRouter
+class AppRouter extends RootStackRouter {
+  // Конструктор теперь может принимать любые зависимости, которые вы хотите передать
   AppRouter({
-    required super.authenticationGuard,
+    required this.authenticationGuard,
   });
 
+  final AuthenticationGuard authenticationGuard;
+
+  @override
+  List<AutoRoute> get routes => [
+        // Корневой маршрут, защищенный Guard'ом
+        AutoRoute(
+          path: '/',
+          page: RootRoute.page,
+          guards: [authenticationGuard],
+          children: [
+            // Ваш MainRouter
+            AutoRoute(
+              path: 'main',
+              page: EmptyShellRoute('MainRouter'),
+              children: [
+                AutoRoute(path: '', page: MainRoute.page, initial: true),
+                AutoRoute(path: 'events', page: EventsRoute.page),
+                AutoRoute(path: 'event/:id', page: EventDetailsRoute.page),
+                AutoRoute(path: 'news/:id', page: NewsDetailsRoute.page),
+                AutoRoute(path: 'media', page: MediaRoute.page),
+                AutoRoute(path: 'media/:id', page: MediaDetailsRoute.page),
+                AutoRoute(path: 'notifications', page: NotificationsRoute.page),
+                AutoRoute(path: 'contacts', page: ContactsRoute.page),
+                AutoRoute(path: 'contacts/department/:id', page: DepartmentRoute.page),
+                AutoRoute(path: 'contacts/units', page: UnitsRoute.page),
+                AutoRoute(path: 'contacts/units/:id', page: UnitDetailsRoute.page),
+                AutoRoute(path: 'contacts/employees', page: EmployeesRoute.page),
+                AutoRoute(
+                  path: 'contacts/employees/:personId',
+                  page: PersonRoute.page,
+                ),
+                AutoRoute(
+                  path: 'contacts/employees/:id/schedule',
+                  page: ScheduleRoute.page,
+                ),
+                AutoRoute(
+                    path: 'contacts/employees/:id/subjects',
+                    page: PersonSubjectsRoute.page),
+                AutoRoute(
+                  path: 'contacts/employees/:id/positions',
+                  page: PersonPositionsRoute.page,
+                ),
+                AutoRoute(
+                  path: 'contacts/employees/:id/biography',
+                  page: PersonBiographyRoute.page,
+                ),
+                AutoRoute(
+                  path: 'contacts/employees/:id/publications',
+                  page: PersonPublicationsRoute.page,
+                ),
+                ..._sharedRoutes,
+              ],
+            ),
+            // Ваш ScheduleRouter
+            AutoRoute(
+              path: 'schedule',
+              page: EmptyShellRoute('ScheduleRouter') ,
+              children: [
+                AutoRoute(path: '', page: ScheduleRoute.page, initial: true),
+                AutoRoute(path: 'projects/:id', page: ProjectDetailsRoute.page),
+              ],
+            ),
+            // Ваш ProfileRouter
+            AutoRoute(
+              path: 'profile',
+              page: EmptyShellRoute('ProfileRouter') ,
+              children: [
+                AutoRoute(path: '', page: ProfileRoute.page, initial: true),
+                AutoRoute(path: 'curriculum', page: CurriculumRoute.page),
+                AutoRoute(path: 'curriculum/subject', page: SubjectRoute.page),
+                AutoRoute(
+                  path: 'curriculum/subject/literature',
+                  page: LiteratureListRoute.page,
+                ),
+                AutoRoute(
+                  path: 'curriculum/subject/literature/:id',
+                  page: LiteratureRoute.page,
+                ),
+                AutoRoute(path: 'curriculum/subject/grade', page: SubjectGradeRoute.page),
+                AutoRoute(path: 'curriculum/subject/size', page: SubjectSizeRoute.page),
+                AutoRoute(
+                    path: 'curriculum/subject/competencies',
+                    page: SubjectCompetenciesRoute.page),
+                AutoRoute(
+                  path: 'academic_performance',
+                  page: AcademicPerformanceRoute.page,
+                ),
+                AutoRoute(
+                  path: 'academic_performance/chart',
+                  page: AcademicPerformanceChartRoute.page,
+                ),
+                AutoRoute(path: 'attendance', page: AttendanceRoute.page),
+                AutoRoute(path: 'competencies', page: MyCompetenciesRoute.page),
+                AutoRoute(path: 'personal_data', page: PersonalDataRoute.page),
+                AutoRoute(path: 'personal_data/edit', page: EditPersonalDataRoute.page),
+                AutoRoute(
+                  path: 'personal_data/public',
+                  page: PublicProfileRoute.page,
+                ),
+                AutoRoute(path: 'portfolio', page: PortfolioRoute.page),
+                AutoRoute(path: 'settings', page: SettingsRoute.page),
+                AutoRoute(path: 'settings/account', page: AccountRoute.page),
+                // CustomRoute теперь определяется так же, как и AutoRoute,
+                // с дополнительными параметрами для кастомизации
+                CustomRoute(
+                  path: 'settings/account/password',
+                  page: ChangePasswordRoute.page,
+                  // В новых версиях customRouteBuilder получает RouteSettings
+                  customRouteBuilder: bottomSheet,
+                ),
+                CustomRoute(
+                  path: 'settings/account/email',
+                  page: ChangeEmailRoute.page,
+                  customRouteBuilder: bottomSheet,
+                ),
+                AutoRoute(
+                  path: 'settings/notifications',
+                  page: NotificationSettingsRoute.page,
+                ),
+                AutoRoute(path: 'settings/reviews', page: ReviewsSettingsRoute.page),
+                ..._sharedRoutes,
+              ],
+            ),
+          ],
+        ),
+        // Медиа-роут с кастомной прозрачной анимацией
+        CustomRoute(
+          path: '/media/:id/view',
+          page: MediaViewRoute.page,
+          opaque: false,
+          customRouteBuilder: mediaRoute,
+          barrierColor: Colors.transparent,
+        ),
+        // Роуты аутентификации
+        AutoRoute(path: '/auth', page: LoginRoute.page),
+        AutoRoute(path: '/recover/password', page: RecoverPasswordRoute.page),
+        AutoRoute(path: '/recover/info', page: RecoverAccessInfoRoute.page),
+        AutoRoute(path: '/recover/email', page: RecoverEmailRoute.page),
+        AutoRoute(path: '/recover/password/new', page: NewPasswordRoute.page),
+        AutoRoute(path: '/auth/email-totp', page: EmailTotpRoute.page),
+        AutoRoute(path: '/competencies/add', page: AddCompetencesRoute.page),
+        // Кастомные нижние листы
+        CustomRoute(
+          path: '/review',
+          page: ReviewDetailsRoute.page,
+          customRouteBuilder: bottomSheetDraggable,
+        ),
+        CustomRoute(
+          path: '/subject/:id',
+          page: SubjectInfoRoute.page,
+          customRouteBuilder: bottomSheetDraggableShrink,
+        ),
+        CustomRoute(
+          path: '/reports/add',
+          page: AddReportRoute.page,
+          customRouteBuilder: bottomSheetDraggableShrink,
+        ),
+        CustomRoute(
+          path: '/applications/add',
+          page: ApplicationFormRoute.page,
+          customRouteBuilder: bottomSheetDraggableShrink,
+        ),
+        // Роут без пути (доступен только по имени)
+        AutoRoute(path: '/showcase', page: ShowcaseRoute.page),
+      ];
+
+  // Ваши статические методы для кастомных переходов
+  // Сигнатура метода изменилась: теперь принимает RouteSettings
   static Route<T> bottomSheet<T>(
     BuildContext context,
     Widget child,
-    CustomPage<T> settings,
+    RouteSettings settings, // <-- Новый параметр
   ) {
     return ModalSheetRoute(
       settings: settings,
@@ -312,9 +308,9 @@ class AppRouter extends _$AppRouter {
 
   static Route<T> bottomSheetDraggable<T>(
     BuildContext context,
-    Widget child, [
-    RouteSettings? settings,
-  ]) {
+    Widget child,
+    RouteSettings settings,
+  ) {
     return ModalSheetRoute(
       settings: settings,
       expanded: true,
@@ -324,9 +320,9 @@ class AppRouter extends _$AppRouter {
 
   static Route<T> bottomSheetDraggableShrink<T>(
     BuildContext context,
-    Widget child, [
-    RouteSettings? settings,
-  ]) {
+    Widget child,
+    RouteSettings settings,
+  ) {
     return ModalSheetRoute(
       settings: settings,
       expanded: false,
@@ -337,7 +333,7 @@ class AppRouter extends _$AppRouter {
   static Route<T> mediaRoute<T>(
     BuildContext context,
     Widget child,
-    CustomPage<T> settings,
+    RouteSettings settings,
   ) {
     return PageRouteBuilder(
       opaque: false,

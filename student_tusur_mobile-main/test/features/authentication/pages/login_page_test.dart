@@ -35,7 +35,7 @@ void main() {
     GetIt.instance.registerFactory<LoginBloc>(() => bloc);
   });
 
-  patrolTest('email and password required', (PatrolTester $) async {
+  patrolTest('email and password required', (PatrolIntegrationTester $) async {
     when(() => bloc.state).thenReturn(const LoginState.initial());
     await $.pumpWidget(const TestApp(child: LoginPage()));
     expect($(LoginForm), findsOneWidget);
@@ -44,7 +44,7 @@ void main() {
     expect($(loc.requiredField), findsNWidgets(2));
   });
 
-  patrolTest('test login', (PatrolTester $) async {
+  patrolTest('test login', (PatrolIntegrationTester $) async {
     when(() => bloc.state).thenReturn(const LoginState.initial());
 
     const email = 'test@test.com';
@@ -82,14 +82,26 @@ void main() {
     verifyNever(() => bloc.add(any()));
   });
 
-  patrolTest('replaces to RootRoute on LoginState.success', ($) async {
+  patrolTest('navigates to EmailTotpRoute on LoginState.codeSent', ($) async {
     when(() => bloc.state).thenReturn(const LoginState.initial());
-    when(() => mockScope.replace(const RootRoute())).thenAnswer((_) async {});
+
+    const email = 'test@test.com';
+    const password = 'password';
+    const token = 'fake-token';
+
+    when(
+      () => mockScope.push(any(that: isA<EmailTotpRoute>())),
+    ).thenAnswer((_) async => null);
+
     whenListen(
       bloc,
       Stream.fromIterable([
         const LoginState.initial(),
-        const LoginState.success(),
+        const LoginState.codeSent(
+          email: email,
+          password: password,
+          token: token,
+        ),
       ]),
     );
 
@@ -101,6 +113,10 @@ void main() {
       ),
     );
 
-    verify(() => mockScope.replace(const RootRoute())).called(1);
+    verify(
+      () => mockScope.push(
+        any(that: isA<EmailTotpRoute>()),
+      ),
+    ).called(1);
   });
 }

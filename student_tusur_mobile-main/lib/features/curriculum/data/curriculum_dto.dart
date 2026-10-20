@@ -5,7 +5,7 @@ part 'curriculum_dto.freezed.dart';
 part 'curriculum_dto.g.dart';
 
 @freezed
-class CurriculumDto with _$CurriculumDto {
+abstract class CurriculumDto with _$CurriculumDto {
   const factory CurriculumDto({
     @Default('') String url,
     @Default([]) List<CurriculumDisciplineDto> disciplines,

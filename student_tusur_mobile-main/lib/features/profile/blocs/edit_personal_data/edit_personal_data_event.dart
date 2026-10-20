@@ -1,7 +1,7 @@
 part of 'edit_personal_data_bloc.dart';
 
 @freezed
-class EditPersonalDataEvent with _$EditPersonalDataEvent {
+abstract class EditPersonalDataEvent with _$EditPersonalDataEvent {
   const factory EditPersonalDataEvent.updated({
     required int profileId,
     required String text,

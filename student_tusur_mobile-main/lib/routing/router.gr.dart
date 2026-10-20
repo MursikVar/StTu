@@ -1,1296 +1,102 @@
-// **************************************************************************
-// AutoRouteGenerator
-// **************************************************************************
-
+// dart format width=80
 // GENERATED CODE - DO NOT MODIFY BY HAND
 
 // **************************************************************************
-// AutoRouteGenerator
+// AutoRouterGenerator
 // **************************************************************************
-//
+
 // ignore_for_file: type=lint
+// coverage:ignore-file
 
 part of 'router.dart';
 
-class _$AppRouter extends RootStackRouter {
-  _$AppRouter({
-    GlobalKey<NavigatorState>? navigatorKey,
-    required this.authenticationGuard,
-  }) : super(navigatorKey);
-
-  final AuthenticationGuard authenticationGuard;
-
-  @override
-  final Map<String, PageFactory> pagesMap = {
-    RootRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const RootPage(),
-      );
-    },
-    MediaViewRoute.name: (routeData) {
-      final args = routeData.argsAs<MediaViewRouteArgs>();
-      return CustomPage<dynamic>(
-        routeData: routeData,
-        child: MediaViewPage(
-          key: args.key,
-          images: args.images,
-          index: args.index,
-        ),
-        customRouteBuilder: AppRouter.mediaRoute,
-        opaque: false,
-        barrierDismissible: false,
-        barrierColor: 0,
-      );
-    },
-    LoginRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const LoginPage(),
-      );
-    },
-    RecoverPasswordRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const RecoverPasswordPage(),
-      );
-    },
-    RecoverAccessInfoRoute.name: (routeData) {
-      final args = routeData.argsAs<RecoverAccessInfoRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: RecoverAccessInfoPage(
-          key: args.key,
-          email: args.email,
-        ),
-      );
-    },
-    RecoverEmailRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const RecoverEmailPage(),
-      );
-    },
-    NewPasswordRoute.name: (routeData) {
-      final args = routeData.argsAs<NewPasswordRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: NewPasswordPage(
-          key: args.key,
-          recoveryLink: args.recoveryLink,
-        ),
-      );
-    },
-    EmailTotpRoute.name: (routeData) {
-      final args = routeData.argsAs<EmailTotpRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: EmailTotpPage(
-          key: args.key,
-          email: args.email,
-          password: args.password,
-        ),
-      );
-    },
-    AddCompetencesRoute.name: (routeData) {
-      final args = routeData.argsAs<AddCompetencesRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: AddCompetencesPage(
-          key: args.key,
-          available: args.available,
-          selected: args.selected,
-          onSaved: args.onSaved,
-        ),
-      );
-    },
-    ReviewDetailsRoute.name: (routeData) {
-      final args = routeData.argsAs<ReviewDetailsRouteArgs>();
-      return CustomPage<dynamic>(
-        routeData: routeData,
-        child: ReviewDetailsPage(
-          key: args.key,
-          review: args.review,
-          onTapProject: args.onTapProject,
-        ),
-        customRouteBuilder: AppRouter.bottomSheetDraggable,
-        opaque: true,
-        barrierDismissible: false,
-      );
-    },
-    SubjectInfoRoute.name: (routeData) {
-      final args = routeData.argsAs<SubjectInfoRouteArgs>();
-      return CustomPage<dynamic>(
-        routeData: routeData,
-        child: SubjectInfoPage(
-          key: args.key,
-          entry: args.entry,
-          date: args.date,
-          interval: args.interval,
-          onTapLecturer: args.onTapLecturer,
-        ),
-        customRouteBuilder: AppRouter.bottomSheetDraggableShrink,
-        opaque: true,
-        barrierDismissible: false,
-      );
-    },
-    AddReportRoute.name: (routeData) {
-      final args = routeData.argsAs<AddReportRouteArgs>();
-      return CustomPage<dynamic>(
-        routeData: routeData,
-        child: AddReportPage(
-          key: args.key,
-          available: args.available,
-          onSaved: args.onSaved,
-          selectedReport: args.selectedReport,
-          selectedProject: args.selectedProject,
-        ),
-        customRouteBuilder: AppRouter.bottomSheetDraggableShrink,
-        opaque: true,
-        barrierDismissible: false,
-      );
-    },
-    ApplicationFormRoute.name: (routeData) {
-      final args = routeData.argsAs<ApplicationFormRouteArgs>();
-      return CustomPage<dynamic>(
-        routeData: routeData,
-        child: ApplicationFormPage(
-          key: args.key,
-          availableRoles: args.availableRoles,
-          onSubmitted: args.onSubmitted,
-        ),
-        customRouteBuilder: AppRouter.bottomSheetDraggableShrink,
-        opaque: true,
-        barrierDismissible: false,
-      );
-    },
-    ShowcaseRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const ShowcasePage(),
-      );
-    },
-    MainRouter.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const EmptyRouterPage(),
-      );
-    },
-    ScheduleRouter.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const EmptyRouterPage(),
-      );
-    },
-    MarketplaceRouter.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const EmptyRouterPage(),
-      );
-    },
-    ProfileRouter.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const EmptyRouterPage(),
-      );
-    },
-    MainRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const MainPage(),
-      );
-    },
-    EventsRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const EventsPage(),
-      );
-    },
-    EventDetailsRoute.name: (routeData) {
-      final args = routeData.argsAs<EventDetailsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: EventDetailsPage(
-          key: args.key,
-          id: args.id,
-        ),
-      );
-    },
-    NewsRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const NewsPage(),
-      );
-    },
-    NewsDetailsRoute.name: (routeData) {
-      final args = routeData.argsAs<NewsDetailsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: NewsDetailsPage(
-          key: args.key,
-          id: args.id,
-        ),
-      );
-    },
-    MediaRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const MediaPage(),
-      );
-    },
-    MediaDetailsRoute.name: (routeData) {
-      final args = routeData.argsAs<MediaDetailsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: MediaDetailsPage(
-          key: args.key,
-          id: args.id,
-          category: args.category,
-        ),
-      );
-    },
-    NotificationsRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const NotificationsPage(),
-      );
-    },
-    ContactsRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const ContactsPage(),
-      );
-    },
-    DepartmentRoute.name: (routeData) {
-      final args = routeData.argsAs<DepartmentRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: DepartmentPage(
-          key: args.key,
-          departmentId: args.departmentId,
-        ),
-      );
-    },
-    UnitsRoute.name: (routeData) {
-      final args = routeData.argsAs<UnitsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: UnitsPage(
-          key: args.key,
-          units: args.units,
-        ),
-      );
-    },
-    UnitDetailsRoute.name: (routeData) {
-      final args = routeData.argsAs<UnitDetailsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: UnitDetailsPage(
-          key: args.key,
-          unitId: args.unitId,
-        ),
-      );
-    },
-    EmployeesRoute.name: (routeData) {
-      final args = routeData.argsAs<EmployeesRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: EmployeesPage(
-          key: args.key,
-          employees: args.employees,
-        ),
-      );
-    },
-    PersonRoute.name: (routeData) {
-      final args = routeData.argsAs<PersonRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: PersonPage(
-          key: args.key,
-          id: args.id,
-        ),
-      );
-    },
-    PersonScheduleRoute.name: (routeData) {
-      final args = routeData.argsAs<PersonScheduleRouteArgs>(
-          orElse: () => const PersonScheduleRouteArgs());
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: SchedulePage(
-          key: args.key,
-          lecturer: args.lecturer,
-        ),
-      );
-    },
-    PersonSubjectsRoute.name: (routeData) {
-      final args = routeData.argsAs<PersonSubjectsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: PersonSubjectsPage(
-          key: args.key,
-          subjects: args.subjects,
-        ),
-      );
-    },
-    PersonPositionsRoute.name: (routeData) {
-      final args = routeData.argsAs<PersonPositionsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: PersonPositionsPage(
-          key: args.key,
-          positions: args.positions,
-        ),
-      );
-    },
-    PersonBiographyRoute.name: (routeData) {
-      final args = routeData.argsAs<PersonBiographyRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: PersonBiographyPage(
-          key: args.key,
-          biography: args.biography,
-        ),
-      );
-    },
-    PersonPublicationsRoute.name: (routeData) {
-      final args = routeData.argsAs<PersonPublicationsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: PersonPublicationsPage(
-          key: args.key,
-          publications: args.publications,
-        ),
-      );
-    },
-    CompanyDetailsRoute.name: (routeData) {
-      final args = routeData.argsAs<CompanyDetailsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: CompanyDetailsPage(
-          key: args.key,
-          id: args.id,
-        ),
-      );
-    },
-    ProjectsRoute.name: (routeData) {
-      final args = routeData.argsAs<ProjectsRouteArgs>(
-          orElse: () => const ProjectsRouteArgs());
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: ProjectsPage(
-          key: args.key,
-          companyId: args.companyId,
-          companyTitle: args.companyTitle,
-        ),
-      );
-    },
-    ProjectDetailsRoute.name: (routeData) {
-      final pathParams = routeData.inheritedPathParams;
-      final args = routeData.argsAs<ProjectDetailsRouteArgs>(
-          orElse: () =>
-              ProjectDetailsRouteArgs(id: pathParams.getString('id')));
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: ProjectDetailsPage(
-          key: args.key,
-          id: args.id,
-        ),
-      );
-    },
-    PublicProfileRoute.name: (routeData) {
-      final args = routeData.argsAs<PublicProfileRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: PublicProfilePage(
-          key: args.key,
-          id: args.id,
-        ),
-      );
-    },
-    TeamRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const TeamPage(),
-      );
-    },
-    ScheduleRoute.name: (routeData) {
-      final args = routeData.argsAs<ScheduleRouteArgs>(
-          orElse: () => const ScheduleRouteArgs());
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: SchedulePage(
-          key: args.key,
-          lecturer: args.lecturer,
-        ),
-      );
-    },
-    MarketplaceRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const MarketplacePage(),
-      );
-    },
-    CompaniesRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const CompaniesPage(),
-      );
-    },
-    ApplicationsRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const ApplicationsPage(),
-      );
-    },
-    ApplicationDetailsRoute.name: (routeData) {
-      final args = routeData.argsAs<ApplicationDetailsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: ApplicationDetailsPage(
-          key: args.key,
-          id: args.id,
-        ),
-      );
-    },
-    InvitationsRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const InvitationsPage(),
-      );
-    },
-    InvitationDetailsRoute.name: (routeData) {
-      final args = routeData.argsAs<InvitationDetailsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: InvitationDetailsPage(
-          key: args.key,
-          id: args.id,
-        ),
-      );
-    },
-    MyProjectsRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const MyProjectsPage(),
-      );
-    },
-    ReportsRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const ReportsPage(),
-      );
-    },
-    ReviewsRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const ReviewsPage(),
-      );
-    },
-    ProfileRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const ProfilePage(),
-      );
-    },
-    CurriculumRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const CurriculumPage(),
-      );
-    },
-    SubjectRoute.name: (routeData) {
-      final args = routeData.argsAs<SubjectRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: SubjectPage(
-          key: args.key,
-          id: args.id,
-        ),
-      );
-    },
-    LiteratureListRoute.name: (routeData) {
-      final args = routeData.argsAs<LiteratureListRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: LiteratureListPage(
-          key: args.key,
-          literature: args.literature,
-        ),
-      );
-    },
-    LiteratureRoute.name: (routeData) {
-      final args = routeData.argsAs<LiteratureRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: LiteraturePage(
-          key: args.key,
-          item: args.item,
-        ),
-      );
-    },
-    SubjectGradeRoute.name: (routeData) {
-      final args = routeData.argsAs<SubjectGradeRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: SubjectGradePage(
-          key: args.key,
-          grades: args.grades,
-        ),
-      );
-    },
-    SubjectSizeRoute.name: (routeData) {
-      final args = routeData.argsAs<SubjectSizeRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: SubjectSizePage(
-          key: args.key,
-          rangeOfWork: args.rangeOfWork,
-        ),
-      );
-    },
-    SubjectCompetenciesRoute.name: (routeData) {
-      final args = routeData.argsAs<SubjectCompetenciesRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: SubjectCompetenciesPage(
-          key: args.key,
-          competencies: args.competencies,
-        ),
-      );
-    },
-    AcademicPerformanceRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const AcademicPerformancePage(),
-      );
-    },
-    AcademicPerformanceChartRoute.name: (routeData) {
-      final args = routeData.argsAs<AcademicPerformanceChartRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: AcademicPerformanceChartPage(
-          key: args.key,
-          averageGrade: args.averageGrade,
-        ),
-      );
-    },
-    AttendanceRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const AttendancePage(),
-      );
-    },
-    MyCompetenciesRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const MyCompetenciesPage(),
-      );
-    },
-    PersonalDataRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const PersonalDataPage(),
-      );
-    },
-    EditPersonalDataRoute.name: (routeData) {
-      final args = routeData.argsAs<EditPersonalDataRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: EditPersonalDataPage(
-          key: args.key,
-          info: args.info,
-          onSave: args.onSave,
-        ),
-      );
-    },
-    MyProfilePublicRoute.name: (routeData) {
-      final args = routeData.argsAs<MyProfilePublicRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: PublicProfilePage(
-          key: args.key,
-          id: args.id,
-        ),
-      );
-    },
-    PortfolioRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const PortfolioPage(),
-      );
-    },
-    SettingsRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const SettingsPage(),
-      );
-    },
-    AccountRoute.name: (routeData) {
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: const AccountPage(),
-      );
-    },
-    ChangePasswordRoute.name: (routeData) {
-      return CustomPage<dynamic>(
-        routeData: routeData,
-        child: const ChangePasswordPage(),
-        customRouteBuilder: AppRouter.bottomSheet,
-        opaque: true,
-        barrierDismissible: false,
-      );
-    },
-    ChangeEmailRoute.name: (routeData) {
-      return CustomPage<dynamic>(
-        routeData: routeData,
-        child: const ChangeEmailPage(),
-        customRouteBuilder: AppRouter.bottomSheet,
-        opaque: true,
-        barrierDismissible: false,
-      );
-    },
-    NotificationSettingsRoute.name: (routeData) {
-      final args = routeData.argsAs<NotificationSettingsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: NotificationSettingsPage(
-          key: args.key,
-          bloc: args.bloc,
-        ),
-      );
-    },
-    ReviewsSettingsRoute.name: (routeData) {
-      final args = routeData.argsAs<ReviewsSettingsRouteArgs>();
-      return AdaptivePage<dynamic>(
-        routeData: routeData,
-        child: ReviewsSettingsPage(
-          key: args.key,
-          bloc: args.bloc,
-        ),
-      );
-    },
-  };
-
-  @override
-  List<RouteConfig> get routes => [
-        RouteConfig(
-          RootRoute.name,
-          path: '/',
-          guards: [authenticationGuard],
-          children: [
-            RouteConfig(
-              MainRouter.name,
-              path: 'main',
-              parent: RootRoute.name,
-              children: [
-                RouteConfig(
-                  MainRoute.name,
-                  path: '',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  EventsRoute.name,
-                  path: 'events',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  EventDetailsRoute.name,
-                  path: 'event/:id',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  NewsRoute.name,
-                  path: 'news',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  NewsDetailsRoute.name,
-                  path: 'news/:id',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  MediaRoute.name,
-                  path: 'media',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  MediaDetailsRoute.name,
-                  path: 'media/:id',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  NotificationsRoute.name,
-                  path: 'notifications',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  ContactsRoute.name,
-                  path: 'contacts',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  DepartmentRoute.name,
-                  path: 'contacts/department/:id',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  UnitsRoute.name,
-                  path: 'contacts/units',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  UnitDetailsRoute.name,
-                  path: 'contacts/units/:id',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  EmployeesRoute.name,
-                  path: 'contacts/employees',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  PersonRoute.name,
-                  path: 'contacts/employees/:personId',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  PersonScheduleRoute.name,
-                  path: 'contacts/employees/:id/schedule',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  PersonSubjectsRoute.name,
-                  path: 'contacts/employees/:id/subjects',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  PersonPositionsRoute.name,
-                  path: 'contacts/employees/:id/positions',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  PersonBiographyRoute.name,
-                  path: 'contacts/employees/:id/biography',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  PersonPublicationsRoute.name,
-                  path: 'contacts/employees/:id/publications',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  CompanyDetailsRoute.name,
-                  path: 'companies/:id',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  ProjectsRoute.name,
-                  path: 'projects',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  ProjectDetailsRoute.name,
-                  path: 'projects/:id',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  PublicProfileRoute.name,
-                  path: 'user/:id',
-                  parent: MainRouter.name,
-                ),
-                RouteConfig(
-                  TeamRoute.name,
-                  path: 'team/:id',
-                  parent: MainRouter.name,
-                ),
-              ],
-            ),
-            RouteConfig(
-              ScheduleRouter.name,
-              path: 'schedule',
-              parent: RootRoute.name,
-              children: [
-                RouteConfig(
-                  ScheduleRoute.name,
-                  path: '',
-                  parent: ScheduleRouter.name,
-                ),
-                RouteConfig(
-                  ProjectDetailsRoute.name,
-                  path: 'projects/:id',
-                  parent: ScheduleRouter.name,
-                ),
-              ],
-            ),
-            RouteConfig(
-              MarketplaceRouter.name,
-              path: 'marketplace',
-              parent: RootRoute.name,
-              children: [
-                RouteConfig(
-                  MarketplaceRoute.name,
-                  path: '',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  CompaniesRoute.name,
-                  path: 'companies',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  ApplicationsRoute.name,
-                  path: 'applications',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  ApplicationDetailsRoute.name,
-                  path: 'applications/:id',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  InvitationsRoute.name,
-                  path: 'invitations',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  InvitationDetailsRoute.name,
-                  path: 'invitations/:id',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  MyProjectsRoute.name,
-                  path: 'my_projects',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  ReportsRoute.name,
-                  path: 'reports',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  ReviewsRoute.name,
-                  path: 'reviews',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  CompanyDetailsRoute.name,
-                  path: 'companies/:id',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  ProjectsRoute.name,
-                  path: 'projects',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  ProjectDetailsRoute.name,
-                  path: 'projects/:id',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  PublicProfileRoute.name,
-                  path: 'user/:id',
-                  parent: MarketplaceRouter.name,
-                ),
-                RouteConfig(
-                  TeamRoute.name,
-                  path: 'team/:id',
-                  parent: MarketplaceRouter.name,
-                ),
-              ],
-            ),
-            RouteConfig(
-              ProfileRouter.name,
-              path: 'profile',
-              parent: RootRoute.name,
-              children: [
-                RouteConfig(
-                  ProfileRoute.name,
-                  path: '',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  CurriculumRoute.name,
-                  path: 'curriculum',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  SubjectRoute.name,
-                  path: 'curriculum/subject',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  LiteratureListRoute.name,
-                  path: 'curriculum/subject/literature',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  LiteratureRoute.name,
-                  path: 'curriculum/subject/literature/:id',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  SubjectGradeRoute.name,
-                  path: 'curriculum/subject/grade',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  SubjectSizeRoute.name,
-                  path: 'curriculum/subject/size',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  SubjectCompetenciesRoute.name,
-                  path: 'curriculum/subject/competencies',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  AcademicPerformanceRoute.name,
-                  path: 'academic_performance',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  AcademicPerformanceChartRoute.name,
-                  path: 'academic_performance/chart',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  AttendanceRoute.name,
-                  path: 'attendance',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  MyCompetenciesRoute.name,
-                  path: 'competencies',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  PersonalDataRoute.name,
-                  path: 'personal_data',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  EditPersonalDataRoute.name,
-                  path: 'personal_data/edit',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  MyProfilePublicRoute.name,
-                  path: 'personal_data/public',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  PortfolioRoute.name,
-                  path: 'portfolio',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  SettingsRoute.name,
-                  path: 'settings',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  AccountRoute.name,
-                  path: 'settings/account',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  ChangePasswordRoute.name,
-                  path: 'settings/account/password',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  ChangeEmailRoute.name,
-                  path: 'settings/account/email',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  NotificationSettingsRoute.name,
-                  path: 'settings/notifications',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  ReviewsSettingsRoute.name,
-                  path: 'settings/reviews',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  CompanyDetailsRoute.name,
-                  path: 'companies/:id',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  ProjectsRoute.name,
-                  path: 'projects',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  ProjectDetailsRoute.name,
-                  path: 'projects/:id',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  PublicProfileRoute.name,
-                  path: 'user/:id',
-                  parent: ProfileRouter.name,
-                ),
-                RouteConfig(
-                  TeamRoute.name,
-                  path: 'team/:id',
-                  parent: ProfileRouter.name,
-                ),
-              ],
-            ),
-          ],
-        ),
-        RouteConfig(
-          MediaViewRoute.name,
-          path: 'media/:id/view',
-        ),
-        RouteConfig(
-          LoginRoute.name,
-          path: '/auth',
-        ),
-        RouteConfig(
-          RecoverPasswordRoute.name,
-          path: '/recover/password',
-        ),
-        RouteConfig(
-          RecoverAccessInfoRoute.name,
-          path: '/recover/info',
-        ),
-        RouteConfig(
-          RecoverEmailRoute.name,
-          path: '/recover/email',
-        ),
-        RouteConfig(
-          NewPasswordRoute.name,
-          path: '/recover/password/new',
-        ),
-        RouteConfig(
-          EmailTotpRoute.name,
-          path: '/auth/email-totp',
-        ),
-        RouteConfig(
-          AddCompetencesRoute.name,
-          path: 'competencies/add',
-        ),
-        RouteConfig(
-          ReviewDetailsRoute.name,
-          path: '/review',
-        ),
-        RouteConfig(
-          SubjectInfoRoute.name,
-          path: '/subject/:id',
-        ),
-        RouteConfig(
-          AddReportRoute.name,
-          path: '/reports/add',
-        ),
-        RouteConfig(
-          ApplicationFormRoute.name,
-          path: '/applications/add',
-        ),
-        RouteConfig(
-          ShowcaseRoute.name,
-          path: '/showcase-page',
-        ),
-      ];
-}
-
 /// generated route for
-/// [RootPage]
-class RootRoute extends PageRouteInfo<void> {
-  const RootRoute({List<PageRouteInfo>? children})
-      : super(
-          RootRoute.name,
-          path: '/',
-          initialChildren: children,
-        );
-
-  static const String name = 'RootRoute';
-}
-
-/// generated route for
-/// [MediaViewPage]
-class MediaViewRoute extends PageRouteInfo<MediaViewRouteArgs> {
-  MediaViewRoute({
+/// [AcademicPerformanceChartPage]
+class AcademicPerformanceChartRoute
+    extends PageRouteInfo<AcademicPerformanceChartRouteArgs> {
+  AcademicPerformanceChartRoute({
     Key? key,
-    required List<String> images,
-    required int index,
+    required String averageGrade,
+    List<PageRouteInfo>? children,
   }) : super(
-          MediaViewRoute.name,
-          path: 'media/:id/view',
-          args: MediaViewRouteArgs(
-            key: key,
-            images: images,
-            index: index,
-          ),
-        );
+         AcademicPerformanceChartRoute.name,
+         args: AcademicPerformanceChartRouteArgs(
+           key: key,
+           averageGrade: averageGrade,
+         ),
+         initialChildren: children,
+       );
 
-  static const String name = 'MediaViewRoute';
+  static const String name = 'AcademicPerformanceChartRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<AcademicPerformanceChartRouteArgs>();
+      return AcademicPerformanceChartPage(
+        key: args.key,
+        averageGrade: args.averageGrade,
+      );
+    },
+  );
 }
 
-class MediaViewRouteArgs {
-  const MediaViewRouteArgs({
+class AcademicPerformanceChartRouteArgs {
+  const AcademicPerformanceChartRouteArgs({
     this.key,
-    required this.images,
-    required this.index,
+    required this.averageGrade,
   });
 
   final Key? key;
 
-  final List<String> images;
-
-  final int index;
+  final String averageGrade;
 
   @override
   String toString() {
-    return 'MediaViewRouteArgs{key: $key, images: $images, index: $index}';
+    return 'AcademicPerformanceChartRouteArgs{key: $key, averageGrade: $averageGrade}';
   }
-}
-
-/// generated route for
-/// [LoginPage]
-class LoginRoute extends PageRouteInfo<void> {
-  const LoginRoute()
-      : super(
-          LoginRoute.name,
-          path: '/auth',
-        );
-
-  static const String name = 'LoginRoute';
-}
-
-/// generated route for
-/// [RecoverPasswordPage]
-class RecoverPasswordRoute extends PageRouteInfo<void> {
-  const RecoverPasswordRoute()
-      : super(
-          RecoverPasswordRoute.name,
-          path: '/recover/password',
-        );
-
-  static const String name = 'RecoverPasswordRoute';
-}
-
-/// generated route for
-/// [RecoverAccessInfoPage]
-class RecoverAccessInfoRoute extends PageRouteInfo<RecoverAccessInfoRouteArgs> {
-  RecoverAccessInfoRoute({
-    Key? key,
-    required String email,
-  }) : super(
-          RecoverAccessInfoRoute.name,
-          path: '/recover/info',
-          args: RecoverAccessInfoRouteArgs(
-            key: key,
-            email: email,
-          ),
-        );
-
-  static const String name = 'RecoverAccessInfoRoute';
-}
-
-class RecoverAccessInfoRouteArgs {
-  const RecoverAccessInfoRouteArgs({
-    this.key,
-    required this.email,
-  });
-
-  final Key? key;
-
-  final String email;
 
   @override
-  String toString() {
-    return 'RecoverAccessInfoRouteArgs{key: $key, email: $email}';
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! AcademicPerformanceChartRouteArgs) return false;
+    return key == other.key && averageGrade == other.averageGrade;
   }
-}
-
-/// generated route for
-/// [RecoverEmailPage]
-class RecoverEmailRoute extends PageRouteInfo<void> {
-  const RecoverEmailRoute()
-      : super(
-          RecoverEmailRoute.name,
-          path: '/recover/email',
-        );
-
-  static const String name = 'RecoverEmailRoute';
-}
-
-/// generated route for
-/// [NewPasswordPage]
-class NewPasswordRoute extends PageRouteInfo<NewPasswordRouteArgs> {
-  NewPasswordRoute({
-    Key? key,
-    required String recoveryLink,
-  }) : super(
-          NewPasswordRoute.name,
-          path: '/recover/password/new',
-          args: NewPasswordRouteArgs(
-            key: key,
-            recoveryLink: recoveryLink,
-          ),
-        );
-
-  static const String name = 'NewPasswordRoute';
-}
-
-class NewPasswordRouteArgs {
-  const NewPasswordRouteArgs({
-    this.key,
-    required this.recoveryLink,
-  });
-
-  final Key? key;
-
-  final String recoveryLink;
 
   @override
-  String toString() {
-    return 'NewPasswordRouteArgs{key: $key, recoveryLink: $recoveryLink}';
-  }
+  int get hashCode => key.hashCode ^ averageGrade.hashCode;
 }
 
 /// generated route for
-/// [EmailTotpPage]
-class EmailTotpRoute extends PageRouteInfo<EmailTotpRouteArgs> {
-  EmailTotpRoute({
-    Key? key,
-    required String email,
-    required String password,
-  }) : super(
-          EmailTotpRoute.name,
-          path: '/auth/email-totp',
-          args: EmailTotpRouteArgs(
-            key: key,
-            email: email,
-            password: password,
-          ),
-        );
+/// [AcademicPerformancePage]
+class AcademicPerformanceRoute extends PageRouteInfo<void> {
+  const AcademicPerformanceRoute({List<PageRouteInfo>? children})
+    : super(AcademicPerformanceRoute.name, initialChildren: children);
 
-  static const String name = 'EmailTotpRoute';
+  static const String name = 'AcademicPerformanceRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const AcademicPerformancePage();
+    },
+  );
 }
 
-class EmailTotpRouteArgs {
-  const EmailTotpRouteArgs({
-    this.key,
-    required this.email,
-    required this.password,
-  });
+/// generated route for
+/// [AccountPage]
+class AccountRoute extends PageRouteInfo<void> {
+  const AccountRoute({List<PageRouteInfo>? children})
+    : super(AccountRoute.name, initialChildren: children);
 
-  final Key? key;
+  static const String name = 'AccountRoute';
 
-  final String email;
-
-  final String password;
-
-  @override
-  String toString() {
-    return 'EmailTotpRouteArgs{key: $key, email: $email, password: $password}';
-  }
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const AccountPage();
+    },
+  );
 }
 
 /// generated route for
@@ -1301,18 +107,32 @@ class AddCompetencesRoute extends PageRouteInfo<AddCompetencesRouteArgs> {
     required CompetenciesResultModel available,
     required CompetenciesResultModel selected,
     required void Function(CompetenciesResultModel) onSaved,
+    List<PageRouteInfo>? children,
   }) : super(
-          AddCompetencesRoute.name,
-          path: 'competencies/add',
-          args: AddCompetencesRouteArgs(
-            key: key,
-            available: available,
-            selected: selected,
-            onSaved: onSaved,
-          ),
-        );
+         AddCompetencesRoute.name,
+         args: AddCompetencesRouteArgs(
+           key: key,
+           available: available,
+           selected: selected,
+           onSaved: onSaved,
+         ),
+         initialChildren: children,
+       );
 
   static const String name = 'AddCompetencesRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<AddCompetencesRouteArgs>();
+      return AddCompetencesPage(
+        key: args.key,
+        available: args.available,
+        selected: args.selected,
+        onSaved: args.onSaved,
+      );
+    },
+  );
 }
 
 class AddCompetencesRouteArgs {
@@ -1335,94 +155,18 @@ class AddCompetencesRouteArgs {
   String toString() {
     return 'AddCompetencesRouteArgs{key: $key, available: $available, selected: $selected, onSaved: $onSaved}';
   }
-}
-
-/// generated route for
-/// [ReviewDetailsPage]
-class ReviewDetailsRoute extends PageRouteInfo<ReviewDetailsRouteArgs> {
-  ReviewDetailsRoute({
-    Key? key,
-    required ReviewModel review,
-    required void Function() onTapProject,
-  }) : super(
-          ReviewDetailsRoute.name,
-          path: '/review',
-          args: ReviewDetailsRouteArgs(
-            key: key,
-            review: review,
-            onTapProject: onTapProject,
-          ),
-        );
-
-  static const String name = 'ReviewDetailsRoute';
-}
-
-class ReviewDetailsRouteArgs {
-  const ReviewDetailsRouteArgs({
-    this.key,
-    required this.review,
-    required this.onTapProject,
-  });
-
-  final Key? key;
-
-  final ReviewModel review;
-
-  final void Function() onTapProject;
 
   @override
-  String toString() {
-    return 'ReviewDetailsRouteArgs{key: $key, review: $review, onTapProject: $onTapProject}';
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! AddCompetencesRouteArgs) return false;
+    return key == other.key &&
+        available == other.available &&
+        selected == other.selected;
   }
-}
-
-/// generated route for
-/// [SubjectInfoPage]
-class SubjectInfoRoute extends PageRouteInfo<SubjectInfoRouteArgs> {
-  SubjectInfoRoute({
-    Key? key,
-    required ClassEntry entry,
-    required DateTime date,
-    required TimeInterval interval,
-    required void Function(Lecturer) onTapLecturer,
-  }) : super(
-          SubjectInfoRoute.name,
-          path: '/subject/:id',
-          args: SubjectInfoRouteArgs(
-            key: key,
-            entry: entry,
-            date: date,
-            interval: interval,
-            onTapLecturer: onTapLecturer,
-          ),
-        );
-
-  static const String name = 'SubjectInfoRoute';
-}
-
-class SubjectInfoRouteArgs {
-  const SubjectInfoRouteArgs({
-    this.key,
-    required this.entry,
-    required this.date,
-    required this.interval,
-    required this.onTapLecturer,
-  });
-
-  final Key? key;
-
-  final ClassEntry entry;
-
-  final DateTime date;
-
-  final TimeInterval interval;
-
-  final void Function(Lecturer) onTapLecturer;
 
   @override
-  String toString() {
-    return 'SubjectInfoRouteArgs{key: $key, entry: $entry, date: $date, interval: $interval, onTapLecturer: $onTapLecturer}';
-  }
+  int get hashCode => key.hashCode ^ available.hashCode ^ selected.hashCode;
 }
 
 /// generated route for
@@ -1434,19 +178,34 @@ class AddReportRoute extends PageRouteInfo<AddReportRouteArgs> {
     required void Function(ReportModel) onSaved,
     ReportModel? selectedReport,
     ReportProjectModel? selectedProject,
+    List<PageRouteInfo>? children,
   }) : super(
-          AddReportRoute.name,
-          path: '/reports/add',
-          args: AddReportRouteArgs(
-            key: key,
-            available: available,
-            onSaved: onSaved,
-            selectedReport: selectedReport,
-            selectedProject: selectedProject,
-          ),
-        );
+         AddReportRoute.name,
+         args: AddReportRouteArgs(
+           key: key,
+           available: available,
+           onSaved: onSaved,
+           selectedReport: selectedReport,
+           selectedProject: selectedProject,
+         ),
+         initialChildren: children,
+       );
 
   static const String name = 'AddReportRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<AddReportRouteArgs>();
+      return AddReportPage(
+        key: args.key,
+        available: args.available,
+        onSaved: args.onSaved,
+        selectedReport: args.selectedReport,
+        selectedProject: args.selectedProject,
+      );
+    },
+  );
 }
 
 class AddReportRouteArgs {
@@ -1472,6 +231,74 @@ class AddReportRouteArgs {
   String toString() {
     return 'AddReportRouteArgs{key: $key, available: $available, onSaved: $onSaved, selectedReport: $selectedReport, selectedProject: $selectedProject}';
   }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! AddReportRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<ReportProjectModel>().equals(
+          available,
+          other.available,
+        ) &&
+        selectedReport == other.selectedReport &&
+        selectedProject == other.selectedProject;
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^
+      const ListEquality<ReportProjectModel>().hash(available) ^
+      selectedReport.hashCode ^
+      selectedProject.hashCode;
+}
+
+/// generated route for
+/// [ApplicationDetailsPage]
+class ApplicationDetailsRoute
+    extends PageRouteInfo<ApplicationDetailsRouteArgs> {
+  ApplicationDetailsRoute({
+    Key? key,
+    required String id,
+    List<PageRouteInfo>? children,
+  }) : super(
+         ApplicationDetailsRoute.name,
+         args: ApplicationDetailsRouteArgs(key: key, id: id),
+         initialChildren: children,
+       );
+
+  static const String name = 'ApplicationDetailsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<ApplicationDetailsRouteArgs>();
+      return ApplicationDetailsPage(key: args.key, id: args.id);
+    },
+  );
+}
+
+class ApplicationDetailsRouteArgs {
+  const ApplicationDetailsRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final String id;
+
+  @override
+  String toString() {
+    return 'ApplicationDetailsRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! ApplicationDetailsRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
 }
 
 /// generated route for
@@ -1481,17 +308,30 @@ class ApplicationFormRoute extends PageRouteInfo<ApplicationFormRouteArgs> {
     Key? key,
     required List<ProjectRoleModel> availableRoles,
     required void Function() onSubmitted,
+    List<PageRouteInfo>? children,
   }) : super(
-          ApplicationFormRoute.name,
-          path: '/applications/add',
-          args: ApplicationFormRouteArgs(
-            key: key,
-            availableRoles: availableRoles,
-            onSubmitted: onSubmitted,
-          ),
-        );
+         ApplicationFormRoute.name,
+         args: ApplicationFormRouteArgs(
+           key: key,
+           availableRoles: availableRoles,
+           onSubmitted: onSubmitted,
+         ),
+         initialChildren: children,
+       );
 
   static const String name = 'ApplicationFormRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<ApplicationFormRouteArgs>();
+      return ApplicationFormPage(
+        key: args.key,
+        availableRoles: args.availableRoles,
+        onSubmitted: args.onSubmitted,
+      );
+    },
+  );
 }
 
 class ApplicationFormRouteArgs {
@@ -1511,590 +351,102 @@ class ApplicationFormRouteArgs {
   String toString() {
     return 'ApplicationFormRouteArgs{key: $key, availableRoles: $availableRoles, onSubmitted: $onSubmitted}';
   }
-}
-
-/// generated route for
-/// [ShowcasePage]
-class ShowcaseRoute extends PageRouteInfo<void> {
-  const ShowcaseRoute()
-      : super(
-          ShowcaseRoute.name,
-          path: '/showcase-page',
-        );
-
-  static const String name = 'ShowcaseRoute';
-}
-
-/// generated route for
-/// [EmptyRouterPage]
-class MainRouter extends PageRouteInfo<void> {
-  const MainRouter({List<PageRouteInfo>? children})
-      : super(
-          MainRouter.name,
-          path: 'main',
-          initialChildren: children,
-        );
-
-  static const String name = 'MainRouter';
-}
-
-/// generated route for
-/// [EmptyRouterPage]
-class ScheduleRouter extends PageRouteInfo<void> {
-  const ScheduleRouter({List<PageRouteInfo>? children})
-      : super(
-          ScheduleRouter.name,
-          path: 'schedule',
-          initialChildren: children,
-        );
-
-  static const String name = 'ScheduleRouter';
-}
-
-/// generated route for
-/// [EmptyRouterPage]
-class MarketplaceRouter extends PageRouteInfo<void> {
-  const MarketplaceRouter({List<PageRouteInfo>? children})
-      : super(
-          MarketplaceRouter.name,
-          path: 'marketplace',
-          initialChildren: children,
-        );
-
-  static const String name = 'MarketplaceRouter';
-}
-
-/// generated route for
-/// [EmptyRouterPage]
-class ProfileRouter extends PageRouteInfo<void> {
-  const ProfileRouter({List<PageRouteInfo>? children})
-      : super(
-          ProfileRouter.name,
-          path: 'profile',
-          initialChildren: children,
-        );
-
-  static const String name = 'ProfileRouter';
-}
-
-/// generated route for
-/// [MainPage]
-class MainRoute extends PageRouteInfo<void> {
-  const MainRoute()
-      : super(
-          MainRoute.name,
-          path: '',
-        );
-
-  static const String name = 'MainRoute';
-}
-
-/// generated route for
-/// [EventsPage]
-class EventsRoute extends PageRouteInfo<void> {
-  const EventsRoute()
-      : super(
-          EventsRoute.name,
-          path: 'events',
-        );
-
-  static const String name = 'EventsRoute';
-}
-
-/// generated route for
-/// [EventDetailsPage]
-class EventDetailsRoute extends PageRouteInfo<EventDetailsRouteArgs> {
-  EventDetailsRoute({
-    Key? key,
-    required String id,
-  }) : super(
-          EventDetailsRoute.name,
-          path: 'event/:id',
-          args: EventDetailsRouteArgs(
-            key: key,
-            id: id,
-          ),
-        );
-
-  static const String name = 'EventDetailsRoute';
-}
-
-class EventDetailsRouteArgs {
-  const EventDetailsRouteArgs({
-    this.key,
-    required this.id,
-  });
-
-  final Key? key;
-
-  final String id;
 
   @override
-  String toString() {
-    return 'EventDetailsRouteArgs{key: $key, id: $id}';
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! ApplicationFormRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<ProjectRoleModel>().equals(
+          availableRoles,
+          other.availableRoles,
+        );
   }
-}
-
-/// generated route for
-/// [NewsPage]
-class NewsRoute extends PageRouteInfo<void> {
-  const NewsRoute()
-      : super(
-          NewsRoute.name,
-          path: 'news',
-        );
-
-  static const String name = 'NewsRoute';
-}
-
-/// generated route for
-/// [NewsDetailsPage]
-class NewsDetailsRoute extends PageRouteInfo<NewsDetailsRouteArgs> {
-  NewsDetailsRoute({
-    Key? key,
-    required String id,
-  }) : super(
-          NewsDetailsRoute.name,
-          path: 'news/:id',
-          args: NewsDetailsRouteArgs(
-            key: key,
-            id: id,
-          ),
-        );
-
-  static const String name = 'NewsDetailsRoute';
-}
-
-class NewsDetailsRouteArgs {
-  const NewsDetailsRouteArgs({
-    this.key,
-    required this.id,
-  });
-
-  final Key? key;
-
-  final String id;
 
   @override
-  String toString() {
-    return 'NewsDetailsRouteArgs{key: $key, id: $id}';
-  }
+  int get hashCode =>
+      key.hashCode ^
+      const ListEquality<ProjectRoleModel>().hash(availableRoles);
 }
 
 /// generated route for
-/// [MediaPage]
-class MediaRoute extends PageRouteInfo<void> {
-  const MediaRoute()
-      : super(
-          MediaRoute.name,
-          path: 'media',
-        );
+/// [ApplicationsPage]
+class ApplicationsRoute extends PageRouteInfo<void> {
+  const ApplicationsRoute({List<PageRouteInfo>? children})
+    : super(ApplicationsRoute.name, initialChildren: children);
 
-  static const String name = 'MediaRoute';
+  static const String name = 'ApplicationsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const ApplicationsPage();
+    },
+  );
 }
 
 /// generated route for
-/// [MediaDetailsPage]
-class MediaDetailsRoute extends PageRouteInfo<MediaDetailsRouteArgs> {
-  MediaDetailsRoute({
-    Key? key,
-    required String id,
-    required MediaCategory category,
-  }) : super(
-          MediaDetailsRoute.name,
-          path: 'media/:id',
-          args: MediaDetailsRouteArgs(
-            key: key,
-            id: id,
-            category: category,
-          ),
-        );
+/// [AttendancePage]
+class AttendanceRoute extends PageRouteInfo<void> {
+  const AttendanceRoute({List<PageRouteInfo>? children})
+    : super(AttendanceRoute.name, initialChildren: children);
 
-  static const String name = 'MediaDetailsRoute';
-}
+  static const String name = 'AttendanceRoute';
 
-class MediaDetailsRouteArgs {
-  const MediaDetailsRouteArgs({
-    this.key,
-    required this.id,
-    required this.category,
-  });
-
-  final Key? key;
-
-  final String id;
-
-  final MediaCategory category;
-
-  @override
-  String toString() {
-    return 'MediaDetailsRouteArgs{key: $key, id: $id, category: $category}';
-  }
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const AttendancePage();
+    },
+  );
 }
 
 /// generated route for
-/// [NotificationsPage]
-class NotificationsRoute extends PageRouteInfo<void> {
-  const NotificationsRoute()
-      : super(
-          NotificationsRoute.name,
-          path: 'notifications',
-        );
+/// [ChangeEmailPage]
+class ChangeEmailRoute extends PageRouteInfo<void> {
+  const ChangeEmailRoute({List<PageRouteInfo>? children})
+    : super(ChangeEmailRoute.name, initialChildren: children);
 
-  static const String name = 'NotificationsRoute';
+  static const String name = 'ChangeEmailRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const ChangeEmailPage();
+    },
+  );
 }
 
 /// generated route for
-/// [ContactsPage]
-class ContactsRoute extends PageRouteInfo<void> {
-  const ContactsRoute()
-      : super(
-          ContactsRoute.name,
-          path: 'contacts',
-        );
+/// [ChangePasswordPage]
+class ChangePasswordRoute extends PageRouteInfo<void> {
+  const ChangePasswordRoute({List<PageRouteInfo>? children})
+    : super(ChangePasswordRoute.name, initialChildren: children);
 
-  static const String name = 'ContactsRoute';
+  static const String name = 'ChangePasswordRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const ChangePasswordPage();
+    },
+  );
 }
 
 /// generated route for
-/// [DepartmentPage]
-class DepartmentRoute extends PageRouteInfo<DepartmentRouteArgs> {
-  DepartmentRoute({
-    Key? key,
-    required String departmentId,
-  }) : super(
-          DepartmentRoute.name,
-          path: 'contacts/department/:id',
-          args: DepartmentRouteArgs(
-            key: key,
-            departmentId: departmentId,
-          ),
-        );
+/// [CompaniesPage]
+class CompaniesRoute extends PageRouteInfo<void> {
+  const CompaniesRoute({List<PageRouteInfo>? children})
+    : super(CompaniesRoute.name, initialChildren: children);
 
-  static const String name = 'DepartmentRoute';
-}
+  static const String name = 'CompaniesRoute';
 
-class DepartmentRouteArgs {
-  const DepartmentRouteArgs({
-    this.key,
-    required this.departmentId,
-  });
-
-  final Key? key;
-
-  final String departmentId;
-
-  @override
-  String toString() {
-    return 'DepartmentRouteArgs{key: $key, departmentId: $departmentId}';
-  }
-}
-
-/// generated route for
-/// [UnitsPage]
-class UnitsRoute extends PageRouteInfo<UnitsRouteArgs> {
-  UnitsRoute({
-    Key? key,
-    required List<DepartmentModel> units,
-  }) : super(
-          UnitsRoute.name,
-          path: 'contacts/units',
-          args: UnitsRouteArgs(
-            key: key,
-            units: units,
-          ),
-        );
-
-  static const String name = 'UnitsRoute';
-}
-
-class UnitsRouteArgs {
-  const UnitsRouteArgs({
-    this.key,
-    required this.units,
-  });
-
-  final Key? key;
-
-  final List<DepartmentModel> units;
-
-  @override
-  String toString() {
-    return 'UnitsRouteArgs{key: $key, units: $units}';
-  }
-}
-
-/// generated route for
-/// [UnitDetailsPage]
-class UnitDetailsRoute extends PageRouteInfo<UnitDetailsRouteArgs> {
-  UnitDetailsRoute({
-    Key? key,
-    required String unitId,
-  }) : super(
-          UnitDetailsRoute.name,
-          path: 'contacts/units/:id',
-          args: UnitDetailsRouteArgs(
-            key: key,
-            unitId: unitId,
-          ),
-        );
-
-  static const String name = 'UnitDetailsRoute';
-}
-
-class UnitDetailsRouteArgs {
-  const UnitDetailsRouteArgs({
-    this.key,
-    required this.unitId,
-  });
-
-  final Key? key;
-
-  final String unitId;
-
-  @override
-  String toString() {
-    return 'UnitDetailsRouteArgs{key: $key, unitId: $unitId}';
-  }
-}
-
-/// generated route for
-/// [EmployeesPage]
-class EmployeesRoute extends PageRouteInfo<EmployeesRouteArgs> {
-  EmployeesRoute({
-    Key? key,
-    required List<EmployeeModel> employees,
-  }) : super(
-          EmployeesRoute.name,
-          path: 'contacts/employees',
-          args: EmployeesRouteArgs(
-            key: key,
-            employees: employees,
-          ),
-        );
-
-  static const String name = 'EmployeesRoute';
-}
-
-class EmployeesRouteArgs {
-  const EmployeesRouteArgs({
-    this.key,
-    required this.employees,
-  });
-
-  final Key? key;
-
-  final List<EmployeeModel> employees;
-
-  @override
-  String toString() {
-    return 'EmployeesRouteArgs{key: $key, employees: $employees}';
-  }
-}
-
-/// generated route for
-/// [PersonPage]
-class PersonRoute extends PageRouteInfo<PersonRouteArgs> {
-  PersonRoute({
-    Key? key,
-    required String id,
-  }) : super(
-          PersonRoute.name,
-          path: 'contacts/employees/:personId',
-          args: PersonRouteArgs(
-            key: key,
-            id: id,
-          ),
-        );
-
-  static const String name = 'PersonRoute';
-}
-
-class PersonRouteArgs {
-  const PersonRouteArgs({
-    this.key,
-    required this.id,
-  });
-
-  final Key? key;
-
-  final String id;
-
-  @override
-  String toString() {
-    return 'PersonRouteArgs{key: $key, id: $id}';
-  }
-}
-
-/// generated route for
-/// [SchedulePage]
-class PersonScheduleRoute extends PageRouteInfo<PersonScheduleRouteArgs> {
-  PersonScheduleRoute({
-    Key? key,
-    String? lecturer,
-  }) : super(
-          PersonScheduleRoute.name,
-          path: 'contacts/employees/:id/schedule',
-          args: PersonScheduleRouteArgs(
-            key: key,
-            lecturer: lecturer,
-          ),
-        );
-
-  static const String name = 'PersonScheduleRoute';
-}
-
-class PersonScheduleRouteArgs {
-  const PersonScheduleRouteArgs({
-    this.key,
-    this.lecturer,
-  });
-
-  final Key? key;
-
-  final String? lecturer;
-
-  @override
-  String toString() {
-    return 'PersonScheduleRouteArgs{key: $key, lecturer: $lecturer}';
-  }
-}
-
-/// generated route for
-/// [PersonSubjectsPage]
-class PersonSubjectsRoute extends PageRouteInfo<PersonSubjectsRouteArgs> {
-  PersonSubjectsRoute({
-    Key? key,
-    required List<String> subjects,
-  }) : super(
-          PersonSubjectsRoute.name,
-          path: 'contacts/employees/:id/subjects',
-          args: PersonSubjectsRouteArgs(
-            key: key,
-            subjects: subjects,
-          ),
-        );
-
-  static const String name = 'PersonSubjectsRoute';
-}
-
-class PersonSubjectsRouteArgs {
-  const PersonSubjectsRouteArgs({
-    this.key,
-    required this.subjects,
-  });
-
-  final Key? key;
-
-  final List<String> subjects;
-
-  @override
-  String toString() {
-    return 'PersonSubjectsRouteArgs{key: $key, subjects: $subjects}';
-  }
-}
-
-/// generated route for
-/// [PersonPositionsPage]
-class PersonPositionsRoute extends PageRouteInfo<PersonPositionsRouteArgs> {
-  PersonPositionsRoute({
-    Key? key,
-    required List<PositionModel> positions,
-  }) : super(
-          PersonPositionsRoute.name,
-          path: 'contacts/employees/:id/positions',
-          args: PersonPositionsRouteArgs(
-            key: key,
-            positions: positions,
-          ),
-        );
-
-  static const String name = 'PersonPositionsRoute';
-}
-
-class PersonPositionsRouteArgs {
-  const PersonPositionsRouteArgs({
-    this.key,
-    required this.positions,
-  });
-
-  final Key? key;
-
-  final List<PositionModel> positions;
-
-  @override
-  String toString() {
-    return 'PersonPositionsRouteArgs{key: $key, positions: $positions}';
-  }
-}
-
-/// generated route for
-/// [PersonBiographyPage]
-class PersonBiographyRoute extends PageRouteInfo<PersonBiographyRouteArgs> {
-  PersonBiographyRoute({
-    Key? key,
-    required String biography,
-  }) : super(
-          PersonBiographyRoute.name,
-          path: 'contacts/employees/:id/biography',
-          args: PersonBiographyRouteArgs(
-            key: key,
-            biography: biography,
-          ),
-        );
-
-  static const String name = 'PersonBiographyRoute';
-}
-
-class PersonBiographyRouteArgs {
-  const PersonBiographyRouteArgs({
-    this.key,
-    required this.biography,
-  });
-
-  final Key? key;
-
-  final String biography;
-
-  @override
-  String toString() {
-    return 'PersonBiographyRouteArgs{key: $key, biography: $biography}';
-  }
-}
-
-/// generated route for
-/// [PersonPublicationsPage]
-class PersonPublicationsRoute
-    extends PageRouteInfo<PersonPublicationsRouteArgs> {
-  PersonPublicationsRoute({
-    Key? key,
-    required List<PublicationModel> publications,
-  }) : super(
-          PersonPublicationsRoute.name,
-          path: 'contacts/employees/:id/publications',
-          args: PersonPublicationsRouteArgs(
-            key: key,
-            publications: publications,
-          ),
-        );
-
-  static const String name = 'PersonPublicationsRoute';
-}
-
-class PersonPublicationsRouteArgs {
-  const PersonPublicationsRouteArgs({
-    this.key,
-    required this.publications,
-  });
-
-  final Key? key;
-
-  final List<PublicationModel> publications;
-
-  @override
-  String toString() {
-    return 'PersonPublicationsRouteArgs{key: $key, publications: $publications}';
-  }
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const CompaniesPage();
+    },
+  );
 }
 
 /// generated route for
@@ -2103,23 +455,26 @@ class CompanyDetailsRoute extends PageRouteInfo<CompanyDetailsRouteArgs> {
   CompanyDetailsRoute({
     Key? key,
     required String id,
+    List<PageRouteInfo>? children,
   }) : super(
-          CompanyDetailsRoute.name,
-          path: 'companies/:id',
-          args: CompanyDetailsRouteArgs(
-            key: key,
-            id: id,
-          ),
-        );
+         CompanyDetailsRoute.name,
+         args: CompanyDetailsRouteArgs(key: key, id: id),
+         initialChildren: children,
+       );
 
   static const String name = 'CompanyDetailsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<CompanyDetailsRouteArgs>();
+      return CompanyDetailsPage(key: args.key, id: args.id);
+    },
+  );
 }
 
 class CompanyDetailsRouteArgs {
-  const CompanyDetailsRouteArgs({
-    this.key,
-    required this.id,
-  });
+  const CompanyDetailsRouteArgs({this.key, required this.id});
 
   final Key? key;
 
@@ -2129,625 +484,95 @@ class CompanyDetailsRouteArgs {
   String toString() {
     return 'CompanyDetailsRouteArgs{key: $key, id: $id}';
   }
-}
-
-/// generated route for
-/// [ProjectsPage]
-class ProjectsRoute extends PageRouteInfo<ProjectsRouteArgs> {
-  ProjectsRoute({
-    Key? key,
-    String? companyId,
-    String? companyTitle,
-  }) : super(
-          ProjectsRoute.name,
-          path: 'projects',
-          args: ProjectsRouteArgs(
-            key: key,
-            companyId: companyId,
-            companyTitle: companyTitle,
-          ),
-        );
-
-  static const String name = 'ProjectsRoute';
-}
-
-class ProjectsRouteArgs {
-  const ProjectsRouteArgs({
-    this.key,
-    this.companyId,
-    this.companyTitle,
-  });
-
-  final Key? key;
-
-  final String? companyId;
-
-  final String? companyTitle;
 
   @override
-  String toString() {
-    return 'ProjectsRouteArgs{key: $key, companyId: $companyId, companyTitle: $companyTitle}';
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! CompanyDetailsRouteArgs) return false;
+    return key == other.key && id == other.id;
   }
-}
-
-/// generated route for
-/// [ProjectDetailsPage]
-class ProjectDetailsRoute extends PageRouteInfo<ProjectDetailsRouteArgs> {
-  ProjectDetailsRoute({
-    Key? key,
-    required String id,
-  }) : super(
-          ProjectDetailsRoute.name,
-          path: 'projects/:id',
-          args: ProjectDetailsRouteArgs(
-            key: key,
-            id: id,
-          ),
-          rawPathParams: {'id': id},
-        );
-
-  static const String name = 'ProjectDetailsRoute';
-}
-
-class ProjectDetailsRouteArgs {
-  const ProjectDetailsRouteArgs({
-    this.key,
-    required this.id,
-  });
-
-  final Key? key;
-
-  final String id;
 
   @override
-  String toString() {
-    return 'ProjectDetailsRouteArgs{key: $key, id: $id}';
-  }
+  int get hashCode => key.hashCode ^ id.hashCode;
 }
 
 /// generated route for
-/// [PublicProfilePage]
-class PublicProfileRoute extends PageRouteInfo<PublicProfileRouteArgs> {
-  PublicProfileRoute({
-    Key? key,
-    required int id,
-  }) : super(
-          PublicProfileRoute.name,
-          path: 'user/:id',
-          args: PublicProfileRouteArgs(
-            key: key,
-            id: id,
-          ),
-        );
+/// [ContactsPage]
+class ContactsRoute extends PageRouteInfo<void> {
+  const ContactsRoute({List<PageRouteInfo>? children})
+    : super(ContactsRoute.name, initialChildren: children);
 
-  static const String name = 'PublicProfileRoute';
-}
+  static const String name = 'ContactsRoute';
 
-class PublicProfileRouteArgs {
-  const PublicProfileRouteArgs({
-    this.key,
-    required this.id,
-  });
-
-  final Key? key;
-
-  final int id;
-
-  @override
-  String toString() {
-    return 'PublicProfileRouteArgs{key: $key, id: $id}';
-  }
-}
-
-/// generated route for
-/// [TeamPage]
-class TeamRoute extends PageRouteInfo<void> {
-  const TeamRoute()
-      : super(
-          TeamRoute.name,
-          path: 'team/:id',
-        );
-
-  static const String name = 'TeamRoute';
-}
-
-/// generated route for
-/// [SchedulePage]
-class ScheduleRoute extends PageRouteInfo<ScheduleRouteArgs> {
-  ScheduleRoute({
-    Key? key,
-    String? lecturer,
-  }) : super(
-          ScheduleRoute.name,
-          path: '',
-          args: ScheduleRouteArgs(
-            key: key,
-            lecturer: lecturer,
-          ),
-        );
-
-  static const String name = 'ScheduleRoute';
-}
-
-class ScheduleRouteArgs {
-  const ScheduleRouteArgs({
-    this.key,
-    this.lecturer,
-  });
-
-  final Key? key;
-
-  final String? lecturer;
-
-  @override
-  String toString() {
-    return 'ScheduleRouteArgs{key: $key, lecturer: $lecturer}';
-  }
-}
-
-/// generated route for
-/// [MarketplacePage]
-class MarketplaceRoute extends PageRouteInfo<void> {
-  const MarketplaceRoute()
-      : super(
-          MarketplaceRoute.name,
-          path: '',
-        );
-
-  static const String name = 'MarketplaceRoute';
-}
-
-/// generated route for
-/// [CompaniesPage]
-class CompaniesRoute extends PageRouteInfo<void> {
-  const CompaniesRoute()
-      : super(
-          CompaniesRoute.name,
-          path: 'companies',
-        );
-
-  static const String name = 'CompaniesRoute';
-}
-
-/// generated route for
-/// [ApplicationsPage]
-class ApplicationsRoute extends PageRouteInfo<void> {
-  const ApplicationsRoute()
-      : super(
-          ApplicationsRoute.name,
-          path: 'applications',
-        );
-
-  static const String name = 'ApplicationsRoute';
-}
-
-/// generated route for
-/// [ApplicationDetailsPage]
-class ApplicationDetailsRoute
-    extends PageRouteInfo<ApplicationDetailsRouteArgs> {
-  ApplicationDetailsRoute({
-    Key? key,
-    required String id,
-  }) : super(
-          ApplicationDetailsRoute.name,
-          path: 'applications/:id',
-          args: ApplicationDetailsRouteArgs(
-            key: key,
-            id: id,
-          ),
-        );
-
-  static const String name = 'ApplicationDetailsRoute';
-}
-
-class ApplicationDetailsRouteArgs {
-  const ApplicationDetailsRouteArgs({
-    this.key,
-    required this.id,
-  });
-
-  final Key? key;
-
-  final String id;
-
-  @override
-  String toString() {
-    return 'ApplicationDetailsRouteArgs{key: $key, id: $id}';
-  }
-}
-
-/// generated route for
-/// [InvitationsPage]
-class InvitationsRoute extends PageRouteInfo<void> {
-  const InvitationsRoute()
-      : super(
-          InvitationsRoute.name,
-          path: 'invitations',
-        );
-
-  static const String name = 'InvitationsRoute';
-}
-
-/// generated route for
-/// [InvitationDetailsPage]
-class InvitationDetailsRoute extends PageRouteInfo<InvitationDetailsRouteArgs> {
-  InvitationDetailsRoute({
-    Key? key,
-    required String id,
-  }) : super(
-          InvitationDetailsRoute.name,
-          path: 'invitations/:id',
-          args: InvitationDetailsRouteArgs(
-            key: key,
-            id: id,
-          ),
-        );
-
-  static const String name = 'InvitationDetailsRoute';
-}
-
-class InvitationDetailsRouteArgs {
-  const InvitationDetailsRouteArgs({
-    this.key,
-    required this.id,
-  });
-
-  final Key? key;
-
-  final String id;
-
-  @override
-  String toString() {
-    return 'InvitationDetailsRouteArgs{key: $key, id: $id}';
-  }
-}
-
-/// generated route for
-/// [MyProjectsPage]
-class MyProjectsRoute extends PageRouteInfo<void> {
-  const MyProjectsRoute()
-      : super(
-          MyProjectsRoute.name,
-          path: 'my_projects',
-        );
-
-  static const String name = 'MyProjectsRoute';
-}
-
-/// generated route for
-/// [ReportsPage]
-class ReportsRoute extends PageRouteInfo<void> {
-  const ReportsRoute()
-      : super(
-          ReportsRoute.name,
-          path: 'reports',
-        );
-
-  static const String name = 'ReportsRoute';
-}
-
-/// generated route for
-/// [ReviewsPage]
-class ReviewsRoute extends PageRouteInfo<void> {
-  const ReviewsRoute()
-      : super(
-          ReviewsRoute.name,
-          path: 'reviews',
-        );
-
-  static const String name = 'ReviewsRoute';
-}
-
-/// generated route for
-/// [ProfilePage]
-class ProfileRoute extends PageRouteInfo<void> {
-  const ProfileRoute()
-      : super(
-          ProfileRoute.name,
-          path: '',
-        );
-
-  static const String name = 'ProfileRoute';
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const ContactsPage();
+    },
+  );
 }
 
 /// generated route for
 /// [CurriculumPage]
 class CurriculumRoute extends PageRouteInfo<void> {
-  const CurriculumRoute()
-      : super(
-          CurriculumRoute.name,
-          path: 'curriculum',
-        );
+  const CurriculumRoute({List<PageRouteInfo>? children})
+    : super(CurriculumRoute.name, initialChildren: children);
 
   static const String name = 'CurriculumRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const CurriculumPage();
+    },
+  );
 }
 
 /// generated route for
-/// [SubjectPage]
-class SubjectRoute extends PageRouteInfo<SubjectRouteArgs> {
-  SubjectRoute({
+/// [DepartmentPage]
+class DepartmentRoute extends PageRouteInfo<DepartmentRouteArgs> {
+  DepartmentRoute({
     Key? key,
-    required String id,
+    required String departmentId,
+    List<PageRouteInfo>? children,
   }) : super(
-          SubjectRoute.name,
-          path: 'curriculum/subject',
-          args: SubjectRouteArgs(
-            key: key,
-            id: id,
-          ),
-        );
+         DepartmentRoute.name,
+         args: DepartmentRouteArgs(key: key, departmentId: departmentId),
+         initialChildren: children,
+       );
 
-  static const String name = 'SubjectRoute';
+  static const String name = 'DepartmentRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<DepartmentRouteArgs>();
+      return DepartmentPage(key: args.key, departmentId: args.departmentId);
+    },
+  );
 }
 
-class SubjectRouteArgs {
-  const SubjectRouteArgs({
-    this.key,
-    required this.id,
-  });
+class DepartmentRouteArgs {
+  const DepartmentRouteArgs({this.key, required this.departmentId});
 
   final Key? key;
 
-  final String id;
+  final String departmentId;
 
   @override
   String toString() {
-    return 'SubjectRouteArgs{key: $key, id: $id}';
+    return 'DepartmentRouteArgs{key: $key, departmentId: $departmentId}';
   }
-}
-
-/// generated route for
-/// [LiteratureListPage]
-class LiteratureListRoute extends PageRouteInfo<LiteratureListRouteArgs> {
-  LiteratureListRoute({
-    Key? key,
-    required LiteratureListModel literature,
-  }) : super(
-          LiteratureListRoute.name,
-          path: 'curriculum/subject/literature',
-          args: LiteratureListRouteArgs(
-            key: key,
-            literature: literature,
-          ),
-        );
-
-  static const String name = 'LiteratureListRoute';
-}
-
-class LiteratureListRouteArgs {
-  const LiteratureListRouteArgs({
-    this.key,
-    required this.literature,
-  });
-
-  final Key? key;
-
-  final LiteratureListModel literature;
 
   @override
-  String toString() {
-    return 'LiteratureListRouteArgs{key: $key, literature: $literature}';
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! DepartmentRouteArgs) return false;
+    return key == other.key && departmentId == other.departmentId;
   }
-}
-
-/// generated route for
-/// [LiteraturePage]
-class LiteratureRoute extends PageRouteInfo<LiteratureRouteArgs> {
-  LiteratureRoute({
-    Key? key,
-    required LiteratureModel item,
-  }) : super(
-          LiteratureRoute.name,
-          path: 'curriculum/subject/literature/:id',
-          args: LiteratureRouteArgs(
-            key: key,
-            item: item,
-          ),
-        );
-
-  static const String name = 'LiteratureRoute';
-}
-
-class LiteratureRouteArgs {
-  const LiteratureRouteArgs({
-    this.key,
-    required this.item,
-  });
-
-  final Key? key;
-
-  final LiteratureModel item;
 
   @override
-  String toString() {
-    return 'LiteratureRouteArgs{key: $key, item: $item}';
-  }
-}
-
-/// generated route for
-/// [SubjectGradePage]
-class SubjectGradeRoute extends PageRouteInfo<SubjectGradeRouteArgs> {
-  SubjectGradeRoute({
-    Key? key,
-    required List<SubjectGradeModel> grades,
-  }) : super(
-          SubjectGradeRoute.name,
-          path: 'curriculum/subject/grade',
-          args: SubjectGradeRouteArgs(
-            key: key,
-            grades: grades,
-          ),
-        );
-
-  static const String name = 'SubjectGradeRoute';
-}
-
-class SubjectGradeRouteArgs {
-  const SubjectGradeRouteArgs({
-    this.key,
-    required this.grades,
-  });
-
-  final Key? key;
-
-  final List<SubjectGradeModel> grades;
-
-  @override
-  String toString() {
-    return 'SubjectGradeRouteArgs{key: $key, grades: $grades}';
-  }
-}
-
-/// generated route for
-/// [SubjectSizePage]
-class SubjectSizeRoute extends PageRouteInfo<SubjectSizeRouteArgs> {
-  SubjectSizeRoute({
-    Key? key,
-    required List<SubjectRangeOfWorkModel> rangeOfWork,
-  }) : super(
-          SubjectSizeRoute.name,
-          path: 'curriculum/subject/size',
-          args: SubjectSizeRouteArgs(
-            key: key,
-            rangeOfWork: rangeOfWork,
-          ),
-        );
-
-  static const String name = 'SubjectSizeRoute';
-}
-
-class SubjectSizeRouteArgs {
-  const SubjectSizeRouteArgs({
-    this.key,
-    required this.rangeOfWork,
-  });
-
-  final Key? key;
-
-  final List<SubjectRangeOfWorkModel> rangeOfWork;
-
-  @override
-  String toString() {
-    return 'SubjectSizeRouteArgs{key: $key, rangeOfWork: $rangeOfWork}';
-  }
-}
-
-/// generated route for
-/// [SubjectCompetenciesPage]
-class SubjectCompetenciesRoute
-    extends PageRouteInfo<SubjectCompetenciesRouteArgs> {
-  SubjectCompetenciesRoute({
-    Key? key,
-    required List<CompetencyModel> competencies,
-  }) : super(
-          SubjectCompetenciesRoute.name,
-          path: 'curriculum/subject/competencies',
-          args: SubjectCompetenciesRouteArgs(
-            key: key,
-            competencies: competencies,
-          ),
-        );
-
-  static const String name = 'SubjectCompetenciesRoute';
-}
-
-class SubjectCompetenciesRouteArgs {
-  const SubjectCompetenciesRouteArgs({
-    this.key,
-    required this.competencies,
-  });
-
-  final Key? key;
-
-  final List<CompetencyModel> competencies;
-
-  @override
-  String toString() {
-    return 'SubjectCompetenciesRouteArgs{key: $key, competencies: $competencies}';
-  }
-}
-
-/// generated route for
-/// [AcademicPerformancePage]
-class AcademicPerformanceRoute extends PageRouteInfo<void> {
-  const AcademicPerformanceRoute()
-      : super(
-          AcademicPerformanceRoute.name,
-          path: 'academic_performance',
-        );
-
-  static const String name = 'AcademicPerformanceRoute';
-}
-
-/// generated route for
-/// [AcademicPerformanceChartPage]
-class AcademicPerformanceChartRoute
-    extends PageRouteInfo<AcademicPerformanceChartRouteArgs> {
-  AcademicPerformanceChartRoute({
-    Key? key,
-    required String averageGrade,
-  }) : super(
-          AcademicPerformanceChartRoute.name,
-          path: 'academic_performance/chart',
-          args: AcademicPerformanceChartRouteArgs(
-            key: key,
-            averageGrade: averageGrade,
-          ),
-        );
-
-  static const String name = 'AcademicPerformanceChartRoute';
-}
-
-class AcademicPerformanceChartRouteArgs {
-  const AcademicPerformanceChartRouteArgs({
-    this.key,
-    required this.averageGrade,
-  });
-
-  final Key? key;
-
-  final String averageGrade;
-
-  @override
-  String toString() {
-    return 'AcademicPerformanceChartRouteArgs{key: $key, averageGrade: $averageGrade}';
-  }
-}
-
-/// generated route for
-/// [AttendancePage]
-class AttendanceRoute extends PageRouteInfo<void> {
-  const AttendanceRoute()
-      : super(
-          AttendanceRoute.name,
-          path: 'attendance',
-        );
-
-  static const String name = 'AttendanceRoute';
-}
-
-/// generated route for
-/// [MyCompetenciesPage]
-class MyCompetenciesRoute extends PageRouteInfo<void> {
-  const MyCompetenciesRoute()
-      : super(
-          MyCompetenciesRoute.name,
-          path: 'competencies',
-        );
-
-  static const String name = 'MyCompetenciesRoute';
-}
-
-/// generated route for
-/// [PersonalDataPage]
-class PersonalDataRoute extends PageRouteInfo<void> {
-  const PersonalDataRoute()
-      : super(
-          PersonalDataRoute.name,
-          path: 'personal_data',
-        );
-
-  static const String name = 'PersonalDataRoute';
+  int get hashCode => key.hashCode ^ departmentId.hashCode;
 }
 
 /// generated route for
@@ -2757,17 +582,26 @@ class EditPersonalDataRoute extends PageRouteInfo<EditPersonalDataRouteArgs> {
     Key? key,
     required String info,
     required void Function(String) onSave,
+    List<PageRouteInfo>? children,
   }) : super(
-          EditPersonalDataRoute.name,
-          path: 'personal_data/edit',
-          args: EditPersonalDataRouteArgs(
-            key: key,
-            info: info,
-            onSave: onSave,
-          ),
-        );
+         EditPersonalDataRoute.name,
+         args: EditPersonalDataRouteArgs(key: key, info: info, onSave: onSave),
+         initialChildren: children,
+       );
 
   static const String name = 'EditPersonalDataRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<EditPersonalDataRouteArgs>();
+      return EditPersonalDataPage(
+        key: args.key,
+        info: args.info,
+        onSave: args.onSave,
+      );
+    },
+  );
 }
 
 class EditPersonalDataRouteArgs {
@@ -2787,100 +621,666 @@ class EditPersonalDataRouteArgs {
   String toString() {
     return 'EditPersonalDataRouteArgs{key: $key, info: $info, onSave: $onSave}';
   }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! EditPersonalDataRouteArgs) return false;
+    return key == other.key && info == other.info;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ info.hashCode;
 }
 
 /// generated route for
-/// [PublicProfilePage]
-class MyProfilePublicRoute extends PageRouteInfo<MyProfilePublicRouteArgs> {
-  MyProfilePublicRoute({
+/// [EmailTotpPage]
+class EmailTotpRoute extends PageRouteInfo<EmailTotpRouteArgs> {
+  EmailTotpRoute({
     Key? key,
-    required int id,
+    required String email,
+    required String password,
+    required String token,
+    List<PageRouteInfo>? children,
   }) : super(
-          MyProfilePublicRoute.name,
-          path: 'personal_data/public',
-          args: MyProfilePublicRouteArgs(
-            key: key,
-            id: id,
-          ),
-        );
+         EmailTotpRoute.name,
+         args: EmailTotpRouteArgs(
+           key: key,
+           email: email,
+           password: password,
+           token: token,
+         ),
+         initialChildren: children,
+       );
 
-  static const String name = 'MyProfilePublicRoute';
+  static const String name = 'EmailTotpRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<EmailTotpRouteArgs>();
+      return EmailTotpPage(
+        key: args.key,
+        email: args.email,
+        password: args.password,
+        token: args.token,
+      );
+    },
+  );
 }
 
-class MyProfilePublicRouteArgs {
-  const MyProfilePublicRouteArgs({
+class EmailTotpRouteArgs {
+  const EmailTotpRouteArgs({
     this.key,
-    required this.id,
+    required this.email,
+    required this.password,
+    required this.token,
   });
 
   final Key? key;
 
-  final int id;
+  final String email;
+
+  final String password;
+
+  final String token;
 
   @override
   String toString() {
-    return 'MyProfilePublicRouteArgs{key: $key, id: $id}';
+    return 'EmailTotpRouteArgs{key: $key, email: $email, password: $password, token: $token}';
   }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! EmailTotpRouteArgs) return false;
+    return key == other.key &&
+        email == other.email &&
+        password == other.password &&
+        token == other.token;
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^ email.hashCode ^ password.hashCode ^ token.hashCode;
 }
 
 /// generated route for
-/// [PortfolioPage]
-class PortfolioRoute extends PageRouteInfo<void> {
-  const PortfolioRoute()
-      : super(
-          PortfolioRoute.name,
-          path: 'portfolio',
-        );
+/// [EmployeesPage]
+class EmployeesRoute extends PageRouteInfo<EmployeesRouteArgs> {
+  EmployeesRoute({
+    Key? key,
+    required List<EmployeeModel> employees,
+    List<PageRouteInfo>? children,
+  }) : super(
+         EmployeesRoute.name,
+         args: EmployeesRouteArgs(key: key, employees: employees),
+         initialChildren: children,
+       );
 
-  static const String name = 'PortfolioRoute';
+  static const String name = 'EmployeesRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<EmployeesRouteArgs>();
+      return EmployeesPage(key: args.key, employees: args.employees);
+    },
+  );
+}
+
+class EmployeesRouteArgs {
+  const EmployeesRouteArgs({this.key, required this.employees});
+
+  final Key? key;
+
+  final List<EmployeeModel> employees;
+
+  @override
+  String toString() {
+    return 'EmployeesRouteArgs{key: $key, employees: $employees}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! EmployeesRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<EmployeeModel>().equals(employees, other.employees);
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^ const ListEquality<EmployeeModel>().hash(employees);
 }
 
 /// generated route for
-/// [SettingsPage]
-class SettingsRoute extends PageRouteInfo<void> {
-  const SettingsRoute()
-      : super(
-          SettingsRoute.name,
-          path: 'settings',
-        );
+/// [EventDetailsPage]
+class EventDetailsRoute extends PageRouteInfo<EventDetailsRouteArgs> {
+  EventDetailsRoute({
+    Key? key,
+    required String id,
+    List<PageRouteInfo>? children,
+  }) : super(
+         EventDetailsRoute.name,
+         args: EventDetailsRouteArgs(key: key, id: id),
+         initialChildren: children,
+       );
 
-  static const String name = 'SettingsRoute';
+  static const String name = 'EventDetailsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<EventDetailsRouteArgs>();
+      return EventDetailsPage(key: args.key, id: args.id);
+    },
+  );
+}
+
+class EventDetailsRouteArgs {
+  const EventDetailsRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final String id;
+
+  @override
+  String toString() {
+    return 'EventDetailsRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! EventDetailsRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
 }
 
 /// generated route for
-/// [AccountPage]
-class AccountRoute extends PageRouteInfo<void> {
-  const AccountRoute()
-      : super(
-          AccountRoute.name,
-          path: 'settings/account',
-        );
+/// [EventsPage]
+class EventsRoute extends PageRouteInfo<void> {
+  const EventsRoute({List<PageRouteInfo>? children})
+    : super(EventsRoute.name, initialChildren: children);
 
-  static const String name = 'AccountRoute';
+  static const String name = 'EventsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const EventsPage();
+    },
+  );
 }
 
 /// generated route for
-/// [ChangePasswordPage]
-class ChangePasswordRoute extends PageRouteInfo<void> {
-  const ChangePasswordRoute()
-      : super(
-          ChangePasswordRoute.name,
-          path: 'settings/account/password',
-        );
+/// [InvitationDetailsPage]
+class InvitationDetailsRoute extends PageRouteInfo<InvitationDetailsRouteArgs> {
+  InvitationDetailsRoute({
+    Key? key,
+    required String id,
+    List<PageRouteInfo>? children,
+  }) : super(
+         InvitationDetailsRoute.name,
+         args: InvitationDetailsRouteArgs(key: key, id: id),
+         initialChildren: children,
+       );
 
-  static const String name = 'ChangePasswordRoute';
+  static const String name = 'InvitationDetailsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<InvitationDetailsRouteArgs>();
+      return InvitationDetailsPage(key: args.key, id: args.id);
+    },
+  );
+}
+
+class InvitationDetailsRouteArgs {
+  const InvitationDetailsRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final String id;
+
+  @override
+  String toString() {
+    return 'InvitationDetailsRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! InvitationDetailsRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
 }
 
 /// generated route for
-/// [ChangeEmailPage]
-class ChangeEmailRoute extends PageRouteInfo<void> {
-  const ChangeEmailRoute()
-      : super(
-          ChangeEmailRoute.name,
-          path: 'settings/account/email',
-        );
+/// [InvitationsPage]
+class InvitationsRoute extends PageRouteInfo<void> {
+  const InvitationsRoute({List<PageRouteInfo>? children})
+    : super(InvitationsRoute.name, initialChildren: children);
 
-  static const String name = 'ChangeEmailRoute';
+  static const String name = 'InvitationsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const InvitationsPage();
+    },
+  );
+}
+
+/// generated route for
+/// [LiteratureListPage]
+class LiteratureListRoute extends PageRouteInfo<LiteratureListRouteArgs> {
+  LiteratureListRoute({
+    Key? key,
+    required LiteratureListModel literature,
+    List<PageRouteInfo>? children,
+  }) : super(
+         LiteratureListRoute.name,
+         args: LiteratureListRouteArgs(key: key, literature: literature),
+         initialChildren: children,
+       );
+
+  static const String name = 'LiteratureListRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<LiteratureListRouteArgs>();
+      return LiteratureListPage(key: args.key, literature: args.literature);
+    },
+  );
+}
+
+class LiteratureListRouteArgs {
+  const LiteratureListRouteArgs({this.key, required this.literature});
+
+  final Key? key;
+
+  final LiteratureListModel literature;
+
+  @override
+  String toString() {
+    return 'LiteratureListRouteArgs{key: $key, literature: $literature}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! LiteratureListRouteArgs) return false;
+    return key == other.key && literature == other.literature;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ literature.hashCode;
+}
+
+/// generated route for
+/// [LiteraturePage]
+class LiteratureRoute extends PageRouteInfo<LiteratureRouteArgs> {
+  LiteratureRoute({
+    Key? key,
+    required LiteratureModel item,
+    List<PageRouteInfo>? children,
+  }) : super(
+         LiteratureRoute.name,
+         args: LiteratureRouteArgs(key: key, item: item),
+         initialChildren: children,
+       );
+
+  static const String name = 'LiteratureRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<LiteratureRouteArgs>();
+      return LiteraturePage(key: args.key, item: args.item);
+    },
+  );
+}
+
+class LiteratureRouteArgs {
+  const LiteratureRouteArgs({this.key, required this.item});
+
+  final Key? key;
+
+  final LiteratureModel item;
+
+  @override
+  String toString() {
+    return 'LiteratureRouteArgs{key: $key, item: $item}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! LiteratureRouteArgs) return false;
+    return key == other.key && item == other.item;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ item.hashCode;
+}
+
+/// generated route for
+/// [LoginPage]
+class LoginRoute extends PageRouteInfo<void> {
+  const LoginRoute({List<PageRouteInfo>? children})
+    : super(LoginRoute.name, initialChildren: children);
+
+  static const String name = 'LoginRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const LoginPage();
+    },
+  );
+}
+
+/// generated route for
+/// [MainPage]
+class MainRoute extends PageRouteInfo<void> {
+  const MainRoute({List<PageRouteInfo>? children})
+    : super(MainRoute.name, initialChildren: children);
+
+  static const String name = 'MainRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const MainPage();
+    },
+  );
+}
+
+/// generated route for
+/// [MediaDetailsPage]
+class MediaDetailsRoute extends PageRouteInfo<MediaDetailsRouteArgs> {
+  MediaDetailsRoute({
+    Key? key,
+    required String id,
+    required MediaCategory category,
+    List<PageRouteInfo>? children,
+  }) : super(
+         MediaDetailsRoute.name,
+         args: MediaDetailsRouteArgs(key: key, id: id, category: category),
+         initialChildren: children,
+       );
+
+  static const String name = 'MediaDetailsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<MediaDetailsRouteArgs>();
+      return MediaDetailsPage(
+        key: args.key,
+        id: args.id,
+        category: args.category,
+      );
+    },
+  );
+}
+
+class MediaDetailsRouteArgs {
+  const MediaDetailsRouteArgs({
+    this.key,
+    required this.id,
+    required this.category,
+  });
+
+  final Key? key;
+
+  final String id;
+
+  final MediaCategory category;
+
+  @override
+  String toString() {
+    return 'MediaDetailsRouteArgs{key: $key, id: $id, category: $category}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! MediaDetailsRouteArgs) return false;
+    return key == other.key && id == other.id && category == other.category;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode ^ category.hashCode;
+}
+
+/// generated route for
+/// [MediaPage]
+class MediaRoute extends PageRouteInfo<void> {
+  const MediaRoute({List<PageRouteInfo>? children})
+    : super(MediaRoute.name, initialChildren: children);
+
+  static const String name = 'MediaRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const MediaPage();
+    },
+  );
+}
+
+/// generated route for
+/// [MediaViewPage]
+class MediaViewRoute extends PageRouteInfo<MediaViewRouteArgs> {
+  MediaViewRoute({
+    Key? key,
+    required List<String> images,
+    required int index,
+    List<PageRouteInfo>? children,
+  }) : super(
+         MediaViewRoute.name,
+         args: MediaViewRouteArgs(key: key, images: images, index: index),
+         initialChildren: children,
+       );
+
+  static const String name = 'MediaViewRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<MediaViewRouteArgs>();
+      return MediaViewPage(
+        key: args.key,
+        images: args.images,
+        index: args.index,
+      );
+    },
+  );
+}
+
+class MediaViewRouteArgs {
+  const MediaViewRouteArgs({
+    this.key,
+    required this.images,
+    required this.index,
+  });
+
+  final Key? key;
+
+  final List<String> images;
+
+  final int index;
+
+  @override
+  String toString() {
+    return 'MediaViewRouteArgs{key: $key, images: $images, index: $index}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! MediaViewRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<String>().equals(images, other.images) &&
+        index == other.index;
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^ const ListEquality<String>().hash(images) ^ index.hashCode;
+}
+
+/// generated route for
+/// [MyCompetenciesPage]
+class MyCompetenciesRoute extends PageRouteInfo<void> {
+  const MyCompetenciesRoute({List<PageRouteInfo>? children})
+    : super(MyCompetenciesRoute.name, initialChildren: children);
+
+  static const String name = 'MyCompetenciesRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const MyCompetenciesPage();
+    },
+  );
+}
+
+/// generated route for
+/// [MyProjectsPage]
+class MyProjectsRoute extends PageRouteInfo<void> {
+  const MyProjectsRoute({List<PageRouteInfo>? children})
+    : super(MyProjectsRoute.name, initialChildren: children);
+
+  static const String name = 'MyProjectsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const MyProjectsPage();
+    },
+  );
+}
+
+/// generated route for
+/// [NewPasswordPage]
+class NewPasswordRoute extends PageRouteInfo<NewPasswordRouteArgs> {
+  NewPasswordRoute({
+    Key? key,
+    required String recoveryLink,
+    List<PageRouteInfo>? children,
+  }) : super(
+         NewPasswordRoute.name,
+         args: NewPasswordRouteArgs(key: key, recoveryLink: recoveryLink),
+         initialChildren: children,
+       );
+
+  static const String name = 'NewPasswordRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<NewPasswordRouteArgs>();
+      return NewPasswordPage(key: args.key, recoveryLink: args.recoveryLink);
+    },
+  );
+}
+
+class NewPasswordRouteArgs {
+  const NewPasswordRouteArgs({this.key, required this.recoveryLink});
+
+  final Key? key;
+
+  final String recoveryLink;
+
+  @override
+  String toString() {
+    return 'NewPasswordRouteArgs{key: $key, recoveryLink: $recoveryLink}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! NewPasswordRouteArgs) return false;
+    return key == other.key && recoveryLink == other.recoveryLink;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ recoveryLink.hashCode;
+}
+
+/// generated route for
+/// [NewsDetailsPage]
+class NewsDetailsRoute extends PageRouteInfo<NewsDetailsRouteArgs> {
+  NewsDetailsRoute({
+    Key? key,
+    required String id,
+    List<PageRouteInfo>? children,
+  }) : super(
+         NewsDetailsRoute.name,
+         args: NewsDetailsRouteArgs(key: key, id: id),
+         initialChildren: children,
+       );
+
+  static const String name = 'NewsDetailsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<NewsDetailsRouteArgs>();
+      return NewsDetailsPage(key: args.key, id: args.id);
+    },
+  );
+}
+
+class NewsDetailsRouteArgs {
+  const NewsDetailsRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final String id;
+
+  @override
+  String toString() {
+    return 'NewsDetailsRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! NewsDetailsRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
+}
+
+/// generated route for
+/// [NewsPage]
+class NewsRoute extends PageRouteInfo<void> {
+  const NewsRoute({List<PageRouteInfo>? children})
+    : super(NewsRoute.name, initialChildren: children);
+
+  static const String name = 'NewsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const NewsPage();
+    },
+  );
 }
 
 /// generated route for
@@ -2890,23 +1290,26 @@ class NotificationSettingsRoute
   NotificationSettingsRoute({
     Key? key,
     required SettingsBloc bloc,
+    List<PageRouteInfo>? children,
   }) : super(
-          NotificationSettingsRoute.name,
-          path: 'settings/notifications',
-          args: NotificationSettingsRouteArgs(
-            key: key,
-            bloc: bloc,
-          ),
-        );
+         NotificationSettingsRoute.name,
+         args: NotificationSettingsRouteArgs(key: key, bloc: bloc),
+         initialChildren: children,
+       );
 
   static const String name = 'NotificationSettingsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<NotificationSettingsRouteArgs>();
+      return NotificationSettingsPage(key: args.key, bloc: args.bloc);
+    },
+  );
 }
 
 class NotificationSettingsRouteArgs {
-  const NotificationSettingsRouteArgs({
-    this.key,
-    required this.bloc,
-  });
+  const NotificationSettingsRouteArgs({this.key, required this.bloc});
 
   final Key? key;
 
@@ -2916,6 +1319,660 @@ class NotificationSettingsRouteArgs {
   String toString() {
     return 'NotificationSettingsRouteArgs{key: $key, bloc: $bloc}';
   }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! NotificationSettingsRouteArgs) return false;
+    return key == other.key && bloc == other.bloc;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ bloc.hashCode;
+}
+
+/// generated route for
+/// [NotificationsPage]
+class NotificationsRoute extends PageRouteInfo<void> {
+  const NotificationsRoute({List<PageRouteInfo>? children})
+    : super(NotificationsRoute.name, initialChildren: children);
+
+  static const String name = 'NotificationsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const NotificationsPage();
+    },
+  );
+}
+
+/// generated route for
+/// [PersonBiographyPage]
+class PersonBiographyRoute extends PageRouteInfo<PersonBiographyRouteArgs> {
+  PersonBiographyRoute({
+    Key? key,
+    required String biography,
+    List<PageRouteInfo>? children,
+  }) : super(
+         PersonBiographyRoute.name,
+         args: PersonBiographyRouteArgs(key: key, biography: biography),
+         initialChildren: children,
+       );
+
+  static const String name = 'PersonBiographyRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<PersonBiographyRouteArgs>();
+      return PersonBiographyPage(key: args.key, biography: args.biography);
+    },
+  );
+}
+
+class PersonBiographyRouteArgs {
+  const PersonBiographyRouteArgs({this.key, required this.biography});
+
+  final Key? key;
+
+  final String biography;
+
+  @override
+  String toString() {
+    return 'PersonBiographyRouteArgs{key: $key, biography: $biography}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! PersonBiographyRouteArgs) return false;
+    return key == other.key && biography == other.biography;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ biography.hashCode;
+}
+
+/// generated route for
+/// [PersonPage]
+class PersonRoute extends PageRouteInfo<PersonRouteArgs> {
+  PersonRoute({Key? key, required String id, List<PageRouteInfo>? children})
+    : super(
+        PersonRoute.name,
+        args: PersonRouteArgs(key: key, id: id),
+        initialChildren: children,
+      );
+
+  static const String name = 'PersonRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<PersonRouteArgs>();
+      return PersonPage(key: args.key, id: args.id);
+    },
+  );
+}
+
+class PersonRouteArgs {
+  const PersonRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final String id;
+
+  @override
+  String toString() {
+    return 'PersonRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! PersonRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
+}
+
+/// generated route for
+/// [PersonPositionsPage]
+class PersonPositionsRoute extends PageRouteInfo<PersonPositionsRouteArgs> {
+  PersonPositionsRoute({
+    Key? key,
+    required List<PositionModel> positions,
+    List<PageRouteInfo>? children,
+  }) : super(
+         PersonPositionsRoute.name,
+         args: PersonPositionsRouteArgs(key: key, positions: positions),
+         initialChildren: children,
+       );
+
+  static const String name = 'PersonPositionsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<PersonPositionsRouteArgs>();
+      return PersonPositionsPage(key: args.key, positions: args.positions);
+    },
+  );
+}
+
+class PersonPositionsRouteArgs {
+  const PersonPositionsRouteArgs({this.key, required this.positions});
+
+  final Key? key;
+
+  final List<PositionModel> positions;
+
+  @override
+  String toString() {
+    return 'PersonPositionsRouteArgs{key: $key, positions: $positions}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! PersonPositionsRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<PositionModel>().equals(positions, other.positions);
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^ const ListEquality<PositionModel>().hash(positions);
+}
+
+/// generated route for
+/// [PersonPublicationsPage]
+class PersonPublicationsRoute
+    extends PageRouteInfo<PersonPublicationsRouteArgs> {
+  PersonPublicationsRoute({
+    Key? key,
+    required List<PublicationModel> publications,
+    List<PageRouteInfo>? children,
+  }) : super(
+         PersonPublicationsRoute.name,
+         args: PersonPublicationsRouteArgs(
+           key: key,
+           publications: publications,
+         ),
+         initialChildren: children,
+       );
+
+  static const String name = 'PersonPublicationsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<PersonPublicationsRouteArgs>();
+      return PersonPublicationsPage(
+        key: args.key,
+        publications: args.publications,
+      );
+    },
+  );
+}
+
+class PersonPublicationsRouteArgs {
+  const PersonPublicationsRouteArgs({this.key, required this.publications});
+
+  final Key? key;
+
+  final List<PublicationModel> publications;
+
+  @override
+  String toString() {
+    return 'PersonPublicationsRouteArgs{key: $key, publications: $publications}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! PersonPublicationsRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<PublicationModel>().equals(
+          publications,
+          other.publications,
+        );
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^ const ListEquality<PublicationModel>().hash(publications);
+}
+
+/// generated route for
+/// [PersonSubjectsPage]
+class PersonSubjectsRoute extends PageRouteInfo<PersonSubjectsRouteArgs> {
+  PersonSubjectsRoute({
+    Key? key,
+    required List<String> subjects,
+    List<PageRouteInfo>? children,
+  }) : super(
+         PersonSubjectsRoute.name,
+         args: PersonSubjectsRouteArgs(key: key, subjects: subjects),
+         initialChildren: children,
+       );
+
+  static const String name = 'PersonSubjectsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<PersonSubjectsRouteArgs>();
+      return PersonSubjectsPage(key: args.key, subjects: args.subjects);
+    },
+  );
+}
+
+class PersonSubjectsRouteArgs {
+  const PersonSubjectsRouteArgs({this.key, required this.subjects});
+
+  final Key? key;
+
+  final List<String> subjects;
+
+  @override
+  String toString() {
+    return 'PersonSubjectsRouteArgs{key: $key, subjects: $subjects}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! PersonSubjectsRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<String>().equals(subjects, other.subjects);
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^ const ListEquality<String>().hash(subjects);
+}
+
+/// generated route for
+/// [PersonalDataPage]
+class PersonalDataRoute extends PageRouteInfo<void> {
+  const PersonalDataRoute({List<PageRouteInfo>? children})
+    : super(PersonalDataRoute.name, initialChildren: children);
+
+  static const String name = 'PersonalDataRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const PersonalDataPage();
+    },
+  );
+}
+
+/// generated route for
+/// [PortfolioPage]
+class PortfolioRoute extends PageRouteInfo<void> {
+  const PortfolioRoute({List<PageRouteInfo>? children})
+    : super(PortfolioRoute.name, initialChildren: children);
+
+  static const String name = 'PortfolioRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const PortfolioPage();
+    },
+  );
+}
+
+/// generated route for
+/// [ProfilePage]
+class ProfileRoute extends PageRouteInfo<void> {
+  const ProfileRoute({List<PageRouteInfo>? children})
+    : super(ProfileRoute.name, initialChildren: children);
+
+  static const String name = 'ProfileRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const ProfilePage();
+    },
+  );
+}
+
+/// generated route for
+/// [ProjectDetailsPage]
+class ProjectDetailsRoute extends PageRouteInfo<ProjectDetailsRouteArgs> {
+  ProjectDetailsRoute({
+    Key? key,
+    required String id,
+    List<PageRouteInfo>? children,
+  }) : super(
+         ProjectDetailsRoute.name,
+         args: ProjectDetailsRouteArgs(key: key, id: id),
+         rawPathParams: {'id': id},
+         initialChildren: children,
+       );
+
+  static const String name = 'ProjectDetailsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final pathParams = data.inheritedPathParams;
+      final args = data.argsAs<ProjectDetailsRouteArgs>(
+        orElse: () => ProjectDetailsRouteArgs(id: pathParams.getString('id')),
+      );
+      return ProjectDetailsPage(key: args.key, id: args.id);
+    },
+  );
+}
+
+class ProjectDetailsRouteArgs {
+  const ProjectDetailsRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final String id;
+
+  @override
+  String toString() {
+    return 'ProjectDetailsRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! ProjectDetailsRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
+}
+
+/// generated route for
+/// [ProjectsPage]
+class ProjectsRoute extends PageRouteInfo<ProjectsRouteArgs> {
+  ProjectsRoute({
+    Key? key,
+    String? companyId,
+    String? companyTitle,
+    List<PageRouteInfo>? children,
+  }) : super(
+         ProjectsRoute.name,
+         args: ProjectsRouteArgs(
+           key: key,
+           companyId: companyId,
+           companyTitle: companyTitle,
+         ),
+         initialChildren: children,
+       );
+
+  static const String name = 'ProjectsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<ProjectsRouteArgs>(
+        orElse: () => const ProjectsRouteArgs(),
+      );
+      return ProjectsPage(
+        key: args.key,
+        companyId: args.companyId,
+        companyTitle: args.companyTitle,
+      );
+    },
+  );
+}
+
+class ProjectsRouteArgs {
+  const ProjectsRouteArgs({this.key, this.companyId, this.companyTitle});
+
+  final Key? key;
+
+  final String? companyId;
+
+  final String? companyTitle;
+
+  @override
+  String toString() {
+    return 'ProjectsRouteArgs{key: $key, companyId: $companyId, companyTitle: $companyTitle}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! ProjectsRouteArgs) return false;
+    return key == other.key &&
+        companyId == other.companyId &&
+        companyTitle == other.companyTitle;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ companyId.hashCode ^ companyTitle.hashCode;
+}
+
+/// generated route for
+/// [PublicProfilePage]
+class PublicProfileRoute extends PageRouteInfo<PublicProfileRouteArgs> {
+  PublicProfileRoute({Key? key, required int id, List<PageRouteInfo>? children})
+    : super(
+        PublicProfileRoute.name,
+        args: PublicProfileRouteArgs(key: key, id: id),
+        initialChildren: children,
+      );
+
+  static const String name = 'PublicProfileRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<PublicProfileRouteArgs>();
+      return PublicProfilePage(key: args.key, id: args.id);
+    },
+  );
+}
+
+class PublicProfileRouteArgs {
+  const PublicProfileRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final int id;
+
+  @override
+  String toString() {
+    return 'PublicProfileRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! PublicProfileRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
+}
+
+/// generated route for
+/// [RecoverAccessInfoPage]
+class RecoverAccessInfoRoute extends PageRouteInfo<RecoverAccessInfoRouteArgs> {
+  RecoverAccessInfoRoute({
+    Key? key,
+    required String email,
+    List<PageRouteInfo>? children,
+  }) : super(
+         RecoverAccessInfoRoute.name,
+         args: RecoverAccessInfoRouteArgs(key: key, email: email),
+         initialChildren: children,
+       );
+
+  static const String name = 'RecoverAccessInfoRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<RecoverAccessInfoRouteArgs>();
+      return RecoverAccessInfoPage(key: args.key, email: args.email);
+    },
+  );
+}
+
+class RecoverAccessInfoRouteArgs {
+  const RecoverAccessInfoRouteArgs({this.key, required this.email});
+
+  final Key? key;
+
+  final String email;
+
+  @override
+  String toString() {
+    return 'RecoverAccessInfoRouteArgs{key: $key, email: $email}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! RecoverAccessInfoRouteArgs) return false;
+    return key == other.key && email == other.email;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ email.hashCode;
+}
+
+/// generated route for
+/// [RecoverEmailPage]
+class RecoverEmailRoute extends PageRouteInfo<void> {
+  const RecoverEmailRoute({List<PageRouteInfo>? children})
+    : super(RecoverEmailRoute.name, initialChildren: children);
+
+  static const String name = 'RecoverEmailRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const RecoverEmailPage();
+    },
+  );
+}
+
+/// generated route for
+/// [RecoverPasswordPage]
+class RecoverPasswordRoute extends PageRouteInfo<void> {
+  const RecoverPasswordRoute({List<PageRouteInfo>? children})
+    : super(RecoverPasswordRoute.name, initialChildren: children);
+
+  static const String name = 'RecoverPasswordRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const RecoverPasswordPage();
+    },
+  );
+}
+
+/// generated route for
+/// [ReportsPage]
+class ReportsRoute extends PageRouteInfo<void> {
+  const ReportsRoute({List<PageRouteInfo>? children})
+    : super(ReportsRoute.name, initialChildren: children);
+
+  static const String name = 'ReportsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const ReportsPage();
+    },
+  );
+}
+
+/// generated route for
+/// [ReviewDetailsPage]
+class ReviewDetailsRoute extends PageRouteInfo<ReviewDetailsRouteArgs> {
+  ReviewDetailsRoute({
+    Key? key,
+    required ReviewModel review,
+    required VoidCallback onTapProject,
+    List<PageRouteInfo>? children,
+  }) : super(
+         ReviewDetailsRoute.name,
+         args: ReviewDetailsRouteArgs(
+           key: key,
+           review: review,
+           onTapProject: onTapProject,
+         ),
+         initialChildren: children,
+       );
+
+  static const String name = 'ReviewDetailsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<ReviewDetailsRouteArgs>();
+      return ReviewDetailsPage(
+        key: args.key,
+        review: args.review,
+        onTapProject: args.onTapProject,
+      );
+    },
+  );
+}
+
+class ReviewDetailsRouteArgs {
+  const ReviewDetailsRouteArgs({
+    this.key,
+    required this.review,
+    required this.onTapProject,
+  });
+
+  final Key? key;
+
+  final ReviewModel review;
+
+  final VoidCallback onTapProject;
+
+  @override
+  String toString() {
+    return 'ReviewDetailsRouteArgs{key: $key, review: $review, onTapProject: $onTapProject}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! ReviewDetailsRouteArgs) return false;
+    return key == other.key &&
+        review == other.review &&
+        onTapProject == other.onTapProject;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ review.hashCode ^ onTapProject.hashCode;
+}
+
+/// generated route for
+/// [ReviewsPage]
+class ReviewsRoute extends PageRouteInfo<void> {
+  const ReviewsRoute({List<PageRouteInfo>? children})
+    : super(ReviewsRoute.name, initialChildren: children);
+
+  static const String name = 'ReviewsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const ReviewsPage();
+    },
+  );
 }
 
 /// generated route for
@@ -2924,23 +1981,26 @@ class ReviewsSettingsRoute extends PageRouteInfo<ReviewsSettingsRouteArgs> {
   ReviewsSettingsRoute({
     Key? key,
     required SettingsBloc bloc,
+    List<PageRouteInfo>? children,
   }) : super(
-          ReviewsSettingsRoute.name,
-          path: 'settings/reviews',
-          args: ReviewsSettingsRouteArgs(
-            key: key,
-            bloc: bloc,
-          ),
-        );
+         ReviewsSettingsRoute.name,
+         args: ReviewsSettingsRouteArgs(key: key, bloc: bloc),
+         initialChildren: children,
+       );
 
   static const String name = 'ReviewsSettingsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<ReviewsSettingsRouteArgs>();
+      return ReviewsSettingsPage(key: args.key, bloc: args.bloc);
+    },
+  );
 }
 
 class ReviewsSettingsRouteArgs {
-  const ReviewsSettingsRouteArgs({
-    this.key,
-    required this.bloc,
-  });
+  const ReviewsSettingsRouteArgs({this.key, required this.bloc});
 
   final Key? key;
 
@@ -2950,4 +2010,508 @@ class ReviewsSettingsRouteArgs {
   String toString() {
     return 'ReviewsSettingsRouteArgs{key: $key, bloc: $bloc}';
   }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! ReviewsSettingsRouteArgs) return false;
+    return key == other.key && bloc == other.bloc;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ bloc.hashCode;
+}
+
+/// generated route for
+/// [RootPage]
+class RootRoute extends PageRouteInfo<void> {
+  const RootRoute({List<PageRouteInfo>? children})
+    : super(RootRoute.name, initialChildren: children);
+
+  static const String name = 'RootRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const RootPage();
+    },
+  );
+}
+
+/// generated route for
+/// [SchedulePage]
+class ScheduleRoute extends PageRouteInfo<ScheduleRouteArgs> {
+  ScheduleRoute({Key? key, String? lecturer, List<PageRouteInfo>? children})
+    : super(
+        ScheduleRoute.name,
+        args: ScheduleRouteArgs(key: key, lecturer: lecturer),
+        initialChildren: children,
+      );
+
+  static const String name = 'ScheduleRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<ScheduleRouteArgs>(
+        orElse: () => const ScheduleRouteArgs(),
+      );
+      return SchedulePage(key: args.key, lecturer: args.lecturer);
+    },
+  );
+}
+
+class ScheduleRouteArgs {
+  const ScheduleRouteArgs({this.key, this.lecturer});
+
+  final Key? key;
+
+  final String? lecturer;
+
+  @override
+  String toString() {
+    return 'ScheduleRouteArgs{key: $key, lecturer: $lecturer}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! ScheduleRouteArgs) return false;
+    return key == other.key && lecturer == other.lecturer;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ lecturer.hashCode;
+}
+
+/// generated route for
+/// [SettingsPage]
+class SettingsRoute extends PageRouteInfo<void> {
+  const SettingsRoute({List<PageRouteInfo>? children})
+    : super(SettingsRoute.name, initialChildren: children);
+
+  static const String name = 'SettingsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const SettingsPage();
+    },
+  );
+}
+
+/// generated route for
+/// [ShowcasePage]
+class ShowcaseRoute extends PageRouteInfo<void> {
+  const ShowcaseRoute({List<PageRouteInfo>? children})
+    : super(ShowcaseRoute.name, initialChildren: children);
+
+  static const String name = 'ShowcaseRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const ShowcasePage();
+    },
+  );
+}
+
+/// generated route for
+/// [SubjectCompetenciesPage]
+class SubjectCompetenciesRoute
+    extends PageRouteInfo<SubjectCompetenciesRouteArgs> {
+  SubjectCompetenciesRoute({
+    Key? key,
+    required List<CompetencyModel> competencies,
+    List<PageRouteInfo>? children,
+  }) : super(
+         SubjectCompetenciesRoute.name,
+         args: SubjectCompetenciesRouteArgs(
+           key: key,
+           competencies: competencies,
+         ),
+         initialChildren: children,
+       );
+
+  static const String name = 'SubjectCompetenciesRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<SubjectCompetenciesRouteArgs>();
+      return SubjectCompetenciesPage(
+        key: args.key,
+        competencies: args.competencies,
+      );
+    },
+  );
+}
+
+class SubjectCompetenciesRouteArgs {
+  const SubjectCompetenciesRouteArgs({this.key, required this.competencies});
+
+  final Key? key;
+
+  final List<CompetencyModel> competencies;
+
+  @override
+  String toString() {
+    return 'SubjectCompetenciesRouteArgs{key: $key, competencies: $competencies}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! SubjectCompetenciesRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<CompetencyModel>().equals(
+          competencies,
+          other.competencies,
+        );
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^ const ListEquality<CompetencyModel>().hash(competencies);
+}
+
+/// generated route for
+/// [SubjectGradePage]
+class SubjectGradeRoute extends PageRouteInfo<SubjectGradeRouteArgs> {
+  SubjectGradeRoute({
+    Key? key,
+    required List<SubjectGradeModel> grades,
+    List<PageRouteInfo>? children,
+  }) : super(
+         SubjectGradeRoute.name,
+         args: SubjectGradeRouteArgs(key: key, grades: grades),
+         initialChildren: children,
+       );
+
+  static const String name = 'SubjectGradeRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<SubjectGradeRouteArgs>();
+      return SubjectGradePage(key: args.key, grades: args.grades);
+    },
+  );
+}
+
+class SubjectGradeRouteArgs {
+  const SubjectGradeRouteArgs({this.key, required this.grades});
+
+  final Key? key;
+
+  final List<SubjectGradeModel> grades;
+
+  @override
+  String toString() {
+    return 'SubjectGradeRouteArgs{key: $key, grades: $grades}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! SubjectGradeRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<SubjectGradeModel>().equals(grades, other.grades);
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^ const ListEquality<SubjectGradeModel>().hash(grades);
+}
+
+/// generated route for
+/// [SubjectInfoPage]
+class SubjectInfoRoute extends PageRouteInfo<SubjectInfoRouteArgs> {
+  SubjectInfoRoute({
+    Key? key,
+    required ClassEntry entry,
+    required DateTime date,
+    required TimeInterval interval,
+    required ValueChanged<Lecturer> onTapLecturer,
+    List<PageRouteInfo>? children,
+  }) : super(
+         SubjectInfoRoute.name,
+         args: SubjectInfoRouteArgs(
+           key: key,
+           entry: entry,
+           date: date,
+           interval: interval,
+           onTapLecturer: onTapLecturer,
+         ),
+         initialChildren: children,
+       );
+
+  static const String name = 'SubjectInfoRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<SubjectInfoRouteArgs>();
+      return SubjectInfoPage(
+        key: args.key,
+        entry: args.entry,
+        date: args.date,
+        interval: args.interval,
+        onTapLecturer: args.onTapLecturer,
+      );
+    },
+  );
+}
+
+class SubjectInfoRouteArgs {
+  const SubjectInfoRouteArgs({
+    this.key,
+    required this.entry,
+    required this.date,
+    required this.interval,
+    required this.onTapLecturer,
+  });
+
+  final Key? key;
+
+  final ClassEntry entry;
+
+  final DateTime date;
+
+  final TimeInterval interval;
+
+  final ValueChanged<Lecturer> onTapLecturer;
+
+  @override
+  String toString() {
+    return 'SubjectInfoRouteArgs{key: $key, entry: $entry, date: $date, interval: $interval, onTapLecturer: $onTapLecturer}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! SubjectInfoRouteArgs) return false;
+    return key == other.key &&
+        entry == other.entry &&
+        date == other.date &&
+        interval == other.interval &&
+        onTapLecturer == other.onTapLecturer;
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^
+      entry.hashCode ^
+      date.hashCode ^
+      interval.hashCode ^
+      onTapLecturer.hashCode;
+}
+
+/// generated route for
+/// [SubjectPage]
+class SubjectRoute extends PageRouteInfo<SubjectRouteArgs> {
+  SubjectRoute({Key? key, required String id, List<PageRouteInfo>? children})
+    : super(
+        SubjectRoute.name,
+        args: SubjectRouteArgs(key: key, id: id),
+        initialChildren: children,
+      );
+
+  static const String name = 'SubjectRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<SubjectRouteArgs>();
+      return SubjectPage(key: args.key, id: args.id);
+    },
+  );
+}
+
+class SubjectRouteArgs {
+  const SubjectRouteArgs({this.key, required this.id});
+
+  final Key? key;
+
+  final String id;
+
+  @override
+  String toString() {
+    return 'SubjectRouteArgs{key: $key, id: $id}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! SubjectRouteArgs) return false;
+    return key == other.key && id == other.id;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ id.hashCode;
+}
+
+/// generated route for
+/// [SubjectSizePage]
+class SubjectSizeRoute extends PageRouteInfo<SubjectSizeRouteArgs> {
+  SubjectSizeRoute({
+    Key? key,
+    required List<SubjectRangeOfWorkModel> rangeOfWork,
+    List<PageRouteInfo>? children,
+  }) : super(
+         SubjectSizeRoute.name,
+         args: SubjectSizeRouteArgs(key: key, rangeOfWork: rangeOfWork),
+         initialChildren: children,
+       );
+
+  static const String name = 'SubjectSizeRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<SubjectSizeRouteArgs>();
+      return SubjectSizePage(key: args.key, rangeOfWork: args.rangeOfWork);
+    },
+  );
+}
+
+class SubjectSizeRouteArgs {
+  const SubjectSizeRouteArgs({this.key, required this.rangeOfWork});
+
+  final Key? key;
+
+  final List<SubjectRangeOfWorkModel> rangeOfWork;
+
+  @override
+  String toString() {
+    return 'SubjectSizeRouteArgs{key: $key, rangeOfWork: $rangeOfWork}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! SubjectSizeRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<SubjectRangeOfWorkModel>().equals(
+          rangeOfWork,
+          other.rangeOfWork,
+        );
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^
+      const ListEquality<SubjectRangeOfWorkModel>().hash(rangeOfWork);
+}
+
+/// generated route for
+/// [TeamPage]
+class TeamRoute extends PageRouteInfo<void> {
+  const TeamRoute({List<PageRouteInfo>? children})
+    : super(TeamRoute.name, initialChildren: children);
+
+  static const String name = 'TeamRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      return const TeamPage();
+    },
+  );
+}
+
+/// generated route for
+/// [UnitDetailsPage]
+class UnitDetailsRoute extends PageRouteInfo<UnitDetailsRouteArgs> {
+  UnitDetailsRoute({
+    Key? key,
+    required String unitId,
+    List<PageRouteInfo>? children,
+  }) : super(
+         UnitDetailsRoute.name,
+         args: UnitDetailsRouteArgs(key: key, unitId: unitId),
+         initialChildren: children,
+       );
+
+  static const String name = 'UnitDetailsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<UnitDetailsRouteArgs>();
+      return UnitDetailsPage(key: args.key, unitId: args.unitId);
+    },
+  );
+}
+
+class UnitDetailsRouteArgs {
+  const UnitDetailsRouteArgs({this.key, required this.unitId});
+
+  final Key? key;
+
+  final String unitId;
+
+  @override
+  String toString() {
+    return 'UnitDetailsRouteArgs{key: $key, unitId: $unitId}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! UnitDetailsRouteArgs) return false;
+    return key == other.key && unitId == other.unitId;
+  }
+
+  @override
+  int get hashCode => key.hashCode ^ unitId.hashCode;
+}
+
+/// generated route for
+/// [UnitsPage]
+class UnitsRoute extends PageRouteInfo<UnitsRouteArgs> {
+  UnitsRoute({
+    Key? key,
+    required List<DepartmentModel> units,
+    List<PageRouteInfo>? children,
+  }) : super(
+         UnitsRoute.name,
+         args: UnitsRouteArgs(key: key, units: units),
+         initialChildren: children,
+       );
+
+  static const String name = 'UnitsRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<UnitsRouteArgs>();
+      return UnitsPage(key: args.key, units: args.units);
+    },
+  );
+}
+
+class UnitsRouteArgs {
+  const UnitsRouteArgs({this.key, required this.units});
+
+  final Key? key;
+
+  final List<DepartmentModel> units;
+
+  @override
+  String toString() {
+    return 'UnitsRouteArgs{key: $key, units: $units}';
+  }
+
+  @override
+  bool operator ==(Object other) {
+    if (identical(this, other)) return true;
+    if (other is! UnitsRouteArgs) return false;
+    return key == other.key &&
+        const ListEquality<DepartmentModel>().equals(units, other.units);
+  }
+
+  @override
+  int get hashCode =>
+      key.hashCode ^ const ListEquality<DepartmentModel>().hash(units);
 }

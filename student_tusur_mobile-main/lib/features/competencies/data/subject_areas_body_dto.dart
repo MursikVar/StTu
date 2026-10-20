@@ -4,7 +4,7 @@ part 'subject_areas_body_dto.freezed.dart';
 part 'subject_areas_body_dto.g.dart';
 
 @Freezed(toJson: true)
-class SubjectAreasBodyDto with _$SubjectAreasBodyDto {
+abstract class SubjectAreasBodyDto with _$SubjectAreasBodyDto {
 
   @JsonSerializable(explicitToJson: true)
   const factory SubjectAreasBodyDto({

@@ -6,25 +6,25 @@ part of 'review_dto.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_$ReviewDtoImpl _$$ReviewDtoImplFromJson(Map<String, dynamic> json) =>
-    _$ReviewDtoImpl(
-      id: (json['id'] as num).toInt(),
-      roleName: json['roleName'] as String? ?? '',
-      startDate: DateTime.parse(json['startDate'] as String),
-      finishDate: DateTime.parse(json['finishDate'] as String),
-      hours: (json['hours'] as num).toInt(),
-      score: json['score'],
-      createdAt: DateTime.parse(json['createdAt'] as String),
-      company: CompanyDto.fromJson(json['company'] as Map<String, dynamic>),
-      project: ProjectItemDto.fromJson(json['project'] as Map<String, dynamic>),
-      competencies: (json['competencies'] as List<dynamic>?)
-              ?.map((e) => ValueDto.fromJson(e as Map<String, dynamic>))
-              .toList() ??
-          const [],
-      text: json['text'] as String? ?? '',
-    );
+_ReviewDto _$ReviewDtoFromJson(Map<String, dynamic> json) => _ReviewDto(
+  id: (json['id'] as num).toInt(),
+  roleName: json['roleName'] as String? ?? '',
+  startDate: DateTime.parse(json['startDate'] as String),
+  finishDate: DateTime.parse(json['finishDate'] as String),
+  hours: (json['hours'] as num).toInt(),
+  score: json['score'],
+  createdAt: DateTime.parse(json['createdAt'] as String),
+  company: CompanyDto.fromJson(json['company'] as Map<String, dynamic>),
+  project: ProjectItemDto.fromJson(json['project'] as Map<String, dynamic>),
+  competencies:
+      (json['competencies'] as List<dynamic>?)
+          ?.map((e) => ValueDto.fromJson(e as Map<String, dynamic>))
+          .toList() ??
+      const [],
+  text: json['text'] as String? ?? '',
+);
 
-Map<String, dynamic> _$$ReviewDtoImplToJson(_$ReviewDtoImpl instance) =>
+Map<String, dynamic> _$ReviewDtoToJson(_ReviewDto instance) =>
     <String, dynamic>{
       'id': instance.id,
       'roleName': instance.roleName,
@@ -39,15 +39,14 @@ Map<String, dynamic> _$$ReviewDtoImplToJson(_$ReviewDtoImpl instance) =>
       'text': instance.text,
     };
 
-_$ProjectItemDtoImpl _$$ProjectItemDtoImplFromJson(Map<String, dynamic> json) =>
-    _$ProjectItemDtoImpl(
+_ProjectItemDto _$ProjectItemDtoFromJson(Map<String, dynamic> json) =>
+    _ProjectItemDto(
       id: (json['id'] as num).toInt(),
       name: json['name'] as String,
       isVisible: json['isVisible'] as bool,
     );
 
-Map<String, dynamic> _$$ProjectItemDtoImplToJson(
-        _$ProjectItemDtoImpl instance) =>
+Map<String, dynamic> _$ProjectItemDtoToJson(_ProjectItemDto instance) =>
     <String, dynamic>{
       'id': instance.id,
       'name': instance.name,

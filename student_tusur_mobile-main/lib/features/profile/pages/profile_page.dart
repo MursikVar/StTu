@@ -14,6 +14,7 @@ import 'package:marketplace/utilities/extensions/sp_extension.dart';
 import 'package:marketplace/widgets/list_item.dart';
 import 'package:marketplace/widgets/sliver_scaffold.dart';
 
+@RoutePage()
 class ProfilePage extends StatelessWidget {
   const ProfilePage({super.key});
 
@@ -35,7 +36,8 @@ class ProfilePage extends StatelessWidget {
                   name: user.firstName,
                   surname: user.lastName,
                   courseInfo: $.groupCourse(user.group, user.course),
-                  avatarUrl: user.avatar,
+                  // avatarUrl: user.avatar,
+                  userId : user.id,
                 ),
               );
             },
@@ -52,22 +54,23 @@ class ProfilePage extends StatelessWidget {
                 title: $.academicPerformance,
                 icon: AppImages.exam,
                 onPressed: () =>
-                    context.pushRoute(const AcademicPerformanceRoute()),
+                    context.router.push(const AcademicPerformanceRoute()),
               ),
               ProfileSectionCard(
                 title: $.competencies,
                 icon: AppImages.skills,
-                onPressed: () => context.pushRoute(const MyCompetenciesRoute()),
+                // onPressed: () => context.pushRoute(const MyCompetenciesRoute()),
+                onPressed: (){},
               ),
               ProfileSectionCard(
                 title: $.portfolio,
                 icon: AppImages.studyPlan,
-                onPressed: () => context.pushRoute(const PortfolioRoute()),
+                onPressed: () => context.router.push(const PortfolioRoute()),
               ),
               ProfileSectionCard(
                 title: $.personalData,
                 icon: AppImages.personalData,
-                onPressed: () => context.pushRoute(const PersonalDataRoute()),
+                onPressed: () => context.router.push(const PersonalDataRoute()),
               ),
             ],
           ),
@@ -81,17 +84,17 @@ class ProfilePage extends StatelessWidget {
             ListItem(
               leading: SvgPicture.asset(AppImages.attendance),
               title: Text($.attendance),
-              onTap: () => context.pushRoute(const AttendanceRoute()),
+              onTap: () => context.router.push(const AttendanceRoute()),
             ),
             ListItem(
               title: Text($.curriculum),
               leading: SvgPicture.asset(AppImages.curriculum),
-              onTap: () => context.pushRoute(const CurriculumRoute()),
+              onTap: () => context.router.push(const CurriculumRoute()),
             ),
             ListItem(
               leading: SvgPicture.asset(AppImages.settings),
               title: Text($.settings),
-              onTap: () => context.pushRoute(const SettingsRoute()),
+              onTap: () => context.router.push(const SettingsRoute()),
             ),
             16.verticalSpace,
             Container(
@@ -101,7 +104,7 @@ class ProfilePage extends StatelessWidget {
                 theme: context.theme.buttonLink,
                 onPressed: () {
                   final profile = context.read<UserBloc>().state.user!;
-                  context.pushRoute(MyProfilePublicRoute(id: profile.id));
+                  context.router.push(PublicProfileRoute(id: profile.id));
                 },
                 child: Text($.howOthersSeeMe),
               ),

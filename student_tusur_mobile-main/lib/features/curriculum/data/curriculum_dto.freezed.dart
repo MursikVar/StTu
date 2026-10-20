@@ -1,6 +1,6 @@
-// coverage:ignore-file
 // GENERATED CODE - DO NOT MODIFY BY HAND
-// ignore_for_file: type=lint
+// coverage:ignore-file
+// ignore_for_file: type=lint, type=warning, deprecated_member_use, deprecated_member_use_from_same_package
 // ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies, annotate_overrides, invalid_annotation_target, unnecessary_question_mark
 
 part of 'curriculum_dto.dart';
@@ -9,174 +9,279 @@ part of 'curriculum_dto.dart';
 // FreezedGenerator
 // **************************************************************************
 
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format off
 T _$identity<T>(T value) => value;
-
-final _privateConstructorUsedError = UnsupportedError(
-    'It seems like you constructed your class using `MyClass._()`. This constructor is only meant to be used by freezed and you are not supposed to need it nor use it.\nPlease check the documentation here for more information: https://github.com/rrousselGit/freezed#adding-getters-and-methods-to-our-models');
-
-CurriculumDto _$CurriculumDtoFromJson(Map<String, dynamic> json) {
-  return _CurriculumDto.fromJson(json);
-}
 
 /// @nodoc
 mixin _$CurriculumDto {
-  String get url => throw _privateConstructorUsedError;
-  List<CurriculumDisciplineDto> get disciplines =>
-      throw _privateConstructorUsedError;
 
-  Map<String, dynamic> toJson() => throw _privateConstructorUsedError;
-  @JsonKey(ignore: true)
-  $CurriculumDtoCopyWith<CurriculumDto> get copyWith =>
-      throw _privateConstructorUsedError;
+ String get url; List<CurriculumDisciplineDto> get disciplines;
+/// Create a copy of CurriculumDto
+/// with the given fields replaced by the non-null parameter values.
+@JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+$CurriculumDtoCopyWith<CurriculumDto> get copyWith => _$CurriculumDtoCopyWithImpl<CurriculumDto>(this as CurriculumDto, _$identity);
+
+  /// Serializes this CurriculumDto to a JSON map.
+  Map<String, dynamic> toJson();
+
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is CurriculumDto&&(identical(other.url, url) || other.url == url)&&const DeepCollectionEquality().equals(other.disciplines, disciplines));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,url,const DeepCollectionEquality().hash(disciplines));
+
+@override
+String toString() {
+  return 'CurriculumDto(url: $url, disciplines: $disciplines)';
+}
+
+
 }
 
 /// @nodoc
-abstract class $CurriculumDtoCopyWith<$Res> {
-  factory $CurriculumDtoCopyWith(
-          CurriculumDto value, $Res Function(CurriculumDto) then) =
-      _$CurriculumDtoCopyWithImpl<$Res, CurriculumDto>;
-  @useResult
-  $Res call({String url, List<CurriculumDisciplineDto> disciplines});
-}
+abstract mixin class $CurriculumDtoCopyWith<$Res>  {
+  factory $CurriculumDtoCopyWith(CurriculumDto value, $Res Function(CurriculumDto) _then) = _$CurriculumDtoCopyWithImpl;
+@useResult
+$Res call({
+ String url, List<CurriculumDisciplineDto> disciplines
+});
 
+
+
+
+}
 /// @nodoc
-class _$CurriculumDtoCopyWithImpl<$Res, $Val extends CurriculumDto>
+class _$CurriculumDtoCopyWithImpl<$Res>
     implements $CurriculumDtoCopyWith<$Res> {
-  _$CurriculumDtoCopyWithImpl(this._value, this._then);
+  _$CurriculumDtoCopyWithImpl(this._self, this._then);
 
-  // ignore: unused_field
-  final $Val _value;
-  // ignore: unused_field
-  final $Res Function($Val) _then;
+  final CurriculumDto _self;
+  final $Res Function(CurriculumDto) _then;
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? url = null,
-    Object? disciplines = null,
-  }) {
-    return _then(_value.copyWith(
-      url: null == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as String,
-      disciplines: null == disciplines
-          ? _value.disciplines
-          : disciplines // ignore: cast_nullable_to_non_nullable
-              as List<CurriculumDisciplineDto>,
-    ) as $Val);
-  }
+/// Create a copy of CurriculumDto
+/// with the given fields replaced by the non-null parameter values.
+@pragma('vm:prefer-inline') @override $Res call({Object? url = null,Object? disciplines = null,}) {
+  return _then(CurriculumDto(
+url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String,disciplines: null == disciplines ? _self.disciplines : disciplines // ignore: cast_nullable_to_non_nullable
+as List<CurriculumDisciplineDto>,
+  ));
 }
 
-/// @nodoc
-abstract class _$$CurriculumDtoImplCopyWith<$Res>
-    implements $CurriculumDtoCopyWith<$Res> {
-  factory _$$CurriculumDtoImplCopyWith(
-          _$CurriculumDtoImpl value, $Res Function(_$CurriculumDtoImpl) then) =
-      __$$CurriculumDtoImplCopyWithImpl<$Res>;
-  @override
-  @useResult
-  $Res call({String url, List<CurriculumDisciplineDto> disciplines});
 }
 
-/// @nodoc
-class __$$CurriculumDtoImplCopyWithImpl<$Res>
-    extends _$CurriculumDtoCopyWithImpl<$Res, _$CurriculumDtoImpl>
-    implements _$$CurriculumDtoImplCopyWith<$Res> {
-  __$$CurriculumDtoImplCopyWithImpl(
-      _$CurriculumDtoImpl _value, $Res Function(_$CurriculumDtoImpl) _then)
-      : super(_value, _then);
 
-  @pragma('vm:prefer-inline')
-  @override
-  $Res call({
-    Object? url = null,
-    Object? disciplines = null,
-  }) {
-    return _then(_$CurriculumDtoImpl(
-      url: null == url
-          ? _value.url
-          : url // ignore: cast_nullable_to_non_nullable
-              as String,
-      disciplines: null == disciplines
-          ? _value._disciplines
-          : disciplines // ignore: cast_nullable_to_non_nullable
-              as List<CurriculumDisciplineDto>,
-    ));
-  }
+/// Adds pattern-matching-related methods to [CurriculumDto].
+extension CurriculumDtoPatterns on CurriculumDto {
+/// A variant of `map` that fallback to returning `orElse`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeMap<TResult extends Object?>(TResult Function( _CurriculumDto value)?  $default,{required TResult orElse(),}){
+final _that = this;
+switch (_that) {
+case _CurriculumDto() when $default != null:
+return $default(_that);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// Callbacks receives the raw object, upcasted.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case final Subclass2 value:
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult map<TResult extends Object?>(TResult Function( _CurriculumDto value)  $default,){
+final _that = this;
+switch (_that) {
+case _CurriculumDto():
+return $default(_that);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `map` that fallback to returning `null`.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case final Subclass value:
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? mapOrNull<TResult extends Object?>(TResult? Function( _CurriculumDto value)?  $default,){
+final _that = this;
+switch (_that) {
+case _CurriculumDto() when $default != null:
+return $default(_that);case _:
+  return null;
+
+}
+}
+/// A variant of `when` that fallback to an `orElse` callback.
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return orElse();
+/// }
+/// ```
+
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String url,  List<CurriculumDisciplineDto> disciplines)?  $default,{required TResult orElse(),}) {final _that = this;
+switch (_that) {
+case _CurriculumDto() when $default != null:
+return $default(_that.url,_that.disciplines);case _:
+  return orElse();
+
+}
+}
+/// A `switch`-like method, using callbacks.
+///
+/// As opposed to `map`, this offers destructuring.
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case Subclass2(:final field2):
+///     return ...;
+/// }
+/// ```
+
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String url,  List<CurriculumDisciplineDto> disciplines)  $default,) {final _that = this;
+switch (_that) {
+case _CurriculumDto():
+return $default(_that.url,_that.disciplines);case _:
+  throw StateError('Unexpected subclass');
+
+}
+}
+/// A variant of `when` that fallback to returning `null`
+///
+/// It is equivalent to doing:
+/// ```dart
+/// switch (sealedClass) {
+///   case Subclass(:final field):
+///     return ...;
+///   case _:
+///     return null;
+/// }
+/// ```
+
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String url,  List<CurriculumDisciplineDto> disciplines)?  $default,) {final _that = this;
+switch (_that) {
+case _CurriculumDto() when $default != null:
+return $default(_that.url,_that.disciplines);case _:
+  return null;
+
+}
+}
+
 }
 
 /// @nodoc
 @JsonSerializable()
-class _$CurriculumDtoImpl implements _CurriculumDto {
-  const _$CurriculumDtoImpl(
-      {this.url = '',
-      final List<CurriculumDisciplineDto> disciplines = const []})
-      : _disciplines = disciplines;
 
-  factory _$CurriculumDtoImpl.fromJson(Map<String, dynamic> json) =>
-      _$$CurriculumDtoImplFromJson(json);
+class _CurriculumDto implements CurriculumDto {
+  const _CurriculumDto({this.url = '',  List<CurriculumDisciplineDto> disciplines = const []}): _disciplines = disciplines;
+  factory _CurriculumDto.fromJson(Map<String, dynamic> json) => _$CurriculumDtoFromJson(json);
 
-  @override
-  @JsonKey()
-  final String url;
-  final List<CurriculumDisciplineDto> _disciplines;
-  @override
-  @JsonKey()
-  List<CurriculumDisciplineDto> get disciplines {
-    if (_disciplines is EqualUnmodifiableListView) return _disciplines;
-    // ignore: implicit_dynamic_type
-    return EqualUnmodifiableListView(_disciplines);
-  }
-
-  @override
-  String toString() {
-    return 'CurriculumDto(url: $url, disciplines: $disciplines)';
-  }
-
-  @override
-  bool operator ==(Object other) {
-    return identical(this, other) ||
-        (other.runtimeType == runtimeType &&
-            other is _$CurriculumDtoImpl &&
-            (identical(other.url, url) || other.url == url) &&
-            const DeepCollectionEquality()
-                .equals(other._disciplines, _disciplines));
-  }
-
-  @JsonKey(ignore: true)
-  @override
-  int get hashCode => Object.hash(
-      runtimeType, url, const DeepCollectionEquality().hash(_disciplines));
-
-  @JsonKey(ignore: true)
-  @override
-  @pragma('vm:prefer-inline')
-  _$$CurriculumDtoImplCopyWith<_$CurriculumDtoImpl> get copyWith =>
-      __$$CurriculumDtoImplCopyWithImpl<_$CurriculumDtoImpl>(this, _$identity);
-
-  @override
-  Map<String, dynamic> toJson() {
-    return _$$CurriculumDtoImplToJson(
-      this,
-    );
-  }
+@override@JsonKey() final  String url;
+ final  List<CurriculumDisciplineDto> _disciplines;
+@override@JsonKey() List<CurriculumDisciplineDto> get disciplines {
+  if (_disciplines is EqualUnmodifiableListView) return _disciplines;
+  // ignore: implicit_dynamic_type
+  return EqualUnmodifiableListView(_disciplines);
 }
 
-abstract class _CurriculumDto implements CurriculumDto {
-  const factory _CurriculumDto(
-      {final String url,
-      final List<CurriculumDisciplineDto> disciplines}) = _$CurriculumDtoImpl;
 
-  factory _CurriculumDto.fromJson(Map<String, dynamic> json) =
-      _$CurriculumDtoImpl.fromJson;
+/// Create a copy of CurriculumDto
+/// with the given fields replaced by the non-null parameter values.
+@override @JsonKey(includeFromJson: false, includeToJson: false)
+@pragma('vm:prefer-inline')
+_$CurriculumDtoCopyWith<_CurriculumDto> get copyWith => __$CurriculumDtoCopyWithImpl<_CurriculumDto>(this, _$identity);
 
-  @override
-  String get url;
-  @override
-  List<CurriculumDisciplineDto> get disciplines;
-  @override
-  @JsonKey(ignore: true)
-  _$$CurriculumDtoImplCopyWith<_$CurriculumDtoImpl> get copyWith =>
-      throw _privateConstructorUsedError;
+@override
+Map<String, dynamic> toJson() {
+  return _$CurriculumDtoToJson(this, );
 }
+
+@override
+bool operator ==(Object other) {
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _CurriculumDto&&(identical(other.url, url) || other.url == url)&&const DeepCollectionEquality().equals(other._disciplines, _disciplines));
+}
+
+@JsonKey(includeFromJson: false, includeToJson: false)
+@override
+int get hashCode => Object.hash(runtimeType,url,const DeepCollectionEquality().hash(_disciplines));
+
+@override
+String toString() {
+  return 'CurriculumDto(url: $url, disciplines: $disciplines)';
+}
+
+
+}
+
+/// @nodoc
+abstract mixin class _$CurriculumDtoCopyWith<$Res> implements $CurriculumDtoCopyWith<$Res> {
+  factory _$CurriculumDtoCopyWith(_CurriculumDto value, $Res Function(_CurriculumDto) _then) = __$CurriculumDtoCopyWithImpl;
+@override @useResult
+$Res call({
+ String url, List<CurriculumDisciplineDto> disciplines
+});
+
+
+
+
+}
+/// @nodoc
+class __$CurriculumDtoCopyWithImpl<$Res>
+    implements _$CurriculumDtoCopyWith<$Res> {
+  __$CurriculumDtoCopyWithImpl(this._self, this._then);
+
+  final _CurriculumDto _self;
+  final $Res Function(_CurriculumDto) _then;
+
+/// Create a copy of CurriculumDto
+/// with the given fields replaced by the non-null parameter values.
+@override @pragma('vm:prefer-inline') $Res call({Object? url = null,Object? disciplines = null,}) {
+  return _then(_CurriculumDto(
+url: null == url ? _self.url : url // ignore: cast_nullable_to_non_nullable
+as String,disciplines: null == disciplines ? _self._disciplines : disciplines // ignore: cast_nullable_to_non_nullable
+as List<CurriculumDisciplineDto>,
+  ));
+}
+
+
+}
+
+// dart format on

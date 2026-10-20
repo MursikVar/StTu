@@ -1,7 +1,7 @@
 part of 'file_downloader_bloc.dart';
 
 @freezed
-class FileDownloaderState with _$FileDownloaderState {
+abstract class FileDownloaderState with _$FileDownloaderState {
   const factory FileDownloaderState(
     Map<String, DownloadProgress> links,
     DownloadProgress? link,
