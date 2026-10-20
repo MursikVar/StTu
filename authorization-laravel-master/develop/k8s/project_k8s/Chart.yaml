@@ -1,6 +1,0 @@
-apiVersion: v2
-name: TUSUR
-description: A Helm chart for TUSUR Authorization
-type: application
-version: 0.0.1
-appVersion: "0.0.2"
