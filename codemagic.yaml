@@ -1,0 +1,25 @@
+workflows:
+  ios-release:
+    name: iOS Release
+    instance_type: mac_mini_m1
+    max_build_duration: 60
+    working_directory: student_tusur_mobile-main # Указываем, что Flutter-проект в подпапке
+    environment:
+      flutter: 3.22.0 # Твоя версия Flutter
+      xcode: latest
+      cocoapods: default
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: ru.tusur.sttu # Твой Bundle ID
+    scripts:
+      - name: Build Flutter iOS
+        script: |
+          flutter pub get
+          dart run build_runner build --delete-conflicting-outputs
+          flutter build ipa --release
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true
