@@ -4,6 +4,8 @@ workflows:
     instance_type: mac_mini_m1
     max_build_duration: 60
     working_directory: student_tusur_mobile-main # Указываем, что Flutter-проект в подпапке
+    integrations:
+      app_store_connect: AppStoreKey # <-- ДОБАВЛЕНЫ ЭТИ ДВЕ СТРОКИ
     environment:
       flutter: 3.22.0 # Твоя версия Flutter
       xcode: latest
