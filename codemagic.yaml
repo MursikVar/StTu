@@ -7,7 +7,7 @@ workflows:
     integrations:
       app_store_connect: AppStoreKey
     environment:
-      flutter: 3.22.0
+      flutter: 3.44.5
       xcode: latest
       cocoapods: default
     scripts:
