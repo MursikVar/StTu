@@ -200,8 +200,11 @@ android {
     buildTypes {
         release {
             signingConfig signingConfigs.release
+            // Временно отключаем R8/ProGuard, чтобы приложение не вылетало
+            minifyEnabled false
+            shrinkResources false
             ndk {
-                abiFilters 'arm64-v8a', 'armeabi-v7a'
+                abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86_64'
             }
         }
     }
@@ -215,14 +218,3 @@ dependencies {
     implementation 'com.android.support:multidex:1.0.3'
     androidTestUtil "androidx.test:orchestrator:1.4.2"
 }
-
-// for deploy to google play //
-// play {
-//     defaultToAppBundles.set(true)
-//     track.set('internal')
-//     releaseStatus.set(com.github.triplet.gradle.androidpublisher.ReleaseStatus.IN_PROGRESS)
-//     userFraction.set(0.9999d)
-//     artifactDir.set(file("./../../build/app/outputs/bundle/release"))
-//     serviceAccountCredentials = file("./../google-service-account.json")
-//     releaseName.set("GitLab tag (gitlab.userstory.ru): CI_COMMIT_TAG_SET")
-// }
