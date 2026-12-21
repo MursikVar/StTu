@@ -18,9 +18,9 @@ pluginManagement {
 
 plugins {
     id "dev.flutter.flutter-plugin-loader" version "1.0.0"
-    id "com.android.application" version "8.12.1" apply false          // ← ваша AGP версия
-    id "org.jetbrains.kotlin.android" version "2.2.0" apply false   // ← ваша Kotlin версия
-    id "com.google.gms.google-services" version "4.4.2" apply false  // ← ваша Google Services версия
+    id "com.android.application" version "9.3.2" apply false          // AGP 9.3.2
+    id "org.jetbrains.kotlin.android" version "2.4.10" apply false   // Kotlin 2.4.10
+    id "com.google.gms.google-services" version "4.4.2" apply false
 }
 
 include ":app"
