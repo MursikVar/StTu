@@ -41,12 +41,8 @@ abstract class AppConfig {
   // static String userAvatar(int id) =>
   //     '${AppConfig.serverUrl}/student-photo/$id';
 
-  static String userAvatar(int id) {
-
-    final url =  '${AppConfig.serverUrl}/api/v1/student/$id/photo';
-    print ('+++++++++++++++++++ : $url');
-    return url;
-  }
+  static String userAvatar(int id) =>
+      '${AppConfig.serverUrl}/api/v1/student/$id/photo';
   // static String userAvatar(int id) =>
   //     '${AppConfig.serverUrl}/student-photo/$id';
 
