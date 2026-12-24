@@ -59,11 +59,11 @@ class DefaultFirebaseOptions {
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyBGP1n5G7yk0Lz0c9442YqCjRvm09sKK8o',
-    appId: '1:562431333855:ios:1d5dfff94edbfff095206a',
+    appId: '1:562431333855:ios:aca78c40b22e79ce95206a',
     messagingSenderId: '562431333855',
     projectId: 'tusur-b7308',
-    storageBucket: 'tusur-b7308.appspot.com',
+    storageBucket: 'tusur-b7308.firebasestorage.app',
     iosClientId: '562431333855-dkl81hapahqd6e0tsd3f0a2enm6r4kvt.apps.googleusercontent.com',
-    iosBundleId: 'ru.tusur.sttu',
+    iosBundleId: 'ru.tusur.sttu.ios',
   );
 }
