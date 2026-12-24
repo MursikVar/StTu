@@ -50,7 +50,9 @@ class NotificationsRepository {
   int get _unread => _notifications.where((e) => !e.isRead).length;
 
   Future<void> _init() async {
-    logger.info('Push token: ${await getToken()}');
+    // Токен нужен только для логов, поэтому не блокируем запуск приложения:
+    // на iOS при первом запуске APNs/FCM-токен может прийти не сразу.
+    unawaited(_logToken());
     _foregroundListener = FirebaseMessaging.onMessage.listen(_onForeground);
     _backgroundListener =
         FirebaseMessaging.onMessageOpenedApp.listen(_onMinimized);
@@ -58,14 +60,27 @@ class NotificationsRepository {
 
     FirebaseMessaging.onBackgroundMessage(_onClosed);
 
-    final initialMessage = await FirebaseMessaging.instance.getInitialMessage();
-    if (initialMessage != null) {
-      await _onMinimized(initialMessage);
-      initial = _parseNotification(initialMessage, isRead: true);
+    try {
+      final initialMessage =
+          await FirebaseMessaging.instance.getInitialMessage();
+      if (initialMessage != null) {
+        await _onMinimized(initialMessage);
+        initial = _parseNotification(initialMessage, isRead: true);
+      }
+    } catch (e, s) {
+      logger.warning('Cannot read initial push message', e, s);
     }
 
     if (userId == null) return;
     await getNotifications();
+  }
+
+  Future<void> _logToken() async {
+    try {
+      logger.info('Push token: ${await getToken()}');
+    } catch (e, s) {
+      logger.warning('Push token is not available yet', e, s);
+    }
   }
 
   Future<void> _onForeground(RemoteMessage message) async {
